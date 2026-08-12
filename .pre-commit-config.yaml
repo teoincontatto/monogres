@@ -13,6 +13,7 @@ exclude: >-
     .*\.(patch|diff)$
     |.*\.lock$
     |.*/introspect/.*\.json$
+    |^build/catalog/.*/metadata/[^/]+/(META|control)\.json$
     |rbe/auth/.*\.json$
   )$
 repos:

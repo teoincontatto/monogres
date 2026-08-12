@@ -13,6 +13,11 @@ exports_files(
     ["index.json"] + glob([
         "**/repo.json",
         "*/introspect/*.json",
+    ]) + glob([
+        # What each version's archive carried, one directory per version. A
+        # contrib entry has none: it names no archive, so there is nothing to
+        # download and nothing that came out of one.
+        "*/metadata/*/*.json",
     ]) + glob(
         [
             # A pgrx extension's committed `Cargo.lock`, per version: read at
