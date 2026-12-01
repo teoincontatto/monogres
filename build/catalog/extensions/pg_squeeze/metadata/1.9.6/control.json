@@ -1,0 +1,11 @@
+{
+  "pg_squeeze": {
+    "default_version": "1.9",
+    "comment": "A tool to remove unused space from a relation.",
+    "module_pathname": "$libdir/pg_squeeze",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false,
+    "schema": "squeeze"
+  }
+}

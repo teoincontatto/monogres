@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "1.9.6",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/cybertec-postgresql/pg_squeeze",
+      "description": "A PostgreSQL extension for automatic bloat cleanup",
+      "license": "NOASSERTION",
+      "topics": ["oss", "postgresql", "postgresql-extension"],
+      "readme": "README.md"
+    }
+  }
+}
