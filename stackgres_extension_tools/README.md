@@ -125,9 +125,9 @@ continues where it stopped. The mode, direct or review, is kept for each extensi
 3. **Deploy label:** who may add `containers deploy`?
 4. **Not covered yet:** extensions whose sources live in a subfolder (e.g. `src/`), and generated control files. These are flagged in `REPORT.md` and done by hand.
 
-## Learned from pg_wait_sampling (#294)
+## Reviewer comments
 
-1. **The reviewer asked to amend the commit and add `Closes #294`.** The scripts put `Closes #<issue>`
+1. **The reviewer  to amend the commit and add `Closes #issue`.** The scripts put `Closes #<issue>`
    in the stackgres-cloud commit from the start, so no amend or force-push on the shared branch is needed.
 2. **Deploying means adding the label `containers deploy` to the issue the containers workflow creates**
    (`-P`).
