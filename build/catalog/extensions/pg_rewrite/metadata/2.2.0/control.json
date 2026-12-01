@@ -1,0 +1,10 @@
+{
+  "pg_rewrite": {
+    "default_version": "2.2",
+    "comment": "Tool for maintenance that requires table rewriting.",
+    "module_pathname": "$libdir/pg_rewrite",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}
