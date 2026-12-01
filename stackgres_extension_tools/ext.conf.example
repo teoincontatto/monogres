@@ -1,0 +1,10 @@
+# Local settings, read by the scripts when this file is named ext.conf (next to them).
+# Folder that holds both checkouts (monogres, stackgres-cloud):
+REPOS_DIR=$HOME/repos
+# Or each one:
+# MONOGRES_DIR=$HOME/repos/monogres
+# SGC_DIR=$HOME/repos/stackgres-cloud
+# Labels of the new issue (comma separated):
+# ISSUE_LABELS=containers
+# PostgreSQL minors built today (used only when list targets cannot run):
+# PG_VERSIONS="16.16 17.12 18.7"
