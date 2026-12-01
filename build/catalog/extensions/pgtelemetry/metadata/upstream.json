@@ -1,0 +1,12 @@
+{
+  "latest": {
+    "version": "1.7",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/adjust/pg-telemetry",
+      "description": "Useful monitoring views for PostgreSQL, packaged as an extension",
+      "topics": ["adjust-pg-extension"],
+      "readme": "README.md"
+    }
+  }
+}
