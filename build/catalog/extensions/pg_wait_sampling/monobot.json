@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "name": "pg_wait_sampling",
+  "url": "https://github.com/postgrespro/pg_wait_sampling",
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "postgrespro",
+      "name": "pg_wait_sampling",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": ["1.1.11"]
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.1.11": ">=16"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pg_wait_sampling"],
+        "preload": ["pg_wait_sampling"]
+      },
+      "test_overrides": {
+        "regress": {
+          "temp_config": "conf.add"
+        }
+      }
+    }
+  }
+}
