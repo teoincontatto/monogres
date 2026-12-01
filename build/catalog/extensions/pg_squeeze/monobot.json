@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "name": "pg_squeeze",
+  "url": "https://github.com/cybertec-postgresql/pg_squeeze",
+  "sources": {
+    "gh": {
+      "tag": "REL{upstream_version}",
+      "gh_org": "cybertec-postgresql",
+      "name": "pg_squeeze",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{tag}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": {
+      "1.9.6": {
+        "upstream_version": "1_9_6"
+      }
+    }
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.9.6": ">=16"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pg_squeeze"],
+        "preload": ["pg_squeeze"]
+      },
+      "test_overrides": {
+        "regress": {
+          "exclude": true
+        }
+      }
+    }
+  }
+}
