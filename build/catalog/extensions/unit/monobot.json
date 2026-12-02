@@ -4,17 +4,18 @@
   "url": "https://github.com/df7cb/postgresql-unit",
   "sources": {
     "gh": {
+      "tag": "{upstream_version}",
       "gh_org": "df7cb",
       "name": "postgresql-unit",
-      "strip_prefix": "{name}-{tag_dir}",
-      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{tag}.tar.gz"
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{upstream_version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
     }
   },
   "versions": {
     "pin": {
-      "7.10.0": {
-        "tag": "upstream/7.10",
-        "tag_dir": "upstream-7.10"
+      "7.11.0": {
+        "upstream_version": "7.11"
       }
     }
   },
@@ -26,13 +27,13 @@
   "metadata": {
     "patches": [
       {
-        "label": "//catalog/extensions/unit/patches:0001-7.10-flex-bison-make-variables.patch",
-        "spec": ">=7.10.0/*"
+        "label": "//catalog/extensions/unit/patches:0001-7.11-flex-bison-make-variables.patch",
+        "spec": ">=7.11.0/*"
       }
     ],
     "compatible_with": {
       "postgres": {
-        "7.10.0": ">=16"
+        "7.11.0": ">=16"
       }
     }
   }
