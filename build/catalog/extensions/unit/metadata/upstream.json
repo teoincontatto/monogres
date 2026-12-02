@@ -1,6 +1,6 @@
 {
   "latest": {
-    "version": "7.10",
+    "version": "7.10.0",
     "forge": {
       "kind": "github",
       "url": "https://github.com/df7cb/postgresql-unit",
@@ -8,5 +8,8 @@
       "topics": ["extension", "postgresql", "si-units"],
       "readme": "README.md"
     }
+  },
+  "versions": {
+    "7.10": {}
   }
 }
