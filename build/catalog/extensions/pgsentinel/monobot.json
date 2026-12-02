@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "name": "pgsentinel",
+  "url": "https://github.com/pgsentinel/pgsentinel",
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "pgsentinel",
+      "name": "pgsentinel",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": ["1.5.2"]
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.5.2": ">=16"
+      }
+    },
+    "test_ext": {
+      "requires": ["pg_stat_statements"],
+      "smoke": {
+        "extensions": ["pgsentinel"],
+        "preload": ["pg_stat_statements", "pgsentinel"]
+      },
+      "test_overrides": {
+        "regress": {
+          "exclude": true
+        }
+      }
+    }
+  }
+}

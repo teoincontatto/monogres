@@ -1,0 +1,10 @@
+{
+  "pgsentinel": {
+    "default_version": "1.5.2",
+    "comment": "active session history",
+    "module_pathname": "$libdir/pgsentinel",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}
