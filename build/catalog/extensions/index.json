@@ -105,6 +105,7 @@
     "pg_background",
     "pg_cron",
     "pg_dbms_job",
+    "pg_dirtyread",
     "pg_financial",
     "pg_fkpart",
     "pg_graphql",
