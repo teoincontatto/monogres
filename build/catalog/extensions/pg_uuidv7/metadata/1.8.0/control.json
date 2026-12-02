@@ -1,0 +1,10 @@
+{
+  "pg_uuidv7": {
+    "default_version": "1.8",
+    "comment": "pg_uuidv7: create UUIDv7 values in postgres",
+    "module_pathname": "$libdir/pg_uuidv7",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}

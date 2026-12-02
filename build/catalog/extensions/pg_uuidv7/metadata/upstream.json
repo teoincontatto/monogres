@@ -1,0 +1,22 @@
+{
+  "latest": {
+    "version": "1.8.0",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/fboulnois/pg_uuidv7",
+      "description": "A tiny Postgres extension to create version 7 UUIDs",
+      "license": "MPL-2.0",
+      "topics": [
+        "c",
+        "libpq",
+        "postgres",
+        "postgresql",
+        "postgresql-extension",
+        "uuid",
+        "uuid-generator",
+        "uuidv7"
+      ],
+      "readme": "README.md"
+    }
+  }
+}
