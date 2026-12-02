@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "1.1.8",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/tvondra/quantile",
+      "description": "an aggregation function for PostgreSQL",
+      "license": "NOASSERTION",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}
