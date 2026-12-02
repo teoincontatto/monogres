@@ -1,6 +1,7 @@
 {
   "contrib": [
     "adminpack",
+    "aggs_for_vecs",
     "amcheck",
     "auth_delay",
     "auto_explain",
