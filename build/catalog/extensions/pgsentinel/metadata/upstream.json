@@ -1,0 +1,22 @@
+{
+  "latest": {
+    "version": "1.5.2",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/pgsentinel/pgsentinel",
+      "description": "postgresql extension providing Active session history",
+      "license": "PostgreSQL",
+      "topics": [
+        "ash",
+        "database",
+        "extension",
+        "postgres",
+        "postgresql",
+        "postgresql-extension",
+        "troubleshooting",
+        "tuning"
+      ],
+      "readme": "README.md"
+    }
+  }
+}
