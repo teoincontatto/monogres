@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "name": "jsquery",
+  "url": "https://github.com/postgrespro/jsquery",
+  "sources": {
+    "gh": {
+      "gh_org": "postgrespro",
+      "name": "jsquery",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{tag}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": {
+      "1.2": {
+        "tag": "ver_1.2"
+      }
+    }
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.2": ">=16"
+      }
+    }
+  }
+}

@@ -95,6 +95,7 @@
     "ip4r",
     "is_jsonb_valid",
     "jsonb_deep_sum",
+    "jsquery",
     "jx_io",
     "md5hash",
     "noset",
