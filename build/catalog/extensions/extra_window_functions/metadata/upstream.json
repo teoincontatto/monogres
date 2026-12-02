@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "2.0",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/xocolatl/extra_window_functions",
+      "description": "Extra Window Functions for PostgreSQL",
+      "license": "PostgreSQL",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}
