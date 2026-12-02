@@ -1,0 +1,10 @@
+{
+  "pg_statviz": {
+    "default_version": "1.2",
+    "comment": "stats visualization and time series analysis",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false,
+    "schema": "pgstatviz"
+  }
+}
