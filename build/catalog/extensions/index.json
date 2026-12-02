@@ -138,6 +138,7 @@
     "pgbouncer_fdw",
     "pgcontext",
     "pgcozy",
+    "pgfincore",
     "pgjwt",
     "pglogical",
     "pgmq",
