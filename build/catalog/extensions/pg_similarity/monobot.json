@@ -4,16 +4,20 @@
   "url": "https://github.com/eulerto/pg_similarity",
   "sources": {
     "gh": {
-      "tag": "pg_similarity_1_0",
+      "tag": "{commit}",
       "gh_org": "eulerto",
       "name": "pg_similarity",
       "filename": "{tag}",
-      "strip_prefix": "{name}-{tag}",
-      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+      "strip_prefix": "{name}-{commit}",
+      "url": "https://github.com/{gh_org}/{name}/archive/{filename}.tar.gz"
     }
   },
   "versions": {
-    "pin": ["1.0"]
+    "pin": {
+      "1.0": {
+        "commit": "3a3ac5f5aaadce22d0dc303475f73ba90dfcd7a6"
+      }
+    }
   },
   "about": {
     "latest": {
