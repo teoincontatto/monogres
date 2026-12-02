@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "name": "pg_similarity",
+  "url": "https://github.com/eulerto/pg_similarity",
+  "sources": {
+    "gh": {
+      "tag": "pg_similarity_1_0",
+      "gh_org": "eulerto",
+      "name": "pg_similarity",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{tag}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": ["1.0"]
+  },
+  "about": {
+    "latest": {
+      "license": "BSD-3-Clause"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.0": ">=16"
+      }
+    }
+  }
+}
