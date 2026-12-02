@@ -141,6 +141,7 @@
     "pgjwt",
     "pglogical",
     "pgmq",
+    "pgnodemx",
     "pgrouting",
     "pgsentinel",
     "pgsodium",

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sources": {
+    "gh": {
+      "tag": "v{upstream_version}",
+      "gh_org": "CrunchyData",
+      "name": "pgnodemx",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{upstream_version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "1.7.0": {
+      "upstream_version": "1.7",
+      "sha256": "73e30cce5bb542465d774d46bfbf8ca046b207c49bb7ca367070adaf6116cd3c"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.7.0": ">=16"
+      }
+    },
+    "patches": [
+      {
+        "label": "//catalog/extensions/pgnodemx/patches:0001-1.7-build-with-gnu-source.patch",
+        "spec": ">=1.7.0/*"
+      }
+    ],
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pgnodemx"],
+        "preload": ["pgnodemx"]
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "pg_proctab": {
+    "comment": "Placeholder - see pg_proctab--0.0.10-compat.control",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false
+  },
+  "pgnodemx": {
+    "default_version": "1.7",
+    "comment": "SQL functions that allow capture of node OS metrics from PostgreSQL",
+    "module_pathname": "$libdir/pgnodemx",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}

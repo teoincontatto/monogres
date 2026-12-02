@@ -1,0 +1,29 @@
+{
+  "latest": {
+    "version": "1.7.0",
+    "description": "SQL functions that allow capture of node OS metrics from PostgreSQL",
+    "long_description": "A PostgreSQL extension that provides SQL functions to allow capture of node OS metrics via SQL queries.",
+    "homepage": "https://github.com/CrunchyData/pgnodemx",
+    "license": "Apache-2.0",
+    "keywords": ["monitoring", "postgresql"],
+    "repository": {
+      "url": "https://github.com/CrunchyData/pgnodemx"
+    },
+    "ref": "v1.7",
+    "readme": "https://raw.githubusercontent.com/CrunchyData/pgnodemx/v1.7/README.md",
+    "control": {
+      "pg_proctab": {
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false
+      },
+      "pgnodemx": {
+        "default_version": "1.7",
+        "module_pathname": "$libdir/pgnodemx",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}
