@@ -23,6 +23,7 @@
       }
     },
     "test_ext": {
+      "requires": ["pg_stat_statements"],
       "smoke": {
         "extensions": ["pgtelemetry"],
         "preload": ["pg_stat_statements"],
