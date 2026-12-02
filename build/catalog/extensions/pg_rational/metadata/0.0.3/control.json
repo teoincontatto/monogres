@@ -1,0 +1,9 @@
+{
+  "pg_rational": {
+    "default_version": "0.0.3",
+    "comment": "integer fractions",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false
+  }
+}

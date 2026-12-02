@@ -117,6 +117,7 @@
     "pg_partman",
     "pg_permissions",
     "pg_qualstats",
+    "pg_rational",
     "pg_readonly",
     "pg_repack",
     "pg_rewrite",
