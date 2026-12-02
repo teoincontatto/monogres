@@ -1,0 +1,32 @@
+From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
+From: Muhammad Siddique <muhammadsiddique-ongres@users.noreply.github.com>
+Date: Wed, 2 Dec 2026 18:17:36 +0000
+Subject: [PATCH] patch: compile with -std=gnu11 rather than -std=c11
+
+`-std=c11` selects strict ISO C, which defines `__STRICT_ANSI__`. glibc reads
+that as a request to expose the ISO C library only, and hides the POSIX and
+GNU declarations that are visible by default. PostgreSQL is configured for the
+GNU dialect and its server headers are written against it (`sigjmp_buf` in
+utils/elog.h, `pread`/`pwrite` in port/pg_iovec.h), so an extension compiled
+in strict mode does not even get through them.
+
+`gnu11` is the same C11 language with those declarations restored, which is
+what PostgreSQL itself compiles with, so it is the dialect that matches the
+headers being included.
+---
+ Makefile | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/Makefile b/Makefile
+index f001e97..0386f60 100644
+--- a/Makefile
++++ b/Makefile
+@@ -2,7 +2,7 @@ MODULES = pg_rational
+ EXTENSION = pg_rational
+ DATA = pg_rational--0.0.1.sql pg_rational--0.0.1--0.0.2.sql pg_rational--0.0.2.sql pg_rational--0.0.2--0.0.3.sql pg_rational--0.0.3.sql
+ REGRESS = pg_rational_test
+-PG_CPPFLAGS = -std=c11 -Wextra -Wpedantic
++PG_CPPFLAGS = -std=gnu11 -Wextra -Wpedantic
+ 
+ PG_CONFIG = pg_config
+ PGXS := $(shell $(PG_CONFIG) --pgxs)

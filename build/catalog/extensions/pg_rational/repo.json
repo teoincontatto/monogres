@@ -20,6 +20,12 @@
       "postgres": {
         "0.0.3": ">=16"
       }
-    }
+    },
+    "patches": [
+      {
+        "label": "//catalog/extensions/pg_rational/patches:0001-0.0.3-hermetic-clang-c11-strict-ansi.patch",
+        "spec": ">=0.0.3/*"
+      }
+    ]
   }
 }
