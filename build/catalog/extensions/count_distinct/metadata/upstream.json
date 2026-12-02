@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "3.0.2",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/tvondra/count_distinct",
+      "description": "An extension with alternative to COUNT(DISTINCT ...) aggregate in PostgreSQL.",
+      "license": "NOASSERTION",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}
