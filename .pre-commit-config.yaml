@@ -13,7 +13,6 @@ exclude: >-
     .*\.(patch|diff)$
     |.*\.lock$
     |.*/introspect/.*\.json$
-    |monobot/maven_install\.json$
     |^build/catalog/.*/metadata/[^/]+/(META|control)\.json$
     |rbe/auth/.*\.json$
   )$
@@ -124,35 +123,6 @@ repos:
     rev: v1.0
     hooks:
       - id: jsonnetfmt
-  - repo: local
-    hooks:
-      # Two hooks in the order they have to run: format lays the code out with
-      # google-java-format, then test holds the result to everything else.
-      # That second one compiles, which is where Error Prone runs, so it
-      # covers the bug patterns as well as checkstyle and the unit tests.
-      #
-      # Both are scoped by being run from monobot/, which is its own Bazel
-      # module; `files` only decides whether the module is worth starting
-      # Bazel for at all.
-      - id: monobot-format
-        name: monobot-format
-        entry: &bazel >-
-          bash -c 'cd monobot && exec bazel "$@"' bazel
-        args:
-          - run
-          - //tools/lint:format
-        language: system
-        files: ^monobot/.*\.java$
-        pass_filenames: false
-      - id: monobot-test
-        name: monobot-test
-        entry: *bazel
-        args:
-          - test
-          - //...
-        language: system
-        files: ^monobot/
-        pass_filenames: false
   - repo: local
     hooks:
       - id: bazel-query
