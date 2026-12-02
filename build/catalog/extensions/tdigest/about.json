@@ -1,0 +1,27 @@
+{
+  "latest": {
+    "version": "1.4.7",
+    "description": "Provides tdigest aggregate function.",
+    "long_description": "PostgreSQL extension for estimating percentiles using t-digest",
+    "homepage": "https://github.com/tvondra/tdigest",
+    "license": "PostgreSQL",
+    "maintainers": [
+      "Tomas Vondra <tomas@vondra.me>",
+      "Nils Dijk <nils@citusdata.com>"
+    ],
+    "keywords": ["quantile", "median", "mean", "aggregate"],
+    "repository": {
+      "url": "https://github.com/tvondra/tdigest"
+    },
+    "ref": "v1.4.7",
+    "readme": "https://raw.githubusercontent.com/tvondra/tdigest/v1.4.7/README.md",
+    "control": {
+      "tdigest": {
+        "default_version": "1.4.7",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}

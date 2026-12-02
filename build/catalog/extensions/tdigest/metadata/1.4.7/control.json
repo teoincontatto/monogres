@@ -1,0 +1,9 @@
+{
+  "tdigest": {
+    "default_version": "1.4.7",
+    "comment": "Provides tdigest aggregate function.",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}
