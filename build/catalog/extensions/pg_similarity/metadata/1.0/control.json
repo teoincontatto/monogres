@@ -1,0 +1,10 @@
+{
+  "pg_similarity": {
+    "default_version": "1.0",
+    "comment": "support similarity queries",
+    "module_pathname": "$libdir/pg_similarity",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}
