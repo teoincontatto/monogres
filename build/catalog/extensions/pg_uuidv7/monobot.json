@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "name": "pg_uuidv7",
+  "url": "https://github.com/fboulnois/pg_uuidv7",
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "fboulnois",
+      "name": "pg_uuidv7",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": ["1.8.0"]
+  },
+  "about": {
+    "latest": {
+      "license": "MPL-2.0"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.8.0": ">=16"
+      }
+    }
+  }
+}
