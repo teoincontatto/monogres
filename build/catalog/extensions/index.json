@@ -166,6 +166,7 @@
     "temporal_tables",
     "timescaledb",
     "timescaledb_toolkit",
+    "unit",
     "unnest_ordinality",
     "vacuum_utils",
     "vchord",
