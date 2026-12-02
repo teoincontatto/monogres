@@ -1,0 +1,10 @@
+{
+  "pg_savior": {
+    "default_version": "0.1.0",
+    "comment": "Prevent accidental data loss and risky schema changes",
+    "module_pathname": "$libdir/pg_savior",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}
