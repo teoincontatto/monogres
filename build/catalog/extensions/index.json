@@ -1,6 +1,7 @@
 {
   "contrib": [
     "adminpack",
+    "aggs_for_arrays",
     "amcheck",
     "auth_delay",
     "auto_explain",

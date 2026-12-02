@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "1.3.3",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/pjungwir/aggs_for_arrays",
+      "description": "A Postgres extension in C to compute statistics on arrays of numbers",
+      "license": "MIT",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}
