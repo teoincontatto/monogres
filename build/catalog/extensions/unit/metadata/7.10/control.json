@@ -1,0 +1,10 @@
+{
+  "unit": {
+    "default_version": "7",
+    "comment": "SI units extension",
+    "requires": ["plpgsql"],
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false
+  }
+}
