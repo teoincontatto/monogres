@@ -1,0 +1,10 @@
+{
+  "prefix": {
+    "default_version": "1.2.0",
+    "comment": "Prefix Range module for PostgreSQL",
+    "module_pathname": "$libdir/prefix",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}
