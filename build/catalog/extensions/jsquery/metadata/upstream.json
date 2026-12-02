@@ -9,8 +9,5 @@
       "topics": ["gin", "json", "json-query", "jsonb", "query-language"],
       "readme": "README.md"
     }
-  },
-  "versions": {
-    "1.2": {}
   }
 }
