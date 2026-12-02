@@ -152,6 +152,7 @@
     "plpgsql_check",
     "plsh",
     "postgis",
+    "q3c",
     "resetsequence",
     "rum",
     "safeupdate",
