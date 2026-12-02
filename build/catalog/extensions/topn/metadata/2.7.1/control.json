@@ -1,0 +1,10 @@
+{
+  "topn": {
+    "default_version": "2.7.1",
+    "comment": "type for top-n JSONB",
+    "module_pathname": "$libdir/topn",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false
+  }
+}

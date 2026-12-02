@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "name": "topn",
+  "url": "https://github.com/citusdata/postgresql-topn",
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "citusdata",
+      "name": "postgresql-topn",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": [
+      "2.7.1"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "AGPL-3.0"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "2.7.1": ">=16"
+      }
+    }
+  }
+}
