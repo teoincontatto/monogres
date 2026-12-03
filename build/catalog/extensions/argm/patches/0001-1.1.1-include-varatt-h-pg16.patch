@@ -1,0 +1,31 @@
+From da77c2714f6a3f02508aac1670b1af06c41fc220 Mon Sep 17 00:00:00 2001
+From: odarr <osman.darr@gmail.com>
+Date: Wed, 18 Sep 2024 11:09:41 +0100
+Subject: [PATCH] Add conditional inclusion of varatt.h for PostgreSQL 16+
+
+Backport of upstream commit 4619a1239d39 (bashtanov/argm#12, merged
+2024-09-18, not in any release). PostgreSQL 16 moved VARSIZE/VARDATA
+to varatt.h, which postgres.h no longer pulls in for this file; 1.1.1
+fails with "call to undeclared function VARSIZE".
+---
+ argm.c | 5 +++++
+ 1 file changed, 5 insertions(+)
+
+diff --git a/argm.c b/argm.c
+index 4343188..d0252bc 100644
+--- a/argm.c
++++ b/argm.c
+@@ -1,5 +1,10 @@
+ #include "postgres.h"
+ #include "fmgr.h"
++
++#if PG_VERSION_NUM >= 160000
++    #include "varatt.h"
++#endif
++
+ #include "lib/stringinfo.h"
+ #include "libpq/pqformat.h"
+ #include "utils/datum.h"
+-- 
+2.47.3
+
