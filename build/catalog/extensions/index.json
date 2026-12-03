@@ -109,6 +109,7 @@
     "pg_background",
     "pg_bulkload",
     "pg_cron",
+    "pg_csv",
     "pg_dbms_job",
     "pg_dirtyread",
     "pg_financial",
