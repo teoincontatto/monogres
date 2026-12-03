@@ -160,6 +160,7 @@
     "set_user",
     "shacrypt",
     "short_ids",
+    "snowflake",
     "sslutils",
     "tdigest",
     "tds_fdw",
