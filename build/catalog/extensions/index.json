@@ -185,6 +185,7 @@
     "timescaledb",
     "timescaledb_toolkit",
     "topn",
+    "uint128",
     "unnest_ordinality",
     "vacuum_utils",
     "vchord",
