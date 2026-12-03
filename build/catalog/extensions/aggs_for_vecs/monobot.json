@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "name": "aggs_for_vecs",
+  "url": "https://github.com/pjungwir/aggs_for_vecs",
+  "sources": {
+    "gh": {
+      "tag": "{commit}",
+      "gh_org": "pjungwir",
+      "name": "aggs_for_vecs",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{commit}",
+      "url": "https://github.com/{gh_org}/{name}/archive/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": {
+      "1.4.1": {
+        "commit": "f6fae16ec1fbbfbb64254464609ecf481021e574"
+      }
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.4.1": ">=16"
+      }
+    }
+  },
+  "about": {
+    "latest": {
+      "license": "MIT"
+    }
+  }
+}

@@ -71,7 +71,7 @@ platform(
 
 IMAGE_REGISTRY = "ghcr.io"
 
-IMAGE_NAME = "teoincontatto-labs/stackgres-cloud/debian-rbe-pgdeps"
+IMAGE_NAME = "monogres/monogres/debian-rbe-pgdeps"
 
 IMAGE_DIGEST = "sha256:0354c2e3b27d0d999f8a894b59a743541f0632939754aa2c2d6e44ce363c1bef"
 

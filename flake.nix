@@ -4,8 +4,8 @@
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixpkgs-unstable";
 
-    # Pinned solely for libxml2. The prebuilt LLVM that monobot's native image
-    # build downloads links `libxml2.so.2`, and libxml2 2.15 renamed the
+    # Pinned solely for libxml2. The prebuilt LLVM that toolchains_llvm
+    # downloads links `libxml2.so.2`, and libxml2 2.15 renamed the
     # soname to `libxml2.so.16`, so unstable cannot satisfy it. 24.11 carries
     # 2.13.8, the last series with the old soname. Drop this once the pinned
     # LLVM links the new one.
