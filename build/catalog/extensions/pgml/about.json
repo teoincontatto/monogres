@@ -1,0 +1,43 @@
+{
+  "latest": {
+    "version": "2.10.0",
+    "description": "Machine Learning and AI functions from postgresml.org",
+    "long_description": "Postgres with GPUs for ML/AI apps.",
+    "homepage": "https://postgresml.org",
+    "license": "MIT",
+    "keywords": [
+      "ai",
+      "ann",
+      "approximate-nearest-neighbor-search",
+      "artificial-intelligence",
+      "classification",
+      "clustering",
+      "embeddings",
+      "forecasting",
+      "knn",
+      "llm",
+      "machine-learning",
+      "ml",
+      "postgres",
+      "rag",
+      "regression",
+      "sql",
+      "vector-database"
+    ],
+    "repository": {
+      "url": "https://github.com/postgresml/postgresml"
+    },
+    "ref": "v2.10.0",
+    "readme": "https://raw.githubusercontent.com/postgresml/postgresml/v2.10.0/README.md",
+    "control": {
+      "pgml": {
+        "default_version": "2.10.0",
+        "module_pathname": "$libdir/pgml",
+        "superuser": true,
+        "trusted": true,
+        "relocatable": false,
+        "schema": "pgml"
+      }
+    }
+  }
+}

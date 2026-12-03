@@ -1,0 +1,40 @@
+From 3f65591bd57e59b4ba3ccbf7f3ee5bd0ceaaf254 Mon Sep 17 00:00:00 2001
+From: Matteo Melli <matteom@ongres.com>
+Date: Wed, 2 Dec 2026 16:19:19 +0100
+Subject: [PATCH] patch: drop the macOS link flags in .cargo/config.toml
+
+Upstream's cargo config hands every link `-Wl,-undefined,dynamic_lookup`, and on
+Linux `-Wl,...,-fuse-ld=lld` as well. Both are Mach-O idioms: `-undefined
+dynamic_lookup` is how ld64 leaves the server's symbols for load time, which an
+ELF shared object does by default, and `-fuse-ld=` is a compiler driver option,
+so behind `-Wl,` it reaches the linker itself, which rejects it:
+
+    rust-lld: error: unknown argument '-fuse-ld=lld'
+
+Nothing else is in the file. The version script hiding pgml's own symbols, the
+part of the link that matters on Linux, comes from build.rs and is kept.
+---
+ .cargo/config.toml | 11 -----------
+ 1 file changed, 11 deletions(-)
+ delete mode 100644 .cargo/config.toml
+
+diff --git a/.cargo/config.toml b/.cargo/config.toml
+deleted file mode 100644
+index cf7d9c9..0000000
+--- a/.cargo/config.toml
++++ /dev/null
+@@ -1,11 +0,0 @@
+-[build]
+-rustflags = ["-C", "link-args=-Wl,-undefined,dynamic_lookup"]
+-
+-[target.x86_64-unknown-linux-gnu]
+-rustflags = ["-C", "link-args=-Wl,-undefined,dynamic_lookup,-fuse-ld=lld"]
+-
+-[target.aarch64-unknown-linux-gnu]
+-rustflags = ["-C", "link-args=-Wl,-undefined,dynamic_lookup,-fuse-ld=lld"]
+-
+-[target.aarch64-apple-darwin]
+-rustflags = ["-C", "link-args=-WL,-undefined,dynamic_lookup"]
+-- 
+2.43.0
+

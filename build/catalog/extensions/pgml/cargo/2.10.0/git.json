@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "sources": {
+    "git+https://github.com/postgresml/lightgbm-rs?branch=main#978dd69f6c7aafb8500ecb255f2248fde80ebc97": {
+      "url": "https://github.com/postgresml/lightgbm-rs/archive/978dd69f6c7aafb8500ecb255f2248fde80ebc97.tar.gz",
+      "strip_prefix": "lightgbm-rs-978dd69f6c7aafb8500ecb255f2248fde80ebc97",
+      "sha256": "7f905324b6e88f30f5c3cbf5c1c93125517e3687e5c3ec457a5976a640aa85bb",
+      "crates": {
+        "lightgbm": ".",
+        "lightgbm-sys": "lightgbm-sys"
+      },
+      "submodules": {
+        "lightgbm-sys/lightgbm": {
+          "url": "https://github.com/microsoft/LightGBM/archive/dce7e58b020bc14b69eefc31546c366971ecb2d9.tar.gz",
+          "strip_prefix": "LightGBM-dce7e58b020bc14b69eefc31546c366971ecb2d9",
+          "sha256": "f38684d250aa69a8b39f2ec50cc26a2f486644c5e5e4136aa812f290ca5f5e99"
+        },
+        "lightgbm-sys/lightgbm/external_libs/compute": {
+          "url": "https://github.com/boostorg/compute/archive/36c89134d4013b2e5e45bc55656a18bd6141995a.tar.gz",
+          "strip_prefix": "compute-36c89134d4013b2e5e45bc55656a18bd6141995a",
+          "sha256": "24acd234f61c69d289161fc897f4a9a2ef8b6bb6f8b1803102fa6d7d87378d3f"
+        },
+        "lightgbm-sys/lightgbm/external_libs/eigen": {
+          "url": "https://gitlab.com/libeigen/eigen/-/archive/8ba1b0f41a7950dc3e1d4ed75859e36c73311235/eigen-8ba1b0f41a7950dc3e1d4ed75859e36c73311235.tar.gz",
+          "strip_prefix": "eigen-8ba1b0f41a7950dc3e1d4ed75859e36c73311235",
+          "sha256": "e46be1d0eb9f99c7c682a49c3a67484ebc8f99065eb92c06a50c93fe2b268f04"
+        },
+        "lightgbm-sys/lightgbm/external_libs/fast_double_parser": {
+          "url": "https://github.com/lemire/fast_double_parser/archive/ace60646c02dc54c57f19d644e49a61e7e7758ec.tar.gz",
+          "strip_prefix": "fast_double_parser-ace60646c02dc54c57f19d644e49a61e7e7758ec",
+          "sha256": "f438dc0a1025059ad1a930dbf6cb73c154b409473761ed1229b6efddcb0530fe"
+        },
+        "lightgbm-sys/lightgbm/external_libs/fmt": {
+          "url": "https://github.com/fmtlib/fmt/archive/cc09f1a6798c085c325569ef466bcdcffdc266d4.tar.gz",
+          "strip_prefix": "fmt-cc09f1a6798c085c325569ef466bcdcffdc266d4",
+          "sha256": "f0da66d8f5949d78a6972f7f884310797b2dc422835a12fd3634697ec8c25acf"
+        }
+      }
+    },
+    "git+https://github.com/postgresml/linfa?branch=master#9d615fcb98d3f3376a4fbd42e666c21ace0c8cb0": {
+      "url": "https://github.com/postgresml/linfa/archive/9d615fcb98d3f3376a4fbd42e666c21ace0c8cb0.tar.gz",
+      "strip_prefix": "linfa-9d615fcb98d3f3376a4fbd42e666c21ace0c8cb0",
+      "sha256": "22b4fbd1da879a6af1d78ffb49f7eb4e95c7d64422db725b302e9a66343b8f92",
+      "crates": {
+        "linfa": ".",
+        "linfa-kernel": "algorithms/linfa-kernel",
+        "linfa-linear": "algorithms/linfa-linear",
+        "linfa-logistic": "algorithms/linfa-logistic",
+        "linfa-nn": "algorithms/linfa-nn",
+        "linfa-svm": "algorithms/linfa-svm"
+      }
+    },
+    "git+https://github.com/postgresml/rust-xgboost?branch=master#747631d5e50dcc9553f2a66988627f4ddec5b180": {
+      "url": "https://github.com/postgresml/rust-xgboost/archive/747631d5e50dcc9553f2a66988627f4ddec5b180.tar.gz",
+      "strip_prefix": "rust-xgboost-747631d5e50dcc9553f2a66988627f4ddec5b180",
+      "sha256": "7691e1eab54e4ba4a04fdf508af58e2f04645827f5f3860285fbe1b13df839cb",
+      "crates": {
+        "xgboost": ".",
+        "xgboost-sys": "xgboost-sys"
+      },
+      "submodules": {
+        "xgboost-sys/xgboost": {
+          "url": "https://github.com/dmlc/xgboost/archive/82d846bbeb83c652a0b1dff0e3519e67569c4a3d.tar.gz",
+          "strip_prefix": "xgboost-82d846bbeb83c652a0b1dff0e3519e67569c4a3d",
+          "sha256": "1b4349331f2ebee4fc7c0226285eab9456d9549041b07ba55271c13804c281c6"
+        },
+        "xgboost-sys/xgboost/dmlc-core": {
+          "url": "https://github.com/dmlc/dmlc-core/archive/ea21135fbb141ae103fb5fc960289b5601b468f2.tar.gz",
+          "strip_prefix": "dmlc-core-ea21135fbb141ae103fb5fc960289b5601b468f2",
+          "sha256": "09f2e87dc627c423ad2ed0ac1735e7c73d7d515de78033096e1a88491d5549f9"
+        },
+        "xgboost-sys/xgboost/gputreeshap": {
+          "url": "https://github.com/rapidsai/gputreeshap/archive/787259b412c18ab8d5f24bf2b8bd6a59ff8208f3.tar.gz",
+          "strip_prefix": "gputreeshap-787259b412c18ab8d5f24bf2b8bd6a59ff8208f3",
+          "sha256": "cc0f7c1a3fd5fe1f9dcedcf959c923af4275ab6a8b1d07ea405af014ca6b371c"
+        }
+      }
+    }
+  }
+}

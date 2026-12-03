@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "postgresml",
+      "name": "postgresml",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}/pgml-extension",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "2.10.0": {
+      "sha256": "ef6dc4aa04155a56afc21546ea549036fb5a86ed7fc577e3fb021d90cb72300a"
+    }
+  },
+  "metadata": {
+    "build_system": "pgrx",
+    "build_args": ["--features", "python"],
+    "patches": [
+      {
+        "label": "//catalog/extensions/pgml/patches:0001-2.10.0-drop-macos-link-flags.patch",
+        "spec": ">=2.10.0/*"
+      }
+    ],
+    "build_env": {
+      "C_INCLUDE_PATH": "{sysroot}/usr/include/{multiarch}",
+      "LIBRARY_PATH": "{sysroot}/usr/lib/{multiarch}/openblas-pthread",
+      "PKG_CONFIG": "{sysroot}/usr/bin/pkgconf",
+      "RUSTFLAGS": "-C link-arg=-L{sysroot}/usr/lib/llvm-19/lib"
+    },
+    "compatible_with": {
+      "postgres": {
+        "2.10.0": ">=16, <18"
+      }
+    },
+    "deps": {
+      "buildtime": {
+        "debian": {
+          "12": {
+            "*": [
+              "libpython3-dev",
+              "libopenblas-dev",
+              "libssl-dev",
+              "zlib1g-dev",
+              "pkgconf",
+              "libomp-19-dev"
+            ]
+          },
+          "13": {
+            "*": [
+              "libpython3-dev",
+              "libopenblas-dev",
+              "libssl-dev",
+              "zlib1g-dev",
+              "pkgconf",
+              "libomp-19-dev"
+            ]
+          }
+        }
+      },
+      "runtime": {
+        "debian": {
+          "12": {
+            "*": ["libpython3.11", "libopenblas0", "libomp5-19", "libstdc++6"]
+          },
+          "13": {
+            "*": ["libpython3.13", "libopenblas0", "libomp5-19", "libstdc++6"]
+          }
+        }
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pgml"],
+        "preload": ["pgml"]
+      }
+    }
+  }
+}

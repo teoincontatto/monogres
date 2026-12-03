@@ -1,0 +1,11 @@
+{
+  "pgml": {
+    "default_version": "@CARGO_VERSION@",
+    "comment": "Machine Learning and AI functions from postgresml.org",
+    "module_pathname": "$libdir/pgml",
+    "superuser": true,
+    "trusted": true,
+    "relocatable": false,
+    "schema": "pgml"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "latest": {
+    "version": "2.10.0",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/postgresml/postgresml",
+      "description": "Postgres with GPUs for ML/AI apps.",
+      "homepage": "https://postgresml.org",
+      "license": "MIT",
+      "topics": [
+        "ai",
+        "ann",
+        "approximate-nearest-neighbor-search",
+        "artificial-intelligence",
+        "classification",
+        "clustering",
+        "embeddings",
+        "forecasting",
+        "knn",
+        "llm",
+        "machine-learning",
+        "ml",
+        "postgres",
+        "rag",
+        "regression",
+        "sql",
+        "vector-database"
+      ],
+      "readme": "README.md"
+    }
+  }
+}
