@@ -91,6 +91,7 @@
     "hostname",
     "hypopg",
     "icu_ext",
+    "index_advisor",
     "inetrange",
     "ip4r",
     "is_jsonb_valid",
