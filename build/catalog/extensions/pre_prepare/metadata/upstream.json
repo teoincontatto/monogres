@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "0.10",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/dimitri/preprepare",
+      "description": "PostgreSQL prepare statements made pooling friendly",
+      "homepage": "http://preprepare.projects.postgresql.org/README.html",
+      "topics": [],
+      "readme": "README.asciidoc"
+    }
+  }
+}
