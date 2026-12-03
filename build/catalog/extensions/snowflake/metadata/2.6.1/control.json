@@ -1,0 +1,11 @@
+{
+  "snowflake": {
+    "default_version": "2.6.1",
+    "comment": "Snowflake style IDs for PostgreSQL",
+    "module_pathname": "$libdir/snowflake",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false,
+    "schema": "snowflake"
+  }
+}
