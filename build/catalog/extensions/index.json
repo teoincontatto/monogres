@@ -162,6 +162,7 @@
     "pgvector",
     "plpgsql_check",
     "plprofiler",
+    "plproxy",
     "plsh",
     "postgis",
     "prefix",
