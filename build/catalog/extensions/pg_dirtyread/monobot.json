@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "name": "pg_dirtyread",
+  "url": "https://github.com/df7cb/pg_dirtyread",
+  "sources": {
+    "gh": {
+      "gh_org": "df7cb",
+      "name": "pg_dirtyread",
+      "strip_prefix": "{name}-{tag_dir}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{tag}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": {
+      "2.8": {
+        "tag": "upstream/2.8",
+        "tag_dir": "upstream-2.8"
+      }
+    }
+  },
+  "about": {
+    "latest": {
+      "license": "BSD-3-Clause"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "2.8": ">=16"
+      }
+    }
+  }
+}

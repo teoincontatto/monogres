@@ -1,0 +1,10 @@
+{
+  "pg_bulkload": {
+    "default_version": "BULKLOAD_VERSION",
+    "comment": "pg_bulkload is a high speed data loading utility for PostgreSQL",
+    "module_pathname": "$libdir/pg_bulkload",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false
+  }
+}

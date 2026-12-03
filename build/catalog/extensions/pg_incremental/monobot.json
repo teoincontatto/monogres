@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "name": "pg_incremental",
+  "url": "https://github.com/CrunchyData/pg_incremental",
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "CrunchyData",
+      "name": "pg_incremental",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": [
+      "1.6.1"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.6.1": ">=16"
+      }
+    },
+    "test_ext": {
+      "requires": [
+        "pg_cron"
+      ],
+      "smoke": {
+        "extensions": [
+          "pg_incremental"
+        ],
+        "preload": [
+          "pg_cron"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "name": "system_stats",
+  "url": "https://github.com/EnterpriseDB/system_stats",
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "EnterpriseDB",
+      "name": "system_stats",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": [
+      "4.1"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "4.1": ">=16"
+      }
+    }
+  }
+}

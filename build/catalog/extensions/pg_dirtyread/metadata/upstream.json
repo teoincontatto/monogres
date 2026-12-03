@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "2.8",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/df7cb/pg_dirtyread",
+      "description": "Read dead but unvacuumed tuples from a PostgreSQL relation",
+      "license": "NOASSERTION",
+      "topics": ["extension", "pg-dirtyread", "postgresql", "uncommitted"],
+      "readme": "README.md"
+    }
+  }
+}
