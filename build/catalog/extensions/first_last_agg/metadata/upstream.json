@@ -1,0 +1,12 @@
+{
+  "latest": {
+    "version": "0.1.4",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/wulczer/first_last_agg",
+      "description": "PostgreSQL extension providing first and last aggregate functions.",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}
