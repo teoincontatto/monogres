@@ -85,6 +85,7 @@
     "credcheck",
     "cryptint",
     "db_info",
+    "ddlx",
     "decoderbufs",
     "extra_window_functions",
     "first_last_agg",

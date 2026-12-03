@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "name": "ddlx",
+  "url": "https://github.com/lacanoid/pgddl",
+  "sources": {
+    "gh": {
+      "gh_org": "lacanoid",
+      "name": "pgddl",
+      "strip_prefix": "{name}-{tag_dir}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{tag}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": {
+      "0.32": {
+        "tag": "0.32",
+        "tag_dir": "0.32"
+      }
+    }
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.32": ">=16"
+      }
+    }
+  }
+}
