@@ -1,0 +1,9 @@
+{
+  "country": {
+    "default_version": "0.0.4",
+    "comment": "my awesome extension",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}

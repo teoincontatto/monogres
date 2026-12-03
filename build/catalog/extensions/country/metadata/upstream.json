@@ -1,0 +1,12 @@
+{
+  "latest": {
+    "version": "0.0.4",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/adjust/pg-country",
+      "description": "country type for postgres",
+      "license": "PostgreSQL",
+      "topics": ["adjust-kpis-team", "adjust-pg-extension"]
+    }
+  }
+}
