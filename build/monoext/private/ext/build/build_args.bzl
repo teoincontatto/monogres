@@ -27,8 +27,12 @@ CMAKE_ARG_SUBST = {
 }
 
 # pgrx (cargo) tokens: resolve to `compile_extension()` locals in `pgrx.bzl`
-# (`abs_pg_install_dir`, `sysroot_dir`), the same two the PGXS path exposes.
+# (`abs_pg_install_dir`, `sysroot_dir`), the same two the PGXS path exposes, plus
+# the TARGET arch's Debian multiarch tuple (`target_multiarch`, set by
+# `setup_compile_env`), for a `metadata.build_env` value naming an arch's
+# directory in the sysroot (`{sysroot}/usr/include/{multiarch}`).
 PGRX_ARG_SUBST = {
+    "{multiarch}": "$$target_multiarch",
     "{pg_config}": "$$abs_pg_install_dir/bin/pg_config",
     "{sysroot}": "$$sysroot_dir",
 }

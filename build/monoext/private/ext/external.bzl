@@ -26,6 +26,16 @@ def pgrx_generator_name(pgrx_version):
     """Target name of the pgrx SQL generator built against `pgrx_version`."""
     return "pgrxsc-sql-%s" % pgrx_version
 
+# The first pgrx whose cdylib carries its SQL entity graph as a `.pgrxsc`
+# section. An older one only exports it as functions, which its `pgrx_embed`
+# binary has to run.
+_PGRXSC_SINCE = (0, 18)
+
+def pgrx_embeds_sql(pgrx_version):
+    """Whether an extension on `pgrx_version` gets its SQL from `pgrx_embed`."""
+    major, minor = pgrx_version.split(".")[:2]
+    return (int(major), int(minor)) < _PGRXSC_SINCE
+
 def _pgxs_build(*args, **kwargs):
     return Star.igen(Star.fn("pgxs_build", *args, **kwargs))
 
@@ -159,6 +169,7 @@ def _pg_build(
         ext_name = None,
         cargo = None,
         build_data = {},
+        build_env = {},
         sql_source = ""):
     """Render {name}/{version}/{base_version}/BUILD.bazel for the extension build.
 
@@ -188,12 +199,12 @@ def _pg_build(
     follows that convention, so callers only need to pass it explicitly if a
     flavor's install prefix diverges from its name.
 
-    `ext_name`, `cargo`, `crate_dir`, `build_data` and `sql_source` are the pgrx
-    path's: the extension name (to reach its vendor tree), this version's
-    `{"lock", "crates", "git_sources", "pgrx"}` entry, the crate's directory
-    below the source root when the source tree is a cargo workspace whose root
-    the crate is not, the pinned files a build script would otherwise download,
-    and the path of the SQL upstream ships already generated (`{version}`
+    `ext_name`, `cargo`, `crate_dir`, `build_data`, `build_env` and `sql_source`
+    are the pgrx path's: the extension name (to reach its vendor tree), this
+    version's `{"lock", "crates", "git_sources", "pgrx"}` entry, the crate's
+    directory below the source root when the source tree is a cargo workspace
+    whose root the crate is not, the pinned files a build script would otherwise
+    download, the variables exported for cargo, and the path of the SQL upstream ships already generated (`{version}`
     resolved here), which replaces generating it and the generator with it.
     """
     prefix_distro = base_prefix_distro or "/" + base_flavor
@@ -245,6 +256,9 @@ def _pg_build(
                 pgrx_generator_name(cargo["pgrx"]),
             )
 
+            if pgrx_embeds_sql(cargo["pgrx"]):
+                pgrx_args["sql_embed"] = True
+
         # Only a cargo workspace names one, so the single-crate case renders the
         # same call it did before workspaces were supported at all.
         if crate_dir:
@@ -258,6 +272,19 @@ def _pg_build(
         # And for a closure whose build scripts would fetch their own data.
         if build_data:
             pgrx_args["build_data"] = build_data
+
+        # And for one whose build scripts read their configuration from the
+        # environment.
+        if build_env:
+            pgrx_args["build_env"] = build_env
+
+        # And for one whose build scripts build C or C++ with CMake.
+        if cargo.get("cmake"):
+            pgrx_args["cmake"] = True
+
+        # And for one linking Python through pyo3.
+        if cargo.get("pyo3"):
+            pgrx_args["pyo3"] = True
 
         pgrx_args.update(build_system_args)
         build_call = _pgrx_build(**pgrx_args)
@@ -374,6 +401,7 @@ def write_extension_package(rctx, entry, name, archs):
                     ext_name = name,
                     cargo = cargo,
                     build_data = entry.build_data,
+                    build_env = entry.build_env,
                     sql_source = entry.sql_source,
                 ),
             )

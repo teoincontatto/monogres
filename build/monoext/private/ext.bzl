@@ -34,6 +34,15 @@ _PGRX_TOOL_LOCK = "//tools/pgrxsc_sql/{}:Cargo.lock"
 # The crate whose pin in an extension's own lock selects that generator.
 _PGRX_CRATE = "pgrx"
 
+# The crate a build script drives CMake through. A closure holding it builds C or
+# C++ with CMake, so its build gets the `cmake` binary and a C++ compiler.
+_CMAKE_CRATE = "cmake"
+
+# The crate pyo3 configures itself through, which asks a Python interpreter for
+# what to link unless `PYO3_CONFIG_FILE` says it instead. A closure holding it
+# gets that file, written from the sysroot's `libpython3.X.so`.
+_PYO3_CRATE = "pyo3-build-config"
+
 # Beside a `Cargo.lock`, pinning the git revisions the lock takes crates from,
 # which is the one thing a lock does not pin by content. Absent for a lock whose
 # closure is entirely crates.io, which is the common case.
@@ -191,10 +200,12 @@ def _read_cargo(ctx, catalog_label, ext_name, ext_versions, declared):
 
     Returns:
         `{ext_version: {"lock": label, "crates": {package: dir_name},
-        "git_sources": {source: {key: value}}, "pgrx": version}}`, where `pgrx`
-        is the version the lock pins and so the generator that can read the SQL
-        section this version will emit, and `git_sources` is the cargo source
-        replacement the build needs to resolve git dependencies offline.
+        "git_sources": {source: {key: value}}, "pgrx": version, "cmake":
+        bool, "pyo3": bool}}`, where `pgrx` is the version the lock pins and so the generator
+        that can read the SQL section this version will emit, `git_sources` is
+        the cargo source replacement the build needs to resolve git
+        dependencies offline, `cmake` says whether a build script in the
+        closure runs CMake, and `pyo3` whether one configures pyo3.
     """
     cargo = {}
 
@@ -229,6 +240,8 @@ def _read_cargo(ctx, catalog_label, ext_name, ext_versions, declared):
         cargo[ext_v] = {
             "crates": pool.declare(crates, declared),
             "git_sources": pool.git_sources(crates, lock_label = str(label)),
+            "cmake": bool([c for c in crates if c.crate == _CMAKE_CRATE]),
+            "pyo3": bool([c for c in crates if c.crate == _PYO3_CRATE]),
             "lock": str(label),
             "pgrx": pool.pinned_version(
                 crates,
@@ -610,6 +623,7 @@ def _build_external(extensions, versions_deps, base_versions, base_flavor, hub_n
             exec_properties = metadata.get("exec_properties", {}),
             crate_dir = metadata.get("crate_dir", ""),
             sql_source = metadata.get("sql_source", ""),
+            build_env = metadata.get("build_env", {}),
             build_data = ext.build_data,
             cargo = ext.cargo,
         )

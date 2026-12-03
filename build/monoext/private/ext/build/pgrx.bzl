@@ -24,6 +24,12 @@ records its SQL entity graph in a `.pgrxsc` link section of the cdylib, and
 route, instead dlopens the freshly built library and runs code out of it, which
 neither a sandbox nor a cross-compile can do.
 
+pgrx 0.12 to 0.17 record no such section, so for those (`sql_embed`) the SQL
+comes the way `cargo pgrx schema` makes it there: the generator writes the
+`pgrx_embed` program out of the symbols the cdylib exports, cargo compiles it
+into the extension's `pgrx_embed_<crate>` binary, and the build runs that. It
+runs code built for the TARGET arch, so that build is native only.
+
 Nothing here executes a TARGET-arch binary, so this cross-compiles:
 `pgrx-pg-sys` is TOLD the `pg_config` answers through `PGRX_PG_CONFIG_AS_ENV`
 rather than running the binary, and the SQL is read out of the cdylib as data
@@ -61,6 +67,11 @@ _RUST_FILES = "@monogres//toolchains/rust:files"
 # as the EXEC pair) whenever the two arches agree.
 _RUST_TARGET_CARGO = "@monogres//toolchains/rust:target_cargo"
 _RUST_TARGET_FILES = "@monogres//toolchains/rust:target_files"
+
+# rules_foreign_cc's prebuilt cmake, the same the CMake path runs (`$(CMAKE)` and
+# its file tree), for a closure whose build scripts drive it through the `cmake`
+# crate.
+_CMAKE_TOOLCHAIN = "@rules_foreign_cc//toolchains:current_cmake_toolchain"
 
 # pgrx `compile_extension`: stage the vendor tree and the lock, point cargo at
 # them, build the cdylib, then install it next to a statically generated SQL
@@ -234,8 +245,24 @@ _COMPILE_EXTENSION = """
             # bindgen, in pgrx-pg-sys's build script, dlopens libclang and then
             # preprocesses Postgres's server headers with it, so it needs both
             # the library and the same sysroot include path the C compiles get.
+            #
+            # And clang's builtin headers (`stddef.h`, ...), which libclang
+            # looks for in a resource dir beside it that the LLVM sysroot does
+            # not carry. pgrx-pg-sys finds them on its own; any other bindgen
+            # in the closure fails on the first libc header without them. The
+            # cc toolchain's clang, of the same major, has them. Searched last
+            # (`-idirafter`, not `-resource-dir`): pgrx-pg-sys's own copy comes
+            # first, and a second one ahead of libc would have the builtin
+            # `stdint.h` `include_next` itself, its guard set, and never reach
+            # libc's.
+            local resource_dir
+            resource_dir="$$("$$cc" -print-resource-dir)"
+            case "$$resource_dir" in
+                /*) ;;
+                *) resource_dir="$$EXT_BUILD_ROOT/$$resource_dir" ;;
+            esac
             export LIBCLANG_PATH="$$EXT_BUILD_ROOT/$(LLVM_SYSROOT_EXEC_DIR)/usr/lib/llvm-{llvm_major}/lib"
-            export BINDGEN_EXTRA_CLANG_ARGS="$${{cflags[*]}}"
+            export BINDGEN_EXTRA_CLANG_ARGS="$${{cflags[*]}} -idirafter $$resource_dir/include"
 
             # EXEC-arch compile / link flags, for the units cargo builds to run
             # during the build rather than to ship. The TARGET sysroot is the
@@ -268,6 +295,18 @@ _COMPILE_EXTENSION = """
             export HOST_CC="$$cc"
             export HOST_CFLAGS="$${{host_cflags[*]}}"
             export AR="$$EXT_BUILD_ROOT/$(AR)"
+
+            # CMake, and the C++ compiler it configures, for a closure whose
+            # build scripts build with it. Empty otherwise.
+            {cmake_env}
+
+            # pyo3's configuration, for a closure linking Python through it.
+            # Empty otherwise.
+            {pyo3_env}
+
+            # The extension's own `metadata.build_env`, for a build script
+            # configured through its environment. Empty unless declared.
+            {build_env}
 
             # How pgrx-pg-sys finds the Postgres to build against. pgrx will
             # happily RUN a `pg_config` (`PGRX_PG_CONFIG_PATH`), but that binary
@@ -340,11 +379,12 @@ _COMPILE_EXTENSION = """
             export CARGO_NET_OFFLINE=true
             export CARGO_TARGET_DIR="$$EXT_BUILD_ROOT/cargo_target"
 
+            # Everything but the unit to build, which the SQL step reuses for the
+            # embed binary (`sql_embed`) so it links against the same library.
             local cargo_args=(
                 "--offline"
                 "--locked"
                 "--release"
-                "--lib"
                 "--target" "$$rust_target"
                 # A pgrx crate's `default` feature is one `pgNN`, picked for
                 # whoever runs `cargo build` by hand; the build is for exactly
@@ -365,7 +405,7 @@ _COMPILE_EXTENSION = """
             (
                 cd "$$crate_dir" &&
                     env "$${{pg_config_env[@]}}" \
-                        "$$CARGO" build "$${{cargo_args[@]}}"
+                        "$$CARGO" build "$${{cargo_args[@]}}" --lib
             ) || return $$?
 
             local so="$$CARGO_TARGET_DIR/$$rust_target/release/lib$$extname.so"
@@ -475,21 +515,71 @@ cp "$$src/{sql_source}" "{dest}"
 
 _SQL_DEST = "$$pgxs_installdir/share/extension/$$extname--{ext_version}.sql"
 
-def _install_sql(sql_source, ext_version):
+# The pgrx < 0.18 route: the generator writes the `pgrx_embed` program, which
+# the crate's `pgrx_embed_<crate>` binary includes (`PGRX_EMBED`) when built with
+# `--cfg pgrx_embed`, and running that binary prints the SQL. `cargo rustc`
+# rather than `cargo build` because only it passes the cfg to the binary alone;
+# given to the dependencies too it would rebuild the library under it. Release,
+# unlike cargo-pgrx's debug build, so the binary links the library and the
+# dependency closure just built instead of compiling them all again.
+#
+# With GlobalMerge off: on AArch64, LLVM merges a module's internal globals
+# into one section, and under a fat-LTO release profile (pgml's) nearly every
+# static of the closure is internal, so the one the program reads keeps all the
+# others, the code they point at, and with it every Postgres call the
+# extension makes, which the linker then cannot resolve. A no-op elsewhere.
+#
+# The binary is named after the crate, which, like the cdylib above, is taken
+# to be the control file's name. `versioned_so` is cargo-pgrx's: `true` when the
+# control file names no `module_pathname`.
+_EMBED_SQL = """\
+if [ "$$rust_target" != "$$rust_host" ]; then
+                echo "pgrx: the SQL of a pgrx < 0.18 extension comes from running its pgrx_embed binary, which a $$rust_host build cannot do for $$rust_target" >&2
+                return 1
+            fi
+
+            local versioned_so=true
+            if grep -q '^[[:space:]]*module_pathname' "$$control"; then
+                versioned_so=false
+            fi
+
+            local embed_src="$$EXT_BUILD_ROOT/pgrx_embed.rs"
+            "$$PGRXSC_SQL" "$$so" "$$control" "$$extname" "$$versioned_so" \\
+                > "$$embed_src"
+
+            (
+                cd "$$crate_dir" &&
+                    env "$${{pg_config_env[@]}}" PGRX_EMBED="$$embed_src" \\
+                        "$$CARGO" rustc "$${{cargo_args[@]}}" \\
+                        --bin "pgrx_embed_$$extname" -- --cfg pgrx_embed \\
+                        -C llvm-args=-aarch64-enable-global-merge=false
+            ) || return $$?
+
+            CARGO_PKG_VERSION="{ext_version}" \\
+                "$$CARGO_TARGET_DIR/$$rust_target/release/pgrx_embed_$$extname" \\
+                > "{dest}"\
+"""
+
+def _install_sql(sql_source, ext_version, sql_embed = False):
     """Render the shell that puts the extension SQL in the install tree.
 
     Args:
         sql_source: `metadata.sql_source`, a path below the source root, with
             `{version}` already resolved. Empty to generate the SQL instead.
         ext_version: The extension version, which names the installed file.
+        sql_embed: Generate it through the extension's `pgrx_embed` binary,
+            for a pgrx older than the `.pgrxsc` section.
 
     Returns:
-        Either the generator call or the copy.
+        The generator call, the embed binary build and run, or the copy.
     """
     dest = _SQL_DEST.format(ext_version = ext_version)
 
     if sql_source:
         return _SHIPPED_SQL.format(dest = dest, sql_source = sql_source)
+
+    if sql_embed:
+        return _EMBED_SQL.format(dest = dest, ext_version = ext_version)
 
     return _GENERATE_SQL.format(dest = dest, ext_version = ext_version)
 
@@ -532,6 +622,98 @@ def _build_data_config(build_data):
 
     return ("\n" + pad).join(lines)
 
+# What a closure configuring pyo3 gets: `pyo3-build-config`'s own build script
+# asks a Python interpreter what to link, and the sandbox has none to ask, nor
+# would the exec one be the target's. `PYO3_CONFIG_FILE` answers it instead,
+# for every pyo3 crate after it too: the one `libpython3.X.so` in the TARGET
+# sysroot, which `libpython3-dev` puts there, names the version and the
+# library, so the Python linked is the one the runtime deps install.
+_PYO3_ENV = """\
+local pyo3_libs=("$$sysroot_dir/usr/lib/$$target_multiarch"/libpython3.*.so)
+            if [ "$${#pyo3_libs[@]}" -ne 1 ] || [ ! -e "$${pyo3_libs[0]}" ]; then
+                echo "pyo3: want one libpython3.*.so in the sysroot's usr/lib/$$target_multiarch, found: $${pyo3_libs[*]}" >&2
+                return 1
+            fi
+            local pyo3_lib_name
+            pyo3_lib_name="$$(basename "$${pyo3_libs[0]}" .so)"
+            pyo3_lib_name="$${pyo3_lib_name#lib}"
+            local pyo3_config="$$EXT_BUILD_ROOT/pyo3-config.txt"
+            printf '%s\\n' \\
+                "implementation=CPython" \\
+                "version=$${pyo3_lib_name#python}" \\
+                "shared=true" \\
+                "abi3=false" \\
+                "lib_name=$$pyo3_lib_name" \\
+                "lib_dir=$$(dirname "$${pyo3_libs[0]}")" \\
+                "pointer_width=64" \\
+                "build_flags=" \\
+                "suppress_build_script_link_lines=false" \\
+                > "$$pyo3_config"
+            export PYO3_CONFIG_FILE="$$pyo3_config"\
+"""
+
+# What a closure running CMake from its build scripts gets: the `cmake` crate
+# runs `$CMAKE`, and configures the C++ compiler from `CXX` / `CXXFLAGS` (the
+# `cc` crate's, so `HOST_*` again for the units built to run here). The same
+# clang as C, run as a C++ driver (`--driver-mode=g++`): as the C driver it
+# compiles C++ by the file's suffix but links no C++ runtime, so every C++
+# program CMake links, its own compiler checks first, misses `libstdc++`.
+#
+# CMake looks its archiver up beside the compiler and on PATH, and finds none
+# it can run, so a static library fails at `Error running link command`. A
+# toolchain file names `$AR` and, for `ranlib`, `$AR s`. The cmake crate
+# reads it for the TARGET only (`CMAKE_TOOLCHAIN_FILE_<triple>`), and with one
+# defines neither the compilers, which CMake then takes from `CC` / `CXX`, nor
+# the cross-compiling system, which the file states for a cross build.
+_CMAKE_ENV = """\
+export CMAKE="$$EXT_BUILD_ROOT/$(CMAKE)"
+            local cxx="$$EXT_BUILD_ROOT/cxx"
+            printf '#!/bin/sh\\nexec "%s" --driver-mode=g++ "$$@"\\n' "$$cc" > "$$cxx"
+            chmod +x "$$cxx"
+            export CXX="$$cxx"
+            export CXXFLAGS="$${cflags[*]}"
+            export HOST_CXX="$$cxx"
+            export HOST_CXXFLAGS="$${host_cflags[*]}"
+            local ranlib="$$EXT_BUILD_ROOT/ranlib"
+            printf '#!/bin/sh\\nexec "%s" s "$$@"\\n' "$$AR" > "$$ranlib"
+            chmod +x "$$ranlib"
+            local cmake_toolchain="$$EXT_BUILD_ROOT/toolchain.cmake"
+            {
+                printf 'set(CMAKE_AR "%s" CACHE FILEPATH "")\\n' "$$AR"
+                printf 'set(CMAKE_RANLIB "%s" CACHE FILEPATH "")\\n' "$$ranlib"
+                if [ "$$rust_target" != "$$rust_host" ]; then
+                    printf 'set(CMAKE_SYSTEM_NAME Linux)\\n'
+                    printf 'set(CMAKE_SYSTEM_PROCESSOR %s)\\n' "$${rust_target%%-*}"
+                fi
+            } > "$$cmake_toolchain"
+            export "CMAKE_TOOLCHAIN_FILE_$${rust_target//-/_}=$$cmake_toolchain"\
+"""
+
+def _build_env_config(build_env):
+    """Render shell exporting `metadata.build_env`.
+
+    Args:
+        build_env: `{var: value}`, each value templated like `build_args`
+            (`PGRX_ARG_SUBST`).
+
+    Returns:
+        One `export` per variable, sorted, or `""` for none.
+    """
+    pad = " " * _GIT_SOURCES_INDENT
+    lines = []
+
+    for var in sorted(build_env):
+        if not var or [c for c in var.elems() if not (c.isalnum() or c == "_")]:
+            fail("build_env: not a variable name: %r" % var)
+
+        value = build_env[var]
+        for token, repl in PGRX_ARG_SUBST.items():
+            value = value.replace(token, repl)
+
+        lines.append('export %s="%s"' % (var, value))
+
+    return ("\n" + pad).join(lines)
+
 # Prologue staging the two action-time binaries `compile_extension` runs by
 # path: cargo (whose prefix also supplies `rustc` / `rustfmt`) and the SQL
 # generator. Both run in the action itself and ride `tools`.
@@ -561,9 +743,13 @@ def pgrx_build(
         ext_version,
         sql_generator = None,
         sql_source = "",
+        sql_embed = False,
         crate_dir = "",
         git_sources = {},
         build_data = {},
+        build_env = {},
+        cmake = False,
+        pyo3 = False,
         build_args = [],
         remap_paths = {},
         exec_properties = {},
@@ -592,12 +778,17 @@ def pgrx_build(
         sql_generator (str): Label of the binary that reads the cdylib's
             `.pgrxsc` section and writes the extension SQL. `None` when
             `sql_source` names the SQL instead, which is also when no generator
-            is built for this extension's pgrx at all.
+            is built for this extension's pgrx at all. For `sql_embed`, the
+            program writing the `pgrx_embed` source instead.
         sql_source (str): Path below the source root of the extension SQL as
             upstream ships it, from `metadata.sql_source`, with `{version}`
             already resolved. Set for an extension that generates its SQL at
             release time and commits it, which is then what its own `install`
             target installs; empty to generate it here instead.
+        sql_embed (bool): Generate the SQL by building and running the
+            extension's `pgrx_embed_<crate>` binary, as pgrx < 0.18 has to,
+            with `sql_generator` writing the program it embeds. Native builds
+            only.
         crate_dir (str): The extension crate's directory below the source root,
             from `metadata.crate_dir`. Empty (the default) means the source root
             IS the crate. Set it when the tree is a cargo workspace: the root
@@ -611,6 +802,13 @@ def pgrx_build(
             from `metadata.build_data`: the pinned files a dependency's build
             script would otherwise download, and the variables pointing it at
             them. Empty for a closure whose build scripts fetch nothing.
+        build_env (dict[str, str]): `{var: value}` from `metadata.build_env`,
+            exported before cargo runs, each value templated via
+            `PGRX_ARG_SUBST` (`{pg_config}` / `{sysroot}`).
+        cmake (bool): Stage CMake and point the C++ compiler at the toolchain,
+            for a closure whose build scripts build with CMake.
+        pyo3 (bool): Write pyo3's configuration from the sysroot's libpython,
+            for a closure linking Python through pyo3.
         build_args (list[str]): Extra `cargo build` arguments from
             `metadata.build_args`, templated via `PGRX_ARG_SUBST` (`{pg_config}`
             / `{sysroot}`).
@@ -644,17 +842,21 @@ def pgrx_build(
         ],
         extra_tools = [_CARGO, _RUST_FILES] + (
             [sql_generator] if sql_generator else []
-        ),
+        ) + ([_CMAKE_TOOLCHAIN] if cmake else []),
+        extra_toolchains = [_CMAKE_TOOLCHAIN] if cmake else [],
         extra_format_kwargs = {
             "build_data": _build_data_config(build_data),
+            "build_env": _build_env_config(build_env),
             "cargo": _CARGO,
             "cargo_lock": cargo_lock,
+            "cmake_env": _CMAKE_ENV if cmake else "",
+            "pyo3_env": _PYO3_ENV if pyo3 else "",
             # Interpolated straight onto `$src`, so it carries its own leading
             # separator and stays empty for a single-crate tree.
             "crate_dir": "/" + crate_dir if crate_dir else "",
             "ext_version": ext_version,
             "git_sources": _git_sources_config(git_sources),
-            "install_sql": _install_sql(sql_source, ext_version),
+            "install_sql": _install_sql(sql_source, ext_version, sql_embed),
             "pg_major": base_version["version"].split(".")[0],
             "sql_generator": sql_generator or "",
             "target_cargo": _RUST_TARGET_CARGO,

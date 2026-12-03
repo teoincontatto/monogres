@@ -262,6 +262,7 @@ def _ext_external_entry_init(
         exec_properties = {},
         crate_dir = "",
         build_data = {},
+        build_env = {},
         sql_source = "",
         cargo = {}):
     """Raw initializer for external entries; sets `is_contrib = False`.
@@ -285,7 +286,10 @@ def _ext_external_entry_init(
     a large worker). `crate_dir` (the pgrx path only) is the extension crate's
     directory below the source root, for a cargo WORKSPACE whose root has to
     stay the source root so path dependencies and the workspace profile resolve;
-    empty means the crate IS the source root. All come from the extension's
+    empty means the crate IS the source root. `build_env` (the pgrx path only)
+    is `{var: value}` exported for cargo, templated like `build_args`, for a
+    build script configured through its environment. All come from the
+    extension's
     `repo.json` `metadata` and are extension-wide (not per-version).
     """
     return struct(
@@ -304,6 +308,7 @@ def _ext_external_entry_init(
         exec_properties = exec_properties,
         crate_dir = crate_dir,
         build_data = build_data,
+        build_env = build_env,
         sql_source = sql_source,
         cargo = cargo,
     )
@@ -323,6 +328,7 @@ def _ext_external_entry_new(
         exec_properties = {},
         crate_dir = "",
         build_data = {},
+        build_env = {},
         sql_source = "",
         cargo = {}):
     """Constructs an `ExtExternalEntry`.
@@ -357,6 +363,8 @@ def _ext_external_entry_new(
         build_data: `{"files": {path: label}, "env": {var: directory}}` the
             build stages instead of letting a build step download it; empty
             unless declared.
+        build_env: `{var: value}` the pgrx build exports for cargo, templated
+            like `build_args`, from `metadata.build_env`.
         cargo: `{ext_version: {"lock": label, "crates": {package: dir},
             "git_sources": {source: {key: value}}, "pgrx": version}}` for a pgrx
             extension; empty otherwise.
@@ -415,6 +423,7 @@ def _ext_external_entry_new(
         exec_properties = exec_properties,
         crate_dir = crate_dir,
         build_data = build_data,
+        build_env = build_env,
         sql_source = sql_source,
         cargo = cargo,
     )
@@ -449,6 +458,7 @@ def _ext_external_entry_from_dict(d):
         exec_properties = d.get("exec_properties", {}),
         crate_dir = d.get("crate_dir", ""),
         build_data = d.get("build_data", {}),
+        build_env = d.get("build_env", {}),
         sql_source = d.get("sql_source", ""),
         cargo = d.get("cargo", {}),
     )

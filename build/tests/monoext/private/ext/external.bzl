@@ -349,9 +349,50 @@ def _pg_build_pgrx_test_impl(ctx):
     asserts.false(env, "git_sources" in out, out)
     asserts.false(env, "build_data" in out, out)
 
+    # Nor does a closure no build script of which runs CMake or configures
+    # pyo3, for an entry that sets no build environment.
+    asserts.false(env, "cmake" in out, out)
+    asserts.false(env, "pyo3" in out, out)
+    asserts.false(env, "build_env" in out, out)
+
+    # pgrx 0.18 carries a `.pgrxsc` section, so nothing runs the embed binary.
+    asserts.false(env, "sql_embed" in out, out)
+
     return unittest.end(env)
 
 pg_build_pgrx_test = unittest.make(_pg_build_pgrx_test_impl)
+
+def _pg_build_pgrx_embed_test_impl(ctx):
+    """A pgrx older than `.pgrxsc` gets its SQL through `pgrx_embed`."""
+    env = unittest.begin(ctx)
+
+    for pgrx, embed in [("0.12.9", True), ("0.17.0", True), ("0.18.1", False), ("0.19.3", False)]:
+        out = _External._pg_build(
+            build_repo = "monogres",
+            source_repo = "pg_ext_src--pgml",
+            version = "2.10.0",
+            base_v = "17.7",
+            base_hub_name = "pg",
+            bt_sysroot = None,
+            base_sysroot = "//_base/17.7:sysroot_tar",
+            base_flavor = "postgres",
+            build_system = "pgrx",
+            ext_name = "pgml",
+            cargo = {
+                "crates": {},
+                "git_sources": {},
+                "lock": "//catalog/extensions:pgml/cargo/2.10.0/Cargo.lock",
+                "pgrx": pgrx,
+            },
+        )
+
+        # Either way the generator for that pgrx is what the build runs first.
+        asserts.true(env, 'sql_generator = "//_pgrx:pgrxsc-sql-%s"' % pgrx in out, out)
+        asserts.equals(env, embed, "sql_embed = True" in out, pgrx)
+
+    return unittest.end(env)
+
+pg_build_pgrx_embed_test = unittest.make(_pg_build_pgrx_embed_test_impl)
 
 def _pg_build_pgrx_git_and_data_test_impl(ctx):
     """A lock with git crates, and a build script with data, render both.
@@ -396,6 +437,51 @@ def _pg_build_pgrx_git_and_data_test_impl(ctx):
 
 pg_build_pgrx_git_and_data_test = unittest.make(
     _pg_build_pgrx_git_and_data_test_impl,
+)
+
+def _pg_build_pgrx_closure_tools_test_impl(ctx):
+    """What the lock's closure needs reaches the build, and the entry's env.
+
+    A build script running CMake gets `cmake`, one configuring pyo3 gets
+    `pyo3`: both read off the lock, not declared. `metadata.build_env` passes
+    through untouched, its tokens left for the build to resolve.
+    """
+    env = unittest.begin(ctx)
+
+    out = _External._pg_build(
+        build_repo = "monogres",
+        source_repo = "pg_ext_src--pgml",
+        version = "2.10.0",
+        base_v = "17.7",
+        base_hub_name = "pg",
+        bt_sysroot = None,
+        base_sysroot = "//_base/17.7:sysroot_tar",
+        base_flavor = "postgres",
+        build_system = "pgrx",
+        ext_name = "pgml",
+        cargo = {
+            "cmake": True,
+            "crates": {},
+            "git_sources": {},
+            "lock": "//catalog/extensions:pgml/cargo/2.10.0/Cargo.lock",
+            "pgrx": "0.12.9",
+            "pyo3": True,
+        },
+        build_env = {"C_INCLUDE_PATH": "{sysroot}/usr/include/{multiarch}"},
+    )
+
+    asserts.true(env, "cmake = True" in out, out)
+    asserts.true(env, "pyo3 = True" in out, out)
+    asserts.true(
+        env,
+        '"C_INCLUDE_PATH": "{sysroot}/usr/include/{multiarch}"' in out,
+        out,
+    )
+
+    return unittest.end(env)
+
+pg_build_pgrx_closure_tools_test = unittest.make(
+    _pg_build_pgrx_closure_tools_test_impl,
 )
 
 def _pg_build_pgrx_shipped_sql_test_impl(ctx):
@@ -512,7 +598,9 @@ TEST_SUITE_TESTS = dict(
     pg_build_ivorysql_flavor = pg_build_ivorysql_flavor_test,
     pg_build_no_sysroot = pg_build_no_sysroot_test,
     pg_build_pgrx = pg_build_pgrx_test,
+    pg_build_pgrx_embed = pg_build_pgrx_embed_test,
     pg_build_pgrx_git_and_data = pg_build_pgrx_git_and_data_test,
+    pg_build_pgrx_closure_tools = pg_build_pgrx_closure_tools_test,
     pg_build_pgrx_shipped_sql = pg_build_pgrx_shipped_sql_test,
     pg_build_pgrx_workspace = pg_build_pgrx_workspace_test,
     repo_bzl = repo_bzl_test,
