@@ -1,0 +1,12 @@
+{
+  "latest": {
+    "version": "1.11",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/EnterpriseDB/pldebugger",
+      "description": "Procedural Language Debugger Plugin for PostgreSQL and EDB Postgres Advanced Server",
+      "topics": [],
+      "readme": ".github/README.md"
+    }
+  }
+}
