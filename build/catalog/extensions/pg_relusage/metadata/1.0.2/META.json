@@ -1,0 +1,38 @@
+{
+  "name": "pg_relusage",
+  "abstract": "Logs relations used by SQL statements",
+  "version": "1.0.2",
+  "maintainer": "Dmitry Astapov <dastapov@gmail.com>",
+  "license": "postgresql",
+  "release_status": "stable",
+  "provides": {
+    "pg_relusage": {
+      "abstract": "Logs relations used by SQL statements",
+      "file": "pg_relusage.c",
+      "docfile": "README.md",
+      "version": "1.0.2"
+    }
+  },
+  "resources": {
+    "bugtracker": {
+      "web": "https://github.com/adept/pg_relusage/issues"
+    },
+    "repository": {
+      "url": "https://github.com/adept/pg_relusage.git",
+      "web": "https://github.com/adept/pg_relusage",
+      "type": "git"
+    }
+  },
+  "prereqs": {
+    "runtime": {
+      "requires": {
+        "PostgreSQL": ">= 10.0.0"
+      }
+    }
+  },
+  "meta-spec": {
+    "version": "1.0.0",
+    "url": "https://pgxn.org/meta/spec.txt"
+  },
+  "tags": ["logging", "log", "usage"]
+}
