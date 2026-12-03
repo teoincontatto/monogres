@@ -160,6 +160,7 @@
     "pgtelemetry",
     "pgtt",
     "pgvector",
+    "pldbgapi",
     "plpgsql_check",
     "plprofiler",
     "plsh",
