@@ -9,8 +9,9 @@ shared by every extension, extension version and PG major that pins it.
 
 A git dependency is the one thing the lock does not pin by content: it records
 `git+<url>?<ref>#<rev>` and no checksum. So the catalog carries the missing half
-in `cargo/<version>/git.json` (the archive URL for that revision, its sha256 and
-the crates it publishes), and each revision becomes one `git_crates_repo`. The
+in `cargo/<version>/git.json` (the archive URL for that revision, its sha256,
+the crates it publishes and the archives of its git submodules), and each
+revision becomes one `git_crates_repo`. The
 lock stays exactly as upstream wrote it: rewriting a git source into a registry
 one there would only make `--locked` reject it, since the manifests still ask
 for the git repository, and rewriting the manifests too would silently swap the
@@ -54,6 +55,17 @@ _GIT_REFS = ("branch", "tag", "rev")
 # a tree that has not been fetched yet.
 _GIT_JSON_KEYS = ("url", "strip_prefix", "sha256", "crates")
 
+# The optional `git.json` key pinning the revision's git submodules, which cargo
+# checks out with it (recursively) and a forge archive leaves out: `{path:
+# {url, strip_prefix, sha256}}`, one archive per submodule at the commit the
+# superproject records, keyed by where it sits in the checkout. A nested
+# submodule is a path below its parent's. A `-sys` crate that vendors its C or
+# C++ library this way builds nothing without it.
+_GIT_SUBMODULES = "submodules"
+
+# What pins one submodule: the archive, its top directory and its sha256.
+_GIT_SUBMODULE_KEYS = ("url", "strip_prefix", "sha256")
+
 # The root of a checkout, as `git.json` spells a crate that IS the repo root.
 _GIT_ROOT = "."
 
@@ -84,17 +96,20 @@ def _parse_lock(content, lock_label = "Cargo.lock", git = {}, _fail = fail):
     Args:
         content: The contents of the `Cargo.lock`.
         lock_label: Where the lock came from, for error messages.
-        git: `{lock source: {url, strip_prefix, sha256, crates}}`, the `sources`
-            table of the catalog `git.json` beside the lock. Keyed by the source
-            string verbatim, `#<rev>` included, so a lock entry is a plain
-            lookup and a revision bump cannot silently reuse the old pin.
+        git: `{lock source: {url, strip_prefix, sha256, crates[, submodules]}}`,
+            the `sources` table of the catalog `git.json` beside the lock.
+            Keyed by the source string verbatim, `#<rev>` included, so a lock
+            entry is a plain lookup and a revision bump cannot silently reuse
+            the old pin.
         _fail: Fail function for errors.
 
     Returns:
         A list of `struct(crate, version, sha256, git)`, one per dependency, in
         lock order (which cargo writes sorted by name). `git` is `None` for a
         crates.io package and `struct(source, url, strip_prefix, subdir)` for
-        one that comes from a git revision.
+        one that comes from a git revision, plus the revision's `submodules`
+        (`{path: {url, strip_prefix, sha256}}`, empty for a revision with
+        none).
     """
     packages = []
     package = None
@@ -183,6 +198,15 @@ def _git_crate(package, source, git, lock_label, name, _fail):
         msg = "{}: {}: `git.json` strip_prefix for {} is not a plain name: {}"
         return _fail(msg.format(lock_label, name, source, strip_prefix))
 
+    submodules = pin.get(_GIT_SUBMODULES, {})
+
+    for path in sorted(submodules):
+        problem = _submodule_problem(path, submodules[path])
+
+        if problem:
+            msg = "{}: {}: `git.json` submodule {} of {}: {}"
+            return _fail(msg.format(lock_label, name, path, source, problem))
+
     subdir = pin["crates"].get(package["name"], "")
 
     if not subdir:
@@ -206,8 +230,27 @@ def _git_crate(package, source, git, lock_label, name, _fail):
             url = pin["url"],
             strip_prefix = pin["strip_prefix"],
             subdir = subdir,
+            submodules = submodules,
         ),
     )
+
+def _submodule_problem(path, pin):
+    """What is wrong with one `git.json` submodule pin, or `""`.
+
+    The path is where the repo rule extracts the archive, so it has to stay
+    inside the checkout.
+    """
+    segments = path.split("/")
+
+    if not path or path.startswith("/") or [s for s in segments if s in ("", ".", "..")]:
+        return "the path is not a relative path inside the checkout"
+
+    missing = [key for key in _GIT_SUBMODULE_KEYS if not pin.get(key)]
+
+    if missing:
+        return "missing: " + ", ".join(missing)
+
+    return ""
 
 def _git_sources(crates, lock_label = "Cargo.lock", _fail = fail):
     """The cargo source-replacement stanzas a lock's git dependencies need.
@@ -337,6 +380,10 @@ def _declare(
                 "crates": {},
                 "sha256": crate.sha256,
                 "strip_prefix": crate.git.strip_prefix,
+                "submodules": {
+                    path: json.encode(pin)
+                    for path, pin in crate.git.submodules.items()
+                },
                 "url": crate.git.url,
             })["crates"][crate.crate] = crate.git.subdir
         else:

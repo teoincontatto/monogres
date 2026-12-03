@@ -131,6 +131,21 @@ def _impl(rctx):
         stripPrefix = rctx.attr.strip_prefix,
     )
 
+    # Parents before what nests in them: a nested submodule's path extends its
+    # parent's, so it sorts after it, and extracts into the tree the parent's
+    # archive has just laid down.
+    for path in sorted(rctx.attr.submodules):
+        pin = json.decode(rctx.attr.submodules[path])
+
+        rctx.report_progress("fetching git submodule {}".format(path))
+        rctx.download_and_extract(
+            url = pin["url"],
+            sha256 = pin["sha256"],
+            type = _TYPE,
+            stripPrefix = pin["strip_prefix"],
+            output = path,
+        )
+
     _standalone(rctx, rctx.attr.crates.values())
 
     # `null`, not a hash: cargo reads this before anything else in a directory
@@ -169,6 +184,12 @@ git_crates_repo = repository_rule(
             doc = "`{crate: subdirectory}`, from the catalog `git.json`. `.` " +
                   "for a crate that is the repo root.",
             mandatory = True,
+        ),
+        submodules = attr.string_dict(
+            doc = "`{path: pin}`, the git submodules the revision records, " +
+                  "from the catalog `git.json`: each `pin` is the JSON of its " +
+                  "`{url, strip_prefix, sha256}`, extracted at `path` in the " +
+                  "checkout as cargo's own clone would have checked it out.",
         ),
     ),
     implementation = _impl,

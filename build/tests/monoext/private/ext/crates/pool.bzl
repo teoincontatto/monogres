@@ -602,6 +602,105 @@ pinned_version__missing_fails_test = unittest.make(
     _pinned_version__missing_fails_test_impl,
 )
 
+# A revision recording git submodules, one nested in the other, as xgboost-sys
+# vendors xgboost and xgboost vendors dmlc-core.
+_SUBMODULES = {
+    "sys/lib": {
+        "sha256": _SHA_B,
+        "strip_prefix": "lib-1111",
+        "url": "https://github.com/o/lib/archive/1111.tar.gz",
+    },
+    "sys/lib/core": {
+        "sha256": _SHA_A,
+        "strip_prefix": "core-2222",
+        "url": "https://gitlab.com/o/core/-/archive/2222/core-2222.tar.gz",
+    },
+}
+
+def _git_with_submodules(submodules):
+    git = {_GIT_SOURCE: dict(_GIT[_GIT_SOURCE])}
+    git[_GIT_SOURCE]["submodules"] = submodules
+    return git
+
+def _parse_lock__git_submodules_test_impl(ctx):
+    """A revision's submodules ride its pin, and default to none."""
+    env = unittest.begin(ctx)
+
+    crates = pool.parse_lock(_LOCK_GIT, git = _git_with_submodules(_SUBMODULES))
+    asserts.equals(env, _SUBMODULES, crates[0].git.submodules)
+    asserts.equals(env, _SUBMODULES, crates[1].git.submodules)
+
+    crates = pool.parse_lock(_LOCK_GIT, git = _GIT)
+    asserts.equals(env, {}, crates[0].git.submodules)
+
+    return unittest.end(env)
+
+parse_lock__git_submodules_test = unittest.make(
+    _parse_lock__git_submodules_test_impl,
+)
+
+def _parse_lock__git_submodule_path_fails_test_impl(ctx):
+    """A submodule path is where an archive is extracted: inside the checkout."""
+    env = unittest.begin(ctx)
+
+    for path in ["", "/abs", "../out", "a/../../b", "a//b", "./a"]:
+        res = pool.parse_lock(
+            _LOCK_GIT,
+            lock_label = "l.lock",
+            git = _git_with_submodules({path: _SUBMODULES["sys/lib"]}),
+            _fail = Mock.fail,
+        )
+        asserts.true(env, "not a relative path inside the checkout" in res, res)
+
+    return unittest.end(env)
+
+parse_lock__git_submodule_path_fails_test = unittest.make(
+    _parse_lock__git_submodule_path_fails_test_impl,
+)
+
+def _parse_lock__git_submodule_incomplete_fails_test_impl(ctx):
+    """A submodule pin missing a key would fetch nothing identifiable."""
+    env = unittest.begin(ctx)
+
+    pin = dict(_SUBMODULES["sys/lib"])
+    pin.pop("sha256")
+
+    res = pool.parse_lock(
+        _LOCK_GIT,
+        lock_label = "l.lock",
+        git = _git_with_submodules({"sys/lib": pin}),
+        _fail = Mock.fail,
+    )
+    asserts.true(env, "submodule sys/lib" in res, res)
+    asserts.true(env, "missing: sha256" in res, res)
+
+    return unittest.end(env)
+
+parse_lock__git_submodule_incomplete_fails_test = unittest.make(
+    _parse_lock__git_submodule_incomplete_fails_test_impl,
+)
+
+def _declare__git_submodules_test_impl(ctx):
+    """The repo rule gets each submodule's pin, keyed by its path."""
+    env = unittest.begin(ctx)
+
+    git_created = []
+    pool.declare(
+        pool.parse_lock(_LOCK_GIT, git = _git_with_submodules(_SUBMODULES)),
+        {},
+        _git_crates_repo = _mock_crate_repo(git_created),
+    )
+
+    asserts.equals(env, 1, len(git_created))
+    asserts.equals(env, {
+        path: json.encode(pin)
+        for path, pin in _SUBMODULES.items()
+    }, git_created[0]["submodules"])
+
+    return unittest.end(env)
+
+declare__git_submodules_test = unittest.make(_declare__git_submodules_test_impl)
+
 TEST_SUITE_NAME = "monoext/private/ext/crates/pool"
 
 TEST_SUITE_TESTS = {
@@ -609,6 +708,7 @@ TEST_SUITE_TESTS = {
     "declare/creates_one_repo_per_crate": declare__creates_one_repo_per_crate_test,
     "declare/git_revision": declare__git_revision_test,
     "declare/git_revision_shared": declare__git_revision_shared_test,
+    "declare/git_submodules": declare__git_submodules_test,
     "declare/same_release_two_revisions": declare__same_release_two_revisions_test,
     "declare/shared_across_locks": declare__shared_across_locks_test,
     "git_sources/ref_kinds": git_sources__ref_kinds_test,
@@ -618,6 +718,9 @@ TEST_SUITE_TESTS = {
     "parse_lock/git_incomplete_pin_fails": parse_lock__git_incomplete_pin_fails_test,
     "parse_lock/git_packages": parse_lock__git_packages_test,
     "parse_lock/git_strip_prefix_not_plain_fails": parse_lock__git_strip_prefix_not_plain_fails_test,
+    "parse_lock/git_submodule_incomplete_fails": parse_lock__git_submodule_incomplete_fails_test,
+    "parse_lock/git_submodule_path_fails": parse_lock__git_submodule_path_fails_test,
+    "parse_lock/git_submodules": parse_lock__git_submodules_test,
     "parse_lock/git_unmapped_crate_fails": parse_lock__git_unmapped_crate_fails_test,
     "parse_lock/git_unpinned_fails": parse_lock__git_unpinned_fails_test,
     "parse_lock/ignores_dependency_lists": parse_lock__ignores_dependency_lists_test,
