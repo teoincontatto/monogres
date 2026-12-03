@@ -126,6 +126,7 @@
     "pg_permissions",
     "pg_qualstats",
     "pg_readonly",
+    "pg_relusage",
     "pg_repack",
     "pg_rewrite",
     "pg_savior",
