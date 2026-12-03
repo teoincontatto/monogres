@@ -1,0 +1,10 @@
+{
+  "uint128": {
+    "default_version": "1.4.0",
+    "comment": "Native uint128 type",
+    "module_pathname": "$libdir/uint128",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}
