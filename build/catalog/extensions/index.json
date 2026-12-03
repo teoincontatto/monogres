@@ -103,6 +103,7 @@
     "md5hash",
     "noset",
     "orafce",
+    "parray_gin",
     "periods",
     "permuteseq",
     "pg_auditor",
