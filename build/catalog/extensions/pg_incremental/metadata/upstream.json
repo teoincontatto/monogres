@@ -1,0 +1,14 @@
+{
+  "latest": {
+    "version": "1.6.1",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/CrunchyData/pg_incremental",
+      "description": "Incremental Data Processing in PostgreSQL",
+      "homepage": "https://www.crunchydata.com/",
+      "license": "PostgreSQL",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "first_last_agg": {
+    "default_version": "0.1.4",
+    "comment": "first() and last() aggregate functions",
+    "module_pathname": "$libdir/first_last_agg",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}
