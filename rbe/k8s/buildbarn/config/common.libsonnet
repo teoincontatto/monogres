@@ -18,7 +18,7 @@ local mkShards(numShards) =
     },
   };
 
-local workerImageName = 'ghcr.io/teoincontatto-labs/stackgres-cloud/debian-rbe-pgdeps';
+local workerImageName = 'ghcr.io/monogres/monogres/debian-rbe-pgdeps';
 local workerImageDigest = '@sha256:0354c2e3b27d0d999f8a894b59a743541f0632939754aa2c2d6e44ce363c1bef';
 
 {
