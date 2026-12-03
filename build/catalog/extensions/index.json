@@ -146,6 +146,7 @@
     "pg_clickhouse",
     "pg_crash",
     "pg_cron",
+    "pg_csv",
     "pg_currency",
     "pg_datasentinel",
     "pg_dbms_errlog",

@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "1.0.2",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/PostgREST/pg_csv",
+      "description": "Flexible CSV processing for Postgres",
+      "license": "MIT",
+      "topics": ["csv", "postgres", "postgresql", "postgresql-extension"],
+      "readme": "README.md"
+    }
+  }
+}

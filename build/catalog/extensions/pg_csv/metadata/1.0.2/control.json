@@ -1,0 +1,9 @@
+{
+  "pg_csv": {
+    "default_version": "@EXTVERSION@",
+    "module_pathname": "$libdir/pg_csv",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}
