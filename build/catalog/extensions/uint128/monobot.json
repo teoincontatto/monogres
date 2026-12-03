@@ -28,6 +28,12 @@
       "postgres": {
         "1.4.0": ">=16"
       }
-    }
+    },
+    "patches": [
+      {
+        "label": "//catalog/extensions/uint128/patches:0001-1.4.0-avoid-muloti4.patch",
+        "spec": ">=1.4.0/*"
+      }
+    ]
   }
 }

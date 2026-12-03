@@ -1,0 +1,60 @@
+From 6e28713b615ca7a502ee11fb1d662e28bee085ce Mon Sep 17 00:00:00 2001
+From: Muhammad Siddique <muhammadsiddique-ongres@users.noreply.github.com>
+Date: Thu, 3 Dec 2026 13:00:17 +0000
+Subject: [PATCH] Avoid __muloti4 in the signed 128-bit overflow multiply
+
+clang lowers __builtin_mul_overflow on a signed __int128 to a call to
+__muloti4, which only compiler-rt provides. A build linked against
+libgcc (aarch64 here) then fails at load time:
+
+  could not load library "uint128.so": undefined symbol: __muloti4
+
+Multiply the magnitudes as unsigned __int128 and compare against the
+signed limit instead; that needs no runtime helper. Results and
+overflow detection match __builtin_mul_overflow (checked on x86_64
+over edge values and 20 million random pairs).
+---
+ int_utils.h | 27 ++++++++++++++++++++-------
+ 1 file changed, 20 insertions(+), 7 deletions(-)
+
+diff --git a/int_utils.h b/int_utils.h
+index 54773b4..872090c 100644
+--- a/int_utils.h
++++ b/int_utils.h
+@@ -404,13 +404,26 @@ static inline bool sub_s128_overflow(int128 a, int128 b, int128 *result)
+ 
+ static inline bool mul_s128_overflow(int128 a, int128 b, int128 *result)
+ {
+-#if __has_builtin(__builtin_mul_overflow)
+-    return __builtin_mul_overflow(a, b, result);
+-#else
+-	// Not implemented
+-	*result = -1;
+-	return true;
+-#endif
++    /*
++     * Not __builtin_mul_overflow on int128: clang lowers it to a call to
++     * __muloti4, which only compiler-rt has, so on aarch64 (linked with
++     * libgcc) the library fails to load with "undefined symbol: __muloti4".
++     * Multiply the magnitudes unsigned instead; that needs no helper.
++     */
++    unsigned __int128 ua = a < 0 ? -(unsigned __int128) a : (unsigned __int128) a;
++    unsigned __int128 ub = b < 0 ? -(unsigned __int128) b : (unsigned __int128) b;
++    bool        neg = (a < 0) != (b < 0);
++    unsigned __int128 limit = ((unsigned __int128) 1 << 127) - (neg ? 0 : 1);
++    unsigned __int128 p;
++
++    if (ua != 0 && ub > limit / ua)
++    {
++        *result = -1;           /* to avoid spurious warnings */
++        return true;
++    }
++    p = ua * ub;
++    *result = neg ? (int128) (0 - p) : (int128) p;
++    return false;
+ }
+ 
+ #endif
+-- 
+2.47.3
+
