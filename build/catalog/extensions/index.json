@@ -167,6 +167,7 @@
     "timescaledb",
     "timescaledb_toolkit",
     "unnest_ordinality",
+    "url_encode",
     "vacuum_utils",
     "vchord",
     "vectors",
