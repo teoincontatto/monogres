@@ -1,0 +1,33 @@
+{
+  "latest": {
+    "version": "0.1.5",
+    "description": "A set of data types for various hashes and control sums",
+    "long_description": "sha1, md5 and other data types for PostgreSQL",
+    "homepage": "https://github.com/adjust/hashtypes",
+    "license": "PostgreSQL",
+    "maintainers": ["adjustgmbh"],
+    "keywords": [
+      "datatype",
+      "sha",
+      "md5",
+      "sha256",
+      "sha1",
+      "sha512",
+      "crc32",
+      "hash",
+      "adjust-pg-extension"
+    ],
+    "repository": {
+      "url": "https://github.com/adjust/hashtypes"
+    },
+    "control": {
+      "hashtypes": {
+        "default_version": "0.1.5",
+        "encoding": "utf8",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false
+      }
+    }
+  }
+}
