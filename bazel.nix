@@ -25,7 +25,7 @@ let
         # Shared libraries that downloaded, non-nix binaries link against and
         # would otherwise not find:
         #   zlib:    the bazelisk-downloaded bazel binary (embedded JDK)
-        #   zstd:    clang from toolchains_llvm (monobot's native image build)
+        #   zstd:    clang from toolchains_llvm
         #   libxml2: ld.lld from the same toolchain. Comes from its own pin,
         #            see flake.nix: it is the one soname unstable cannot serve.
         targetPkgs = _: bazelDeps ++ [

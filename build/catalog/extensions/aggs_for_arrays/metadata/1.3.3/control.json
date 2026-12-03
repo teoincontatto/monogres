@@ -1,0 +1,10 @@
+{
+  "aggs_for_arrays": {
+    "default_version": "1.3.3",
+    "comment": "Various functions for computing statistics on arrays of numbers",
+    "module_pathname": "$libdir/aggs_for_arrays",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}

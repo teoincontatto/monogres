@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "name": "plprofiler",
+  "url": "https://github.com/bigsql/plprofiler",
+  "sources": {
+    "gh": {
+      "gh_org": "bigsql",
+      "name": "plprofiler",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{tag}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": {
+      "4.2.5": {
+        "tag": "REL4_2_5"
+      }
+    }
+  },
+  "about": {
+    "latest": {
+      "license": "Artistic-1.0"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "4.2.5": ">=16"
+      }
+    }
+  }
+}
