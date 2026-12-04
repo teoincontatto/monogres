@@ -1,0 +1,56 @@
+{
+  "name": "pg_jobmon",
+  "abstract": "Job logging and monitoring extension",
+  "version": "1.4.1",
+  "maintainer": [
+    "Robert Treat <rob@xzilla.net>",
+    "Keith Fiske <keith@keithf4.com>"
+  ],
+  "license": "postgresql",
+  "generated_by": "Keith Fiske",
+  "release_status": "stable",
+  "prereqs": {
+    "runtime": {
+      "requires": {
+        "PostgreSQL": "9.1.0",
+        "dblink": "1.0.0"
+      }
+    }
+  },
+  "provides": {
+    "pg_jobmon": {
+      "file": "sql/pg_jobmon--1.4.1.sql",
+      "docfile": "doc/pg_jobmon.md",
+      "version": "1.4.1",
+      "abstract": "Job logging and monitoring extension"
+    }
+  },
+  "resources": {
+    "bugtracker": {
+      "web": "https://github.com/omniti-labs/pg_jobmon/issues"
+    },
+    "repository": {
+      "url": "git://github.com/omniti-labs/pg_jobmon.git",
+      "web": "https://github.com/omniti-labs/pg_jobmon",
+      "type": "git"
+    }
+  },
+  "meta-spec": {
+    "version": "1.0.0",
+    "url": "http://pgxn.org/meta/spec.txt"
+  },
+  "tags": [
+    "function",
+    "functions",
+    "function logging",
+    "function monitoring",
+    "job",
+    "jobs",
+    "job logging",
+    "job monitoring",
+    "log",
+    "logging",
+    "monitoring",
+    "autonomous transactions"
+  ]
+}
