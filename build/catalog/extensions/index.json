@@ -106,6 +106,7 @@
     "jx_io",
     "lolor",
     "md5hash",
+    "mysql_fdw",
     "noset",
     "orafce",
     "parray_gin",

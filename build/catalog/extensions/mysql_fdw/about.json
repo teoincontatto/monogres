@@ -1,0 +1,25 @@
+{
+  "latest": {
+    "version": "2.10.0",
+    "description": "Foreign data wrapper for querying a MySQL server",
+    "long_description": "PostgreSQL foreign data wrapper for MySQL",
+    "homepage": "https://github.com/EnterpriseDB/mysql_fdw",
+    "license": "PostgreSQL",
+    "maintainers": ["mysql_fdw@enterprisedb.com"],
+    "keywords": ["fdw", "mysql", "foreign data wrapper"],
+    "repository": {
+      "url": "https://github.com/EnterpriseDB/mysql_fdw"
+    },
+    "ref": "REL-2_10_0",
+    "readme": "https://raw.githubusercontent.com/EnterpriseDB/mysql_fdw/REL-2_10_0/README.md",
+    "control": {
+      "mysql_fdw": {
+        "default_version": "1.2",
+        "module_pathname": "$libdir/mysql_fdw",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}
