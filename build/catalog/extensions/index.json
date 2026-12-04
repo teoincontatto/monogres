@@ -164,6 +164,7 @@
     "plprofiler",
     "plsh",
     "postgis",
+    "pre_prepare",
     "prefix",
     "q3c",
     "quantile",
