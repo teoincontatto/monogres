@@ -18,6 +18,11 @@
       }
     }
   },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
   "metadata": {
     "compatible_with": {
       "postgres": {
