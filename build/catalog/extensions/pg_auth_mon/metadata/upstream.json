@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "5.0.0",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/RafiaSabih/pg_auth_mon",
+      "description": "Postgres extension for monitoring client authentication attempts",
+      "license": "MIT",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}
