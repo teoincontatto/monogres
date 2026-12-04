@@ -16,16 +16,18 @@ load("//monoext/private:repo_names.bzl", "bind", "repo_names")
 load("//monoext/private/base/build_options:flavors.bzl", "FLAVORS")
 load("//monoext/private/ext:build_data.bzl", "build_data_repo")
 load("//monoext/private/ext:compat.bzl", "is_compatible")
+load("//monoext/private/ext:external.bzl", "pgrx_generator")
 load("//monoext/private/ext:hub.bzl", "ext_repo")
 load("//monoext/private/ext:schema.bzl", _ExtSchema = "schema")
 load("//monoext/private/ext/crates:pool.bzl", "pool")
 load("//monoext/private/test:introspect.bzl", "introspect_payload")
 
-# The SQL generator a pgrx extension build runs, as a `Cargo.lock` per pgrx
-# version: the `.pgrxsc` decoder and the SQL emitter behind it both live in
-# `pgrx-sql-entity-graph`, so the generator has to be built against the same
-# pgrx release the extension was. See
-# `//tools/pgrxsc_sql/<version>:BUILD.bazel`.
+# The SQL generator a pgrx extension build runs, as a `Cargo.lock` per
+# generator: per pgrx version from 0.18 on, since the `.pgrxsc` decoder and the
+# SQL emitter behind it both live in `pgrx-sql-entity-graph`, so the generator
+# has to be built against the same pgrx release the extension was; one
+# (`embed`) for every pgrx before that. See `pgrx_generator` and
+# `//tools/pgrxsc_sql/<generator>:BUILD.bazel`.
 #
 # Each of these locks goes through the same crate pool as the extensions', so
 # their closures are declared once, alongside theirs, sharing whatever overlaps.
@@ -252,12 +254,12 @@ def _read_cargo(ctx, catalog_label, ext_name, ext_versions, declared):
 
     return cargo
 
-def _read_pgrx_tools(ctx, pgrx_versions, declared):
-    """Read the SQL generator locks for `pgrx_versions` into the crate pool.
+def _read_pgrx_tools(ctx, generators, declared):
+    """Read the locks of the SQL `generators` into the crate pool.
 
-    One generator per pgrx version any pgrx extension pins, and only for the
-    versions actually pinned: a catalog with no pgrx extension builds no
-    generator at all, and adding one pgrx version does not build the others'.
+    One generator per `pgrx_generator` the pinned pgrx versions map to, and
+    only for those: a catalog with no pgrx extension builds no generator at
+    all, and adding one pgrx version does not build the others'.
 
     An extension declaring `metadata.sql_source` is not counted, since its SQL
     comes out of its own source tree. That is what lets it pin a pgrx with no
@@ -265,18 +267,19 @@ def _read_pgrx_tools(ctx, pgrx_versions, declared):
 
     Args:
         ctx: Module extension context.
-        pgrx_versions: The pgrx versions the catalog's extensions pin, minus
-            those whose extension ships its own SQL.
+        generators: The generators (`pgrx_generator`) of the pgrx versions
+            the catalog's extensions pin, minus those whose extension ships its
+            own SQL.
         declared: The pool's `{repo_name: struct(sha256, crates)}`, mutated in
             place.
 
     Returns:
-        `{pgrx_version: {package: dir_name}}`, the closure per generator.
+        `{generator: {package: dir_name}}`, the closure per generator.
     """
     crates = {}
 
-    for pgrx_v in sorted(pgrx_versions):
-        lock = Label(_PGRX_TOOL_LOCK.format(pgrx_v))
+    for generator in sorted(generators):
+        lock = Label(_PGRX_TOOL_LOCK.format(generator))
         ctx.watch(lock)
 
         if not ctx.path(lock).exists:
@@ -285,9 +288,9 @@ def _read_pgrx_tools(ctx, pgrx_versions, declared):
                 "extension pinning that pgrx emits a `.pgrxsc` section only " +
                 "the generator built against the same release can read, so " +
                 "adding the pin means adding the generator package too."
-            ) % (pgrx_v, lock))
+            ) % (generator, lock))
 
-        crates[pgrx_v] = pool.declare(
+        crates[generator] = pool.declare(
             pool.parse_lock(ctx.read(lock), lock_label = str(lock)),
             declared,
         )
@@ -560,11 +563,11 @@ def create_ext_src(
     ]
 
     # A generator is only built when something needs it, so its closure is only
-    # declared then too: one per pgrx version the catalog's extensions pin.
+    # declared then too: one per generator the catalog's pgrx pins map to.
     pgrx_crates = _read_pgrx_tools(
         ctx,
         {
-            version["pgrx"]: None
+            pgrx_generator(version["pgrx"]): None
             for ext in extensions.values()
             if not ext.metadata.get("sql_source")
             for version in ext.cargo.values()
@@ -733,9 +736,9 @@ def create_ext(
             suites the extensions hub now renders under
             `contrib/<name>/<v>/tests`.
         archs: List of architecture names for per-arch targets.
-        pgrx_crates: `{pgrx_version: {repo_name: dir_name}}` from
-            `create_ext_src`: the crate pool repos backing one SQL generator per
-            pgrx version the extensions pin. Empty when no extension is pgrx, in
+        pgrx_crates: `{generator: {repo_name: dir_name}}` from
+            `create_ext_src`: the crate pool repos backing each SQL generator
+            the extensions' pgrx pins map to (`pgrx_generator`). Empty when no extension is pgrx, in
             which case the hub renders no generator at all.
         build_repo: Repo containing the build rules (default `"monogres"`).
         layered_deps: `{base version: {entry name: DepsInfo}}` for the entries

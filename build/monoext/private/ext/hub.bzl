@@ -91,16 +91,17 @@ def _pgrx_build_bzl(build_repo, crates):
     are crate pool repos, which only a repo the module extension creates can
     name.
 
-    One generator per pgrx version the catalog's extensions pin, because the
-    `.pgrxsc` decoder and the SQL emitter behind it are both part of a pgrx
-    release: an extension's SQL has to be emitted by the generator built against
-    the same pgrx the extension itself was compiled against. Each carries its
-    own vendor tree, since each resolves a different `pgrx-sql-entity-graph`.
+    One generator per pgrx version from 0.18 on, because the `.pgrxsc` decoder
+    and the SQL emitter behind it are both part of a pgrx release: an
+    extension's SQL has to be emitted by the generator built against the same
+    pgrx the extension itself was compiled against. Each carries its own vendor
+    tree, since each resolves a different `pgrx-sql-entity-graph`. Every pgrx
+    before that shares one, `embed` (see `pgrx_generator`).
 
     Args:
         build_repo: Repo containing the build rules.
-        crates: `{pgrx_version: {package: dir_name}}`, one closure per pgrx
-            version, as `ExtData.pgrx_crates`.
+        crates: `{generator: {package: dir_name}}`, one closure per
+            generator (`pgrx_generator`), as `ExtData.pgrx_crates`.
     """
     f = bind(build = build_repo)
     parts = [
@@ -335,8 +336,8 @@ _ATTRS = dict(
     ),
     locks = attr.string_keyed_label_dict(default = {}),
     build_repo = attr.string(default = "monogres"),
-    # `{pgrx_version: {package: dir_name}}` (JSON): the crate pool repos backing
-    # one SQL generator per pgrx version the extensions pin. Non-empty only when
+    # `{generator: {package: dir_name}}` (JSON): the crate pool repos backing
+    # each SQL generator the extensions' pgrx pins map to (`pgrx_generator`). Non-empty only when
     # some extension is pgrx, which is also when `_pgrx/` gets rendered at all.
     pgrx_crates = attr.string(default = "{}"),
     base_versions_deps = attr.string(mandatory = True),

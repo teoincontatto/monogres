@@ -366,7 +366,13 @@ def _pg_build_pgrx_embed_test_impl(ctx):
     """A pgrx older than `.pgrxsc` gets its SQL through `pgrx_embed`."""
     env = unittest.begin(ctx)
 
-    for pgrx, embed in [("0.12.9", True), ("0.17.0", True), ("0.18.1", False), ("0.19.3", False)]:
+    for pgrx, generator in [
+        ("0.12.0", "embed"),
+        ("0.12.9", "embed"),
+        ("0.17.0", "embed"),
+        ("0.18.1", "0.18.1"),
+        ("0.19.3", "0.19.3"),
+    ]:
         out = _External._pg_build(
             build_repo = "monogres",
             source_repo = "pg_ext_src--pgml",
@@ -386,9 +392,10 @@ def _pg_build_pgrx_embed_test_impl(ctx):
             },
         )
 
-        # Either way the generator for that pgrx is what the build runs first.
-        asserts.true(env, 'sql_generator = "//_pgrx:pgrxsc-sql-%s"' % pgrx in out, out)
-        asserts.equals(env, embed, "sql_embed = True" in out, pgrx)
+        # Either way the generator for that pgrx is what the build runs first:
+        # the one every pgrx before `.pgrxsc` shares, or the release's own.
+        asserts.true(env, 'sql_generator = "//_pgrx:pgrxsc-sql-%s"' % generator in out, out)
+        asserts.equals(env, generator == "embed", "sql_embed = True" in out, pgrx)
 
     return unittest.end(env)
 

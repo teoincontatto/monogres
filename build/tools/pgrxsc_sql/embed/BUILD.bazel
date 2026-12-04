@@ -1,17 +1,20 @@
 package(default_visibility = ["//visibility:public"])
 
-# The pgrx SQL generator, for pgrx 0.12.9.
+# The pgrx SQL generator for every pgrx from 0.12 to 0.17.
 #
-# pgrx 0.12 has no `.pgrxsc` section to read the SQL out of, so this one does
-# half the job: it writes the `pgrx_embed` program cargo-pgrx would, out of the
+# Those have no `.pgrxsc` section to read the SQL out of, so this one does half
+# the job: it writes the `pgrx_embed` program cargo-pgrx would, out of the
 # `__pgrx_internals_*` symbols the cdylib exports, and the pgrx build compiles
 # that program into the extension's `pgrx_embed_<crate>` binary and runs it
 # (`//monoext/private/ext/build:pgrx.bzl`). It reads pgrx's API only through
-# the program it writes, so this crate depends on no pgrx at all.
+# the program it writes, so this crate depends on no pgrx at all, and one
+# package serves the whole range: cargo-pgrx 0.12.0 to 0.17.0 write the same
+# program (0.17 spells its extern block `unsafe extern`, which this writes for
+# all of them) and build and run it the same way.
 #
-# One package per pgrx version all the same, since that is how
-# `//monoext/private:ext.bzl` finds the generator for the pgrx an extension's
-# `Cargo.lock` pins.
+# Unlike the `.pgrxsc` generators, then, not one package per pgrx version:
+# `//monoext/private/ext:external.bzl` (`pgrx_generator`) sends every pgrx
+# below 0.18 here.
 
 # The manifest is named on its own so an action can locate the crate root from
 # its `execpath`; `cargo_bin` copies that directory and builds in the copy.

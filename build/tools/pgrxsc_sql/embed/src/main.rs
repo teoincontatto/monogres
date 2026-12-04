@@ -1,14 +1,20 @@
-//! Write the `pgrx_embed` program that emits a pgrx 0.12 extension's SQL.
+//! Write the `pgrx_embed` program that emits a pgrx 0.12 to 0.17 extension's
+//! SQL.
 //!
 //! pgrx 0.12 to 0.17 keep no SQL entity graph in the cdylib as data: each entity
 //! is a `#[no_mangle] extern "Rust" fn __pgrx_internals_*()` returning it, and
 //! `cargo pgrx schema` collects them by compiling the crate's own
 //! `pgrx_embed_<crate>` binary with `--cfg pgrx_embed`, which includes the
 //! source named by `PGRX_EMBED`, and running it. This writes that source the
-//! way cargo-pgrx 0.12.9 does (`compute_codegen` in its `command/schema.rs`):
-//! one call per `__pgrx_internals_*` symbol the library exports, then
-//! `PgrxSql::build` and the SQL on stdout. The binary reads `<ext.control>` when
-//! it runs, with `@CARGO_VERSION@` taken from `CARGO_PKG_VERSION`.
+//! way cargo-pgrx does (`compute_codegen` in its `command/schema.rs`, the same
+//! from 0.12.0 to 0.17.0): one call per `__pgrx_internals_*` symbol the library
+//! exports, then `PgrxSql::build` and the SQL on stdout. The binary reads
+//! `<ext.control>` when it runs, with `@CARGO_VERSION@` taken from
+//! `CARGO_PKG_VERSION`.
+//!
+//! The extern blocks are `unsafe extern`, as cargo-pgrx 0.17 writes them: an
+//! edition 2024 crate rejects a plain one, and every edition takes this one
+//! from Rust 1.82 on.
 //!
 //!     pgrxsc-sql <lib.so> <ext.control> <lib_name> <versioned_so>
 //!
@@ -64,7 +70,7 @@ fn main() -> Result<()> {
 
     for symbol in &symbols {
         println!(
-            "    extern \"Rust\" {{ fn {symbol}() -> ::pgrx::pgrx_sql_entity_graph::SqlGraphEntity; }}"
+            "    unsafe extern \"Rust\" {{ fn {symbol}() -> ::pgrx::pgrx_sql_entity_graph::SqlGraphEntity; }}"
         );
         println!("    entities.push(unsafe {{ {symbol}() }});");
     }

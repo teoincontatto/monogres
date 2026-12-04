@@ -33,9 +33,9 @@ def _ext_data_new(pkgs_groups = [], extensions = {}, pgrx_crates = {}):
         pkgs_groups: List of `pkgs_group` structs (non-contribs only; contribs
             have no external deb deps).
         extensions: `{ext_name: ExtensionEntry}` dict.
-        pgrx_crates: `{pgrx_version: {package: dir_name}}`, the crate pool repos
-            backing one pgrx SQL generator per pgrx version the catalog's
-            extensions pin. Empty when no extension declares `build_system`
+        pgrx_crates: `{generator: {package: dir_name}}`, the crate pool repos
+            backing each pgrx SQL generator the catalog's extensions' pgrx pins
+            map to (`pgrx_generator`). Empty when no extension declares `build_system`
             `"pgrx"`, in which case no generator is built at all.
 
     Returns:
