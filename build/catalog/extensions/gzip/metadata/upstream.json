@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "1.1.1",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/pramsey/pgsql-gzip",
+      "description": "Gzip compress and decompress for PostgreSQL",
+      "license": "MIT",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}
