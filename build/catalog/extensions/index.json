@@ -139,6 +139,7 @@
     "meta_triggers",
     "mimeo",
     "mvtbl",
+    "mysql_fdw",
     "noset",
     "numeral",
     "orafce",

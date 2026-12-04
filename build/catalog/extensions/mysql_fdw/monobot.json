@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "name": "mysql_fdw",
+  "url": "https://github.com/EnterpriseDB/mysql_fdw",
+  "sources": {
+    "gh": {
+      "gh_org": "EnterpriseDB",
+      "name": "mysql_fdw",
+      "strip_prefix": "{name}-{tag_dir}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{tag}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": {
+      "2.10.0": {
+        "tag": "REL-2_10_0",
+        "tag_dir": "REL-2_10_0"
+      }
+    }
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "2.10.0": ">=16"
+      }
+    },
+    "deps": {
+      "buildtime": {
+        "debian": {
+          "12": {
+            "*": [
+              "libmariadb-dev",
+              "libmariadb-dev-compat"
+            ]
+          },
+          "13": {
+            "*": [
+              "libmariadb-dev",
+              "libmariadb-dev-compat"
+            ]
+          }
+        }
+      },
+      "runtime": {
+        "debian": {
+          "12": {
+            "*": [
+              "libmariadb3"
+            ]
+          },
+          "13": {
+            "*": [
+              "libmariadb3"
+            ]
+          }
+        }
+      }
+    }
+  }
+}
