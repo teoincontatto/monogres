@@ -1,0 +1,10 @@
+{
+  "collection": {
+    "default_version": "EXTVERSION",
+    "comment": "Collection is a memory optimized data type primarily used as a high performance data structure inside of plpglsql functions.",
+    "module_pathname": "$libdir/EXTNAME",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}
