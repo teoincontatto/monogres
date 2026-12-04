@@ -1,0 +1,10 @@
+{
+  "logerrors": {
+    "default_version": "2.1",
+    "comment": "Function for collecting statistics about messages in logfile",
+    "module_pathname": "$libdir/logerrors",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}

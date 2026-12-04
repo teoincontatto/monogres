@@ -1,0 +1,12 @@
+{
+  "latest": {
+    "version": "2.1.6",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/munakoiso/logerrors",
+      "license": "NOASSERTION",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}
