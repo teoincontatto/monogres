@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "name": "pg_statement_rollback",
+  "url": "https://github.com/HexaCluster/pg_statement_rollback",
+  "sources": {
+    "gh": {
+      "tag": "v{upstream_version}",
+      "gh_org": "HexaCluster",
+      "name": "pg_statement_rollback",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{upstream_version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": {
+      "1.6.0": {
+        "upstream_version": "1.6"
+      }
+    }
+  },
+  "about": {
+    "latest": {
+      "license": "ISC"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.6.0": ">=16"
+      }
+    },
+    "deps": {
+      "buildtime": {
+        "debian": {
+          "12": {
+            "*": [
+              "libpq-dev"
+            ]
+          },
+          "13": {
+            "*": [
+              "libpq-dev"
+            ]
+          }
+        }
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": []
+      }
+    }
+  }
+}
