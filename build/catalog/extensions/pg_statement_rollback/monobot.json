@@ -51,5 +51,10 @@
         "extensions": []
       }
     }
+  },
+  "control": {
+    "1.6.0": {
+      "pg_statement_rollback": null
+    }
   }
 }
