@@ -19,7 +19,7 @@
   },
   "about": {
     "latest": {
-      "license": "postgresql"
+      "license": "PostgreSQL"
     }
   },
   "metadata": {
