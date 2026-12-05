@@ -152,6 +152,7 @@
     "pg_xxhash",
     "pgagent",
     "pgaudit",
+    "pgauditlogtofile",
     "pgbouncer_fdw",
     "pgcontext",
     "pgcozy",
