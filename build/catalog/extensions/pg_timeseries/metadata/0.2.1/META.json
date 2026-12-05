@@ -1,0 +1,45 @@
+{
+  "name": "timeseries",
+  "abstract": "Convenience API for time series on Postgres",
+  "description": "Convenience API for time series on Postgres",
+  "version": "0.2.1",
+  "maintainer": ["Jason Petersen <jason@tembo.io>"],
+  "license": "mit",
+  "provides": {
+    "timeseries": {
+      "abstract": "Convenience API for time series on Postgres",
+      "file": "sql/timeseries.sql",
+      "docfile": "doc/timeseries.md",
+      "version": "0.1.6"
+    }
+  },
+  "prereqs": {
+    "runtime": {
+      "requires": {
+        "PostgreSQL": "14.0.0"
+      },
+      "recommends": {
+        "citus": "13.0.0",
+        "pg_cron": "1.6.2",
+        "pg_ivm": "1.9.0",
+        "pg_partman": "4.5.1"
+      }
+    }
+  },
+  "resources": {
+    "bugtracker": {
+      "web": "https://github.com/chuckhend/pg_timeseries/issues/"
+    },
+    "repository": {
+      "url": "git://github.com/chuckhend/pg_timeseries.git",
+      "web": "https://github.com/chuckhend/pg_timeseries/",
+      "type": "git"
+    }
+  },
+  "generated_by": "Jason Petersen",
+  "meta-spec": {
+    "version": "1.0.0",
+    "url": "https://pgxn.org/meta/spec.txt"
+  },
+  "tags": ["time series", "partition", "retention"]
+}
