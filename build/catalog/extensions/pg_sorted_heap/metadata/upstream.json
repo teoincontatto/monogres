@@ -1,0 +1,14 @@
+{
+  "latest": {
+    "version": "0.14.0",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/skuznetsov/pg_sorted_heap",
+      "description": "Sorted heap table AM for PostgreSQL with zone map scan pruning",
+      "homepage": "https://skuznetsov.github.io/pg_sorted_heap/",
+      "license": "PostgreSQL",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}
