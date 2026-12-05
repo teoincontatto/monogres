@@ -25,6 +25,7 @@
     "test_ext": {
       "requires": ["pgcrypto"],
       "smoke": {
+        "extensions": ["pgjwt"],
         "cascade": true
       }
     }
