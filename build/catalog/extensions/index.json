@@ -125,6 +125,7 @@
     "pg_hint_plan",
     "pg_incremental",
     "pg_ivm",
+    "pg_jobmon",
     "pg_json_utils",
     "pg_jsonschema",
     "pg_net",
