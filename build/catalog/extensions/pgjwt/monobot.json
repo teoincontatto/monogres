@@ -30,6 +30,9 @@
         "pgcrypto"
       ],
       "smoke": {
+        "extensions": [
+          "pgjwt"
+        ],
         "cascade": true
       }
     }
