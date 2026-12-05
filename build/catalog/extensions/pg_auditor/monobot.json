@@ -30,6 +30,9 @@
         "hstore"
       ],
       "smoke": {
+        "extensions": [
+          "pg_auditor"
+        ],
         "cascade": true
       }
     }
