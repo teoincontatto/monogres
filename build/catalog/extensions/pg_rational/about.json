@@ -1,0 +1,22 @@
+{
+  "latest": {
+    "version": "0.0.3",
+    "description": "integer fractions",
+    "long_description": "Precise fractional arithmetic for PostgreSQL",
+    "homepage": "https://github.com/begriffs/pg_rational",
+    "license": "MIT",
+    "repository": {
+      "url": "https://github.com/begriffs/pg_rational"
+    },
+    "ref": "v0.0.3",
+    "readme": "https://raw.githubusercontent.com/begriffs/pg_rational/v0.0.3/README.md",
+    "control": {
+      "pg_rational": {
+        "default_version": "0.0.3",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false
+      }
+    }
+  }
+}

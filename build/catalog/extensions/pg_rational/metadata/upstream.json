@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "0.0.3",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/begriffs/pg_rational",
+      "description": "Precise fractional arithmetic for PostgreSQL",
+      "license": "MIT",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}
