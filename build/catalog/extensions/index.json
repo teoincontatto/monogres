@@ -117,6 +117,7 @@
     "pg_bulkload",
     "pg_cron",
     "pg_dbms_job",
+    "pg_dbms_metadata",
     "pg_dirtyread",
     "pg_financial",
     "pg_fkpart",
