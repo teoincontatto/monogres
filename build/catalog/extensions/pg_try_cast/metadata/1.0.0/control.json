@@ -1,0 +1,10 @@
+{
+  "pg_try_cast": {
+    "default_version": "1.0",
+    "comment": "TRY_CAST / TRY_CONVERT: convert values without raising errors",
+    "module_pathname": "$libdir/pg_try_cast",
+    "superuser": true,
+    "trusted": true,
+    "relocatable": true
+  }
+}
