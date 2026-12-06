@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "name": "gzip",
+  "url": "https://github.com/pramsey/pgsql-gzip",
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "pramsey",
+      "name": "pgsql-gzip",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": [
+      "1.1.1"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "MIT"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.1.1": ">=16"
+      }
+    },
+    "deps": {
+      "buildtime": {
+        "debian": {
+          "12": {
+            "*": [
+              "zlib1g-dev"
+            ]
+          },
+          "13": {
+            "*": [
+              "zlib1g-dev"
+            ]
+          }
+        }
+      },
+      "runtime": {
+        "debian": {
+          "12": {
+            "*": [
+              "zlib1g"
+            ]
+          },
+          "13": {
+            "*": [
+              "zlib1g"
+            ]
+          }
+        }
+      }
+    }
+  }
+}
