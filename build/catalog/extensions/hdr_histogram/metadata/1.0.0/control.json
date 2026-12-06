@@ -1,0 +1,10 @@
+{
+  "hdr_histogram": {
+    "default_version": "1.0.0",
+    "comment": "Exact-latency percentiles via HDR histograms (lossless merge), by Vladimir Pavliv",
+    "module_pathname": "$libdir/hdr_histogram",
+    "superuser": true,
+    "trusted": true,
+    "relocatable": true
+  }
+}
