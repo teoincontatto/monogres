@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "name": "pg_profile",
+  "url": "https://github.com/zubkov-andrei/pg_profile",
+  "sources": {
+    "gh": {
+      "tag": "{upstream_version}",
+      "gh_org": "zubkov-andrei",
+      "name": "pg_profile",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{tag}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": {
+      "4.16.0": {
+        "upstream_version": "4.16"
+      }
+    }
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "4.16.0": ">=15"
+      }
+    },
+    "test_ext": {
+      "requires": ["dblink"],
+      "smoke": {
+        "extensions": ["pg_profile"],
+        "cascade": true
+      }
+    }
+  }
+}
