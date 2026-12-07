@@ -1,0 +1,14 @@
+{
+  "latest": {
+    "version": "4.0.1",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/supabase/supautils",
+      "description": "Unlock advanced Postgres features without granting SUPERUSER access",
+      "homepage": "https://supabase.github.io/supautils",
+      "license": "Apache-2.0",
+      "topics": ["postgresql", "postgresql-extension", "roles", "security"],
+      "readme": "README.md"
+    }
+  }
+}
