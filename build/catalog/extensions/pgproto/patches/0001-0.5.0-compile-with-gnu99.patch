@@ -1,0 +1,28 @@
+From 3accae563e54705fa71266d15b264fa1a8baf9c4 Mon Sep 17 00:00:00 2001
+From: Williams Abioye <williams.abioye@ongres.com>
+Date: Mon, 7 Dec 2026 19:12:00 +0100
+Subject: [PATCH] patch: compile with gnu99 instead of c99
+
+`PG_CPPFLAGS` sets `-std=c99`. In strict ISO mode glibc hides the POSIX
+declarations that the PostgreSQL server headers use (`sigjmp_buf`,
+`struct timespec`, `clock_gettime`, `pread`), so the build fails unless
+the compiler flags from `pg_config` happen to define `_GNU_SOURCE`.
+
+`-std=gnu99` keeps the C99 language level and leaves those declarations
+visible.
+---
+ Makefile | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/Makefile b/Makefile
+index 11aa44f..1bbcb6d 100644
+--- a/Makefile
++++ b/Makefile
+@@ -1,6 +1,6 @@
+ MODULE_big = pgproto
+ OBJS = src/pgproto.o src/io.o src/registry.o src/navigation.o src/gin.o src/json.o src/mutation.o
+-PG_CPPFLAGS = -std=c99 -I.
++PG_CPPFLAGS = -std=gnu99 -I.
+ 
+ EXTENSION = pgproto
+ DATA = sql/pgproto--1.0.sql
