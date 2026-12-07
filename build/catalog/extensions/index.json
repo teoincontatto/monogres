@@ -113,6 +113,7 @@
     "logerrors",
     "lolor",
     "md5hash",
+    "nominatim_fdw",
     "noset",
     "orafce",
     "parray_gin",

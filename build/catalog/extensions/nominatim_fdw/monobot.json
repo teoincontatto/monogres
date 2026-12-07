@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "name": "nominatim_fdw",
+  "url": "https://github.com/jimjonesbr/nominatim_fdw",
+  "sources": {
+    "gh": {
+      "tag": "v{upstream_version}",
+      "gh_org": "jimjonesbr",
+      "name": "nominatim_fdw",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{upstream_version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": {
+      "2.3.0": {
+        "upstream_version": "2.3"
+      }
+    }
+  },
+  "about": {
+    "latest": {
+      "license": "MIT"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "2.3.0": ">=16"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "nominatim_fdw"
+        ]
+      }
+    },
+    "deps": {
+      "buildtime": {
+        "debian": {
+          "12": {
+            "*": [
+              "libcurl4-openssl-dev",
+              "libxml2-dev"
+            ]
+          },
+          "13": {
+            "*": [
+              "libcurl4-openssl-dev",
+              "libxml2-dev"
+            ]
+          }
+        }
+      },
+      "runtime": {
+        "debian": {
+          "12": {
+            "*": [
+              "libcurl4",
+              "libxml2"
+            ]
+          },
+          "13": {
+            "*": [
+              "libcurl4t64",
+              "libxml2"
+            ]
+          }
+        }
+      }
+    }
+  }
+}
