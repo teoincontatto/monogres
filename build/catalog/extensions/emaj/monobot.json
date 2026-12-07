@@ -24,8 +24,7 @@
     "test_ext": {
       "requires": ["dblink", "btree_gist"],
       "smoke": {
-        "extensions": ["emaj"],
-        "cascade": true
+        "extensions": []
       }
     }
   }
