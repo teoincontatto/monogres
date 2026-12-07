@@ -190,6 +190,7 @@
     "pgtelemetry",
     "pgtt",
     "pgvector",
+    "plan_filter",
     "pldbgapi",
     "plpgsql_check",
     "plprofiler",
