@@ -1,0 +1,10 @@
+{
+  "pg_integrity_checksums": {
+    "default_version": "2.9.2",
+    "comment": "Checksum functions for PostgreSQL at page, cell, tuple, table, index and database levels",
+    "module_pathname": "$libdir/pg_integrity_checksums",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}
