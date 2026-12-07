@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "2.3.0",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/jimjonesbr/nominatim_fdw",
+      "description": "PostgreSQL Extension to harvest and resolve addresses from Nominatim servers",
+      "license": "MIT",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}
