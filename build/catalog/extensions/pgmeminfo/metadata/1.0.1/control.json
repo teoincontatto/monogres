@@ -1,0 +1,10 @@
+{
+  "pgmeminfo": {
+    "default_version": "1.0",
+    "comment": "show memory usage",
+    "module_pathname": "$libdir/pgmeminfo",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false
+  }
+}
