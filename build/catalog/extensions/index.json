@@ -181,6 +181,7 @@
     "pgjwt",
     "pglogical",
     "pgmeminfo",
+    "pgmonitor",
     "pgmq",
     "pgrouting",
     "pgsentinel",
