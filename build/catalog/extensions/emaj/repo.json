@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "dalibo",
+      "name": "emaj",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "5.0.1": {
+      "sha256": "4be47fc64bd5dd3d40e981964a9f95b9764f8913c3d36efec18cda8a06b30094"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "5.0.1": ">=15"
+      }
+    },
+    "test_ext": {
+      "requires": ["dblink", "btree_gist"],
+      "smoke": {
+        "extensions": ["emaj"],
+        "cascade": true
+      }
+    }
+  }
+}

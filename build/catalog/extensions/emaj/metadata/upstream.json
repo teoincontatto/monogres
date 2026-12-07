@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "5.0.1",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/dalibo/emaj",
+      "description": "E-Maj is a PostgreSQL extension that tracks updates on tables sets with rollback capabilities",
+      "license": "NOASSERTION",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}
