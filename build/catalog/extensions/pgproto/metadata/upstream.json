@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "0.5.0",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/Apaezmx/pgproto",
+      "description": "Postgres extension to manage Google protobuffers natively",
+      "license": "NOASSERTION",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}

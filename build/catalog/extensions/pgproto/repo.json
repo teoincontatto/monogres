@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "Apaezmx",
+      "name": "pgproto",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "0.5.0": {
+      "sha256": "3c6f3013794455fde2ffe2b28ecaa9ddd46130ac4a503099d5c3035f16dc24d7"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.5.0": ">=15"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pgproto"]
+      }
+    }
+  }
+}

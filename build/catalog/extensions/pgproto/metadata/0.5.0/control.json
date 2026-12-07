@@ -1,0 +1,10 @@
+{
+  "pgproto": {
+    "default_version": "1.0",
+    "comment": "Native Protobuf support",
+    "module_pathname": "$libdir/pgproto",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}

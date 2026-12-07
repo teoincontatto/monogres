@@ -187,6 +187,7 @@
     "pgmeminfo",
     "pgmnemo",
     "pgmq",
+    "pgproto",
     "pgrouting",
     "pgsentinel",
     "pgsodium",
