@@ -179,6 +179,7 @@
     "pgagent",
     "pgaudit",
     "pgbouncer_fdw",
+    "pgclone",
     "pgcontext",
     "pgcozy",
     "pgfincore",
