@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "name": "pgmp",
+  "url": "https://github.com/dvarrazzo/pgmp",
+  "sources": {
+    "gh": {
+      "tag": "rel-{version}",
+      "gh_org": "dvarrazzo",
+      "name": "pgmp",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-rel-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": ["1.0.6"]
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.0.6": ">=15"
+      }
+    },
+    "deps": {
+      "buildtime": {
+        "debian": {
+          "12": {
+            "*": ["libgmp-dev"]
+          },
+          "13": {
+            "*": ["libgmp-dev"]
+          }
+        }
+      },
+      "runtime": {
+        "debian": {
+          "12": {
+            "*": ["libgmp10"]
+          },
+          "13": {
+            "*": ["libgmp10"]
+          }
+        }
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pgmp"]
+      }
+    }
+  }
+}

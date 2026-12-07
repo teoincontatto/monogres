@@ -186,6 +186,7 @@
     "pglogical",
     "pgmeminfo",
     "pgmnemo",
+    "pgmp",
     "pgmq",
     "pgrouting",
     "pgsentinel",

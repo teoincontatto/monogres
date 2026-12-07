@@ -1,0 +1,10 @@
+{
+  "pgmp": {
+    "directory": "pgmp",
+    "default_version": "1.1",
+    "comment": "Multiple Precision Arithmetic extension",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}
