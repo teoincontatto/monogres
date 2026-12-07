@@ -181,6 +181,7 @@
     "pgjwt",
     "pglogical",
     "pgmq",
+    "pgq",
     "pgrouting",
     "pgsentinel",
     "pgsodium",
