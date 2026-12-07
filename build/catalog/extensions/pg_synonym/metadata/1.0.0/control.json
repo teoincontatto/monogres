@@ -1,0 +1,11 @@
+{
+  "pg_synonym": {
+    "default_version": "1.0",
+    "comment": "Synonyms (CREATE SYNONYM) for PostgreSQL tables and views",
+    "module_pathname": "$libdir/pg_synonym",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false,
+    "schema": "synonym"
+  }
+}
