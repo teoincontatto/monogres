@@ -1,0 +1,10 @@
+{
+  "oai_fdw": {
+    "default_version": "1.16",
+    "comment": "Foreign-data wrapper for OAI-PMH 2.0 servers",
+    "module_pathname": "$libdir/oai_fdw",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}

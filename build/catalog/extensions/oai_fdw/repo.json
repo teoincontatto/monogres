@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "sources": {
+    "gh": {
+      "tag": "v{upstream_version}",
+      "gh_org": "jimjonesbr",
+      "name": "oai_fdw",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{upstream_version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "1.16.0": {
+      "upstream_version": "1.16",
+      "sha256": "f66f746cf41cdf639f9631ad3235ee56f4ff16e36bfe8784b7f43340bfbd5ef7"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.16.0": ">=16"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["oai_fdw"]
+      }
+    },
+    "deps": {
+      "buildtime": {
+        "debian": {
+          "12": {
+            "*": ["libcurl4-openssl-dev", "libxml2-dev"]
+          },
+          "13": {
+            "*": ["libcurl4-openssl-dev", "libxml2-dev"]
+          }
+        }
+      },
+      "runtime": {
+        "debian": {
+          "12": {
+            "*": ["libcurl4", "libxml2"]
+          },
+          "13": {
+            "*": ["libcurl4t64", "libxml2"]
+          }
+        }
+      }
+    }
+  }
+}
