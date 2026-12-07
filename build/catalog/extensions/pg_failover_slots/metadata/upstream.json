@@ -1,0 +1,14 @@
+{
+  "latest": {
+    "version": "1.2.1",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/EnterpriseDB/pg_failover_slots",
+      "description": "PG Failover Slots extension",
+      "homepage": "https://www.enterprisedb.com/",
+      "license": "NOASSERTION",
+      "topics": ["logical-replication", "postgresql", "replication"],
+      "readme": "README.md"
+    }
+  }
+}
