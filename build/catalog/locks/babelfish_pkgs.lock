@@ -29233,6 +29233,8 @@
     "libgdal36",
     "libgeos-c1t64",
     "libgeos-dev",
+    "libgmp-dev",
+    "libgmp10",
     "libgssapi-krb5-2",
     "libicu-dev",
     "libicu76",
