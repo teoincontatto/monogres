@@ -1,0 +1,11 @@
+{
+  "pg_dbms_lock": {
+    "default_version": "2.0.0",
+    "comment": "Extension to add Oracle DBMS_LOCK full compatibility to PostgreSQL",
+    "module_pathname": "$libdir/pg_dbms_lock",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false,
+    "schema": "dbms_lock"
+  }
+}
