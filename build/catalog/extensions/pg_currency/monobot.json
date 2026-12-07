@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "name": "pg_currency",
+  "url": "https://github.com/adjust/pg-currency",
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "adjust",
+      "name": "pg-currency",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": [
+      "0.0.3"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "MIT"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.0.3": ">=16"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "currency"
+        ]
+      }
+    }
+  }
+}
