@@ -181,6 +181,7 @@
     "pgbouncer_fdw",
     "pgcontext",
     "pgcozy",
+    "pgfaceting",
     "pgfincore",
     "pgjwt",
     "pglogical",
