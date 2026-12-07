@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "name": "pg_auth_mon",
+  "url": "https://github.com/RafiaSabih/pg_auth_mon",
+  "sources": {
+    "gh": {
+      "tag": "v{upstream_version}",
+      "gh_org": "RafiaSabih",
+      "name": "pg_auth_mon",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{upstream_version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": {
+      "5.0.0": {
+        "upstream_version": "5.0"
+      }
+    }
+  },
+  "about": {
+    "latest": {
+      "license": "MIT"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "5.0.0": ">=16"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "pg_auth_mon"
+        ],
+        "preload": [
+          "pg_auth_mon"
+        ]
+      }
+    }
+  }
+}
