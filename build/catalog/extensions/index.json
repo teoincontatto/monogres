@@ -114,6 +114,7 @@
     "lolor",
     "md5hash",
     "noset",
+    "oai_fdw",
     "orafce",
     "parray_gin",
     "periods",

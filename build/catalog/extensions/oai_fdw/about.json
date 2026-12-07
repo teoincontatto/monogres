@@ -1,0 +1,25 @@
+{
+  "latest": {
+    "version": "1.16.0",
+    "description": "Foreign-data wrapper for OAI-PMH 2.0 servers",
+    "long_description": "PostgreSQL Foreign Data Wrapper for OAI-PMH Repositories",
+    "homepage": "https://github.com/jimjonesbr/oai_fdw",
+    "license": "MIT",
+    "maintainers": ["Jim Jones <jim.jones@uni-muenster.de>"],
+    "keywords": ["oai-pmh", "digital libraries", "metadata", "fdw"],
+    "repository": {
+      "url": "https://github.com/jimjonesbr/oai_fdw"
+    },
+    "ref": "v1.16",
+    "readme": "https://raw.githubusercontent.com/jimjonesbr/oai_fdw/v1.16/README.md",
+    "control": {
+      "oai_fdw": {
+        "default_version": "1.16",
+        "module_pathname": "$libdir/oai_fdw",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}
