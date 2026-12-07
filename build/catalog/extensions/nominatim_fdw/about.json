@@ -1,0 +1,25 @@
+{
+  "latest": {
+    "version": "2.3.0",
+    "description": "foreign-data wrapper for nominatim servers",
+    "long_description": "PostgreSQL Extension to harvest and resolve addresses from Nominatim servers",
+    "homepage": "https://github.com/jimjonesbr/nominatim_fdw",
+    "license": "MIT",
+    "maintainers": ["Jim Jones <jim.jones@uni-muenster.de>"],
+    "keywords": ["foreign data wrapper", "nominatim", "geocoding"],
+    "repository": {
+      "url": "https://github.com/jimjonesbr/nominatim_fdw"
+    },
+    "ref": "v2.3",
+    "readme": "https://raw.githubusercontent.com/jimjonesbr/nominatim_fdw/v2.3/README.md",
+    "control": {
+      "nominatim_fdw": {
+        "default_version": "2.3",
+        "module_pathname": "$libdir/nominatim_fdw",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}
