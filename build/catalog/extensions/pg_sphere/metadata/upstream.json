@@ -1,0 +1,14 @@
+{
+  "latest": {
+    "version": "1.5.2",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/postgrespro/pgsphere",
+      "description": "PgSphere provides spherical data types, functions, operators, and indexing for PostgreSQL.",
+      "homepage": "https://pgsphere.org",
+      "license": "BSD-3-Clause",
+      "topics": [],
+      "readme": "README.pg_sphere"
+    }
+  }
+}
