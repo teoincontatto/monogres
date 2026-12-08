@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "1.0.8",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/mhagander/bgw_replstatus",
+      "description": "Small PostgreSQL background worker to report whether a node is a replication master or standby",
+      "license": "NOASSERTION",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}

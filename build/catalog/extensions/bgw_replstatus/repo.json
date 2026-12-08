@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "sources": {
+    "gh": {
+      "tag": "{version}",
+      "gh_org": "mhagander",
+      "name": "bgw_replstatus",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "1.0.8": {
+      "sha256": "095fb86455f5c298d83ce871cabe698627b8837104672bf8c562205e269c9469"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.0.8": ">=15"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "preload": ["bgw_replstatus"]
+      }
+    }
+  }
+}

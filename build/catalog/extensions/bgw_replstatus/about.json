@@ -1,0 +1,14 @@
+{
+  "latest": {
+    "version": "1.0.8",
+    "description": "Small PostgreSQL background worker to report whether a node is a replication master or standby",
+    "long_description": "Small PostgreSQL background worker to report whether a node is a replication master or standby",
+    "homepage": "https://github.com/mhagander/bgw_replstatus",
+    "license": "PostgreSQL",
+    "repository": {
+      "url": "https://github.com/mhagander/bgw_replstatus"
+    },
+    "ref": "1.0.8",
+    "readme": "https://raw.githubusercontent.com/mhagander/bgw_replstatus/1.0.8/README.md"
+  }
+}
