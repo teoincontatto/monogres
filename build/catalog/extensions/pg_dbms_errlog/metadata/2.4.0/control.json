@@ -1,0 +1,11 @@
+{
+  "pg_dbms_errlog": {
+    "default_version": "2.4",
+    "comment": "Emulate DBMS_ERRLOG Oracle module to log DML errors in a dedicated table.",
+    "module_pathname": "$libdir/pg_dbms_errlog",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false,
+    "schema": "dbms_errlog"
+  }
+}
