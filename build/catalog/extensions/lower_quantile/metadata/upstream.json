@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "1.0.3",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/tvondra/lower_quantile",
+      "description": "lower quantile aggregate",
+      "license": "NOASSERTION",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}
