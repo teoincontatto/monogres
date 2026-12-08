@@ -147,6 +147,7 @@
     "pg_json_utils",
     "pg_jsonschema",
     "pg_kpart",
+    "pg_local_cache",
     "pg_net",
     "pg_partman",
     "pg_permissions",
