@@ -1,0 +1,8 @@
+{
+  "pg_text_semver": {
+    "default_version": "1.2.1",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}
