@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "pgsty",
+      "name": "acdat",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "0.1.1": {
+      "sha256": "00dfb61c4c36862dd99e2f3a621179c9ca9d31d980cae59fdce1a57fdc6a7548"
+    }
+  },
+  "metadata": {
+    "patches": [
+      {
+        "label": "//catalog/extensions/acdat/patches:0001-0.1.1-compile-with-gnu11.patch",
+        "spec": ">=0.1.1/*"
+      }
+    ],
+    "compatible_with": {
+      "postgres": {
+        "0.1.1": ">=15"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["acdat"]
+      }
+    }
+  }
+}

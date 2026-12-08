@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "0.1.1",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/pgsty/acdat",
+      "description": "Aho-Corasick Automaton with Double Array Trie (Multi-pattern substitute in go)",
+      "license": "Apache-2.0",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}

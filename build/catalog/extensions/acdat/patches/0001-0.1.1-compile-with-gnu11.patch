@@ -1,0 +1,29 @@
+From dd88505f3194a9e0273ae1952fabbe4e3fa9b941 Mon Sep 17 00:00:00 2001
+From: Williams Abioye <williams.abioye@ongres.com>
+Date: Tue, 8 Dec 2026 13:20:19 +0100
+Subject: [PATCH] patch: compile the extension with gnu11 instead of c11
+
+`PG_CFLAGS` sets `-std=c11`. In strict ISO mode glibc hides the POSIX
+declarations that the PostgreSQL server headers use (`sigjmp_buf`,
+`struct timespec`, `clock_gettime`), so the build fails unless the
+compiler flags from `pg_config` happen to define `_GNU_SOURCE`.
+
+`-std=gnu11` keeps the C11 language level and leaves those declarations
+visible.
+---
+ Makefile | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/Makefile b/Makefile
+index c190202..ce92c62 100644
+--- a/Makefile
++++ b/Makefile
+@@ -9,7 +9,7 @@ REGRESS = acdat_basic acdat_errors
+ PGFILEDESC = "acdat - compiled multi-pattern matching for PostgreSQL"
+ 
+ PG_CPPFLAGS = -Isrc
+-PG_CFLAGS = -std=c11
++PG_CFLAGS = -std=gnu11
+ EXTRA_CLEAN = build $(EXTENSION)-$(DISTVERSION).zip
+ 
+ PG_CONFIG ?= pg_config

@@ -1,0 +1,11 @@
+{
+  "acdat": {
+    "default_version": "0.1.1",
+    "comment": "Compiled multi-pattern matching for PostgreSQL",
+    "module_pathname": "$libdir/acdat",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false,
+    "schema": "acdat"
+  }
+}

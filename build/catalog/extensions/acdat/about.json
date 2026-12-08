@@ -1,0 +1,33 @@
+{
+  "latest": {
+    "version": "0.1.1",
+    "description": "Compiled multi-pattern matching for PostgreSQL",
+    "long_description": "Aho-Corasick Automaton with Double Array Trie (Multi-pattern substitute in go)",
+    "homepage": "https://github.com/pgsty/acdat",
+    "license": "Apache-2.0",
+    "maintainers": ["Feng Ruohang <rh@vonng.com>"],
+    "keywords": [
+      "aho-corasick",
+      "multi-pattern",
+      "dictionary",
+      "text-search",
+      "bytea",
+      "redaction"
+    ],
+    "repository": {
+      "url": "https://github.com/pgsty/acdat"
+    },
+    "ref": "v0.1.1",
+    "readme": "https://raw.githubusercontent.com/pgsty/acdat/v0.1.1/README.md",
+    "control": {
+      "acdat": {
+        "default_version": "0.1.1",
+        "module_pathname": "$libdir/acdat",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false,
+        "schema": "acdat"
+      }
+    }
+  }
+}

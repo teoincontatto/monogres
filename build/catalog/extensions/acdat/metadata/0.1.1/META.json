@@ -1,0 +1,48 @@
+{
+  "name": "acdat",
+  "abstract": "Compiled multi-pattern matching for PostgreSQL",
+  "description": "Compiles large literal pattern sets into immutable Aho-Corasick double-array machines for one-pass text and bytea matching, extraction, replacement, and transactional dictionary lifecycle management.",
+  "version": "0.1.1",
+  "maintainer": ["Feng Ruohang <rh@vonng.com>"],
+  "license": "apache_2_0",
+  "release_status": "stable",
+  "prereqs": {
+    "runtime": {
+      "requires": {
+        "PostgreSQL": "14.0.0"
+      }
+    }
+  },
+  "provides": {
+    "acdat": {
+      "file": "sql/acdat--0.1.1.sql",
+      "docfile": "docs/USAGE.md",
+      "version": "0.1.1",
+      "abstract": "Compiled multi-pattern matching for PostgreSQL"
+    }
+  },
+  "resources": {
+    "homepage": "https://github.com/pgsty/acdat",
+    "bugtracker": {
+      "web": "https://github.com/pgsty/acdat/issues"
+    },
+    "repository": {
+      "url": "https://github.com/pgsty/acdat.git",
+      "web": "https://github.com/pgsty/acdat",
+      "type": "git"
+    }
+  },
+  "generated_by": "Feng Ruohang",
+  "meta-spec": {
+    "version": "1.0.0",
+    "url": "https://pgxn.org/meta/spec.txt"
+  },
+  "tags": [
+    "aho-corasick",
+    "multi-pattern",
+    "dictionary",
+    "text-search",
+    "bytea",
+    "redaction"
+  ]
+}
