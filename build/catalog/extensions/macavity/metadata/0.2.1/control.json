@@ -1,0 +1,10 @@
+{
+  "macavity": {
+    "default_version": "0.2.1",
+    "comment": "deterministic fault injection for testing (DESTRUCTIVE; test clusters only)",
+    "module_pathname": "$libdir/macavity",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}
