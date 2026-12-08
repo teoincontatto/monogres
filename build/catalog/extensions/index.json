@@ -93,6 +93,7 @@
     "db_info",
     "ddsketch",
     "decoderbufs",
+    "envvar",
     "extra_window_functions",
     "first_last_agg",
     "floatfile",
