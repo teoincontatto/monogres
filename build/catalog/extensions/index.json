@@ -115,6 +115,7 @@
     "log_fdw",
     "logerrors",
     "lolor",
+    "lower_quantile",
     "md5hash",
     "noset",
     "orafce",
