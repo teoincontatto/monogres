@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "name": "login_hook",
+  "url": "https://github.com/splendiddata/login_hook",
+  "sources": {
+    "gh": {
+      "tag": "Version_{upstream_version}",
+      "gh_org": "splendiddata",
+      "name": "login_hook",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-Version_{upstream_version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": {
+      "1.9.0": {
+        "upstream_version": "1.9"
+      }
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.9.0": ">=15"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["login_hook"]
+      }
+    }
+  }
+}

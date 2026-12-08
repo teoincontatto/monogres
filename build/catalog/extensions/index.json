@@ -113,6 +113,7 @@
     "jx_io",
     "log_fdw",
     "logerrors",
+    "login_hook",
     "lolor",
     "md5hash",
     "noset",
