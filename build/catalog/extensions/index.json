@@ -186,6 +186,7 @@
     "pgbouncer_fdw",
     "pgcontext",
     "pgcozy",
+    "pgdisablelogerror",
     "pgfincore",
     "pgjwt",
     "pglogical",
