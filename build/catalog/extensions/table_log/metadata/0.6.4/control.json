@@ -1,0 +1,10 @@
+{
+  "table_log": {
+    "default_version": "0.6.1",
+    "comment": "Module to log changes on tables",
+    "module_pathname": "$libdir/table_log",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false
+  }
+}
