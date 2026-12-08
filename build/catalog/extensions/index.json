@@ -125,6 +125,7 @@
     "pg_background",
     "pg_bigm",
     "pg_bulkload",
+    "pg_crash",
     "pg_cron",
     "pg_currency",
     "pg_datasentinel",
