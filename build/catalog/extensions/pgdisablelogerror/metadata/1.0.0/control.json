@@ -1,0 +1,10 @@
+{
+  "pgdisablelogerror": {
+    "default_version": "1.0",
+    "comment": "pgdisablelogerror - Disable logging of some error messages",
+    "module_pathname": "$libdir/pgdisablelogerror",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}

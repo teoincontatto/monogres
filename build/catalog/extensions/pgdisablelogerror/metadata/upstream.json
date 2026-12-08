@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "1.0.0",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/fmbiete/pgdisablelogerror",
+      "description": "PostgreSQL extension - disable server logging for some sql error codes",
+      "license": "NOASSERTION",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}
