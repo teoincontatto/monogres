@@ -1,0 +1,9 @@
+{
+  "toastinfo": {
+    "default_version": "1",
+    "comment": "show details on toasted datums",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}
