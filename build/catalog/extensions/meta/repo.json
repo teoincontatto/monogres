@@ -24,7 +24,8 @@
     "test_ext": {
       "requires": ["hstore"],
       "smoke": {
-        "extensions": ["hstore", "meta"]
+        "extensions": ["meta"],
+        "cascade": true
       }
     }
   }
