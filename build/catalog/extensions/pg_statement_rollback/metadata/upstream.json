@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "1.6.0",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/HexaCluster/pg_statement_rollback",
+      "description": "Server side rollback at statement level for PostgreSQL like Oracle or DB2",
+      "license": "ISC",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}

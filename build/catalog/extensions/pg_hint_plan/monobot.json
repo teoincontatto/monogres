@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "name": "pg_hint_plan",
+  "url": "https://github.com/ossc-db/pg_hint_plan",
+  "sources": {
+    "gh": {
+      "tag": "REL{upstream_version}",
+      "gh_org": "ossc-db",
+      "name": "pg_hint_plan",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{tag}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": {
+      "1.8.1": {
+        "upstream_version": "18_1_8_1"
+      },
+      "1.7.2": {
+        "upstream_version": "17_1_7_2"
+      },
+      "1.6.3": {
+        "upstream_version": "16_1_6_3"
+      },
+      "1.5.4": {
+        "upstream_version": "15_1_5_4"
+      }
+    }
+  },
+  "about": {
+    "latest": {
+      "license": "BSD-3-Clause"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.8.1": ">=18",
+        "1.7.2": ">=17, <18",
+        "1.6.3": ">=16, <17",
+        "1.5.4": ">=15, <16"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pg_hint_plan"]
+      },
+      "test_overrides": {
+        "regress": {
+          "encoding": "UTF8"
+        }
+      }
+    }
+  }
+}

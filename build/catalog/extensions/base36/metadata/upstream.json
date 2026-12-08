@@ -1,0 +1,12 @@
+{
+  "latest": {
+    "version": "1.1.1",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/adjust/pg-base36",
+      "description": "a base36 extension for postgres",
+      "license": "MIT",
+      "topics": ["adjust-kpis-team", "adjust-pg-extension"]
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "name": "collection",
+  "url": "https://github.com/aws/pgcollection",
+  "sources": {
+    "gh": {
+      "gh_org": "aws",
+      "name": "pgcollection",
+      "strip_prefix": "{name}-{tag_dir}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{tag}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": {
+      "2.1.3": {
+        "tag": "v2.1.3",
+        "tag_dir": "2.1.3"
+      }
+    }
+  },
+  "control": {
+    "2.1.3": {
+      "collection": {
+        "default_version": "2.1.3",
+        "module_pathname": "$libdir/collection"
+      }
+    }
+  },
+  "about": {
+    "latest": {
+      "license": "Apache-2.0"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "2.1.3": ">=16"
+      }
+    }
+  }
+}

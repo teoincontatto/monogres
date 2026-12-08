@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "name": "prefix",
+  "url": "https://github.com/dimitri/prefix",
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "dimitri",
+      "name": "prefix",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": ["1.2.11"]
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.2.11": ">=16"
+      }
+    }
+  }
+}

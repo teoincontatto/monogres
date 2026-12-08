@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "name": "url_encode",
+  "url": "https://github.com/okbob/url_encode",
+  "sources": {
+    "gh": {
+      "gh_org": "okbob",
+      "name": "url_encode",
+      "strip_prefix": "{name}-{tag_dir}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{tag}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": {
+      "1.2.5": {
+        "tag": "v1.2.5",
+        "tag_dir": "1.2.5"
+      }
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.2.5": ">=16"
+      }
+    }
+  }
+}

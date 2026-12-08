@@ -1,0 +1,11 @@
+{
+  "lolor": {
+    "default_version": "1.2.3",
+    "comment": "Large Objects support for logical replication",
+    "module_pathname": "$libdir/lolor",
+    "superuser": true,
+    "trusted": true,
+    "relocatable": false,
+    "schema": "lolor"
+  }
+}
