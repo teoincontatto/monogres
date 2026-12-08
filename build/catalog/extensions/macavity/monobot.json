@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "name": "macavity",
+  "url": "https://github.com/CrystallineCore/Macavity",
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "CrystallineCore",
+      "name": "Macavity",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": [
+      "0.2.1"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "MIT"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.2.1": ">=16"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "macavity"
+        ]
+      }
+    }
+  }
+}
