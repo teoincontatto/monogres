@@ -1,0 +1,21 @@
+{
+  "latest": {
+    "version": "1.2.1",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/bigsmoke/pg_text_semver",
+      "description": "PostgreSQL semantic versioning extension, with comparison functions and operators",
+      "homepage": "https://blog.bigsmoke.us/tag/pg_text_semver",
+      "license": "NOASSERTION",
+      "topics": [
+        "postgresql",
+        "postgresql-extension",
+        "semver",
+        "semver-compare",
+        "semver-format",
+        "semver-parser"
+      ],
+      "readme": "README.md"
+    }
+  }
+}
