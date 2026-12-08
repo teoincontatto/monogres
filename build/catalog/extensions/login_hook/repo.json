@@ -24,7 +24,8 @@
     },
     "test_ext": {
       "smoke": {
-        "extensions": ["login_hook"]
+        "extensions": ["login_hook"],
+        "preload": ["login_hook"]
       }
     }
   }
