@@ -1,0 +1,11 @@
+{
+  "logical_ddl": {
+    "default_version": "0.1.0",
+    "comment": "DDL replication over logical replication",
+    "module_pathname": "$libdir/logical_ddl",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false,
+    "schema": "logical_ddl"
+  }
+}
