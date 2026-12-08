@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "sources": {
+    "gh": {
+      "tag": "{upstream_version}",
+      "gh_org": "petere",
+      "name": "pguint",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{upstream_version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "1.20260630.0": {
+      "upstream_version": "1.20260630",
+      "sha256": "fe13886b817723f90ad9bba9039c8454a04b53ce5a4678c05907957e21455dc6"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.20260630.0": ">=16"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["uint"]
+      }
+    }
+  }
+}
