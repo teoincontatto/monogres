@@ -229,6 +229,7 @@
     "timescaledb",
     "timescaledb_toolkit",
     "topn",
+    "uint",
     "unit",
     "unnest_ordinality",
     "url_encode",
