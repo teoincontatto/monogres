@@ -16,6 +16,12 @@
     }
   },
   "metadata": {
+    "patches": [
+      {
+        "label": "//catalog/extensions/bgw_replstatus/patches:0001-1.0.8-define-gnu-source.patch",
+        "spec": ">=1.0.8/*"
+      }
+    ],
     "compatible_with": {
       "postgres": {
         "1.0.8": ">=15"
