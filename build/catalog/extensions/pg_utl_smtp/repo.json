@@ -23,9 +23,10 @@
       }
     },
     "test_ext": {
-      "requires": ["plperl"],
+      "requires": ["plperl", "plperlu"],
       "smoke": {
-        "extensions": ["plperlu", "pg_utl_smtp"]
+        "extensions": ["pg_utl_smtp"],
+        "cascade": true
       }
     }
   }
