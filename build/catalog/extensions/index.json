@@ -223,6 +223,7 @@
     "sslutils",
     "supautils",
     "system_stats",
+    "table_log",
     "tdigest",
     "tds_fdw",
     "temporal_tables",
