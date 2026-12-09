@@ -217,6 +217,7 @@
     "prefix",
     "q3c",
     "quantile",
+    "redis_fdw",
     "resetsequence",
     "roaringbitmap",
     "rum",
