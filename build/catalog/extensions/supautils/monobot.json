@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "name": "supautils",
+  "url": "https://github.com/supabase/supautils",
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "supabase",
+      "name": "supautils",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": [
+      "4.0.1"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "Apache-2.0"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "4.0.1": ">=16"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [],
+        "preload": [
+          "supautils"
+        ]
+      }
+    }
+  }
+}

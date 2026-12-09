@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "name": "powa",
+  "url": "https://github.com/powa-team/powa-archivist",
+  "sources": {
+    "gh": {
+      "gh_org": "powa-team",
+      "name": "powa-archivist",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{tag}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": {
+      "5.3.0": {
+        "tag": "REL_5_3_0"
+      }
+    }
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "5.3.0": ">=16"
+      }
+    },
+    "test_ext": {
+      "requires": [
+        "pg_stat_statements",
+        "btree_gist"
+      ],
+      "smoke": {
+        "extensions": [
+          "powa"
+        ],
+        "preload": [
+          "pg_stat_statements",
+          "powa"
+        ],
+        "cascade": true
+      }
+    }
+  }
+}

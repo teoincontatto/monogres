@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "2.0.0",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/HexaCluster/pg_kpart",
+      "description": "Reject queries that scan all partitions without using the partition key",
+      "license": "ISC",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}

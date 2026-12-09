@@ -1,0 +1,14 @@
+{
+  "latest": {
+    "version": "1.2.3",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/pgEdge/lolor",
+      "description": "PostgreSQL Large Object LOgical Replication (LOLOR)",
+      "homepage": "https://www.pgedge.com/get-started/",
+      "license": "PostgreSQL",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}

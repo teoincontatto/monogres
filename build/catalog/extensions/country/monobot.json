@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "name": "country",
+  "url": "https://github.com/adjust/pg-country",
+  "sources": {
+    "pgxn": {
+      "name": "country",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "pin": [
+      "0.0.4"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.0.4": ">=16"
+      }
+    }
+  }
+}
