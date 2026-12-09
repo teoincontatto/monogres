@@ -1,0 +1,28 @@
+{
+  "latest": {
+    "version": "3.0.0",
+    "description": "Foreign data wrapper for querying a Redis server",
+    "long_description": "A PostgreSQL foreign data wrapper for Redis",
+    "homepage": "https://github.com/pg-redis-fdw/redis_fdw",
+    "license": "PostgreSQL",
+    "maintainers": [
+      "Dave Page <dpage@pgadmin.org>",
+      "Andrew Dunstan <andrew@dunslane.net>"
+    ],
+    "keywords": ["fdw", "redis", "valkey", "foreign data wrapper"],
+    "repository": {
+      "url": "https://github.com/pg-redis-fdw/redis_fdw"
+    },
+    "ref": "v3.0.0",
+    "readme": "https://raw.githubusercontent.com/pg-redis-fdw/redis_fdw/v3.0.0/README.md",
+    "control": {
+      "redis_fdw": {
+        "default_version": "2.1",
+        "module_pathname": "$libdir/redis_fdw",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}
