@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "0.2.4",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/nmandery/pg_byteamagic",
+      "description": "PostgreSQL extension to determinate the filetypes of bytea BLOBs",
+      "license": "NOASSERTION",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}
