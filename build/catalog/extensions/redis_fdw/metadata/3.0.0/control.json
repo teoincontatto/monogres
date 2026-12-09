@@ -1,0 +1,10 @@
+{
+  "redis_fdw": {
+    "default_version": "2.1",
+    "comment": "Foreign data wrapper for querying a Redis server",
+    "module_pathname": "$libdir/redis_fdw",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}
