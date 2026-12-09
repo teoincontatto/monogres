@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "CrystallineCore",
+      "name": "Biscuit",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "3.1.1": {
+      "sha256": "5dbe093250ba5d7f5b8c3d7223f4e27bcb51fff3d8934d5b7832100a64dc44c0"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "3.1.1": ">=16"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["biscuit"]
+      }
+    }
+  }
+}

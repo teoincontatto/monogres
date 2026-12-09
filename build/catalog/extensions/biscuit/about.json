@@ -1,0 +1,40 @@
+{
+  "latest": {
+    "version": "3.1.1",
+    "description": "bitmap-based index for wildcard pattern matching",
+    "long_description": "Biscuit – a high-performance, bitmap-based deterministic index for LIKE/ILIKE in PostgreSQL",
+    "homepage": "https://pgxn.org/dist/biscuit/",
+    "license": "MIT",
+    "maintainers": ["Sivaprasad Murali <sivaprasad.off@gmail.com>"],
+    "keywords": [
+      "index",
+      "access method",
+      "bitmap",
+      "like",
+      "ilike",
+      "regex",
+      "pattern matching",
+      "wildcard",
+      "text search",
+      "multi-column",
+      "indexing",
+      "open-source",
+      "postgresql",
+      "postgresql-extension"
+    ],
+    "repository": {
+      "url": "https://github.com/CrystallineCore/Biscuit"
+    },
+    "ref": "v3.1.1",
+    "readme": "https://raw.githubusercontent.com/CrystallineCore/Biscuit/v3.1.1/README.md",
+    "control": {
+      "biscuit": {
+        "default_version": "3.1.1",
+        "module_pathname": "$libdir/biscuit",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false
+      }
+    }
+  }
+}

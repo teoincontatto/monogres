@@ -1,0 +1,10 @@
+{
+  "biscuit": {
+    "default_version": "3.1.1",
+    "comment": "bitmap-based index for wildcard pattern matching",
+    "module_pathname": "$libdir/biscuit",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false
+  }
+}
