@@ -59,6 +59,9 @@
       }
     },
     "test_ext": {
+      "requires": [
+        "unaccent"
+      ],
       "smoke": {
         "extensions": [
           "icu_parser"
