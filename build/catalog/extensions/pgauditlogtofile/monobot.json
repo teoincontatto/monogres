@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "name": "pgauditlogtofile",
+  "url": "https://github.com/fmbiete/pgauditlogtofile",
+  "sources": {
+    "gh": {
+      "gh_org": "fmbiete",
+      "name": "pgauditlogtofile",
+      "strip_prefix": "{name}-{tag_dir}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{tag}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": {
+      "1.8.7": {
+        "tag": "v1.8.7",
+        "tag_dir": "1.8.7"
+      }
+    }
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "patches": [
+      {
+        "label": "//catalog/extensions/pgauditlogtofile/patches:0001-1.8.7-build-without-bash-and-gcc.patch",
+        "spec": ">=1.8.7/*"
+      }
+    ],
+    "compatible_with": {
+      "postgres": {
+        "1.8.7": ">=16"
+      }
+    },
+    "test_ext": {
+      "requires": [
+        "pgaudit"
+      ],
+      "smoke": {
+        "extensions": [
+          "pgauditlogtofile"
+        ],
+        "preload": [
+          "pgaudit",
+          "pgauditlogtofile"
+        ],
+        "cascade": true
+      }
+    },
+    "deps": {
+      "buildtime": {
+        "debian": {
+          "12": {
+            "*": [
+              "zlib1g-dev",
+              "liblz4-dev",
+              "libzstd-dev"
+            ]
+          },
+          "13": {
+            "*": [
+              "zlib1g-dev",
+              "liblz4-dev",
+              "libzstd-dev"
+            ]
+          }
+        }
+      },
+      "runtime": {
+        "debian": {
+          "12": {
+            "*": [
+              "zlib1g",
+              "liblz4-1",
+              "libzstd1"
+            ]
+          },
+          "13": {
+            "*": [
+              "zlib1g",
+              "liblz4-1",
+              "libzstd1"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "control": {
+    "1.8.7": {
+      "pgauditlogtofile": {
+        "default_version": "1.8",
+        "module_pathname": "$libdir/pgauditlogtofile"
+      }
+    }
+  }
+}
