@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "sources": {
+    "gh": {
+      "tag": "RELEASE_{upstream_version}",
+      "gh_org": "cybertec-postgresql",
+      "name": "db_migrator",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-RELEASE_{upstream_version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "1.0.0": {
+      "upstream_version": "1_0_0",
+      "sha256": "0b4a8b0b0fdc54763d0c02f3290110e8355e73262a3af6030896ea80dc51d08a"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.0.0": ">=15"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["db_migrator"]
+      }
+    }
+  }
+}

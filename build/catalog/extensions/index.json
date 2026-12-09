@@ -91,6 +91,7 @@
     "cron_utils",
     "cryptint",
     "db_info",
+    "db_migrator",
     "ddsketch",
     "decoderbufs",
     "extra_window_functions",

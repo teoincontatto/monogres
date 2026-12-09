@@ -1,0 +1,9 @@
+{
+  "db_migrator": {
+    "default_version": "1.0.0",
+    "comment": "Tools to migrate other databases to PostgreSQL",
+    "superuser": false,
+    "trusted": false,
+    "relocatable": true
+  }
+}
