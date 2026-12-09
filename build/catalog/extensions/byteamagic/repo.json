@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "nmandery",
+      "name": "pg_byteamagic",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "0.2.4": {
+      "sha256": "dfeadca4527511d3c1ca46afca39896feae4725032c565f0f88bd18271323a12"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.2.4": ">=16"
+      }
+    },
+    "deps": {
+      "buildtime": {
+        "debian": {
+          "12": {
+            "*": ["libmagic-dev"]
+          },
+          "13": {
+            "*": ["libmagic-dev"]
+          }
+        }
+      },
+      "runtime": {
+        "debian": {
+          "12": {
+            "*": ["libmagic1", "libmagic-mgc"]
+          },
+          "13": {
+            "*": ["libmagic1t64", "libmagic-mgc"]
+          }
+        }
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["byteamagic"]
+      }
+    }
+  }
+}
