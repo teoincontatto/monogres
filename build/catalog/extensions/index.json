@@ -124,6 +124,7 @@
     "parray_gin",
     "periods",
     "permuteseq",
+    "pg_accumulator",
     "pg_auditor",
     "pg_auth_mon",
     "pg_background",
