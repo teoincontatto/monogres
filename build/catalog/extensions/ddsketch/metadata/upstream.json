@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "1.0.1",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/tvondra/ddsketch",
+      "description": "a PostgreSQL extension implementing a fast and fully-mergeable quantile sketch with relative-error guarantees",
+      "license": "PostgreSQL",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}

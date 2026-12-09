@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "name": "pgdisablelogerror",
+  "url": "https://github.com/fmbiete/pgdisablelogerror",
+  "sources": {
+    "gh": {
+      "tag": "v{upstream_version}",
+      "gh_org": "fmbiete",
+      "name": "pgdisablelogerror",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{upstream_version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": {
+      "1.0.0": {
+        "upstream_version": "1.0"
+      }
+    }
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.0.0": ">=16"
+      }
+    },
+    "deps": {
+      "buildtime": {
+        "debian": {
+          "12": {
+            "*": [
+              "zlib1g-dev"
+            ]
+          },
+          "13": {
+            "*": [
+              "zlib1g-dev"
+            ]
+          }
+        }
+      },
+      "runtime": {
+        "debian": {
+          "12": {
+            "*": [
+              "zlib1g"
+            ]
+          },
+          "13": {
+            "*": [
+              "zlib1g"
+            ]
+          }
+        }
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "pgdisablelogerror"
+        ],
+        "preload": [
+          "pgdisablelogerror"
+        ]
+      }
+    }
+  }
+}

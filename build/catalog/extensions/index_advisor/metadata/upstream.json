@@ -1,0 +1,14 @@
+{
+  "latest": {
+    "version": "0.2.1",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/supabase/index_advisor",
+      "description": "PostgreSQL Index Advisor",
+      "homepage": "https://supabase.com/docs/guides/database/extensions/index_advisor",
+      "license": "PostgreSQL",
+      "topics": ["extension", "indexing", "postgres", "postgresql"],
+      "readme": "README.md"
+    }
+  }
+}

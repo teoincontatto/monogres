@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "name": "cat_tools",
+  "url": "https://github.com/Postgres-Extensions/cat_tools",
+  "sources": {
+    "gh": {
+      "tag": "{version}",
+      "gh_org": "Postgres-Extensions",
+      "name": "cat_tools",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": [
+      "0.4.0"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "MIT"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.4.0": ">=16"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "cat_tools"
+        ]
+      }
+    }
+  }
+}

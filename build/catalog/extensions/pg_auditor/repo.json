@@ -23,7 +23,9 @@
       }
     },
     "test_ext": {
+      "requires": ["hstore"],
       "smoke": {
+        "extensions": ["pg_auditor"],
         "cascade": true
       }
     }
