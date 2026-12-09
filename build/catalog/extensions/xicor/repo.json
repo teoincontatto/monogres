@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "Florents-Tselai",
+      "name": "pgxicor",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "0.1.1": {
+      "sha256": "469a0fcd7d439f9ae701be2ee64b1ad4dc9d8fe4a5f96b11052a53da158e3020"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.1.1": ">=15"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["xicor"]
+      }
+    }
+  }
+}

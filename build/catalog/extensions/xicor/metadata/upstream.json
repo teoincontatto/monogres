@@ -1,0 +1,14 @@
+{
+  "latest": {
+    "version": "0.1.1",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/Florents-Tselai/pgxicor",
+      "description": "XI (ξ) Correlation Coefficient in Postgres",
+      "homepage": "https://tselai.com/pgxicor",
+      "license": "GPL-3.0",
+      "topics": ["aggregate", "correlation", "sql", "statistics"],
+      "readme": "README.md"
+    }
+  }
+}

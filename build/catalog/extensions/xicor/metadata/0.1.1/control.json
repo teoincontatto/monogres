@@ -1,0 +1,10 @@
+{
+  "xicor": {
+    "default_version": "0.1.1",
+    "comment": "xi (ξ) correlation coefficient for Postgres",
+    "module_pathname": "$libdir/xicor",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false
+  }
+}

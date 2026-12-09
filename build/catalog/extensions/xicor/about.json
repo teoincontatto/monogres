@@ -1,0 +1,25 @@
+{
+  "latest": {
+    "version": "0.1.1",
+    "description": "xi (ξ) correlation coefficient for Postgres",
+    "long_description": "XI (ξ) Correlation Coefficient in Postgres",
+    "homepage": "https://tselai.com/pgxicor",
+    "license": "GPL-3.0",
+    "maintainers": ["Florents Tselai <florents.tselai@gmail.com>"],
+    "keywords": ["statistics", "correlation", "aggregates", "aggregate", "sql"],
+    "repository": {
+      "url": "https://github.com/Florents-Tselai/pgxicor"
+    },
+    "ref": "v0.1.1",
+    "readme": "https://raw.githubusercontent.com/Florents-Tselai/pgxicor/v0.1.1/README.md",
+    "control": {
+      "xicor": {
+        "default_version": "0.1.1",
+        "module_pathname": "$libdir/xicor",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false
+      }
+    }
+  }
+}
