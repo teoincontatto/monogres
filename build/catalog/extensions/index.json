@@ -144,6 +144,7 @@
     "pg_hashids",
     "pg_healpix",
     "pg_hint_plan",
+    "pg_html5_email_address",
     "pg_incremental",
     "pg_integrity_checksums",
     "pg_ivm",

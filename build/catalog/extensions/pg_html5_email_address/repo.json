@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "bigsmoke",
+      "name": "pg_html5_email_address",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "1.2.3": {
+      "sha256": "ee62e5f171dcdb70cd55689f0245c94b1b3e199dccc61d780cf8990fe11bdb51"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.2.3": ">=15"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pg_html5_email_address"]
+      }
+    }
+  }
+}

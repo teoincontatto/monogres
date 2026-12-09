@@ -1,0 +1,24 @@
+{
+  "latest": {
+    "version": "1.2.3",
+    "description": "Email validation that is consistent with the HTML5 spec.",
+    "long_description": "PostgreSQL email validation that is consistent with the HTML5 spec.",
+    "homepage": "https://blog.bigsmoke.us/tag/pg_html5_email_address",
+    "license": "PostgreSQL",
+    "maintainers": ["Rowan Rodrik van der Molen <rowan@bigsmoke.us>"],
+    "keywords": ["domain", "email", "html5", "plpgsql", "type", "validation"],
+    "repository": {
+      "url": "https://github.com/bigsmoke/pg_html5_email_address"
+    },
+    "ref": "v1.2.3",
+    "readme": "https://raw.githubusercontent.com/bigsmoke/pg_html5_email_address/v1.2.3/README.md",
+    "control": {
+      "pg_html5_email_address": {
+        "default_version": "1.2.3",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}

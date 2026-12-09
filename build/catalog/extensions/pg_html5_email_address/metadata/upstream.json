@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "1.2.3",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/bigsmoke/pg_html5_email_address",
+      "description": "PostgreSQL email validation that is consistent with the HTML5 spec.",
+      "license": "NOASSERTION",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}

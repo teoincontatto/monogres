@@ -1,0 +1,8 @@
+{
+  "pg_html5_email_address": {
+    "default_version": "1.2.3",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}
