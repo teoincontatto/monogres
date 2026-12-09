@@ -1,0 +1,11 @@
+{
+  "pg_drop_events": {
+    "default_version": "0.1",
+    "comment": "pg_drop_events - logs transaction ids of drop table, drop column, drop materialized view statements to aid point in time recovery",
+    "requires": ["plpgsql"],
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false,
+    "schema": "public"
+  }
+}
