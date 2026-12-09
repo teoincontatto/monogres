@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "pg-redis-fdw",
+      "name": "redis_fdw",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "3.0.0": {
+      "sha256": "19771d656ad8b5156a04dff67687f03e4599f510e8d0dadec70629e90aeccbf9"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "3.0.0": ">=16"
+      }
+    },
+    "deps": {
+      "buildtime": {
+        "debian": {
+          "12": {
+            "*": ["libhiredis-dev"]
+          },
+          "13": {
+            "*": ["libhiredis-dev"]
+          }
+        }
+      },
+      "runtime": {
+        "debian": {
+          "12": {
+            "*": ["libhiredis0.14"]
+          },
+          "13": {
+            "*": ["libhiredis1.1.0"]
+          }
+        }
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["redis_fdw"]
+      }
+    }
+  }
+}
