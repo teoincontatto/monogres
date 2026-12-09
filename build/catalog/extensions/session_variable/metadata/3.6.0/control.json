@@ -1,0 +1,11 @@
+{
+  "session_variable": {
+    "default_version": "3.6",
+    "comment": "session_variable - registration and manipulation of session variables and constants",
+    "encoding": "UTF-8",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false,
+    "schema": "session_variable"
+  }
+}

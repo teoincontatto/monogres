@@ -1,0 +1,12 @@
+{
+  "latest": {
+    "version": "0.6.4",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/df7cb/table_log",
+      "description": "Fork of the old table_log module, supporting PostgreSQL 9.1+",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}

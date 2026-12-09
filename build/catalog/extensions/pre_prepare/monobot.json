@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "name": "pre_prepare",
+  "url": "https://github.com/dimitri/preprepare",
+  "sources": {
+    "gh": {
+      "gh_org": "dimitri",
+      "name": "preprepare",
+      "strip_prefix": "{name}-{tag_dir}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{tag}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": {
+      "0.10": {
+        "tag": "v0.10",
+        "tag_dir": "0.10"
+      }
+    }
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.10": ">=16"
+      }
+    }
+  }
+}

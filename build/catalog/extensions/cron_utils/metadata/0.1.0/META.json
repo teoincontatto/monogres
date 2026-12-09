@@ -1,0 +1,23 @@
+{
+  "name": "cron_utils",
+  "abstract": "Utility functions to parse and compute cron expression trigger times",
+  "description": "A PostgreSQL extension providing functions to parse cron expressions and compute their trigger times.",
+  "version": "0.1.0",
+  "license": {
+    "MIT": "https://github.com/Myshkouski/pg-cron-utils/blob/main/LICENSE"
+  },
+  "maintainer": ["Alexei Myshkouski <alexeimyshkouski@gmail.com>"],
+  "tags": ["cron", "schedule", "time", "utilities"],
+  "provides": {
+    "cron_utils": {
+      "file": "cron_utils.control",
+      "version": "0.1.0",
+      "abstract": "Cron trigger-time utility functions"
+    }
+  },
+  "release_status": "unstable",
+  "meta-spec": {
+    "version": "1.0.0",
+    "url": "https://pgxn.org/meta/spec.txt"
+  }
+}

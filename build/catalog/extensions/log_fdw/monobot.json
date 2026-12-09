@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "name": "log_fdw",
+  "url": "https://github.com/aws/postgresql-logfdw",
+  "sources": {
+    "gh": {
+      "tag": "v{upstream_version}",
+      "gh_org": "aws",
+      "name": "postgresql-logfdw",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{upstream_version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": {
+      "1.5.0": {
+        "upstream_version": "1.5"
+      }
+    }
+  },
+  "about": {
+    "latest": {
+      "license": "Apache-2.0"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.5.0": ">=16"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "log_fdw"
+        ]
+      }
+    }
+  }
+}

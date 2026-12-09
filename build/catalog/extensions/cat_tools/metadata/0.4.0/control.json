@@ -1,0 +1,10 @@
+{
+  "cat_tools": {
+    "default_version": "0.4.0",
+    "comment": "Tools for intorfacing with the catalog",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false,
+    "schema": "cat_tools"
+  }
+}

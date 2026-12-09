@@ -1,0 +1,10 @@
+{
+  "parray_gin": {
+    "default_version": "1.5.0",
+    "comment": "PostgreSQL GIN support for arrays with partial match",
+    "module_pathname": "$libdir/parray_gin",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}

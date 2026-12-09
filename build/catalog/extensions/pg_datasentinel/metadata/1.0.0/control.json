@@ -1,0 +1,10 @@
+{
+  "pg_datasentinel": {
+    "default_version": "1.0",
+    "comment": "Observability and activity monitoring extension by Datasentinel",
+    "module_pathname": "$libdir/pg_datasentinel",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false
+  }
+}
