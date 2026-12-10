@@ -617,8 +617,8 @@ def pgxs_build(
             `PGXS_ARG_SUBST`) in the sysroot's `usr/bin/<file>` scripts, for
             build steps that read those baked paths verbatim. Empty for
             extensions that declare none.
-        exec_properties (dict[str, str]): The build action's
-            `exec_properties`, from `metadata.exec_properties` (see `ext_build`).
+        exec_properties (dict[str, str]): The build action's `exec_properties`,
+            from `monoext.exec_properties` (see `ext_build`).
         debug (bool): If `True`, prints a debug message for each command
             executed.
     """
