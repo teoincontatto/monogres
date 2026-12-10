@@ -1,0 +1,33 @@
+{
+  "latest": {
+    "version": "1.0.4",
+    "description": "data type ACL",
+    "long_description": "Access Control Lists (ACL) PostgreSQL Extension",
+    "homepage": "https://arkhipov.ru",
+    "license": "BSD-2-Clause",
+    "maintainers": ["Vladislav Arkhipov <vlad@arkhipov.ru>"],
+    "keywords": [
+      "acl",
+      "access control list",
+      "fine-grained security",
+      "ace",
+      "security",
+      "row-level security",
+      "access control"
+    ],
+    "repository": {
+      "url": "https://github.com/arkhipov/acl"
+    },
+    "ref": "1.0.4",
+    "readme": "https://raw.githubusercontent.com/arkhipov/acl/1.0.4/README.md",
+    "control": {
+      "acl": {
+        "default_version": "1.0.4",
+        "module_pathname": "$libdir/acl",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}

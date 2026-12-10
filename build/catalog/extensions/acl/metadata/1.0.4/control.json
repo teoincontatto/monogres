@@ -1,0 +1,10 @@
+{
+  "acl": {
+    "default_version": "1.0.4",
+    "comment": "data type ACL",
+    "module_pathname": "$libdir/acl",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}

@@ -1,0 +1,35 @@
+From d541d4657eef24729422f69e487a5cfff4fc2ed8 Mon Sep 17 00:00:00 2001
+From: Gerardo <gerardo.herzig@ongres.com>
+Date: Wed, 9 Dec 2026 21:35:54 -0300
+Subject: [PATCH] patch: pass format_who's uuid to UUIDPGetDatum as a pointer
+
+format_who receives the uuid as an intptr_t and hands it straight to
+UUIDPGetDatum. Since PostgreSQL 16 that is an inline function taking a
+`const pg_uuid_t *`, so the call converts an integer to a pointer without a
+cast, which GCC 14 and clang reject by default (-Wint-conversion):
+
+  acl_uuid.c:166: error: passing argument 1 of 'UUIDPGetDatum' makes
+  pointer from integer without a cast
+
+Cast it to the type the function takes. The value passed is unchanged, only
+its type, and the regression suite passes on PostgreSQL 16, 17 and 18.
+---
+ acl_uuid.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/acl_uuid.c b/acl_uuid.c
+index 0fbe250..e32c91c 100644
+--- a/acl_uuid.c
++++ b/acl_uuid.c
+@@ -163,7 +163,7 @@ static void
+ format_who(StringInfo out, intptr_t opaque)
+ {
+ 	appendStringInfoString(out, DatumGetCString(DirectFunctionCall1(
+-										uuid_out, UUIDPGetDatum(opaque))));
++										uuid_out, UUIDPGetDatum((const pg_uuid_t *) opaque))));
+ }
+ 
+ static AclEntryBase *
+-- 
+2.43.0
+

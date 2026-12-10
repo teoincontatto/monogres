@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "1.0.4",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/arkhipov/acl",
+      "description": "Access Control Lists (ACL) PostgreSQL Extension",
+      "license": "BSD-2-Clause",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}

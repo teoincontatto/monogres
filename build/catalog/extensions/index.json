@@ -75,6 +75,7 @@
     "xml2"
   ],
   "extensions": [
+    "acl",
     "age",
     "aggs_for_arrays",
     "aggs_for_vecs",

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sources": {
+    "gh": {
+      "tag": "{version}",
+      "gh_org": "arkhipov",
+      "name": "acl",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "1.0.4": {
+      "sha256": "2099f6c48063e55be6df458c24b15dc277e31c9e98e0a8e62cce82a0225aebc6"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.0.4": ">=16"
+      }
+    },
+    "patches": [
+      {
+        "label": "//catalog/extensions/acl/patches:0001-1.0.4-uuid-pointer-cast.patch",
+        "spec": ">=1.0.4/*"
+      }
+    ],
+    "test_ext": {
+      "smoke": {
+        "extensions": ["acl"]
+      }
+    }
+  }
+}
