@@ -232,6 +232,7 @@
     "plprofiler",
     "plproxy",
     "plsh",
+    "plxslt",
     "postgis",
     "powa",
     "pre_prepare",
