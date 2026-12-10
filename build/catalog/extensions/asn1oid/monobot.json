@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "name": "asn1oid",
+  "url": "https://github.com/df7cb/pgsql-asn1oid",
+  "sources": {
+    "gh": {
+      "tag": "v{upstream_version}",
+      "gh_org": "df7cb",
+      "name": "pgsql-asn1oid",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{upstream_version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": {
+      "1.5.0": {
+        "upstream_version": "1.5"
+      }
+    }
+  },
+  "about": {
+    "latest": {
+      "license": "GPL-3.0-or-later"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.5.0": ">=16"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["asn1oid"]
+      }
+    }
+  }
+}
