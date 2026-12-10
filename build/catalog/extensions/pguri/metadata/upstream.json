@@ -1,0 +1,14 @@
+{
+  "latest": {
+    "version": "1.20251029.0",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/petere/pguri",
+      "description": "uri type for PostgreSQL",
+      "homepage": "https://twitter.com/pvh/status/567395527357001728",
+      "license": "NOASSERTION",
+      "topics": ["postgresql", "postgresql-extension", "uri", "url"],
+      "readme": "README.md"
+    }
+  }
+}
