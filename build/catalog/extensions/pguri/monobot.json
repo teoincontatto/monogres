@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "name": "pguri",
+  "url": "https://github.com/petere/pguri",
+  "sources": {
+    "gh": {
+      "tag": "{upstream_version}",
+      "gh_org": "petere",
+      "name": "pguri",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{upstream_version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": {
+      "1.20251029.0": {
+        "upstream_version": "1.20251029"
+      }
+    }
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.20251029.0": ">=16"
+      }
+    },
+    "deps": {
+      "buildtime": {
+        "debian": {
+          "12": {
+            "*": [
+              "liburiparser-dev",
+              "pkg-config"
+            ]
+          },
+          "13": {
+            "*": [
+              "liburiparser-dev",
+              "pkg-config"
+            ]
+          }
+        }
+      },
+      "runtime": {
+        "debian": {
+          "12": {
+            "*": [
+              "liburiparser1"
+            ]
+          },
+          "13": {
+            "*": [
+              "liburiparser1"
+            ]
+          }
+        }
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "uri"
+        ]
+      }
+    }
+  }
+}

@@ -271,6 +271,7 @@
     "pgtelemetry",
     "pgtt",
     "pguecc",
+    "pguri",
     "pgvector",
     "plan_filter",
     "pldbgapi",
