@@ -1,0 +1,9 @@
+{
+  "asn1oid": {
+    "default_version": "1",
+    "comment": "asn1oid extension",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}
