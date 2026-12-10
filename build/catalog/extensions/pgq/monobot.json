@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "name": "pgq",
+  "url": "https://github.com/pgq/pgq",
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "pgq",
+      "name": "pgq",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": ["3.5.2"]
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "3.5.2": ">=15"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pgq"]
+      }
+    }
+  }
+}
