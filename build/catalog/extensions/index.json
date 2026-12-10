@@ -239,6 +239,7 @@
     "pgtap",
     "pgtelemetry",
     "pgtt",
+    "pguri",
     "pgvector",
     "plan_filter",
     "pldbgapi",

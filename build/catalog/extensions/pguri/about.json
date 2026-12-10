@@ -1,0 +1,24 @@
+{
+  "latest": {
+    "version": "1.20251029.0",
+    "description": "uri type",
+    "long_description": "uri type for PostgreSQL",
+    "homepage": "https://twitter.com/pvh/status/567395527357001728",
+    "license": "PostgreSQL",
+    "keywords": ["postgresql", "postgresql-extension", "uri", "url"],
+    "repository": {
+      "url": "https://github.com/petere/pguri"
+    },
+    "ref": "1.20251029",
+    "readme": "https://raw.githubusercontent.com/petere/pguri/1.20251029/README.md",
+    "control": {
+      "uri": {
+        "default_version": "1",
+        "module_pathname": "$libdir/uri",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}
