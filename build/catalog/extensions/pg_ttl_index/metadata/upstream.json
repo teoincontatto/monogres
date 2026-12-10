@@ -1,0 +1,14 @@
+{
+  "latest": {
+    "version": "3.0.0",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/ibrahimkarimeddin/postgres-extensions-pg_ttl",
+      "description": "ttl index",
+      "homepage": "https://postgres-extensions-pg-ttl.vercel.app",
+      "license": "NOASSERTION",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}
