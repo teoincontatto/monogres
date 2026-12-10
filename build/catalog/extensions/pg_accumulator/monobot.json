@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "name": "pg_accumulator",
+  "url": "https://github.com/Treedo/pg_accumulator",
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "Treedo",
+      "name": "pg_accumulator",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": [
+      "1.2.0"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.2.0": ">=16"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "pg_accumulator"
+        ],
+        "cascade": true,
+        "preload": [
+          "pg_accumulator"
+        ]
+      }
+    }
+  }
+}
