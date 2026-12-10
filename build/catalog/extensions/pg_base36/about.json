@@ -1,0 +1,27 @@
+{
+  "latest": {
+    "version": "1.0.0",
+    "description": "Integer Base36 types",
+    "long_description": "a base36 extension for postgres",
+    "homepage": "https://github.com/adjust/pg-base36",
+    "license": "MIT",
+    "maintainers": [
+      "Chris Travers <chris.travers@adjust.com>",
+      "Manuel Kniep <rapimo@adjust.com>"
+    ],
+    "keywords": ["adjust-kpis-team", "adjust-pg-extension"],
+    "repository": {
+      "url": "https://github.com/adjust/pg-base36"
+    },
+    "ref": "v1.0.0",
+    "readme": "https://raw.githubusercontent.com/adjust/pg-base36/v1.0.0/README.md",
+    "control": {
+      "base36": {
+        "default_version": "1.0.0",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}
