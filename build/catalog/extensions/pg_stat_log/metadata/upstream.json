@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "0.3.0",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/fabriziomello/pg_stat_log",
+      "description": "PostgreSQL extension that uses the Custom Cumulative Stats API to track log messages",
+      "license": "NOASSERTION",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}

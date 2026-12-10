@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "0.1.0",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/samedyildirim/logical_ddl",
+      "description": "DDL Replication over built-in logical replication for PostgreSQL",
+      "license": "MIT",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}

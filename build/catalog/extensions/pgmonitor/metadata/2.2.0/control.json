@@ -1,0 +1,9 @@
+{
+  "pgmonitor": {
+    "default_version": "2.2.0",
+    "comment": "Extension to provide PostgreSQL metrics for external collectors",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false
+  }
+}
