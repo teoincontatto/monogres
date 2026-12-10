@@ -1,0 +1,11 @@
+{
+  "pgfaceting": {
+    "default_version": "0.2.0",
+    "comment": "fast faceting queries using an inverted index",
+    "requires": ["roaringbitmap"],
+    "superuser": false,
+    "trusted": false,
+    "relocatable": false,
+    "schema": "faceting"
+  }
+}

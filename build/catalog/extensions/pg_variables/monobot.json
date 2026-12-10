@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "name": "pg_variables",
+  "url": "https://github.com/postgrespro/pg_variables",
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "postgrespro",
+      "name": "pg_variables",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": ["1.2.5"]
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.2.5": ">=15"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pg_variables"]
+      }
+    }
+  }
+}
