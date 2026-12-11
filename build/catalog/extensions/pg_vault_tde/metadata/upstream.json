@@ -1,0 +1,33 @@
+{
+  "latest": {
+    "version": "1.7.2",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/labmiriade/pg_vault_tde",
+      "description": "PostgreSQL Extension Transparent Data Encryption - AES-256-GCM, Vault/OpenBao/PKCS#11 HSM - no patch needed in postgresql core",
+      "license": "NOASSERTION",
+      "topics": [
+        "aes-256-gcm",
+        "data-encryption",
+        "database-encryption",
+        "database-security",
+        "hashicorp-vault",
+        "key-management",
+        "openbao",
+        "opensource",
+        "pci-dss",
+        "pkcs11",
+        "pkcs12",
+        "postgres-database",
+        "postgres-extension",
+        "postgresql",
+        "postgresql-database",
+        "postgresql-extension",
+        "security",
+        "transparent-data-encryption",
+        "transparent-encrypiotn"
+      ],
+      "readme": "README.md"
+    }
+  }
+}
