@@ -1,0 +1,9 @@
+{
+  "numeral": {
+    "default_version": "1",
+    "comment": "numeral datatypes extension",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}

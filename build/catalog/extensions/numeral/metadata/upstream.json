@@ -1,0 +1,12 @@
+{
+  "latest": {
+    "version": "1.3.0",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/df7cb/postgresql-numeral",
+      "description": "Textual numeric datatypes for PostgreSQL",
+      "topics": ["datatype", "german", "numeral", "postgresql", "roman"],
+      "readme": "README.md"
+    }
+  }
+}
