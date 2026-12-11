@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "name": "pg_normalize_email",
+  "url": "https://github.com/ab1smo/pg_normalize_email",
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "ab1smo",
+      "name": "pg_normalize_email",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": [
+      "1.0.9"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.0.9": ">=15"
+      }
+    },
+    "patches": [
+      {
+        "label": "//catalog/extensions/pg_normalize_email/patches:0001-1.0.9-default-make-target.patch",
+        "spec": ">=1.0.9/*"
+      }
+    ],
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "pg_normalize_email"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+From 122501ec9fff9c0a279f89d8bb0c3fb5b1989ac3 Mon Sep 17 00:00:00 2001
+From: Williams Abioye <williams.abioye@ongres.com>
+Date: Fri, 11 Dec 2026 22:29:56 +0100
+Subject: [PATCH] patch: make all the default target instead of dist
+
+`dist` is the first target in the Makefile, so a plain `make` runs it
+in place of the PGXS `all` target and calls `zip`, which a build
+environment need not have.
+
+Move `dist` below the PGXS include, so that `make` builds the
+extension and `make dist` still packages it.
+---
+ Makefile | 6 +++---
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+
+diff --git a/Makefile b/Makefile
+index 059bac4..ab3d4e7 100644
+--- a/Makefile
++++ b/Makefile
+@@ -8,8 +8,8 @@ PG_CONFIG    = pg_config
+ DIST_ARCHIVE = $(EXTENSION)-$(EXTVERSION).zip
+ DIST_FILES   = $(wildcard *.control) $(wildcard sql/*.sql) README.md Makefile META.json
+ 
+-dist:
+-	 zip -r $(DIST_ARCHIVE) $(DIST_FILES)
+-
+ PGXS := $(shell $(PG_CONFIG) --pgxs)
+ include $(PGXS)
++
++dist:
++	 zip -r $(DIST_ARCHIVE) $(DIST_FILES)
+-- 
+2.43.0
+

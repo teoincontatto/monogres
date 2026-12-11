@@ -1,0 +1,25 @@
+{
+  "latest": {
+    "version": "1.0.9",
+    "description": "A PostgreSQL extension for normalizing emails",
+    "long_description": "A PostgreSQL extension for normalizing emails",
+    "homepage": "https://pgxn.org/dist/pg_normalize_email",
+    "license": "PostgreSQL",
+    "maintainers": ["Abismo <abinmnd@gmail.com>"],
+    "keywords": ["email", "normalization", "postgresql", "extension"],
+    "repository": {
+      "url": "https://github.com/ab1smo/pg_normalize_email"
+    },
+    "ref": "v1.0.9",
+    "readme": "https://raw.githubusercontent.com/ab1smo/pg_normalize_email/v1.0.9/README.md",
+    "control": {
+      "pg_normalize_email": {
+        "default_version": "1.0.8",
+        "module_pathname": "$libdir/pg_normalize_email",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}

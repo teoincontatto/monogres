@@ -167,6 +167,7 @@
     "pg_local_cache",
     "pg_mockable",
     "pg_net",
+    "pg_normalize_email",
     "pg_partman",
     "pg_permissions",
     "pg_profile",
