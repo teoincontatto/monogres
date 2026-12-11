@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "name": "pg_vault_tde",
+  "url": "https://github.com/labmiriade/pg_vault_tde",
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "labmiriade",
+      "name": "pg_vault_tde",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": [
+      "1.7.2"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.7.2": ">=17"
+      }
+    },
+    "deps": {
+      "buildtime": {
+        "debian": {
+          "12": {
+            "*": [
+              "libcurl4-openssl-dev",
+              "libssl-dev",
+              "pkgconf"
+            ]
+          },
+          "13": {
+            "*": [
+              "libcurl4-openssl-dev",
+              "libssl-dev",
+              "pkgconf"
+            ]
+          }
+        }
+      },
+      "runtime": {
+        "debian": {
+          "12": {
+            "*": [
+              "libcurl4",
+              "libssl3"
+            ]
+          },
+          "13": {
+            "*": [
+              "libcurl4",
+              "libssl3"
+            ]
+          }
+        }
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "pg_vault_tde"
+        ],
+        "preload": [
+          "pg_vault_tde"
+        ]
+      }
+    },
+    "patches": [
+      {
+        "label": "//catalog/extensions/pg_vault_tde/patches:0001-1.7.2-gnu99-posix-declarations.patch",
+        "spec": ">=1.7.2/*"
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "latest": {
+    "version": "1.7.2",
+    "description": "Transparent Data Encryption (TDE) for PostgreSQL 17+",
+    "long_description": "PostgreSQL Extension Transparent Data Encryption - AES-256-GCM, Vault/OpenBao/PKCS#11 HSM - no patch needed in postgresql core",
+    "homepage": "https://www.miriade.it/en/products/pg-vault-tde-it",
+    "license": "PostgreSQL",
+    "maintainers": ["Miriade S.r.l. <supportodb@miriade.it>"],
+    "keywords": [
+      "encryption",
+      "tde",
+      "transparent data encryption",
+      "aes",
+      "aes-256-gcm",
+      "security",
+      "table access method",
+      "encrypted_heap",
+      "kms",
+      "vault",
+      "hsm",
+      "pkcs11",
+      "pkcs12",
+      "data-encryption",
+      "database-encryption",
+      "database-security",
+      "hashicorp-vault",
+      "key-management",
+      "openbao",
+      "opensource",
+      "pci-dss",
+      "postgres-database",
+      "postgres-extension",
+      "postgresql",
+      "postgresql-database",
+      "postgresql-extension",
+      "transparent-encrypiotn"
+    ],
+    "repository": {
+      "url": "https://github.com/labmiriade/pg_vault_tde"
+    },
+    "ref": "v1.7.2",
+    "readme": "https://raw.githubusercontent.com/labmiriade/pg_vault_tde/v1.7.2/README.md",
+    "control": {
+      "pg_vault_tde": {
+        "default_version": "1.7",
+        "module_pathname": "$libdir/pg_vault_tde",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false
+      }
+    }
+  }
+}
