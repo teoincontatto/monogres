@@ -1,0 +1,9 @@
+{
+  "pg_lock_tree": {
+    "default_version": "1.5.2",
+    "comment": "Readable lock-wait trees: who blocks whom, the root blocker, and how long everyone has waited",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false
+  }
+}

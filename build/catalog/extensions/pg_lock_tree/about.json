@@ -1,0 +1,29 @@
+{
+  "latest": {
+    "version": "1.5.2",
+    "description": "Readable lock-wait trees: who blocks whom, the root blocker, and how long everyone has waited",
+    "long_description": "Readable lock-wait trees, blocking history and alerts for PostgreSQL, in pure SQL",
+    "homepage": "https://github.com/apjapj/pg_lock_tree",
+    "license": "PostgreSQL",
+    "keywords": [
+      "locking",
+      "monitoring",
+      "performance",
+      "postgresql",
+      "postgresql-extension"
+    ],
+    "repository": {
+      "url": "https://github.com/apjapj/pg_lock_tree"
+    },
+    "ref": "v1.5.2",
+    "readme": "https://raw.githubusercontent.com/apjapj/pg_lock_tree/v1.5.2/README.md",
+    "control": {
+      "pg_lock_tree": {
+        "default_version": "1.5.2",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false
+      }
+    }
+  }
+}
