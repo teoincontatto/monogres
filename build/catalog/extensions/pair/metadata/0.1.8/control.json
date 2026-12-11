@@ -1,0 +1,10 @@
+{
+  "pair": {
+    "default_version": "0.1.2",
+    "comment": "A key/value pair data type",
+    "module_pathname": "pair",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}

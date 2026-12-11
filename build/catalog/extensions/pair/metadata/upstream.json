@@ -1,0 +1,12 @@
+{
+  "latest": {
+    "version": "0.1.8",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/theory/kv-pair",
+      "description": "A key/value pair data type for PostgreSQL",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}

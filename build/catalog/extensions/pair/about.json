@@ -1,0 +1,31 @@
+{
+  "latest": {
+    "version": "0.1.8",
+    "description": "A key/value pair data type",
+    "long_description": "A key/value pair data type for PostgreSQL",
+    "homepage": "https://github.com/theory/kv-pair",
+    "license": "PostgreSQL",
+    "maintainers": ["David E. Wheeler <david@justatheory.com>"],
+    "keywords": [
+      "variadic function",
+      "ordered pair",
+      "pair",
+      "key value",
+      "key value pair"
+    ],
+    "repository": {
+      "url": "https://github.com/theory/kv-pair"
+    },
+    "ref": "v0.1.8",
+    "readme": "https://raw.githubusercontent.com/theory/kv-pair/v0.1.8/README.md",
+    "control": {
+      "pair": {
+        "default_version": "0.1.2",
+        "module_pathname": "pair",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}

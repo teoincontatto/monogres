@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "theory",
+      "name": "kv-pair",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "0.1.8": {
+      "sha256": "bd3381804d4c1703a1776ac7c78bb1185a201de9f352e064601c67fb20c2b947"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.1.8": ">=15"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pair"]
+      }
+    }
+  }
+}
