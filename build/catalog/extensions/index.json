@@ -237,6 +237,7 @@
     "powa",
     "pre_prepare",
     "prefix",
+    "psql_bm25s",
     "q3c",
     "quantile",
     "resetsequence",
