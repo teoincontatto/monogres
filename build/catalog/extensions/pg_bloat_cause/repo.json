@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "apjapj",
+      "name": "pg_bloat_cause",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "0.7.0": {
+      "sha256": "41e8c4e5fa6ae9b08940ff7cd397269f3910e757d30f1ad50bfde353d1e6e639"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.7.0": ">=15"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pg_bloat_cause"]
+      }
+    }
+  }
+}

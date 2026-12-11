@@ -139,6 +139,7 @@
     "pg_auth_mon",
     "pg_background",
     "pg_bigm",
+    "pg_bloat_cause",
     "pg_bulkload",
     "pg_crash",
     "pg_cron",

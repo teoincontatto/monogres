@@ -1,0 +1,19 @@
+{
+  "latest": {
+    "version": "0.7.0",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/apjapj/pg_bloat_cause",
+      "description": "Names the cause of dead rows not being cleaned up, instead of reporting the bloat",
+      "license": "PostgreSQL",
+      "topics": [
+        "autovacuum",
+        "monitoring",
+        "performance",
+        "postgresql",
+        "postgresql-extension"
+      ],
+      "readme": "README.md"
+    }
+  }
+}
