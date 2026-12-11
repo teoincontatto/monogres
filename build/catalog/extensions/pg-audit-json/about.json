@@ -1,0 +1,32 @@
+{
+  "latest": {
+    "version": "1.0.2",
+    "description": "An audit history tracker",
+    "long_description": "Simple, easily customised trigger-based auditing for PostgreSQL (Postgres). See also pgaudit.",
+    "homepage": "https://github.com/m-martinez/pg-audit-json",
+    "license": "PostgreSQL",
+    "maintainers": ["Marco Martinez <m-martinez@users.noreply.github.com>"],
+    "keywords": [
+      "audit",
+      "audit-table",
+      "auditing",
+      "postgres",
+      "postgresql",
+      "postgresql-extension"
+    ],
+    "repository": {
+      "url": "https://github.com/m-martinez/pg-audit-json"
+    },
+    "ref": "1.0.2",
+    "readme": "https://raw.githubusercontent.com/m-martinez/pg-audit-json/1.0.2/README.md",
+    "control": {
+      "pg-audit-json": {
+        "default_version": "1.0.2",
+        "module_pathname": "$libdir/pg-audit-json",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false
+      }
+    }
+  }
+}

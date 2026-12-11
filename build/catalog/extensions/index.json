@@ -134,6 +134,7 @@
     "parray_gin",
     "periods",
     "permuteseq",
+    "pg-audit-json",
     "pg_accumulator",
     "pg_auditor",
     "pg_auth_mon",

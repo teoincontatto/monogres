@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "sources": {
+    "gh": {
+      "tag": "{version}",
+      "gh_org": "m-martinez",
+      "name": "pg-audit-json",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "1.0.2": {
+      "sha256": "24cf1e9edf8014b0b63cbf3723cc6a9209ebf072f8111b18a931180c156ac5f9"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.0.2": ">=15"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pg-audit-json"]
+      }
+    }
+  }
+}
