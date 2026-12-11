@@ -1,0 +1,9 @@
+{
+  "pg_median_utils": {
+    "default_version": "0.0.1",
+    "comment": "Median related utility functions",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "name": "pg_median_utils",
+  "url": "https://github.com/greenape/pg_median_utils",
+  "sources": {
+    "gh": {
+      "tag": "{version}",
+      "gh_org": "greenape",
+      "name": "pg_median_utils",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": [
+      "0.0.7"
+    ]
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.0.7": ">=15"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "pg_median_utils"
+        ]
+      }
+    }
+  }
+}

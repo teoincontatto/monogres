@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "0.0.7",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/greenape/pg_median_utils",
+      "description": "Median utility functions for postgres",
+      "license": "MIT",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}

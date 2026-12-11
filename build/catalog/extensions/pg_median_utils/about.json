@@ -1,0 +1,24 @@
+{
+  "latest": {
+    "version": "0.0.7",
+    "description": "Median related utility functions",
+    "long_description": "Median utility functions for postgres",
+    "homepage": "https://github.com/greenape/pg_median_utils",
+    "license": "MIT",
+    "maintainers": ["Jono Gray <jono@nanosheep.net>"],
+    "keywords": ["median", "median filter", "window function"],
+    "repository": {
+      "url": "https://github.com/greenape/pg_median_utils"
+    },
+    "ref": "0.0.7",
+    "readme": "https://raw.githubusercontent.com/greenape/pg_median_utils/0.0.7/README.md",
+    "control": {
+      "pg_median_utils": {
+        "default_version": "0.0.1",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}
