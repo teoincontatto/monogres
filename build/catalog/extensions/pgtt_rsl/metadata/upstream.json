@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "2.0.0",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/darold/pgtt-rsl",
+      "description": "pgtt-rsl is a PostgreSQL extension to create and manage Oracle and DB2 style Global Temporary Tables based on Row Security Level",
+      "license": "ISC",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}

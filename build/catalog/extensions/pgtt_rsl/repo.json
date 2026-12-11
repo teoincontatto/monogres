@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "sources": {
+    "gh": {
+      "tag": "v{upstream_version}",
+      "gh_org": "darold",
+      "name": "pgtt-rsl",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{upstream_version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "2.0.0": {
+      "upstream_version": "2.0",
+      "sha256": "cea1f24956ef7f91a9e121744fd1f00eb00a81ea81558b67d160ceb95a8f0d43"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "2.0.0": ">=15"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pgtt_rsl"],
+        "preload": ["pgtt_bgw", "pgtt_rsl"]
+      }
+    }
+  }
+}

@@ -225,6 +225,7 @@
     "pgtap",
     "pgtelemetry",
     "pgtt",
+    "pgtt_rsl",
     "pgvector",
     "plan_filter",
     "pldbgapi",

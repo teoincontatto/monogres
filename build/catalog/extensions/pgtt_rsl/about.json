@@ -1,0 +1,25 @@
+{
+  "latest": {
+    "version": "2.0.0",
+    "description": "Extension to add Oracle or DB2 style Global Temporary Tables feature to PostgreSQL. It is based on unlogged table, Row Security Level and views.",
+    "long_description": "pgtt-rsl is a PostgreSQL extension to create and manage Oracle and DB2 style Global Temporary Tables based on Row Security Level",
+    "homepage": "https://github.com/darold/pgtt-rsl",
+    "license": "ISC",
+    "maintainers": ["Gilles Darold <gilles@darold.net>"],
+    "keywords": ["global", "temporary", "table", "bgw", "background worker"],
+    "repository": {
+      "url": "https://github.com/darold/pgtt-rsl"
+    },
+    "ref": "v2.0",
+    "readme": "https://raw.githubusercontent.com/darold/pgtt-rsl/v2.0/README.md",
+    "control": {
+      "pgtt_rsl": {
+        "default_version": "2.0.0",
+        "module_pathname": "$libdir/pgtt_rsl",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false
+      }
+    }
+  }
+}
