@@ -16,6 +16,20 @@
     "pin": ["1.4.1"]
   },
   "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.4.1": "<19"
+      },
+      "babelfish": {
+        "1.4.1": "*"
+      },
+      "ivorysql": {
+        "1.4.1": "*"
+      },
+      "openhalo": {
+        "1.4.1": "*"
+      }
+    },
     "test_ext": {
       "smoke": {
         "extensions": ["sslutils"]
