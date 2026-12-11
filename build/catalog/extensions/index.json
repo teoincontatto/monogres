@@ -116,6 +116,7 @@
     "jsonb_deep_sum",
     "jsquery",
     "jx_io",
+    "kmeans",
     "log_fdw",
     "logerrors",
     "logical_ddl",

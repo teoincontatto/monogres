@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "name": "kmeans",
+  "url": "https://github.com/umitanuki/kmeans-postgresql",
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "umitanuki",
+      "name": "kmeans-postgresql",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": ["1.1.0"]
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.1.0": ">=15"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["kmeans"]
+      }
+    }
+  }
+}

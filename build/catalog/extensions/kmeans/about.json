@@ -1,0 +1,31 @@
+{
+  "latest": {
+    "version": "1.1.0",
+    "description": "k-means classification by window function",
+    "long_description": "K-means function as a user-defined window function in PostgreSQL",
+    "homepage": "https://github.com/umitanuki/kmeans-postgresql",
+    "license": "PostgreSQL",
+    "maintainers": ["Hitoshi Harada <umi.tanuki@gmail.com>"],
+    "keywords": [
+      "clustering",
+      "window function",
+      "k-means",
+      "statistics",
+      "analysis"
+    ],
+    "repository": {
+      "url": "https://github.com/umitanuki/kmeans-postgresql"
+    },
+    "ref": "v1.1.0",
+    "readme": "https://raw.githubusercontent.com/umitanuki/kmeans-postgresql/v1.1.0/README.md",
+    "control": {
+      "kmeans": {
+        "default_version": "1.1.0",
+        "module_pathname": "$libdir/kmeans",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}
