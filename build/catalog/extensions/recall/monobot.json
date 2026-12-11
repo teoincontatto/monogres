@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "name": "recall",
+  "url": "https://github.com/mreithub/pg_recall",
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "mreithub",
+      "name": "pg_recall",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": [
+      "0.9.6"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.9.6": ">=15"
+      }
+    },
+    "test_ext": {
+      "requires": [
+        "btree_gist"
+      ],
+      "smoke": {
+        "extensions": [
+          "recall"
+        ],
+        "cascade": true
+      }
+    }
+  }
+}

@@ -244,6 +244,7 @@
     "prefix",
     "q3c",
     "quantile",
+    "recall",
     "resetsequence",
     "roaringbitmap",
     "rum",

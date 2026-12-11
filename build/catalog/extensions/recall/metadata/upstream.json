@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "0.9.6",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/mreithub/pg_recall",
+      "description": "Simple PostgreSQL extension that keeps track of changes to certain tables",
+      "license": "NOASSERTION",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}

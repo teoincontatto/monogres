@@ -1,0 +1,25 @@
+{
+  "latest": {
+    "version": "0.9.6",
+    "description": "Keeps track of changes to managed tables in a separate _log table",
+    "long_description": "Simple PostgreSQL extension that keeps track of changes to certain tables",
+    "homepage": "https://github.com/mreithub/pg_recall",
+    "license": "PostgreSQL",
+    "repository": {
+      "url": "https://github.com/mreithub/pg_recall"
+    },
+    "ref": "v0.9.6",
+    "readme": "https://raw.githubusercontent.com/mreithub/pg_recall/v0.9.6/README.md",
+    "control": {
+      "recall": {
+        "default_version": "0.9.6",
+        "encoding": "UTF-8",
+        "requires": ["plpgsql", "btree_gist"],
+        "superuser": false,
+        "trusted": false,
+        "relocatable": false,
+        "schema": "recall"
+      }
+    }
+  }
+}

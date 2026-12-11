@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "mreithub",
+      "name": "pg_recall",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "0.9.6": {
+      "sha256": "42b7039adc83b6d6711aaa26edf7ea035bfa437dcfa101155edc17832a1f29d7"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.9.6": ">=15"
+      }
+    },
+    "test_ext": {
+      "requires": ["btree_gist"],
+      "smoke": {
+        "extensions": ["recall"],
+        "cascade": true
+      }
+    }
+  }
+}
