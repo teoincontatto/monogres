@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "name": "aiven_extras",
+  "url": "https://github.com/aiven/aiven-extras",
+  "sources": {
+    "gh": {
+      "tag": "{version}",
+      "gh_org": "aiven",
+      "name": "aiven-extras",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": ["1.1.22"]
+  },
+  "control": {
+    "1.1.22": {
+      "aiven_extras": {
+        "default_version": "1.1.22"
+      }
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.1.22": ">=15"
+      }
+    },
+    "test_ext": {
+      "requires": ["dblink"],
+      "smoke": {
+        "extensions": ["aiven_extras"]
+      }
+    }
+  }
+}

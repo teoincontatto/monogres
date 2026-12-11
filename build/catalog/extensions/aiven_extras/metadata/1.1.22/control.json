@@ -1,0 +1,11 @@
+{
+  "aiven_extras": {
+    "default_version": "__short_ver__",
+    "comment": "aiven_extras",
+    "module_pathname": "$libdir/aiven_extras",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false,
+    "schema": "aiven_extras"
+  }
+}
