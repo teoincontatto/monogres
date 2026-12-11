@@ -1,0 +1,38 @@
+{
+  "latest": {
+    "version": "1.1.4",
+    "description": "Convert between Gregorian and Ethiopian calendar dates",
+    "long_description": "A PostgreSQL extension that Convert between Gregorian and Ethiopian calendar dates",
+    "homepage": "https://www.npmjs.com/package/@huluwz/pg-ethiopian-calendar",
+    "license": "PostgreSQL",
+    "maintainers": ["Hulunlante Worku <hulunlante.w@gmail.com>"],
+    "keywords": [
+      "calendar",
+      "ethiopian",
+      "date",
+      "timestamp",
+      "conversion",
+      "gregorian",
+      "time",
+      "culture",
+      "localization",
+      "calender",
+      "ethiopian-calener-convertor",
+      "postgres-extension"
+    ],
+    "repository": {
+      "url": "https://github.com/HuluWZ/pg-ethiopian-calendar"
+    },
+    "ref": "v1.1.4",
+    "readme": "https://raw.githubusercontent.com/HuluWZ/pg-ethiopian-calendar/v1.1.4/README.md",
+    "control": {
+      "pg_ethiopian_calendar": {
+        "default_version": "1.1",
+        "module_pathname": "$libdir/ethiopian_calendar",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}

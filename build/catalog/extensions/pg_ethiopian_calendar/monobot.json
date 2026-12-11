@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "name": "pg_ethiopian_calendar",
+  "url": "https://github.com/HuluWZ/pg-ethiopian-calendar",
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "HuluWZ",
+      "name": "pg-ethiopian-calendar",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": [
+      "1.1.4"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.1.4": ">=15"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "pg_ethiopian_calendar"
+        ]
+      }
+    }
+  }
+}

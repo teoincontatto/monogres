@@ -1,0 +1,10 @@
+{
+  "pg_ethiopian_calendar": {
+    "default_version": "1.1",
+    "comment": "Convert between Gregorian and Ethiopian calendar dates",
+    "module_pathname": "$libdir/ethiopian_calendar",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}
