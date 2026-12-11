@@ -14,6 +14,9 @@
   },
   "versions": {
     "pin": {
+      "19.0": {
+        "tag": "REL_19_0"
+      },
       "18.7": {
         "tag": "REL_18_7"
       },
@@ -243,6 +246,12 @@
       }
     },
     "introspect": {
+      "19.0": {
+        "barebones": "//catalog/postgres/introspect:postgres~19.0~barebones.json",
+        "minimal": "//catalog/postgres/introspect:postgres~19.0~minimal.json",
+        "regular": "//catalog/postgres/introspect:postgres~19.0~regular.json",
+        "full": "//catalog/postgres/introspect:postgres~19.0~full.json"
+      },
       "18.7": {
         "barebones": "//catalog/postgres/introspect:postgres~18.7~barebones.json",
         "minimal": "//catalog/postgres/introspect:postgres~18.7~minimal.json",
@@ -603,7 +612,7 @@
       },
       {
         "label": "//catalog/postgres/patches:0002-16.0-fix-pgflex-propagate-environment-to-flex-subprocess.patch",
-        "spec": ">=16.0/*"
+        "spec": ">=16.0,<19.0/*"
       },
       {
         "label": "//catalog/postgres/patches:0003-16.0-fix-pgflex-suppress-line-directives.patch",
@@ -623,7 +632,11 @@
       },
       {
         "label": "//catalog/postgres/patches:0006-17.0-hack-remove-execroot-from-CC.patch",
-        "spec": ">=17.*/*"
+        "spec": ">=17.0,<19.0/*"
+      },
+      {
+        "label": "//catalog/postgres/patches:0006-19.0-hack-remove-execroot-from-CC.patch",
+        "spec": ">=19.0/*"
       },
       {
         "label": "//catalog/postgres/patches:0007-16.0-feat-add-build-option-to-disable-contrib-builds.patch",
@@ -643,7 +656,11 @@
       },
       {
         "label": "//catalog/postgres/patches:0007-18.0-feat-add-build-option-to-disable-contrib-builds.patch",
-        "spec": ">=18.0/*"
+        "spec": ">=18.0,<19.0/*"
+      },
+      {
+        "label": "//catalog/postgres/patches:0007-19.0-feat-add-build-option-to-disable-contrib-builds.patch",
+        "spec": ">=19.0/*"
       },
       {
         "label": "//catalog/postgres/patches:0008-16.0-fix-guard-openssl-path-when-not-found.patch",
