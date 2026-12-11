@@ -1,0 +1,22 @@
+{
+  "latest": {
+    "version": "1.1",
+    "description": "Pure SQL functions to handle UUIDs version 7 (see RFC 9562)",
+    "long_description": "Pure SQL functions to use UUIDs v7 in PostgreSQL",
+    "homepage": "https://github.com/dverite/postgres-uuidv7-sql",
+    "license": "PostgreSQL",
+    "repository": {
+      "url": "https://github.com/dverite/postgres-uuidv7-sql"
+    },
+    "ref": "v1.1",
+    "readme": "https://raw.githubusercontent.com/dverite/postgres-uuidv7-sql/v1.1/README.md",
+    "control": {
+      "uuidv7-sql": {
+        "default_version": "1.1",
+        "superuser": false,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}

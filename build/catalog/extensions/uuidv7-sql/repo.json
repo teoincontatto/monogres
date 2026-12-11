@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "dverite",
+      "name": "postgres-uuidv7-sql",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "1.1": {
+      "sha256": "0164d61e8f5dc234d6f3f732f5d5052dce1a898a7f31fcc0e393dd8da4c2acda"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.1": ">=15"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["uuidv7-sql"]
+      }
+    }
+  }
+}

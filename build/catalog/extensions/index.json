@@ -264,6 +264,7 @@
     "unit",
     "unnest_ordinality",
     "url_encode",
+    "uuidv7-sql",
     "vacuum_utils",
     "vchord",
     "vectors",
