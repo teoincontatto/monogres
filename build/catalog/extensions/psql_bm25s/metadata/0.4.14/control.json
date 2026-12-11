@@ -1,0 +1,10 @@
+{
+  "psql_bm25s": {
+    "default_version": "0.4.14",
+    "comment": "PostgreSQL extension for BM25-family lexical retrieval",
+    "module_pathname": "$libdir/psql_bm25s",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false
+  }
+}

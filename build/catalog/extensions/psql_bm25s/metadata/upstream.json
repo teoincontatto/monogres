@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "0.4.14",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/Intelligent-Internet/Evoke",
+      "description": "The fastest PostgreSQL BM25 engine, now support Sparse Semantic Retrieval in the same index.",
+      "license": "Apache-2.0",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}
