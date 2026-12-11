@@ -1,0 +1,10 @@
+{
+  "pg_clickhouse": {
+    "default_version": "0.11",
+    "comment": "Interfaces to query ClickHouse databases from PostgreSQL",
+    "module_pathname": "pg_clickhouse",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}
