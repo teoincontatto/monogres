@@ -54,7 +54,7 @@
             "*": ["libcurl4", "liblz4-1", "libssl3", "libuuid1", "libzstd1"]
           },
           "13": {
-            "*": ["libcurl4t64", "liblz4-1", "libssl3t64", "libuuid1", "libzstd1"]
+            "*": ["libcurl4t64", "liblz4-1", "libssl3", "libuuid1", "libzstd1"]
           }
         }
       }
