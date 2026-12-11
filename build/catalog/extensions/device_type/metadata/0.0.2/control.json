@@ -1,0 +1,9 @@
+{
+  "device_type": {
+    "default_version": "0.0.2",
+    "comment": "An emum type for mobile device types",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}

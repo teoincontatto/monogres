@@ -96,6 +96,7 @@
     "db_info",
     "ddsketch",
     "decoderbufs",
+    "device_type",
     "envvar",
     "extra_window_functions",
     "first_last_agg",

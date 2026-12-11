@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "adjust",
+      "name": "pg-device_type",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "0.0.2": {
+      "sha256": "c23202e32ac88e25b4684690aa2c22ca91834f8c23d45d925942ba27274e6bc5"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.0.2": ">=15"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["device_type"]
+      }
+    }
+  }
+}
