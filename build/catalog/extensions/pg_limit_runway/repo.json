@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "apjapj",
+      "name": "pg_limit_runway",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "0.7.1": {
+      "sha256": "5c92af52822b8697221557b18ad531fe41b1df685dd0ed97b4244e57410195cf"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.7.1": ">=15"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pg_limit_runway"]
+      }
+    }
+  }
+}

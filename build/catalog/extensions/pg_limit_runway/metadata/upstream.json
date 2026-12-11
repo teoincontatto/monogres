@@ -1,0 +1,18 @@
+{
+  "latest": {
+    "version": "0.7.1",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/apjapj/pg_limit_runway",
+      "description": "Every hard limit in a PostgreSQL database, and the date each one is reached",
+      "license": "PostgreSQL",
+      "topics": [
+        "capacity-planning",
+        "monitoring",
+        "postgresql",
+        "postgresql-extension"
+      ],
+      "readme": "README.md"
+    }
+  }
+}

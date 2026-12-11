@@ -1,0 +1,28 @@
+{
+  "latest": {
+    "version": "0.7.1",
+    "description": "What will break next: every hard limit the server can see, most urgent first",
+    "long_description": "Every hard limit in a PostgreSQL database, and the date each one is reached",
+    "homepage": "https://github.com/apjapj/pg_limit_runway",
+    "license": "PostgreSQL",
+    "keywords": [
+      "capacity-planning",
+      "monitoring",
+      "postgresql",
+      "postgresql-extension"
+    ],
+    "repository": {
+      "url": "https://github.com/apjapj/pg_limit_runway"
+    },
+    "ref": "v0.7.1",
+    "readme": "https://raw.githubusercontent.com/apjapj/pg_limit_runway/v0.7.1/README.md",
+    "control": {
+      "pg_limit_runway": {
+        "default_version": "0.7.0",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false
+      }
+    }
+  }
+}

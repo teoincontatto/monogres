@@ -1,0 +1,9 @@
+{
+  "pg_limit_runway": {
+    "default_version": "0.7.0",
+    "comment": "What will break next: every hard limit the server can see, most urgent first",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false
+  }
+}
