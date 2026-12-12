@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "1.0.1",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/datastone-inc/pg_num2int_direct_comp",
+      "description": "PostgreSQL extension pg_num2int_direct_comp directly compares numerics (decimal, numeric, float, and strings) with integral columns for better performance, e.g., numeric parameters and join columns with integral columns...",
+      "license": "MIT",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}

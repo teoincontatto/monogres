@@ -1,0 +1,32 @@
+{
+  "latest": {
+    "version": "1.0.1",
+    "description": "Exact comparison operators for numeric/float and integer types",
+    "long_description": "PostgreSQL extension pg_num2int_direct_comp directly compares numerics (decimal, numeric, float, and strings) with integral columns for better performance, e.g., numeric parameters and join columns with integral columns...",
+    "homepage": "https://github.com/datastone-inc/pg_num2int_direct_comp",
+    "license": "MIT",
+    "maintainers": ["dataStone Inc. <dave.sharpe@datastone.ca>"],
+    "keywords": [
+      "numeric",
+      "float",
+      "integer",
+      "comparison",
+      "operator",
+      "index"
+    ],
+    "repository": {
+      "url": "https://github.com/datastone-inc/pg_num2int_direct_comp"
+    },
+    "ref": "v1.0.1",
+    "readme": "https://raw.githubusercontent.com/datastone-inc/pg_num2int_direct_comp/v1.0.1/README.md",
+    "control": {
+      "pg_num2int_direct_comp": {
+        "default_version": "1.0.1",
+        "module_pathname": "$libdir/pg_num2int_direct_comp",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}

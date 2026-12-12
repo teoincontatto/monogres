@@ -1,0 +1,10 @@
+{
+  "pg_num2int_direct_comp": {
+    "default_version": "1.0.1",
+    "comment": "Exact comparison operators for numeric/float and integer types",
+    "module_pathname": "$libdir/pg_num2int_direct_comp",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}

@@ -168,6 +168,7 @@
     "pg_local_cache",
     "pg_mockable",
     "pg_net",
+    "pg_num2int_direct_comp",
     "pg_partman",
     "pg_permissions",
     "pg_profile",
