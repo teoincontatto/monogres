@@ -1,0 +1,10 @@
+{
+  "currency": {
+    "default_version": "0.0.3",
+    "comment": "Custom PostgreSQL currency type",
+    "requires": ["plpgsql"],
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}

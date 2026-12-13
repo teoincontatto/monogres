@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "name": "ddlx",
+  "url": "https://github.com/lacanoid/pgddl",
+  "sources": {
+    "gh": {
+      "tag": "{upstream_version}",
+      "gh_org": "lacanoid",
+      "name": "pgddl",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{upstream_version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": {
+      "0.32.0": {
+        "upstream_version": "0.32"
+      }
+    }
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.32.0": ">=16"
+      }
+    },
+    "patches": [
+      {
+        "label": "//catalog/extensions/ddlx/patches:0001-0.32-pgsqlpp-majorversion.patch",
+        "spec": ">=0.32.0/*"
+      }
+    ]
+  }
+}

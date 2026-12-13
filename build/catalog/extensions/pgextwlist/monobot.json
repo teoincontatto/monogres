@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "name": "pgextwlist",
+  "url": "https://github.com/dimitri/pgextwlist",
+  "sources": {
+    "gh": {
+      "tag": "v{upstream_version}",
+      "gh_org": "dimitri",
+      "name": "pgextwlist",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{upstream_version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": {
+      "1.20.0": {
+        "upstream_version": "1.20"
+      }
+    }
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.20.0": ">=15"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "preload": ["pgextwlist"]
+      }
+    }
+  }
+}

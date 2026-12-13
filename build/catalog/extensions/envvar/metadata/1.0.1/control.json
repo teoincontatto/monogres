@@ -1,0 +1,10 @@
+{
+  "envvar": {
+    "default_version": "1.0.0",
+    "comment": "Get the value of a server environment variable",
+    "module_pathname": "envvar",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}

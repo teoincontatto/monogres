@@ -1,0 +1,10 @@
+{
+  "pgclone": {
+    "default_version": "4.10.0",
+    "comment": "Clone PostgreSQL databases, schemas, tables, roles and permissions with selective columns, data filtering, data masking/anonymization, async, parallel cloning, materialized views, resume, and conflict resolution, and Oracle-, SQL Server- and MySQL-to-PostgreSQL table cloning (optional OCI / FreeTDS / MySQL client builds)",
+    "module_pathname": "$libdir/pgclone",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false
+  }
+}

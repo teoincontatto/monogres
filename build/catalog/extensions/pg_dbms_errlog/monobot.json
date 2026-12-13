@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "name": "pg_dbms_errlog",
+  "url": "https://github.com/HexaCluster/pg_dbms_errlog",
+  "sources": {
+    "gh": {
+      "tag": "v{upstream_version}",
+      "gh_org": "HexaCluster",
+      "name": "pg_dbms_errlog",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{upstream_version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": {
+      "2.4.0": {
+        "upstream_version": "2.4"
+      }
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "2.4.0": ">=15"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pg_dbms_errlog"],
+        "preload": ["pg_dbms_errlog"]
+      }
+    }
+  }
+}
