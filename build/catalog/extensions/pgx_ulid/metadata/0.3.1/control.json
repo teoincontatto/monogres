@@ -1,0 +1,10 @@
+{
+  "pgx_ulid": {
+    "default_version": "@CARGO_VERSION@",
+    "comment": "ulid type and methods",
+    "module_pathname": "$libdir/pgx_ulid",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false
+  }
+}
