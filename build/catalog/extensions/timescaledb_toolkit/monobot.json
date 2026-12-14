@@ -21,6 +21,11 @@
     }
   },
   "control": {
+    "1.29.0": {
+      "timescaledb_toolkit": {
+        "default_version": "1.29.0"
+      }
+    },
     "1.27.0": {
       "timescaledb_toolkit": {
         "default_version": "1.27.0"
