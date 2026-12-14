@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "name": "pgmemento",
+  "url": "https://github.com/pgMemento/pgMemento",
+  "sources": {
+    "pgxn": {
+      "name": "pgmemento",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "pin": ["0.7.4"]
+  },
+  "about": {
+    "latest": {
+      "license": "LGPL-3.0"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.7.4": ">=16"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pgmemento"]
+      }
+    }
+  }
+}
