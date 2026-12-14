@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "name": "pg_text_semver",
+  "url": "https://github.com/bigsmoke/pg_text_semver",
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "bigsmoke",
+      "name": "pg_text_semver",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": [
+      "1.2.1"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.2.1": ">=16"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "pg_text_semver"
+        ]
+      }
+    }
+  }
+}

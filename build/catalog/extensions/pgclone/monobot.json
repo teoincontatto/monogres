@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "name": "pgclone",
+  "url": "https://github.com/valehdba/pgclone",
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "valehdba",
+      "name": "pgclone",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": ["4.10.0"]
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "4.10.0": ">=15"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pgclone"]
+      }
+    }
+  }
+}

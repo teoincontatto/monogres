@@ -1,0 +1,10 @@
+{
+  "geoip": {
+    "default_version": "0.0.2",
+    "comment": "An IP geolocation extension (a wrapper around the MaxMind GeoLite dataset)",
+    "module_pathname": "$libdir/geoip",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}

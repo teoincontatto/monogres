@@ -1,0 +1,18 @@
+{
+  "latest": {
+    "version": "0.4.0",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/aquameta/meta_triggers",
+      "description": "PostgreSQL Extension: Insert, update and delete triggers that make the meta extension writable",
+      "license": "BSD-2-Clause",
+      "topics": [
+        "aquameta",
+        "postgresql-extension",
+        "system-catalog",
+        "triggers"
+      ],
+      "readme": "README.md"
+    }
+  }
+}

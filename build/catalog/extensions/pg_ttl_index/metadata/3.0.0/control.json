@@ -1,0 +1,10 @@
+{
+  "pg_ttl_index": {
+    "default_version": "3.0.0",
+    "comment": "TTL index extension for automatic data expiration with high-load optimizations",
+    "module_pathname": "$libdir/pg_ttl_index",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}

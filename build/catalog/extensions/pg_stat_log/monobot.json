@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "name": "pg_stat_log",
+  "url": "https://github.com/fabriziomello/pg_stat_log",
+  "sources": {
+    "gh": {
+      "tag": "{upstream_version}",
+      "gh_org": "fabriziomello",
+      "name": "pg_stat_log",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{upstream_version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": {
+      "0.3.0": {
+        "upstream_version": "0.3"
+      }
+    }
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.3.0": ">=18"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pg_stat_log"],
+        "preload": ["pg_stat_log"]
+      }
+    }
+  }
+}
