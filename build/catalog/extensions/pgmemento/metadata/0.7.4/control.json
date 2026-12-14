@@ -1,0 +1,11 @@
+{
+  "pgmemento": {
+    "default_version": "0.7.4",
+    "comment": "Audit trail with schema versioning for PostgreSQL using transaction-based logging",
+    "module_pathname": "$libdir/pgmemento",
+    "superuser": false,
+    "trusted": false,
+    "relocatable": false,
+    "schema": "pgmemento"
+  }
+}
