@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "0.3.6",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/neondatabase/pg_embedding",
+      "description": "Hierarchical Navigable Small World (HNSW) algorithm for vector similarity search in PostgreSQL",
+      "license": "Apache-2.0",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}
