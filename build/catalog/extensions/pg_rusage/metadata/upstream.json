@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "1.0.0",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/michaelpq/pg_plugins",
+      "description": "Gathering of template plugins for PostgreSQL: background workers, logical replication things, etc.",
+      "license": "NOASSERTION",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "blackhole": {
+    "default_version": "1.0",
+    "comment": "Minimal Extension Template",
+    "module_pathname": "$libdir/blackhole",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  },
+  "blackhole_am": {
+    "default_version": "1.0",
+    "comment": "template table AM eating all data",
+    "module_pathname": "$libdir/blackhole_am",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  },
+  "blackhole_cplusplus": {
+    "default_version": "1.0",
+    "comment": "Minimal Extension Template in C++",
+    "module_pathname": "$libdir/blackhole_cplusplus",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  },
+  "compression_test": {
+    "default_version": "1.0",
+    "comment": "Utilities for various compression algorithms",
+    "module_pathname": "$libdir/compression_test",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  },
+  "custom_wal": {
+    "default_version": "1.0",
+    "comment": "Generate custom WAL records",
+    "module_pathname": "$libdir/custom_wal",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  },
+  "hint_parser": {
+    "default_version": "1.0",
+    "comment": "Query hint parser",
+    "module_pathname": "$libdir/hint_parser",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  },
+  "hmac_funcs": {
+    "default_version": "1.0",
+    "comment": "HMAC functions",
+    "module_pathname": "$libdir/hmac_funcs",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  },
+  "lwlock_test": {
+    "default_version": "1.0",
+    "comment": "lwlock_test - Tests for LWLocks",
+    "module_pathname": "$libdir/lwlock_test",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  },
+  "mcxtalloc_test": {
+    "default_version": "1.0",
+    "comment": "Minimal Extension Template",
+    "module_pathname": "$libdir/mcxtalloc_test",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  },
+  "overflow": {
+    "default_version": "1.0",
+    "comment": "Overflow checks",
+    "module_pathname": "$libdir/overflow",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  },
+  "pg_fix_truncation": {
+    "default_version": "1.0",
+    "comment": "pg_fix_truncation - Fix truncation of corrupted FSM files",
+    "module_pathname": "$libdir/pg_fix_truncation",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  },
+  "pg_rusage": {
+    "default_version": "1.0",
+    "comment": "CPU measurements",
+    "module_pathname": "$libdir/pg_rusage",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  },
+  "pg_sasl_prepare": {
+    "default_version": "1.0",
+    "comment": "SASLprepare for UTF-8 strings",
+    "module_pathname": "$libdir/pg_sasl_prepare",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  },
+  "pg_statvfs": {
+    "default_version": "1.0",
+    "comment": "Wrapper for system call statvfs()",
+    "module_pathname": "$libdir/pg_statvfs",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  },
+  "pg_swap_pages": {
+    "default_version": "1.0",
+    "comment": "Swap relation pages at WAL replay -- can corrupt system",
+    "module_pathname": "$libdir/pg_swap_pages",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  },
+  "pgmpc": {
+    "default_version": "0.1.0",
+    "comment": "pgmpc - mpd client for PostgreSQL",
+    "module_pathname": "$libdir/pgmpc",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  },
+  "scram_utils": {
+    "default_version": "1.0",
+    "comment": "Set of tools for SCRAM authetication",
+    "module_pathname": "$libdir/scram_utils",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  },
+  "signal_rmgr": {
+    "default_version": "1.0",
+    "comment": "signal_rmgr - send signals through WAL",
+    "module_pathname": "$libdir/signal_rmgr",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  },
+  "wal_utils": {
+    "default_version": "1.0",
+    "comment": "Set of tools for WAL data",
+    "module_pathname": "$libdir/wal_utils",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}

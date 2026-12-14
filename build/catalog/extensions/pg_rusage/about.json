@@ -1,0 +1,160 @@
+{
+  "latest": {
+    "version": "1.0.0",
+    "description": "CPU measurements",
+    "long_description": "Gathering of template plugins for PostgreSQL: background workers, logical replication things, etc.",
+    "homepage": "https://github.com/michaelpq/pg_plugins",
+    "license": "PostgreSQL",
+    "maintainers": ["Michael Paquier <michael@paquier.xyz>"],
+    "keywords": [
+      "music",
+      "player",
+      "daemon",
+      "mpd",
+      "control",
+      "playlist",
+      "song",
+      "list"
+    ],
+    "repository": {
+      "url": "https://github.com/michaelpq/pg_plugins"
+    },
+    "ref": "ae57c1f3df697fb942f4576f873a655187193ace",
+    "readme": "https://raw.githubusercontent.com/michaelpq/pg_plugins/ae57c1f3df697fb942f4576f873a655187193ace/README.md",
+    "control": {
+      "blackhole": {
+        "default_version": "1.0",
+        "module_pathname": "$libdir/blackhole",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      },
+      "blackhole_am": {
+        "default_version": "1.0",
+        "module_pathname": "$libdir/blackhole_am",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      },
+      "blackhole_cplusplus": {
+        "default_version": "1.0",
+        "module_pathname": "$libdir/blackhole_cplusplus",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      },
+      "compression_test": {
+        "default_version": "1.0",
+        "module_pathname": "$libdir/compression_test",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      },
+      "custom_wal": {
+        "default_version": "1.0",
+        "module_pathname": "$libdir/custom_wal",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      },
+      "hint_parser": {
+        "default_version": "1.0",
+        "module_pathname": "$libdir/hint_parser",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      },
+      "hmac_funcs": {
+        "default_version": "1.0",
+        "module_pathname": "$libdir/hmac_funcs",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      },
+      "lwlock_test": {
+        "default_version": "1.0",
+        "module_pathname": "$libdir/lwlock_test",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      },
+      "mcxtalloc_test": {
+        "default_version": "1.0",
+        "module_pathname": "$libdir/mcxtalloc_test",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      },
+      "overflow": {
+        "default_version": "1.0",
+        "module_pathname": "$libdir/overflow",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      },
+      "pg_fix_truncation": {
+        "default_version": "1.0",
+        "module_pathname": "$libdir/pg_fix_truncation",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      },
+      "pg_rusage": {
+        "default_version": "1.0",
+        "module_pathname": "$libdir/pg_rusage",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      },
+      "pg_sasl_prepare": {
+        "default_version": "1.0",
+        "module_pathname": "$libdir/pg_sasl_prepare",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      },
+      "pg_statvfs": {
+        "default_version": "1.0",
+        "module_pathname": "$libdir/pg_statvfs",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      },
+      "pg_swap_pages": {
+        "default_version": "1.0",
+        "module_pathname": "$libdir/pg_swap_pages",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      },
+      "pgmpc": {
+        "default_version": "0.1.0",
+        "module_pathname": "$libdir/pgmpc",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      },
+      "scram_utils": {
+        "default_version": "1.0",
+        "module_pathname": "$libdir/scram_utils",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      },
+      "signal_rmgr": {
+        "default_version": "1.0",
+        "module_pathname": "$libdir/signal_rmgr",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      },
+      "wal_utils": {
+        "default_version": "1.0",
+        "module_pathname": "$libdir/wal_utils",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}
