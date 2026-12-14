@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "name": "pg_embedding",
+  "url": "https://github.com/neondatabase/pg_embedding",
+  "sources": {
+    "gh": {
+      "tag": "{version}",
+      "gh_org": "neondatabase",
+      "name": "pg_embedding",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": [
+      "0.3.6"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "Apache-2.0"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.3.6": ">=16"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "embedding"
+        ]
+      }
+    }
+  }
+}

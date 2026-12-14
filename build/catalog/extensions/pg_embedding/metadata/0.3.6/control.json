@@ -1,0 +1,10 @@
+{
+  "embedding": {
+    "default_version": "0.3.6",
+    "comment": "Vector similarity search with the HNSW algorithm",
+    "module_pathname": "$libdir/embedding",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}
