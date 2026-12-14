@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "2.3.0",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/ohmu/pgmemcache",
+      "description": "PostgreSQL memcache functions",
+      "license": "MIT",
+      "topics": [],
+      "readme": "README.rst"
+    }
+  }
+}

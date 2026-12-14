@@ -1,0 +1,23 @@
+{
+  "latest": {
+    "version": "2.3.0",
+    "description": "memcached interface",
+    "long_description": "PostgreSQL memcache functions",
+    "homepage": "https://github.com/ohmu/pgmemcache",
+    "license": "MIT",
+    "repository": {
+      "url": "https://github.com/ohmu/pgmemcache"
+    },
+    "ref": "2.3.0",
+    "readme": "https://raw.githubusercontent.com/ohmu/pgmemcache/2.3.0/README.rst",
+    "control": {
+      "pgmemcache": {
+        "default_version": "2.3.0",
+        "module_pathname": "$libdir/pgmemcache",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}
