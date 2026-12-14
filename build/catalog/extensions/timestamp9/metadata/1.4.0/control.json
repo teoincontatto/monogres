@@ -1,0 +1,10 @@
+{
+  "timestamp9": {
+    "default_version": "1.4.0",
+    "comment": "timestamp nanosecond resolution",
+    "module_pathname": "$libdir/timestamp9",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}
