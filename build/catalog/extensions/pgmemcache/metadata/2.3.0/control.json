@@ -1,0 +1,10 @@
+{
+  "pgmemcache": {
+    "default_version": "__short_ver__",
+    "comment": "memcached interface",
+    "module_pathname": "$libdir/pgmemcache",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}

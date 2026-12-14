@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "name": "pgmemcache",
+  "url": "https://github.com/ohmu/pgmemcache",
+  "sources": {
+    "gh": {
+      "tag": "{version}",
+      "gh_org": "ohmu",
+      "name": "pgmemcache",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": ["2.3.0"]
+  },
+  "control": {
+    "2.3.0": {
+      "pgmemcache": {
+        "default_version": "2.3.0"
+      }
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "2.3.0": ">=16"
+      }
+    },
+    "deps": {
+      "buildtime": {
+        "debian": {
+          "12": {
+            "*": ["libmemcached-dev", "libsasl2-dev"]
+          },
+          "13": {
+            "*": ["libmemcached-dev", "libsasl2-dev"]
+          }
+        }
+      },
+      "runtime": {
+        "debian": {
+          "12": {
+            "*": ["libmemcached11", "libsasl2-2"]
+          },
+          "13": {
+            "*": ["libmemcached11t64", "libsasl2-2"]
+          }
+        }
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pgmemcache"]
+      },
+      "test_overrides": {
+        "regress": {
+          "exclude": true
+        }
+      }
+    }
+  }
+}
