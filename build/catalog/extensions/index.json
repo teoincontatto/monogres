@@ -167,6 +167,7 @@
     "pg_json_utils",
     "pg_jsonschema",
     "pg_kpart",
+    "pg_lion",
     "pg_local_cache",
     "pg_mockable",
     "pg_net",

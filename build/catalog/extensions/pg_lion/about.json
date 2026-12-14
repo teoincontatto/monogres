@@ -1,0 +1,56 @@
+{
+  "latest": {
+    "version": "0.3.0",
+    "description": "roaring bitmap inverted index access method",
+    "long_description": "pg_lion is a new inverted index for PostgreSQL that accelerates counting, filtering and GROUP BY queries significantly.",
+    "homepage": "https://pgxn.org/dist/pg_lion/0.3.0/",
+    "license": "PostgreSQL",
+    "maintainers": ["Chinmay Kanchi <cgkanchi@gmail.com>"],
+    "keywords": [
+      "index",
+      "access method",
+      "bitmap",
+      "roaring",
+      "inverted index",
+      "analytics",
+      "count",
+      "vector",
+      "nearest neighbour",
+      "htap",
+      "htap-database",
+      "postgres",
+      "postgresql",
+      "postgresql-database",
+      "postgresql-extension",
+      "roaring-bitmaps"
+    ],
+    "repository": {
+      "url": "https://github.com/cgkanchi/pg_lion"
+    },
+    "ref": "v0.3.0",
+    "readme": "https://raw.githubusercontent.com/cgkanchi/pg_lion/v0.3.0/README.md",
+    "control": {
+      "pg_lion": {
+        "default_version": "0.3.0",
+        "module_pathname": "$libdir/pg_lion",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      },
+      "pg_lion_citext": {
+        "default_version": "0.3.0",
+        "requires": ["pg_lion", "citext"],
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      },
+      "pg_lion_vector": {
+        "default_version": "0.3.0",
+        "requires": ["pg_lion", "vector"],
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}
