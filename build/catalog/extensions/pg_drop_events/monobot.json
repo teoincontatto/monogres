@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "name": "pg_drop_events",
+  "url": "https://github.com/bolajiwahab/pg_drop_events",
+  "sources": {
+    "gh": {
+      "tag": "{version}",
+      "gh_org": "bolajiwahab",
+      "name": "pg_drop_events",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": [
+      "0.1.0"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.1.0": ">=16"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "pg_drop_events"
+        ],
+        "cascade": true
+      }
+    }
+  }
+}
