@@ -1,0 +1,26 @@
+{
+  "pg_lion": {
+    "default_version": "0.3.0",
+    "comment": "roaring bitmap inverted index access method",
+    "module_pathname": "$libdir/pg_lion",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  },
+  "pg_lion_citext": {
+    "default_version": "0.3.0",
+    "comment": "lion index operator class for citext (case-insensitive equality)",
+    "requires": ["pg_lion", "citext"],
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  },
+  "pg_lion_vector": {
+    "default_version": "0.3.0",
+    "comment": "lionvec: a nearest-neighbour index for pgvector's vector and halfvec types, filtered by lion indexes",
+    "requires": ["pg_lion", "vector"],
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "latest": {
+    "version": "0.3.0",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/cgkanchi/pg_lion",
+      "description": "pg_lion is a new inverted index for PostgreSQL that accelerates counting, filtering and GROUP BY queries significantly.",
+      "homepage": "https://pgxn.org/dist/pg_lion/0.3.0/",
+      "license": "PostgreSQL",
+      "topics": [
+        "htap",
+        "htap-database",
+        "inverted-index",
+        "postgres",
+        "postgresql",
+        "postgresql-database",
+        "postgresql-extension",
+        "roaring-bitmaps"
+      ],
+      "readme": "README.md"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "name": "pg_lion",
+  "url": "https://github.com/cgkanchi/pg_lion",
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "cgkanchi",
+      "name": "pg_lion",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": [
+      "0.3.0"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.3.0": ">=16"
+      }
+    },
+    "test_ext": {
+      "requires": [
+        "citext",
+        "pgvector"
+      ],
+      "smoke": {
+        "extensions": [
+          "pg_lion",
+          "pg_lion_citext",
+          "pg_lion_vector"
+        ],
+        "cascade": true
+      }
+    }
+  }
+}
