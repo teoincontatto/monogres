@@ -1,0 +1,39 @@
+{
+  "latest": {
+    "version": "0.1.11",
+    "description": "pg_when:  Created by pgrx",
+    "long_description": "Just say when.",
+    "homepage": "https://github.com/frectonz/pg-when",
+    "license": "MIT",
+    "maintainers": ["Fraol Lemecha <fraol0912@gmail.com>"],
+    "keywords": [
+      "pgrx",
+      "timestamp",
+      "rust",
+      "date-parsing",
+      "datetime",
+      "natural-language-processing",
+      "parser",
+      "postgres",
+      "postgresql",
+      "postgresql-extension",
+      "rust-lang",
+      "sql",
+      "time-parsing"
+    ],
+    "repository": {
+      "url": "https://github.com/frectonz/pg-when"
+    },
+    "ref": "0.1.11",
+    "readme": "https://raw.githubusercontent.com/frectonz/pg-when/0.1.11/README.md",
+    "control": {
+      "pg_when": {
+        "default_version": "0.1.11",
+        "module_pathname": "$libdir/pg_when",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false
+      }
+    }
+  }
+}

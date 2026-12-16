@@ -1,0 +1,10 @@
+{
+  "pg_when": {
+    "default_version": "@CARGO_VERSION@",
+    "comment": "pg_when:  Created by pgrx",
+    "module_pathname": "$libdir/pg_when",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false
+  }
+}
