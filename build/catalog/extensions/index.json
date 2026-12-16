@@ -210,6 +210,7 @@
     "pg_uuidv7",
     "pg_variables",
     "pg_wait_sampling",
+    "pg_when",
     "pg_xxhash",
     "pgagent",
     "pgaudit",

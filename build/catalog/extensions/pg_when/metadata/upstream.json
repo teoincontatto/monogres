@@ -1,0 +1,27 @@
+{
+  "latest": {
+    "version": "0.1.11",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/frectonz/pg-when",
+      "description": "Just say when.",
+      "license": "MIT",
+      "topics": [
+        "date-parsing",
+        "datetime",
+        "natural-language-processing",
+        "parser",
+        "pgrx",
+        "postgres",
+        "postgresql",
+        "postgresql-extension",
+        "rust",
+        "rust-lang",
+        "sql",
+        "time-parsing",
+        "timestamp"
+      ],
+      "readme": "README.md"
+    }
+  }
+}
