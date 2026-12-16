@@ -1,0 +1,10 @@
+{
+  "pg_parquet": {
+    "default_version": "@CARGO_VERSION@",
+    "comment": "copy data between Postgres and Parquet",
+    "module_pathname": "$libdir/pg_parquet",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false
+  }
+}
