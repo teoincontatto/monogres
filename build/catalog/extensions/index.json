@@ -117,6 +117,7 @@
     "inetrange",
     "ip4r",
     "is_jsonb_valid",
+    "jev",
     "jsonb_deep_sum",
     "jsquery",
     "jx_io",

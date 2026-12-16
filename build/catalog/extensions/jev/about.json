@@ -1,0 +1,34 @@
+{
+  "latest": {
+    "version": "0.2.1",
+    "description": "Natural-language WHERE clauses without indexes, powered by TypeSafe Jev (System One)",
+    "long_description": "Ask your Postgres tables questions in plain language. A PostgreSQL extension powered by TypeSafe's Jev.",
+    "homepage": "https://pgjev.com",
+    "license": "PostgreSQL",
+    "maintainers": ["Zachi <me@zachi.dev>"],
+    "keywords": [
+      "ai",
+      "llm",
+      "semantic search",
+      "fuzzy",
+      "classification",
+      "typesafe",
+      "plpython"
+    ],
+    "repository": {
+      "url": "https://github.com/realZachi/pg-jev"
+    },
+    "ref": "v0.2.1",
+    "readme": "https://raw.githubusercontent.com/realZachi/pg-jev/v0.2.1/README.md",
+    "control": {
+      "jev": {
+        "default_version": "0.2.1",
+        "requires": ["plpython3u"],
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false,
+        "schema": "public"
+      }
+    }
+  }
+}
