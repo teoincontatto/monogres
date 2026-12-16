@@ -280,6 +280,7 @@
     "unnest_ordinality",
     "url_encode",
     "vacuum_utils",
+    "vasco",
     "vchord",
     "vchord_bm25",
     "vectors",
