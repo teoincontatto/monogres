@@ -243,6 +243,7 @@
     "plpgsql_check",
     "plprofiler",
     "plproxy",
+    "plprql",
     "plsh",
     "plxslt",
     "postgis",
