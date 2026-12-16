@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "name": "fio",
+  "url": "https://github.com/csimsek/pgsql-fio",
+  "sources": {
+    "gh": {
+      "tag": "{commit}",
+      "gh_org": "csimsek",
+      "name": "pgsql-fio",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{commit}",
+      "url": "https://github.com/{gh_org}/{name}/archive/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": {
+      "1.0": {
+        "commit": "f434f76ef874b885ce35bf552d0df42fc9ff7fc6"
+      }
+    }
+  },
+  "about": {
+    "latest": {
+      "license": "BSD-3-Clause"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.0": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "fio"
+        ]
+      }
+    }
+  }
+}

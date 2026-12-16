@@ -1,0 +1,23 @@
+{
+  "latest": {
+    "version": "1.0",
+    "description": "PostgreSQL FS I/O Functions",
+    "long_description": "PostgreSQL File I/O Functions",
+    "homepage": "https://github.com/csimsek/pgsql-fio",
+    "license": "BSD-3-Clause",
+    "repository": {
+      "url": "https://github.com/csimsek/pgsql-fio"
+    },
+    "ref": "f434f76ef874b885ce35bf552d0df42fc9ff7fc6",
+    "readme": "https://raw.githubusercontent.com/csimsek/pgsql-fio/f434f76ef874b885ce35bf552d0df42fc9ff7fc6/README.md",
+    "control": {
+      "fio": {
+        "default_version": "1.0",
+        "module_pathname": "$libdir/fio",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}
