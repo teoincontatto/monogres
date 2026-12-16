@@ -104,6 +104,7 @@ def build_options(
         option_set,
         build_options_metadata,
         prefix_distro = DEFAULT_PREFIX_DISTRO,
+        contrib_in_every_set = None,
         debug = False):
     """
     Computes Postgres build options and auto-feature settings.
@@ -116,6 +117,10 @@ def build_options(
             options to their compatible PG version constraints spec.
         prefix_distro (str): The base prefix path for the distro install
             (defaults to `DEFAULT_PREFIX_DISTRO`).
+        contrib_in_every_set (bool): Whether the option sets that do not name
+            `contrib` build it all the same. `None` decides it from `version`
+            as a PostgreSQL one, so a flavor with versions of its own has to
+            pass it.
         debug (bool): If `True`, prints debug messages when build options are
             incompatible with the given Postgre version.
 
@@ -140,6 +145,15 @@ def build_options(
     )
 
     options["prefix_distro"] = "%s/%s" % (prefix_distro, version)
+
+    # PostgreSQL's own TAP suites need contrib (amcheck, test_decoding, hstore,
+    # pg_prewarm), whatever the option set. The Meson build has it in every set:
+    # its `contrib` option is on unless turned off. The make build has it only
+    # when asked. No image ships it either way: `runtime_tree.bzl` carves it out.
+    if contrib_in_every_set == None:
+        contrib_in_every_set = build_system(version) == "make"
+    if contrib_in_every_set:
+        options.setdefault("contrib", "true")
 
     return options, auto_features
 

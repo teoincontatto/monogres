@@ -148,6 +148,10 @@ _DROPPED_OPTIONS = {
         "`make_install_target_for`. PG's autoconf has no `--with-contrib` " +
         "flag."
     ),
+    "overlay_contrib": (
+        "[OOB] whether `pg_build_make` runs its PGXS pass over the overlay " +
+        "contribs (`extra_sources`). Follows `contrib` unless `false`."
+    ),
     "docs": (
         "[OOB] make-target level: `world-bin` (PG 14+'s 'everything except " +
         "docs') is used when contrib=true; `all` is used when " +

@@ -59,6 +59,7 @@ def build_options(version, option_set, build_options_metadata, debug = False):
         option_set,
         build_options_metadata,
         prefix_distro = PREFIX_DISTRO,
+        contrib_in_every_set = False,
         debug = debug,
     )
 

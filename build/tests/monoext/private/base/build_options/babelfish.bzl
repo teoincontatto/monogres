@@ -141,6 +141,24 @@ def _full_set_contrib_true_test_impl(ctx):
 
 full_set_contrib_true_test = unittest.make(_full_set_contrib_true_test_impl)
 
+def _overlay_contrib_test_impl(ctx):
+    """Every set builds contrib; the small ones leave the overlay out."""
+    env = unittest.begin(ctx)
+
+    for option_set in ("barebones", "minimal"):
+        options, _ = build_options("5.6", option_set, _EMPTY_METADATA)
+        asserts.equals(env, "true", options["contrib"])
+        asserts.equals(env, "false", options["overlay_contrib"])
+
+    for option_set in ("regular", "full"):
+        options, _ = build_options("5.6", option_set, _EMPTY_METADATA)
+        asserts.equals(env, "true", options["contrib"])
+        asserts.false(env, "overlay_contrib" in options)
+
+    return unittest.end(env)
+
+overlay_contrib_test = unittest.make(_overlay_contrib_test_impl)
+
 # --- Babelfish-specific invariants -----------------------------------------
 
 def _prefix_distro_per_version_test_impl(ctx):
@@ -242,6 +260,7 @@ TEST_SUITE_TESTS = dict(
     injection_points_gated_on_5_0 = injection_points_gated_on_5_0_test,
     minimal_set = minimal_set_test,
     option_sets_constants = option_sets_constants_test,
+    overlay_contrib = overlay_contrib_test,
     prefix_distro_per_version = prefix_distro_per_version_test,
     regular_set = regular_set_test,
     uuid_ossp_override = uuid_ossp_override_test,

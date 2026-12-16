@@ -2096,15 +2096,22 @@ def pg_build_make(
     # `<name>.tar` / `<name>.log` / `<name>.introspect.json` so file-label
     # consumers (the `:logs` alias, the `:introspect` filegroup) keep resolving.
     #
-    # The `contrib` build option gates both the PG `world-bin` make targets and
-    # the overlay PGXS pass; resolve it once here for the genrule's shell guard
-    # and the `_install_tree` binary list below.
+    # The `contrib` build option gates the PG `world-bin` make targets, the
+    # `_install_tree` binary list below and, unless `overlay_contrib` turns it
+    # off on its own, the overlay PGXS pass.
     contrib_value = build_options.get("contrib")
     contrib_enabled = (
         contrib_value == True or
         (type(
             contrib_value,
         ) == "string" and contrib_value.lower() in ("enabled", "true"))
+    )
+
+    # The genrule's shell guard, `CONTRIB_ENABLED`, is about the overlay pass
+    # alone. It keeps its name and wording because they are part of the action
+    # key of every make build.
+    overlay_contrib_enabled = (
+        contrib_enabled and build_options.get("overlay_contrib") != "false"
     )
 
     # The test-enabled build variant flips tap_tests=enabled; gate the libpq TAP
@@ -2128,7 +2135,7 @@ def pg_build_make(
         sysroot_tar = sysroot_tar,
         exec_sysroot_tar = exec_sysroot_tar,
         prefix = prefix,
-        contrib_enabled = contrib_enabled,
+        contrib_enabled = overlay_contrib_enabled,
         tap_tests_enabled = tap_tests_enabled,
         introspect_synth_script = introspect_synth_script,
         antlr_cpp_runtime_srcs = antlr_cpp_runtime_srcs,

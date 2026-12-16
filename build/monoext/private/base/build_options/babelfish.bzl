@@ -14,7 +14,7 @@ rather than `pg_build` (Meson-based). The option vocabulary still mirrors
 `pg.bzl` — the values are translated to autoconf flags by
 `configure_args.bzl::to_configure_args` at build time.
 
-This module wraps `pg.bzl::build_options` and applies two post-merge overrides:
+This module wraps `pg.bzl::build_options` and applies these post-merge overrides:
 
 - `prefix_distro = "/babelfish/<version>"` — embedded in `pg_config.h` via
   `--prefix` (the autoconf+make build does not have a separate `prefix_distro`
@@ -23,6 +23,9 @@ This module wraps `pg.bzl::build_options` and applies two post-merge overrides:
 - `uuid = "ossp"` (when `uuid` is in the merged options) — Babelfish documents
   `--with-uuid=ossp` in `INSTALL.md`. The override is conditional so option sets
   that omit `uuid` (e.g. `barebones`) are not affected.
+- `contrib = "true"` with `overlay_contrib = "false"` in the option sets that do
+  not name contrib (`barebones`, `minimal`) — they build PostgreSQL's contrib,
+  not the Babelfish extensions.
 """
 
 load(
@@ -73,6 +76,8 @@ def build_options(version, option_set, build_options_metadata, debug = False):
         option_set,
         build_options_metadata,
         prefix_distro = PREFIX_DISTRO,
+        # Named below instead, together with what stays out of it.
+        contrib_in_every_set = False,
         debug = debug,
     )
 
@@ -90,6 +95,13 @@ def build_options(version, option_set, build_options_metadata, debug = False):
     # with the `-I<sysroot>/usr/include/libxml2` flag that PGXS picks up.
     # Without this, the post-install PGXS pass fails on missing libxml headers.
     options["libxml"] = "enabled"
+
+    # The option sets that do not name contrib build PostgreSQL's all the same:
+    # its TAP suites need it (see `pg.bzl`). Nothing there needs the overlay
+    # contribs (`babelfishpg_*`), and no image of these sets ships them.
+    if "contrib" not in options:
+        options["contrib"] = "true"
+        options["overlay_contrib"] = "false"
 
     return options, auto_features
 

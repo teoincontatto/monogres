@@ -84,6 +84,10 @@ def build_options(version, option_set, build_options_metadata, debug = False):
         option_set,
         build_options_metadata,
         prefix_distro = PREFIX_DISTRO,
+        # Its introspection lists the small sets without contrib. Turn this on
+        # only together with regenerating it: the carve reads it, and would
+        # otherwise leave contrib in what they ship.
+        contrib_in_every_set = False,
         debug = debug,
     )
 

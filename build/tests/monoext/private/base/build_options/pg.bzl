@@ -142,6 +142,31 @@ def _full_set_contrib_true_test_impl(ctx):
 
 full_set_contrib_true_test = unittest.make(_full_set_contrib_true_test_impl)
 
+def _contrib_in_every_set_test_impl(ctx):
+    """A make build has contrib in every set; a Meson one leaves it to Meson."""
+    env = unittest.begin(ctx)
+
+    for option_set in OPTION_SETS:
+        options, _ = build_options("15.20", option_set, _EMPTY_METADATA)
+        asserts.equals(env, "true", options["contrib"])
+
+    for option_set in ("barebones", "minimal"):
+        options, _ = build_options("16.0", option_set, _EMPTY_METADATA)
+        asserts.false(env, "contrib" in options)
+
+        # A flavor whose own version reads as an old PostgreSQL one.
+        options, _ = build_options(
+            "5.0",
+            option_set,
+            _EMPTY_METADATA,
+            contrib_in_every_set = False,
+        )
+        asserts.false(env, "contrib" in options)
+
+    return unittest.end(env)
+
+contrib_in_every_set_test = unittest.make(_contrib_in_every_set_test_impl)
+
 # --- metadata version-gating -----------------------------------------------
 
 def _version_incompatible_option_is_dropped_test_impl(ctx):
@@ -222,6 +247,7 @@ TEST_SUITE_NAME = "pg"
 TEST_SUITE_TESTS = dict(
     barebones_set = barebones_set_test,
     build_system = build_system_test,
+    contrib_in_every_set = contrib_in_every_set_test,
     full_set_auto_features_enabled = full_set_auto_features_enabled_test,
     full_set_contrib_true = full_set_contrib_true_test,
     minimal_set = minimal_set_test,

@@ -45,6 +45,9 @@ def _barebones_set_test_impl(ctx):
     asserts.equals(env, "false", options["rpath"])
     asserts.equals(env, "/usr/share/zoneinfo", options["system_tzdata"])
 
+    # contrib stays unnamed, whatever PostgreSQL the version looks like
+    asserts.false(env, "contrib" in options)
+
     # no option set labels the version: base.bzl renders that label
     asserts.false(env, "extra_version" in options)
 
