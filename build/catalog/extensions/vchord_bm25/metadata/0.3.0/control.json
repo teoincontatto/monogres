@@ -1,0 +1,11 @@
+{
+  "vchord_bm25": {
+    "default_version": "@CARGO_VERSION@",
+    "comment": "vchord_bm25: A postgresql extension for bm25 ranking algorithm",
+    "module_pathname": "$libdir/vchord_bm25",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false,
+    "schema": "bm25_catalog"
+  }
+}

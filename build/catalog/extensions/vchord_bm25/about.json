@@ -1,0 +1,24 @@
+{
+  "latest": {
+    "version": "0.3.0",
+    "description": "vchord_bm25: A postgresql extension for bm25 ranking algorithm",
+    "long_description": "Native BM25 Ranking Index in PostgreSQL",
+    "homepage": "https://github.com/supervc-stack/VectorChord-bm25",
+    "license": "AGPL-3.0-only OR Elastic-2.0",
+    "repository": {
+      "url": "https://github.com/supervc-stack/VectorChord-bm25"
+    },
+    "ref": "0.3.0",
+    "readme": "https://raw.githubusercontent.com/supervc-stack/VectorChord-bm25/0.3.0/README.md",
+    "control": {
+      "vchord_bm25": {
+        "default_version": "0.3.0",
+        "module_pathname": "$libdir/vchord_bm25",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false,
+        "schema": "bm25_catalog"
+      }
+    }
+  }
+}

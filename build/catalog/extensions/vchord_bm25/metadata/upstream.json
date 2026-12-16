@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "0.3.0",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/supervc-stack/VectorChord-bm25",
+      "description": "Native BM25 Ranking Index in PostgreSQL",
+      "license": "NOASSERTION",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}

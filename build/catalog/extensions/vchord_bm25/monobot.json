@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "name": "vchord_bm25",
+  "url": "https://github.com/tensorchord/VectorChord-bm25",
+  "sources": {
+    "gh": {
+      "tag": "{version}",
+      "gh_org": "tensorchord",
+      "name": "VectorChord-bm25",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": ["0.3.0"]
+  },
+  "control": {
+    "0.3.0": {
+      "vchord_bm25": {
+        "default_version": "0.3.0"
+      }
+    }
+  },
+  "about": {
+    "latest": {
+      "license": "AGPL-3.0-only OR Elastic-2.0"
+    }
+  },
+  "metadata": {
+    "build_system": "pgrx",
+    "sql_source": "sql/install/vchord_bm25--{version}.sql",
+    "compatible_with": {
+      "postgres": {
+        "0.3.0": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["vchord_bm25"]
+      }
+    }
+  }
+}
