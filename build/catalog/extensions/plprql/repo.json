@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "kaspermarstal",
+      "name": "plprql",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "18.0.2": {
+      "sha256": "499d023cd881c12660638e8c085c65496a756c775b8181d02a130632f1fa512c"
+    }
+  },
+  "metadata": {
+    "build_system": "pgrx",
+    "crate_dir": "plprql",
+    "compatible_with": {
+      "postgres": {
+        "18.0.2": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["plprql"]
+      }
+    }
+  }
+}
