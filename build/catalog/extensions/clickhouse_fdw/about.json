@@ -1,0 +1,31 @@
+{
+  "latest": {
+    "version": "1.4.0",
+    "description": "foreign-data wrapper for remote ClickHouse servers",
+    "long_description": "ClickHouse FDW for PostgreSQL",
+    "homepage": "https://github.com/ildus/clickhouse_fdw",
+    "license": "Apache-2.0",
+    "keywords": [
+      "binary",
+      "clickhouse",
+      "fdw",
+      "http",
+      "postgresql",
+      "pushdown"
+    ],
+    "repository": {
+      "url": "https://github.com/ildus/clickhouse_fdw"
+    },
+    "ref": "1.4.0",
+    "readme": "https://raw.githubusercontent.com/ildus/clickhouse_fdw/1.4.0/README.md",
+    "control": {
+      "clickhouse_fdw": {
+        "default_version": "1.4",
+        "module_pathname": "$libdir/clickhouse_fdw",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}
