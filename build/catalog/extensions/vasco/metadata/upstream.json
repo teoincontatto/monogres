@@ -1,0 +1,21 @@
+{
+  "latest": {
+    "version": "0.1.0",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/Florents-Tselai/vasco",
+      "description": "Maximal Information Coefficient (MIC) Extension for Postgres",
+      "license": "GPL-3.0",
+      "topics": [
+        "correlation-coefficient",
+        "maximal-information-coefficient",
+        "postgres",
+        "postgresql-extension",
+        "similarity",
+        "vector-similarity",
+        "vectors"
+      ],
+      "readme": "README.md"
+    }
+  }
+}

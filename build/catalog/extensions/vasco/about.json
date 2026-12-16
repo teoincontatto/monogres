@@ -1,0 +1,35 @@
+{
+  "latest": {
+    "version": "0.1.0",
+    "description": "vasco: discover hidden correlations in your data",
+    "long_description": "Maximal Information Coefficient (MIC) Extension for Postgres",
+    "homepage": "https://github.com/Florents-Tselai/vasco",
+    "license": "GPL-3.0",
+    "maintainers": ["Florents Tselai <florents.tselai@gmail.com>"],
+    "keywords": [
+      "statistics",
+      "correlation",
+      "correlation-coefficient",
+      "maximal-information-coefficient",
+      "postgres",
+      "postgresql-extension",
+      "similarity",
+      "vector-similarity",
+      "vectors"
+    ],
+    "repository": {
+      "url": "https://github.com/Florents-Tselai/vasco"
+    },
+    "ref": "v0.1.0",
+    "readme": "https://raw.githubusercontent.com/Florents-Tselai/vasco/v0.1.0/README.md",
+    "control": {
+      "vasco": {
+        "default_version": "0.1.0",
+        "module_pathname": "$libdir/vasco",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false
+      }
+    }
+  }
+}

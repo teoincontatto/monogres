@@ -1,0 +1,10 @@
+{
+  "vasco": {
+    "default_version": "0.1.0",
+    "comment": "vasco: discover hidden correlations in your data",
+    "module_pathname": "$libdir/vasco",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false
+  }
+}

@@ -279,6 +279,7 @@
     "unnest_ordinality",
     "url_encode",
     "vacuum_utils",
+    "vasco",
     "vchord",
     "vectors",
     "vectorscale",
