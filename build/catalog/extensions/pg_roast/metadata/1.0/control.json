@@ -1,0 +1,11 @@
+{
+  "pg_roast": {
+    "default_version": "1.0",
+    "comment": "Audits your database and harshly judges what it finds",
+    "module_pathname": "$libdir/pg_roast",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false,
+    "schema": "roast"
+  }
+}
