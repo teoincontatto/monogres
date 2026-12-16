@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "name": "pg_when",
+  "url": "https://github.com/frectonz/pg-when",
+  "sources": {
+    "gh": {
+      "tag": "{version}",
+      "gh_org": "frectonz",
+      "name": "pg-when",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": [
+      "0.1.11"
+    ]
+  },
+  "control": {
+    "0.1.11": {
+      "pg_when": {
+        "default_version": "0.1.11"
+      }
+    }
+  },
+  "about": {
+    "latest": {
+      "license": "MIT"
+    }
+  },
+  "metadata": {
+    "build_system": "pgrx",
+    "compatible_with": {
+      "postgres": {
+        "0.1.11": ">=16"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "pg_when"
+        ]
+      }
+    }
+  }
+}
