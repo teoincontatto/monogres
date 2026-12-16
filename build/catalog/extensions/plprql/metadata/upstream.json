@@ -1,0 +1,14 @@
+{
+  "latest": {
+    "version": "18.0.2",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/kaspermarstal/plprql",
+      "description": "Use PRQL in PostgreSQL",
+      "homepage": "https://prql-lang.org/",
+      "license": "Apache-2.0",
+      "topics": ["extension", "pgrx", "postgresql", "prql", "sql"],
+      "readme": "README.md"
+    }
+  }
+}

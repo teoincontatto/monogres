@@ -1,0 +1,19 @@
+{
+  "plprql": {
+    "default_version": "@CARGO_VERSION@",
+    "comment": "plprql",
+    "module_pathname": "$libdir/plprql",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false
+  },
+  "plprql_tests": {
+    "default_version": "@CARGO_VERSION@",
+    "comment": "plprql_tests:  Created by pgrx",
+    "module_pathname": "$libdir/plprql_tests",
+    "requires": ["plprql"],
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false
+  }
+}
