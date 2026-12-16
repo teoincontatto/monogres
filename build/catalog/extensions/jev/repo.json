@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "realZachi",
+      "name": "pg-jev",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "0.2.1": {
+      "sha256": "894affd307077e9d843b1a4209cf93a11824850be6b2c50d307e463cce7af6ce"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.2.1": ">=16"
+      }
+    },
+    "test_ext": {
+      "requires": ["plpython3u"],
+      "smoke": {
+        "extensions": ["jev"],
+        "cascade": true
+      }
+    }
+  }
+}

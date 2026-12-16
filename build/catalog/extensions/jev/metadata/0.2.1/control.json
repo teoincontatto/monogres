@@ -1,0 +1,11 @@
+{
+  "jev": {
+    "default_version": "0.2.1",
+    "comment": "Natural-language WHERE clauses without indexes, powered by TypeSafe Jev (System One)",
+    "requires": ["plpython3u"],
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false,
+    "schema": "public"
+  }
+}
