@@ -1,0 +1,34 @@
+{
+  "latest": {
+    "version": "0.6.2",
+    "description": "copy data between Postgres and Parquet",
+    "long_description": "Copy to/from Parquet in S3, Azure Blob Storage, Google Cloud Storage, http(s) stores, local files or standard inout stream from within PostgreSQL",
+    "homepage": "https://github.com/CrunchyData/pg_parquet",
+    "license": "PostgreSQL",
+    "keywords": [
+      "azure-storage",
+      "columnar",
+      "data-ingestion",
+      "data-migration",
+      "google-cloud-storage",
+      "https",
+      "parquet",
+      "postgresql",
+      "s3"
+    ],
+    "repository": {
+      "url": "https://github.com/CrunchyData/pg_parquet"
+    },
+    "ref": "v0.6.2",
+    "readme": "https://raw.githubusercontent.com/CrunchyData/pg_parquet/v0.6.2/README.md",
+    "control": {
+      "pg_parquet": {
+        "default_version": "0.6.2",
+        "module_pathname": "$libdir/pg_parquet",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false
+      }
+    }
+  }
+}

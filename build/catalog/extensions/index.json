@@ -198,6 +198,7 @@
     "pg_mockable",
     "pg_net",
     "pg_orphaned",
+    "pg_parquet",
     "pg_partman",
     "pg_permissions",
     "pg_profile",

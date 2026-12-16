@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "name": "pg_parquet",
+  "url": "https://github.com/CrunchyData/pg_parquet",
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "CrunchyData",
+      "name": "pg_parquet",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": [
+      "0.6.2"
+    ]
+  },
+  "control": {
+    "0.6.2": {
+      "pg_parquet": {
+        "default_version": "0.6.2"
+      }
+    }
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "build_system": "pgrx",
+    "compatible_with": {
+      "postgres": {
+        "0.6.2": ">=16"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "pg_parquet"
+        ],
+        "preload": [
+          "pg_parquet"
+        ]
+      }
+    }
+  }
+}
