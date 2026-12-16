@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "name": "pg_rational",
+  "url": "https://github.com/begriffs/pg_rational",
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "begriffs",
+      "name": "pg_rational",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": [
+      "0.0.3"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "MIT"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.0.3": ">=16"
+      }
+    },
+    "patches": [
+      {
+        "label": "//catalog/extensions/pg_rational/patches:0001-0.0.3-hermetic-clang-c11-strict-ansi.patch",
+        "spec": ">=0.0.3/*"
+      }
+    ]
+  }
+}
