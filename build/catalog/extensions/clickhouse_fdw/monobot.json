@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "name": "clickhouse_fdw",
+  "url": "https://github.com/ildus/clickhouse_fdw",
+  "sources": {
+    "gh": {
+      "tag": "{version}",
+      "gh_org": "ildus",
+      "name": "clickhouse_fdw",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": ["1.4.0"]
+  },
+  "control": {
+    "1.4.0": {
+      "clickhouse_fdw": {
+        "default_version": "1.4"
+      }
+    }
+  },
+  "about": {
+    "latest": {
+      "license": "Apache-2.0"
+    }
+  },
+  "metadata": {
+    "build_system": "cmake",
+    "build_args": ["-DPG_CONFIG={pg_config}"],
+    "compatible_with": {
+      "postgres": {
+        "1.4.0": ">=16, <18"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["clickhouse_fdw"]
+      }
+    }
+  }
+}
