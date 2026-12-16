@@ -1,0 +1,11 @@
+{
+  "pgactive": {
+    "default_version": "@PGACTIVE_VERSION@",
+    "comment": "Active-Active Replication Extension for PostgreSQL",
+    "module_pathname": "$libdir/pgactive",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false,
+    "schema": "pg_catalog"
+  }
+}

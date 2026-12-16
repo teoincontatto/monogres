@@ -1,0 +1,23 @@
+{
+  "latest": {
+    "version": "2.1.10",
+    "description": "Active-Active Replication Extension for PostgreSQL",
+    "homepage": "https://github.com/aws/pgactive",
+    "license": "Apache-2.0",
+    "repository": {
+      "url": "https://github.com/aws/pgactive"
+    },
+    "ref": "v2.1.10",
+    "readme": "https://raw.githubusercontent.com/aws/pgactive/v2.1.10/README.md",
+    "control": {
+      "pgactive": {
+        "default_version": "2.1.10",
+        "module_pathname": "$libdir/pgactive",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false,
+        "schema": "pg_catalog"
+      }
+    }
+  }
+}
