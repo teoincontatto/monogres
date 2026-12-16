@@ -1,0 +1,12 @@
+{
+  "latest": {
+    "version": "2.1.10",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/aws/pgactive",
+      "license": "Apache-2.0",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}

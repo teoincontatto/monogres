@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "name": "pgactive",
+  "url": "https://github.com/aws/pgactive",
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "aws",
+      "name": "pgactive",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": ["2.1.10"]
+  },
+  "control": {
+    "2.1.10": {
+      "pgactive": {
+        "default_version": "2.1.10"
+      }
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "2.1.10": ">=16"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": []
+      }
+    }
+  }
+}

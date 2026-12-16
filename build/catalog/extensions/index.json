@@ -211,6 +211,7 @@
     "pg_variables",
     "pg_wait_sampling",
     "pg_xxhash",
+    "pgactive",
     "pgagent",
     "pgaudit",
     "pgauditlogtofile",
