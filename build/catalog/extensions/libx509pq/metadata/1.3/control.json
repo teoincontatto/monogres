@@ -1,0 +1,10 @@
+{
+  "libx509pq": {
+    "default_version": "1.3",
+    "comment": "X.509 certificate parsing library for PostgreSQL",
+    "module_pathname": "$libdir/libx509pq",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}

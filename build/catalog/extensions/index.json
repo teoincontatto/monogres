@@ -120,6 +120,7 @@
     "jsonb_deep_sum",
     "jsquery",
     "jx_io",
+    "libx509pq",
     "log_fdw",
     "logerrors",
     "logical_ddl",
