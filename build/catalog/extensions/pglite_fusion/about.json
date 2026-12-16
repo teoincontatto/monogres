@@ -1,0 +1,33 @@
+{
+  "latest": {
+    "version": "0.0.8",
+    "description": "pglite_fusion:  Created by pgrx",
+    "long_description": "Embed an SQLite database in your PostgreSQL table. AKA multitenancy has been solved.",
+    "homepage": "https://github.com/frectonz/pglite-fusion",
+    "license": "MIT",
+    "maintainers": ["Fraol Lemecha <fraol0912@gmail.com>"],
+    "keywords": [
+      "pgrx",
+      "sqlite",
+      "rust",
+      "multitenancy",
+      "postgres-extension",
+      "postgresql",
+      "sqlite-in-postgres"
+    ],
+    "repository": {
+      "url": "https://github.com/frectonz/pglite-fusion"
+    },
+    "ref": "v0.0.8",
+    "readme": "https://raw.githubusercontent.com/frectonz/pglite-fusion/v0.0.8/README.md",
+    "control": {
+      "pglite_fusion": {
+        "default_version": "0.0.8",
+        "module_pathname": "$libdir/pglite_fusion",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false
+      }
+    }
+  }
+}

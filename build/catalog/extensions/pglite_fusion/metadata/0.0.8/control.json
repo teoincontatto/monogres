@@ -1,0 +1,10 @@
+{
+  "pglite_fusion": {
+    "default_version": "@CARGO_VERSION@",
+    "comment": "pglite_fusion:  Created by pgrx",
+    "module_pathname": "$libdir/pglite_fusion",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false
+  }
+}
