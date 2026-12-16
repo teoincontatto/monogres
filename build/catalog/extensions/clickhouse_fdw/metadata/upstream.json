@@ -1,0 +1,20 @@
+{
+  "latest": {
+    "version": "1.4.0",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/ildus/clickhouse_fdw",
+      "description": "ClickHouse FDW for PostgreSQL",
+      "license": "Apache-2.0",
+      "topics": [
+        "binary",
+        "clickhouse",
+        "fdw",
+        "http",
+        "postgresql",
+        "pushdown"
+      ],
+      "readme": "README.md"
+    }
+  }
+}
