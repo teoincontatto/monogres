@@ -1,0 +1,22 @@
+{
+  "latest": {
+    "version": "1.0",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/samirketema/pg_roast",
+      "description": "A Postgres extension that audits your database and harshly judges everything it finds.",
+      "homepage": "https://github.com/samirketema/pg_roast/blob/main/README.md",
+      "license": "PostgreSQL",
+      "topics": [
+        "database",
+        "extension",
+        "management",
+        "postgres",
+        "postgresql",
+        "postgresql-database",
+        "postgresql-extension"
+      ],
+      "readme": "README.md"
+    }
+  }
+}

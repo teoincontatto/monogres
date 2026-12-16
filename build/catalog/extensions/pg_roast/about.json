@@ -1,0 +1,33 @@
+{
+  "latest": {
+    "version": "1.0",
+    "description": "Audits your database and harshly judges what it finds",
+    "long_description": "A Postgres extension that audits your database and harshly judges everything it finds.",
+    "homepage": "https://github.com/samirketema/pg_roast/blob/main/README.md",
+    "license": "PostgreSQL",
+    "keywords": [
+      "database",
+      "extension",
+      "management",
+      "postgres",
+      "postgresql",
+      "postgresql-database",
+      "postgresql-extension"
+    ],
+    "repository": {
+      "url": "https://github.com/samirketema/pg_roast"
+    },
+    "ref": "ccbf012d01ebbb8edcb13b02add981705dab2308",
+    "readme": "https://raw.githubusercontent.com/samirketema/pg_roast/ccbf012d01ebbb8edcb13b02add981705dab2308/README.md",
+    "control": {
+      "pg_roast": {
+        "default_version": "1.0",
+        "module_pathname": "$libdir/pg_roast",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false,
+        "schema": "roast"
+      }
+    }
+  }
+}
