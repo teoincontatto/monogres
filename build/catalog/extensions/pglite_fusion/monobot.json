@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "name": "pglite_fusion",
+  "url": "https://github.com/frectonz/pglite-fusion",
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "frectonz",
+      "name": "pglite-fusion",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": [
+      "0.0.8"
+    ]
+  },
+  "control": {
+    "0.0.8": {
+      "pglite_fusion": {
+        "default_version": "0.0.8"
+      }
+    }
+  },
+  "about": {
+    "latest": {
+      "license": "MIT"
+    }
+  },
+  "metadata": {
+    "build_system": "pgrx",
+    "compatible_with": {
+      "postgres": {
+        "0.0.8": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "pglite_fusion"
+        ]
+      }
+    }
+  }
+}
