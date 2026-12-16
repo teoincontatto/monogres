@@ -1,0 +1,10 @@
+{
+  "argm": {
+    "default_version": "1.1.1",
+    "comment": "Custom aggregate functions: argmax, argmin, and anyold",
+    "module_pathname": "$libdir/argm",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}
