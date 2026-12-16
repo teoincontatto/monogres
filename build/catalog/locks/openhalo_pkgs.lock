@@ -11257,6 +11257,105 @@
       "arch": "amd64",
       "dependencies": [
         {
+          "key": "libhiredis1.1.0_1.2.0-6-p-b3_amd64",
+          "name": "libhiredis1.1.0",
+          "version": "1.2.0-6+b3"
+        },
+        {
+          "key": "libssl3t64_3.5.7-1_deb13u3_amd64",
+          "name": "libssl3t64",
+          "version": "3.5.7-1~deb13u3"
+        },
+        {
+          "key": "openssl-provider-legacy_3.5.7-1_deb13u3_amd64",
+          "name": "openssl-provider-legacy",
+          "version": "3.5.7-1~deb13u3"
+        },
+        {
+          "key": "libc6_2.41-12-p-deb13u4_amd64",
+          "name": "libc6",
+          "version": "2.41-12+deb13u4"
+        },
+        {
+          "key": "libgcc-s1_14.2.0-19_amd64",
+          "name": "libgcc-s1",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "gcc-14-base_14.2.0-19_amd64",
+          "name": "gcc-14-base",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "zlib1g_1-1.3.dfsg-p-really1.3.1-1-p-deb13u1_amd64",
+          "name": "zlib1g",
+          "version": "1:1.3.dfsg+really1.3.1-1+deb13u1"
+        },
+        {
+          "key": "libzstd1_1.5.7-p-dfsg-1_amd64",
+          "name": "libzstd1",
+          "version": "1.5.7+dfsg-1"
+        }
+      ],
+      "key": "libhiredis-dev_1.2.0-6-p-b3_amd64",
+      "name": "libhiredis-dev",
+      "sha256": "73c1902f3b89cc81b207bfa71e8b8c123b7b18c4f1df4e543e287441eaadbc60",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/h/hiredis/libhiredis-dev_1.2.0-6+b3_amd64.deb"
+      ],
+      "version": "1.2.0-6+b3"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [
+        {
+          "key": "libssl3t64_3.5.7-1_deb13u3_amd64",
+          "name": "libssl3t64",
+          "version": "3.5.7-1~deb13u3"
+        },
+        {
+          "key": "openssl-provider-legacy_3.5.7-1_deb13u3_amd64",
+          "name": "openssl-provider-legacy",
+          "version": "3.5.7-1~deb13u3"
+        },
+        {
+          "key": "libc6_2.41-12-p-deb13u4_amd64",
+          "name": "libc6",
+          "version": "2.41-12+deb13u4"
+        },
+        {
+          "key": "libgcc-s1_14.2.0-19_amd64",
+          "name": "libgcc-s1",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "gcc-14-base_14.2.0-19_amd64",
+          "name": "gcc-14-base",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "zlib1g_1-1.3.dfsg-p-really1.3.1-1-p-deb13u1_amd64",
+          "name": "zlib1g",
+          "version": "1:1.3.dfsg+really1.3.1-1+deb13u1"
+        },
+        {
+          "key": "libzstd1_1.5.7-p-dfsg-1_amd64",
+          "name": "libzstd1",
+          "version": "1.5.7+dfsg-1"
+        }
+      ],
+      "key": "libhiredis1.1.0_1.2.0-6-p-b3_amd64",
+      "name": "libhiredis1.1.0",
+      "sha256": "dae3af5380cb0c12e170271f19d318529331cfa17b5fa47971837b3e2a49bb83",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/h/hiredis/libhiredis1.1.0_1.2.0-6+b3_amd64.deb"
+      ],
+      "version": "1.2.0-6+b3"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [
+        {
           "key": "libio-pty-perl_1-1.20-1-p-b3_amd64",
           "name": "libio-pty-perl",
           "version": "1:1.20-1+b3"
@@ -24958,6 +25057,105 @@
       "arch": "arm64",
       "dependencies": [
         {
+          "key": "libhiredis1.1.0_1.2.0-6-p-b3_arm64",
+          "name": "libhiredis1.1.0",
+          "version": "1.2.0-6+b3"
+        },
+        {
+          "key": "libssl3t64_3.5.7-1_deb13u3_arm64",
+          "name": "libssl3t64",
+          "version": "3.5.7-1~deb13u3"
+        },
+        {
+          "key": "openssl-provider-legacy_3.5.7-1_deb13u3_arm64",
+          "name": "openssl-provider-legacy",
+          "version": "3.5.7-1~deb13u3"
+        },
+        {
+          "key": "libc6_2.41-12-p-deb13u4_arm64",
+          "name": "libc6",
+          "version": "2.41-12+deb13u4"
+        },
+        {
+          "key": "libgcc-s1_14.2.0-19_arm64",
+          "name": "libgcc-s1",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "gcc-14-base_14.2.0-19_arm64",
+          "name": "gcc-14-base",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "zlib1g_1-1.3.dfsg-p-really1.3.1-1-p-deb13u1_arm64",
+          "name": "zlib1g",
+          "version": "1:1.3.dfsg+really1.3.1-1+deb13u1"
+        },
+        {
+          "key": "libzstd1_1.5.7-p-dfsg-1_arm64",
+          "name": "libzstd1",
+          "version": "1.5.7+dfsg-1"
+        }
+      ],
+      "key": "libhiredis-dev_1.2.0-6-p-b3_arm64",
+      "name": "libhiredis-dev",
+      "sha256": "2bfd02dd73b48c8b1339f580bff3a70f92fdb87c2eac817422fce0db932019fe",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/h/hiredis/libhiredis-dev_1.2.0-6+b3_arm64.deb"
+      ],
+      "version": "1.2.0-6+b3"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [
+        {
+          "key": "libssl3t64_3.5.7-1_deb13u3_arm64",
+          "name": "libssl3t64",
+          "version": "3.5.7-1~deb13u3"
+        },
+        {
+          "key": "openssl-provider-legacy_3.5.7-1_deb13u3_arm64",
+          "name": "openssl-provider-legacy",
+          "version": "3.5.7-1~deb13u3"
+        },
+        {
+          "key": "libc6_2.41-12-p-deb13u4_arm64",
+          "name": "libc6",
+          "version": "2.41-12+deb13u4"
+        },
+        {
+          "key": "libgcc-s1_14.2.0-19_arm64",
+          "name": "libgcc-s1",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "gcc-14-base_14.2.0-19_arm64",
+          "name": "gcc-14-base",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "zlib1g_1-1.3.dfsg-p-really1.3.1-1-p-deb13u1_arm64",
+          "name": "zlib1g",
+          "version": "1:1.3.dfsg+really1.3.1-1+deb13u1"
+        },
+        {
+          "key": "libzstd1_1.5.7-p-dfsg-1_arm64",
+          "name": "libzstd1",
+          "version": "1.5.7+dfsg-1"
+        }
+      ],
+      "key": "libhiredis1.1.0_1.2.0-6-p-b3_arm64",
+      "name": "libhiredis1.1.0",
+      "sha256": "e9ca6df21fb5e4234c8bbf994ce72ad41cc25d265b2e09dbf478dc5f0d20ce71",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/h/hiredis/libhiredis1.1.0_1.2.0-6+b3_arm64.deb"
+      ],
+      "version": "1.2.0-6+b3"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [
+        {
           "key": "libio-pty-perl_1-1.20-1-p-b3_arm64",
           "name": "libio-pty-perl",
           "version": "1:1.20-1+b3"
@@ -27505,6 +27703,8 @@
     "libgeos-c1t64",
     "libgeos-dev",
     "libgssapi-krb5-2",
+    "libhiredis-dev",
+    "libhiredis1.1.0",
     "libicu-dev",
     "libicu76",
     "libipc-run-perl",
