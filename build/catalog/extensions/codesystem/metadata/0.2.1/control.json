@@ -1,0 +1,10 @@
+{
+  "codesystem": {
+    "default_version": "0.2.0",
+    "comment": "Classification codes (SIC, SOC, ISIC, NACE, ISCO) and company numbers: validated, with their hierarchy",
+    "module_pathname": "$libdir/codesystem",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}
