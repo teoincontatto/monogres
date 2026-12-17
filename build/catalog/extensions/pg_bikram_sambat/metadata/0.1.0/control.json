@@ -1,0 +1,10 @@
+{
+  "pg_bikram_sambat": {
+    "default_version": "0.1.0",
+    "comment": "Bikram Sambat date conversion functions",
+    "module_pathname": "$libdir/pg_bikram_sambat",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}
