@@ -1,0 +1,9 @@
+{
+  "ddl_historization": {
+    "default_version": "0.2",
+    "comment": "Historize ddl changes",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false
+  }
+}
