@@ -1,0 +1,17 @@
+{
+  "l10n_table_dependent_extension": {
+    "default_version": "forever",
+    "requires": ["pg_xenophile"],
+    "superuser": false,
+    "trusted": false,
+    "relocatable": true
+  },
+  "pg_xenophile": {
+    "default_version": "0.8.3",
+    "requires": ["hstore"],
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false,
+    "schema": "xeno"
+  }
+}

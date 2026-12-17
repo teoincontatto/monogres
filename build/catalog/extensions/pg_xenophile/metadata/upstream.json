@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "0.8.3",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/bigsmoke/pg_xenophile",
+      "description": "More than the bare necessities for PostgreSQL i18n and l10n.",
+      "license": "NOASSERTION",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}
