@@ -142,6 +142,7 @@
     "pg_auth_mon",
     "pg_background",
     "pg_bigm",
+    "pg_bikram_sambat",
     "pg_bulkload",
     "pg_clickhouse",
     "pg_crash",
