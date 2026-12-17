@@ -1,0 +1,23 @@
+{
+  "latest": {
+    "version": "0.1.0",
+    "description": "Bikram Sambat date conversion functions",
+    "long_description": "Provides a custom bs_date type for PostgreSQL with support for conversion between Gregorian (AD) and Bikram Sambat (BS) calendars, including Devanagari support and formatting.",
+    "homepage": "https://github.com/LeohangRai/pg_bikram_sambat",
+    "license": "PostgreSQL",
+    "maintainers": ["Leohang Rai <raileohang@gmail.com>"],
+    "keywords": ["bs date", "nepali calendar", "nepali date", "bikram sambat"],
+    "repository": {
+      "url": "https://github.com/LeohangRai/pg_bikram_sambat"
+    },
+    "control": {
+      "pg_bikram_sambat": {
+        "default_version": "0.1.0",
+        "module_pathname": "$libdir/pg_bikram_sambat",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}
