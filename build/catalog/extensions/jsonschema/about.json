@@ -1,0 +1,23 @@
+{
+  "latest": {
+    "version": "0.1.11",
+    "description": "JSON Schema (draft 2020-12, draft 2019-09, draft-7, draft-6, draft-4) Validation",
+    "long_description": "JSON Schema Validation in Postgres",
+    "homepage": "https://github.com/theory/pg-jsonschema-boon",
+    "license": "MIT",
+    "repository": {
+      "url": "https://github.com/theory/pg-jsonschema-boon"
+    },
+    "ref": "v0.1.11",
+    "readme": "https://raw.githubusercontent.com/theory/pg-jsonschema-boon/v0.1.11/README.md",
+    "control": {
+      "jsonschema": {
+        "default_version": "0.1.11",
+        "module_pathname": "jsonschema",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}
