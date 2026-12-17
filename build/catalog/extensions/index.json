@@ -297,7 +297,8 @@
     "vchord_bm25",
     "vectors",
     "vectorscale",
-    "wal2json"
+    "wal2json",
+    "xxhash"
   ],
   "version": 1
 }

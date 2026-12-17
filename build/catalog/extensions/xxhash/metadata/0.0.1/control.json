@@ -1,0 +1,9 @@
+{
+  "xxhash": {
+    "default_version": "0.0.1",
+    "module_pathname": "$libdir/xxhash",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}

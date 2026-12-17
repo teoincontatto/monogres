@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "hatarist",
+      "name": "pg_xxhash",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "0.0.1": {
+      "sha256": "ce7de8801c02a95730abec78b290619c8f53c14181b59fc5a7d19be9c3c1edeb"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.0.1": ">=16"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["xxhash"]
+      }
+    }
+  }
+}

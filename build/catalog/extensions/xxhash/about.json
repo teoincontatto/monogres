@@ -1,0 +1,32 @@
+{
+  "latest": {
+    "version": "0.0.1",
+    "description": "PostgreSQL xxHash",
+    "long_description": "xxhash functions for PostgreSQL",
+    "homepage": "https://github.com/hatarist/pg_xxhash",
+    "license": "MIT",
+    "maintainers": ["hatarist <hatarist@gmail.com>"],
+    "keywords": [
+      "functions",
+      "hash",
+      "xxhash",
+      "postgres",
+      "postgresql",
+      "postgresql-extension"
+    ],
+    "repository": {
+      "url": "https://github.com/hatarist/pg_xxhash"
+    },
+    "ref": "v0.0.1",
+    "readme": "https://raw.githubusercontent.com/hatarist/pg_xxhash/v0.0.1/README.md",
+    "control": {
+      "xxhash": {
+        "default_version": "0.0.1",
+        "module_pathname": "$libdir/xxhash",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}
