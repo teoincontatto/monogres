@@ -1,0 +1,31 @@
+{
+  "latest": {
+    "version": "0.1.0",
+    "description": "Extended Quarter Degree Grid Cell (QDGC) codes",
+    "long_description": "Quarter Degree Grid Cells tools",
+    "homepage": "https://github.com/ragnvald/qdgc",
+    "license": "Apache-2.0",
+    "maintainers": ["Ragnvald Larsen <ragnvald@mindland.com>"],
+    "keywords": [
+      "qdgc",
+      "dggs",
+      "grid",
+      "gis",
+      "postgis",
+      "biodiversity",
+      "spatial index"
+    ],
+    "repository": {
+      "url": "https://github.com/ragnvald/qdgc"
+    },
+    "control": {
+      "qdgc": {
+        "default_version": "0.1.0",
+        "module_pathname": "",
+        "superuser": true,
+        "trusted": true,
+        "relocatable": true
+      }
+    }
+  }
+}
