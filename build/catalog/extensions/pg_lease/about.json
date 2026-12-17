@@ -1,0 +1,22 @@
+{
+  "latest": {
+    "version": "0.1.0",
+    "description": "PostgreSQL-native lease/ownership primitive",
+    "long_description": "PostgreSQL-native lease/ownership primitive with TTL expiry and fencing epochs",
+    "homepage": "https://github.com/azghr/pg-primitive",
+    "license": "MIT",
+    "maintainers": ["pg-primitives contributors"],
+    "keywords": ["lease", "locking", "coordination", "fencing", "distributed"],
+    "repository": {
+      "url": "https://github.com/azghr/pg-primitive"
+    },
+    "control": {
+      "pg_lease": {
+        "default_version": "0.1.0",
+        "superuser": true,
+        "trusted": true,
+        "relocatable": false
+      }
+    }
+  }
+}

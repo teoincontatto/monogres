@@ -1,0 +1,9 @@
+{
+  "pg_lease": {
+    "default_version": "0.1.0",
+    "comment": "PostgreSQL-native lease/ownership primitive",
+    "superuser": true,
+    "trusted": true,
+    "relocatable": false
+  }
+}
