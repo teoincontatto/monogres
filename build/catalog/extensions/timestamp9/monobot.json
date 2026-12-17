@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "name": "timestamp9",
+  "url": "https://github.com/optiver/timestamp9",
+  "sources": {
+    "gh": {
+      "tag": "timestamp9-{version}",
+      "gh_org": "optiver",
+      "name": "timestamp9",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{tag}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": ["1.4.0"]
+  },
+  "about": {
+    "latest": {
+      "license": "MIT"
+    }
+  },
+  "metadata": {
+    "build_system": "cmake",
+    "build_args": ["-DPG_CONFIG={pg_config}"],
+    "compatible_with": {
+      "postgres": {
+        "1.4.0": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["timestamp9"]
+      }
+    }
+  }
+}
