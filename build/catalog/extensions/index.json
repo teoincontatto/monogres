@@ -251,6 +251,7 @@
     "prefix",
     "psql_bm25s",
     "q3c",
+    "qdgc",
     "quantile",
     "resetsequence",
     "roaringbitmap",
