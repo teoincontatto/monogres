@@ -1,0 +1,24 @@
+{
+  "latest": {
+    "version": "0.3.0",
+    "description": "Precise, currency-aware money type backed by rusty-money",
+    "long_description": "An extension for PostgreSQL to work with money",
+    "homepage": "https://github.com/RustedBytes/pg-money",
+    "license": "MIT",
+    "keywords": ["money", "pgrx", "pgsql"],
+    "repository": {
+      "url": "https://github.com/RustedBytes/pg-money"
+    },
+    "ref": "v0.3.0",
+    "readme": "https://raw.githubusercontent.com/RustedBytes/pg-money/v0.3.0/README.md",
+    "control": {
+      "pg_money": {
+        "default_version": "0.3.0",
+        "module_pathname": "$libdir/pg_money",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}
