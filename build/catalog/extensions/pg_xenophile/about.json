@@ -1,0 +1,26 @@
+{
+  "latest": {
+    "version": "0.8.3",
+    "description": "More than the bare necessities for i18n.",
+    "long_description": "More than the bare necessities for PostgreSQL i18n and l10n.",
+    "homepage": "https://blog.bigsmoke.us/tag/pg_xenophile",
+    "license": "PostgreSQL",
+    "maintainers": ["Rowan Rodrik van der Molen <rowan@bigsmoke.us>"],
+    "keywords": ["function", "functions", "i18n", "l10n", "plpgsql", "table"],
+    "repository": {
+      "url": "https://github.com/bigsmoke/pg_xenophile"
+    },
+    "ref": "v0.8.3",
+    "readme": "https://raw.githubusercontent.com/bigsmoke/pg_xenophile/v0.8.3/README.md",
+    "control": {
+      "pg_xenophile": {
+        "default_version": "0.8.3",
+        "requires": ["hstore"],
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false,
+        "schema": "xeno"
+      }
+    }
+  }
+}

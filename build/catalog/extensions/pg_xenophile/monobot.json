@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "name": "pg_xenophile",
+  "url": "https://github.com/bigsmoke/pg_xenophile",
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "bigsmoke",
+      "name": "pg_xenophile",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": [
+      "0.8.3"
+    ]
+  },
+  "control": {
+    "0.8.3": {
+      "pg_xenophile": {
+        "default_version": "0.8.3"
+      },
+      "l10n_table_dependent_extension": null
+    }
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.8.3": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "pg_xenophile"
+        ],
+        "cascade": true
+      },
+      "requires": [
+        "hstore"
+      ]
+    }
+  }
+}
