@@ -1,0 +1,19 @@
+{
+  "qdgc": {
+    "default_version": "0.1.0",
+    "comment": "Extended Quarter Degree Grid Cell (QDGC) codes",
+    "module_pathname": "",
+    "superuser": true,
+    "trusted": true,
+    "relocatable": true
+  },
+  "qdgc_postgis": {
+    "default_version": "0.1.0",
+    "comment": "PostGIS geometry and geography bindings for QDGC",
+    "module_pathname": "",
+    "requires": ["qdgc", "postgis"],
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}
