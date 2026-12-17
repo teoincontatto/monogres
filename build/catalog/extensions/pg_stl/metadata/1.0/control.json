@@ -1,0 +1,10 @@
+{
+  "pg_stl": {
+    "default_version": "1.0",
+    "comment": "STL decomposition extension",
+    "module_pathname": "$libdir/pg_stl",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}
