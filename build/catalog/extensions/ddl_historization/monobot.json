@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "name": "ddl_historization",
+  "url": "https://github.com/rodo/pg_ddl_historization",
+  "sources": {
+    "gh": {
+      "tag": "{version}",
+      "gh_org": "rodo",
+      "name": "pg_ddl_historization",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": [
+      "0.2"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "GPL-2.0-only"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.2": ">=16"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "ddl_historization"
+        ]
+      }
+    }
+  }
+}

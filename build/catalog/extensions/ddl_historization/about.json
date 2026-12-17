@@ -1,0 +1,22 @@
+{
+  "latest": {
+    "version": "0.2",
+    "description": "Historize ddl changes",
+    "long_description": "Historize the ddl changes inside PostgreSQL database",
+    "homepage": "https://github.com/rodo/pg_ddl_historization",
+    "license": "GPL-2.0-only",
+    "repository": {
+      "url": "https://github.com/rodo/pg_ddl_historization"
+    },
+    "ref": "0.2",
+    "readme": "https://raw.githubusercontent.com/rodo/pg_ddl_historization/0.2/README.md",
+    "control": {
+      "ddl_historization": {
+        "default_version": "0.2",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false
+      }
+    }
+  }
+}

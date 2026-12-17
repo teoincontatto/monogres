@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "0.2",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/rodo/pg_ddl_historization",
+      "description": "Historize the ddl changes inside PostgreSQL database",
+      "license": "GPL-2.0",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}
