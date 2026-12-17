@@ -283,7 +283,8 @@
     "vchord",
     "vectors",
     "vectorscale",
-    "wal2json"
+    "wal2json",
+    "xxhash"
   ],
   "version": 1
 }

@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "0.0.1",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/hatarist/pg_xxhash",
+      "description": "xxhash functions for PostgreSQL",
+      "license": "NOASSERTION",
+      "topics": ["postgres", "postgresql", "postgresql-extension", "xxhash"],
+      "readme": "README.md"
+    }
+  }
+}
