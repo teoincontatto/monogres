@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "0.1.11",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/theory/pg-jsonschema-boon",
+      "description": "JSON Schema Validation in Postgres",
+      "license": "MIT",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}

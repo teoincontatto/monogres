@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "name": "jsonschema",
+  "url": "https://github.com/theory/pg-jsonschema-boon",
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "theory",
+      "name": "pg-jsonschema-boon",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": [
+      "0.1.11"
+    ]
+  },
+  "control": {
+    "0.1.11": {
+      "jsonschema": {
+        "default_version": "0.1.11"
+      }
+    }
+  },
+  "about": {
+    "latest": {
+      "license": "MIT"
+    }
+  },
+  "metadata": {
+    "build_system": "pgrx",
+    "compatible_with": {
+      "postgres": {
+        "0.1.11": ">=16"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "jsonschema"
+        ]
+      }
+    }
+  }
+}
