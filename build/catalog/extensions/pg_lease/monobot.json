@@ -1,7 +1,7 @@
 {
   "version": 1,
   "name": "pg_lease",
-  "url": "https://github.com/azghr/pg-primitive",
+  "url": "https://pgxn.org/dist/pg_lease/",
   "sources": {
     "pgxn": {
       "name": "pg_lease",
