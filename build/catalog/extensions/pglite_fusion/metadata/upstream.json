@@ -1,0 +1,19 @@
+{
+  "latest": {
+    "version": "0.0.8",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/frectonz/pglite-fusion",
+      "description": "Embed an SQLite database in your PostgreSQL table. AKA multitenancy has been solved.",
+      "license": "MIT",
+      "topics": [
+        "multitenancy",
+        "postgres-extension",
+        "postgresql",
+        "sqlite",
+        "sqlite-in-postgres"
+      ],
+      "readme": "README.md"
+    }
+  }
+}
