@@ -1,0 +1,10 @@
+{
+  "fio": {
+    "default_version": "1.0",
+    "comment": "PostgreSQL FS I/O Functions",
+    "module_pathname": "$libdir/fio",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}

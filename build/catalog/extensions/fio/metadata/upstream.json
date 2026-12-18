@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "1.0",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/csimsek/pgsql-fio",
+      "description": "PostgreSQL File I/O Functions",
+      "license": "BSD-3-Clause",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}
