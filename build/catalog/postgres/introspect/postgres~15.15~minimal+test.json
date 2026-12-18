@@ -10,14 +10,323 @@
         }
     ],
     "buildsystem_files": [
+        "/src/contrib/adminpack/Makefile",
+        "/src/contrib/amcheck/Makefile",
+        "/src/contrib/auth_delay/Makefile",
+        "/src/contrib/auto_explain/Makefile",
+        "/src/contrib/basebackup_to_shell/Makefile",
+        "/src/contrib/basic_archive/Makefile",
+        "/src/contrib/bloom/Makefile",
+        "/src/contrib/btree_gin/Makefile",
+        "/src/contrib/btree_gist/Makefile",
+        "/src/contrib/citext/Makefile",
+        "/src/contrib/cube/Makefile",
+        "/src/contrib/dblink/Makefile",
+        "/src/contrib/dict_int/Makefile",
+        "/src/contrib/dict_xsyn/Makefile",
+        "/src/contrib/earthdistance/Makefile",
+        "/src/contrib/file_fdw/Makefile",
+        "/src/contrib/fuzzystrmatch/Makefile",
+        "/src/contrib/hstore/Makefile",
+        "/src/contrib/intagg/Makefile",
+        "/src/contrib/intarray/Makefile",
+        "/src/contrib/isn/Makefile",
+        "/src/contrib/lo/Makefile",
+        "/src/contrib/ltree/Makefile",
+        "/src/contrib/oid2name/Makefile",
         "/src/contrib/old_snapshot/Makefile",
+        "/src/contrib/pageinspect/Makefile",
+        "/src/contrib/passwordcheck/Makefile",
+        "/src/contrib/pg_buffercache/Makefile",
+        "/src/contrib/pg_freespacemap/Makefile",
+        "/src/contrib/pg_prewarm/Makefile",
+        "/src/contrib/pg_stat_statements/Makefile",
+        "/src/contrib/pg_surgery/Makefile",
+        "/src/contrib/pg_trgm/Makefile",
+        "/src/contrib/pg_visibility/Makefile",
+        "/src/contrib/pg_walinspect/Makefile",
+        "/src/contrib/pgcrypto/Makefile",
+        "/src/contrib/pgrowlocks/Makefile",
+        "/src/contrib/pgstattuple/Makefile",
+        "/src/contrib/postgres_fdw/Makefile",
+        "/src/contrib/seg/Makefile",
         "/src/contrib/spi/Makefile",
-        "/src/contrib/tablefunc/Makefile"
+        "/src/contrib/sslinfo/Makefile",
+        "/src/contrib/tablefunc/Makefile",
+        "/src/contrib/tcn/Makefile",
+        "/src/contrib/test_decoding/Makefile",
+        "/src/contrib/tsm_system_rows/Makefile",
+        "/src/contrib/tsm_system_time/Makefile",
+        "/src/contrib/unaccent/Makefile",
+        "/src/contrib/uuid-ossp/Makefile",
+        "/src/contrib/vacuumlo/Makefile"
     ],
+    "contrib_requires": {
+        "earthdistance": [
+            "cube"
+        ]
+    },
     "installed": {
+        "contrib/adminpack/adminpack--1.0--1.1.sql": "/postgres/<PG_VERSION>/share/extension/adminpack--1.0--1.1.sql",
+        "contrib/adminpack/adminpack--1.0.sql": "/postgres/<PG_VERSION>/share/extension/adminpack--1.0.sql",
+        "contrib/adminpack/adminpack--1.1--2.0.sql": "/postgres/<PG_VERSION>/share/extension/adminpack--1.1--2.0.sql",
+        "contrib/adminpack/adminpack--2.0--2.1.sql": "/postgres/<PG_VERSION>/share/extension/adminpack--2.0--2.1.sql",
+        "contrib/adminpack/adminpack.control": "/postgres/<PG_VERSION>/share/extension/adminpack.control",
+        "contrib/adminpack/adminpack.so": "/postgres/<PG_VERSION>/lib/adminpack.so",
+        "contrib/amcheck/amcheck--1.0--1.1.sql": "/postgres/<PG_VERSION>/share/extension/amcheck--1.0--1.1.sql",
+        "contrib/amcheck/amcheck--1.0.sql": "/postgres/<PG_VERSION>/share/extension/amcheck--1.0.sql",
+        "contrib/amcheck/amcheck--1.1--1.2.sql": "/postgres/<PG_VERSION>/share/extension/amcheck--1.1--1.2.sql",
+        "contrib/amcheck/amcheck--1.2--1.3.sql": "/postgres/<PG_VERSION>/share/extension/amcheck--1.2--1.3.sql",
+        "contrib/amcheck/amcheck.control": "/postgres/<PG_VERSION>/share/extension/amcheck.control",
+        "contrib/amcheck/amcheck.so": "/postgres/<PG_VERSION>/lib/amcheck.so",
+        "contrib/auth_delay/auth_delay.so": "/postgres/<PG_VERSION>/lib/auth_delay.so",
+        "contrib/auto_explain/auto_explain.so": "/postgres/<PG_VERSION>/lib/auto_explain.so",
+        "contrib/basebackup_to_shell/basebackup_to_shell.so": "/postgres/<PG_VERSION>/lib/basebackup_to_shell.so",
+        "contrib/basic_archive/basic_archive.so": "/postgres/<PG_VERSION>/lib/basic_archive.so",
+        "contrib/bloom/bloom--1.0.sql": "/postgres/<PG_VERSION>/share/extension/bloom--1.0.sql",
+        "contrib/bloom/bloom.control": "/postgres/<PG_VERSION>/share/extension/bloom.control",
+        "contrib/bloom/bloom.so": "/postgres/<PG_VERSION>/lib/bloom.so",
+        "contrib/btree_gin/btree_gin--1.0--1.1.sql": "/postgres/<PG_VERSION>/share/extension/btree_gin--1.0--1.1.sql",
+        "contrib/btree_gin/btree_gin--1.0.sql": "/postgres/<PG_VERSION>/share/extension/btree_gin--1.0.sql",
+        "contrib/btree_gin/btree_gin--1.1--1.2.sql": "/postgres/<PG_VERSION>/share/extension/btree_gin--1.1--1.2.sql",
+        "contrib/btree_gin/btree_gin--1.2--1.3.sql": "/postgres/<PG_VERSION>/share/extension/btree_gin--1.2--1.3.sql",
+        "contrib/btree_gin/btree_gin.control": "/postgres/<PG_VERSION>/share/extension/btree_gin.control",
+        "contrib/btree_gin/btree_gin.so": "/postgres/<PG_VERSION>/lib/btree_gin.so",
+        "contrib/btree_gist/btree_gist--1.0--1.1.sql": "/postgres/<PG_VERSION>/share/extension/btree_gist--1.0--1.1.sql",
+        "contrib/btree_gist/btree_gist--1.1--1.2.sql": "/postgres/<PG_VERSION>/share/extension/btree_gist--1.1--1.2.sql",
+        "contrib/btree_gist/btree_gist--1.2--1.3.sql": "/postgres/<PG_VERSION>/share/extension/btree_gist--1.2--1.3.sql",
+        "contrib/btree_gist/btree_gist--1.2.sql": "/postgres/<PG_VERSION>/share/extension/btree_gist--1.2.sql",
+        "contrib/btree_gist/btree_gist--1.3--1.4.sql": "/postgres/<PG_VERSION>/share/extension/btree_gist--1.3--1.4.sql",
+        "contrib/btree_gist/btree_gist--1.4--1.5.sql": "/postgres/<PG_VERSION>/share/extension/btree_gist--1.4--1.5.sql",
+        "contrib/btree_gist/btree_gist--1.5--1.6.sql": "/postgres/<PG_VERSION>/share/extension/btree_gist--1.5--1.6.sql",
+        "contrib/btree_gist/btree_gist--1.6--1.7.sql": "/postgres/<PG_VERSION>/share/extension/btree_gist--1.6--1.7.sql",
+        "contrib/btree_gist/btree_gist.control": "/postgres/<PG_VERSION>/share/extension/btree_gist.control",
+        "contrib/btree_gist/btree_gist.so": "/postgres/<PG_VERSION>/lib/btree_gist.so",
+        "contrib/citext/citext--1.0--1.1.sql": "/postgres/<PG_VERSION>/share/extension/citext--1.0--1.1.sql",
+        "contrib/citext/citext--1.1--1.2.sql": "/postgres/<PG_VERSION>/share/extension/citext--1.1--1.2.sql",
+        "contrib/citext/citext--1.2--1.3.sql": "/postgres/<PG_VERSION>/share/extension/citext--1.2--1.3.sql",
+        "contrib/citext/citext--1.3--1.4.sql": "/postgres/<PG_VERSION>/share/extension/citext--1.3--1.4.sql",
+        "contrib/citext/citext--1.4--1.5.sql": "/postgres/<PG_VERSION>/share/extension/citext--1.4--1.5.sql",
+        "contrib/citext/citext--1.4.sql": "/postgres/<PG_VERSION>/share/extension/citext--1.4.sql",
+        "contrib/citext/citext--1.5--1.6.sql": "/postgres/<PG_VERSION>/share/extension/citext--1.5--1.6.sql",
+        "contrib/citext/citext.control": "/postgres/<PG_VERSION>/share/extension/citext.control",
+        "contrib/citext/citext.so": "/postgres/<PG_VERSION>/lib/citext.so",
+        "contrib/cube/cube--1.0--1.1.sql": "/postgres/<PG_VERSION>/share/extension/cube--1.0--1.1.sql",
+        "contrib/cube/cube--1.1--1.2.sql": "/postgres/<PG_VERSION>/share/extension/cube--1.1--1.2.sql",
+        "contrib/cube/cube--1.2--1.3.sql": "/postgres/<PG_VERSION>/share/extension/cube--1.2--1.3.sql",
+        "contrib/cube/cube--1.2.sql": "/postgres/<PG_VERSION>/share/extension/cube--1.2.sql",
+        "contrib/cube/cube--1.3--1.4.sql": "/postgres/<PG_VERSION>/share/extension/cube--1.3--1.4.sql",
+        "contrib/cube/cube--1.4--1.5.sql": "/postgres/<PG_VERSION>/share/extension/cube--1.4--1.5.sql",
+        "contrib/cube/cube.control": "/postgres/<PG_VERSION>/share/extension/cube.control",
+        "contrib/cube/cube.so": "/postgres/<PG_VERSION>/lib/cube.so",
+        "contrib/cube/cubedata.h": "/postgres/<PG_VERSION>/include/server/extension/cube/cubedata.h",
+        "contrib/dblink/dblink--1.0--1.1.sql": "/postgres/<PG_VERSION>/share/extension/dblink--1.0--1.1.sql",
+        "contrib/dblink/dblink--1.1--1.2.sql": "/postgres/<PG_VERSION>/share/extension/dblink--1.1--1.2.sql",
+        "contrib/dblink/dblink--1.2.sql": "/postgres/<PG_VERSION>/share/extension/dblink--1.2.sql",
+        "contrib/dblink/dblink.control": "/postgres/<PG_VERSION>/share/extension/dblink.control",
+        "contrib/dblink/dblink.so": "/postgres/<PG_VERSION>/lib/dblink.so",
+        "contrib/dict_int/dict_int--1.0.sql": "/postgres/<PG_VERSION>/share/extension/dict_int--1.0.sql",
+        "contrib/dict_int/dict_int.control": "/postgres/<PG_VERSION>/share/extension/dict_int.control",
+        "contrib/dict_int/dict_int.so": "/postgres/<PG_VERSION>/lib/dict_int.so",
+        "contrib/dict_xsyn/dict_xsyn--1.0.sql": "/postgres/<PG_VERSION>/share/extension/dict_xsyn--1.0.sql",
+        "contrib/dict_xsyn/dict_xsyn.control": "/postgres/<PG_VERSION>/share/extension/dict_xsyn.control",
+        "contrib/dict_xsyn/dict_xsyn.so": "/postgres/<PG_VERSION>/lib/dict_xsyn.so",
+        "contrib/dict_xsyn/xsyn_sample.rules": "/postgres/<PG_VERSION>/share/tsearch_data/xsyn_sample.rules",
+        "contrib/earthdistance/earthdistance--1.0--1.1.sql": "/postgres/<PG_VERSION>/share/extension/earthdistance--1.0--1.1.sql",
+        "contrib/earthdistance/earthdistance--1.1.sql": "/postgres/<PG_VERSION>/share/extension/earthdistance--1.1.sql",
+        "contrib/earthdistance/earthdistance.control": "/postgres/<PG_VERSION>/share/extension/earthdistance.control",
+        "contrib/earthdistance/earthdistance.so": "/postgres/<PG_VERSION>/lib/earthdistance.so",
+        "contrib/file_fdw/file_fdw--1.0.sql": "/postgres/<PG_VERSION>/share/extension/file_fdw--1.0.sql",
+        "contrib/file_fdw/file_fdw.control": "/postgres/<PG_VERSION>/share/extension/file_fdw.control",
+        "contrib/file_fdw/file_fdw.so": "/postgres/<PG_VERSION>/lib/file_fdw.so",
+        "contrib/fuzzystrmatch/fuzzystrmatch--1.0--1.1.sql": "/postgres/<PG_VERSION>/share/extension/fuzzystrmatch--1.0--1.1.sql",
+        "contrib/fuzzystrmatch/fuzzystrmatch--1.1.sql": "/postgres/<PG_VERSION>/share/extension/fuzzystrmatch--1.1.sql",
+        "contrib/fuzzystrmatch/fuzzystrmatch.control": "/postgres/<PG_VERSION>/share/extension/fuzzystrmatch.control",
+        "contrib/fuzzystrmatch/fuzzystrmatch.so": "/postgres/<PG_VERSION>/lib/fuzzystrmatch.so",
+        "contrib/hstore/hstore--1.1--1.2.sql": "/postgres/<PG_VERSION>/share/extension/hstore--1.1--1.2.sql",
+        "contrib/hstore/hstore--1.2--1.3.sql": "/postgres/<PG_VERSION>/share/extension/hstore--1.2--1.3.sql",
+        "contrib/hstore/hstore--1.3--1.4.sql": "/postgres/<PG_VERSION>/share/extension/hstore--1.3--1.4.sql",
+        "contrib/hstore/hstore--1.4--1.5.sql": "/postgres/<PG_VERSION>/share/extension/hstore--1.4--1.5.sql",
+        "contrib/hstore/hstore--1.4.sql": "/postgres/<PG_VERSION>/share/extension/hstore--1.4.sql",
+        "contrib/hstore/hstore--1.5--1.6.sql": "/postgres/<PG_VERSION>/share/extension/hstore--1.5--1.6.sql",
+        "contrib/hstore/hstore--1.6--1.7.sql": "/postgres/<PG_VERSION>/share/extension/hstore--1.6--1.7.sql",
+        "contrib/hstore/hstore--1.7--1.8.sql": "/postgres/<PG_VERSION>/share/extension/hstore--1.7--1.8.sql",
+        "contrib/hstore/hstore.control": "/postgres/<PG_VERSION>/share/extension/hstore.control",
+        "contrib/hstore/hstore.h": "/postgres/<PG_VERSION>/include/server/extension/hstore/hstore.h",
+        "contrib/hstore/hstore.so": "/postgres/<PG_VERSION>/lib/hstore.so",
+        "contrib/intagg/intagg--1.0--1.1.sql": "/postgres/<PG_VERSION>/share/extension/intagg--1.0--1.1.sql",
+        "contrib/intagg/intagg--1.1.sql": "/postgres/<PG_VERSION>/share/extension/intagg--1.1.sql",
+        "contrib/intagg/intagg.control": "/postgres/<PG_VERSION>/share/extension/intagg.control",
+        "contrib/intarray/_int.so": "/postgres/<PG_VERSION>/lib/_int.so",
+        "contrib/intarray/intarray--1.0--1.1.sql": "/postgres/<PG_VERSION>/share/extension/intarray--1.0--1.1.sql",
+        "contrib/intarray/intarray--1.1--1.2.sql": "/postgres/<PG_VERSION>/share/extension/intarray--1.1--1.2.sql",
+        "contrib/intarray/intarray--1.2--1.3.sql": "/postgres/<PG_VERSION>/share/extension/intarray--1.2--1.3.sql",
+        "contrib/intarray/intarray--1.2.sql": "/postgres/<PG_VERSION>/share/extension/intarray--1.2.sql",
+        "contrib/intarray/intarray--1.3--1.4.sql": "/postgres/<PG_VERSION>/share/extension/intarray--1.3--1.4.sql",
+        "contrib/intarray/intarray--1.4--1.5.sql": "/postgres/<PG_VERSION>/share/extension/intarray--1.4--1.5.sql",
+        "contrib/intarray/intarray.control": "/postgres/<PG_VERSION>/share/extension/intarray.control",
+        "contrib/isn/isn--1.0--1.1.sql": "/postgres/<PG_VERSION>/share/extension/isn--1.0--1.1.sql",
+        "contrib/isn/isn--1.1--1.2.sql": "/postgres/<PG_VERSION>/share/extension/isn--1.1--1.2.sql",
+        "contrib/isn/isn--1.1.sql": "/postgres/<PG_VERSION>/share/extension/isn--1.1.sql",
+        "contrib/isn/isn.control": "/postgres/<PG_VERSION>/share/extension/isn.control",
+        "contrib/isn/isn.h": "/postgres/<PG_VERSION>/include/server/extension/isn/isn.h",
+        "contrib/isn/isn.so": "/postgres/<PG_VERSION>/lib/isn.so",
+        "contrib/lo/lo--1.0--1.1.sql": "/postgres/<PG_VERSION>/share/extension/lo--1.0--1.1.sql",
+        "contrib/lo/lo--1.1.sql": "/postgres/<PG_VERSION>/share/extension/lo--1.1.sql",
+        "contrib/lo/lo.control": "/postgres/<PG_VERSION>/share/extension/lo.control",
+        "contrib/lo/lo.so": "/postgres/<PG_VERSION>/lib/lo.so",
+        "contrib/ltree/ltree--1.0--1.1.sql": "/postgres/<PG_VERSION>/share/extension/ltree--1.0--1.1.sql",
+        "contrib/ltree/ltree--1.1--1.2.sql": "/postgres/<PG_VERSION>/share/extension/ltree--1.1--1.2.sql",
+        "contrib/ltree/ltree--1.1.sql": "/postgres/<PG_VERSION>/share/extension/ltree--1.1.sql",
+        "contrib/ltree/ltree.control": "/postgres/<PG_VERSION>/share/extension/ltree.control",
+        "contrib/ltree/ltree.h": "/postgres/<PG_VERSION>/include/server/extension/ltree/ltree.h",
+        "contrib/ltree/ltree.so": "/postgres/<PG_VERSION>/lib/ltree.so",
+        "contrib/oid2name/oid2name": "/postgres/<PG_VERSION>/bin/oid2name",
+        "contrib/old_snapshot/old_snapshot--1.0.sql": "/postgres/<PG_VERSION>/share/extension/old_snapshot--1.0.sql",
+        "contrib/old_snapshot/old_snapshot.control": "/postgres/<PG_VERSION>/share/extension/old_snapshot.control",
         "contrib/old_snapshot/old_snapshot.h": "/postgres/<PG_VERSION>/include/server/utils/old_snapshot.h",
+        "contrib/old_snapshot/old_snapshot.so": "/postgres/<PG_VERSION>/lib/old_snapshot.so",
+        "contrib/pageinspect/pageinspect--1.0--1.1.sql": "/postgres/<PG_VERSION>/share/extension/pageinspect--1.0--1.1.sql",
+        "contrib/pageinspect/pageinspect--1.1--1.2.sql": "/postgres/<PG_VERSION>/share/extension/pageinspect--1.1--1.2.sql",
+        "contrib/pageinspect/pageinspect--1.10--1.11.sql": "/postgres/<PG_VERSION>/share/extension/pageinspect--1.10--1.11.sql",
+        "contrib/pageinspect/pageinspect--1.2--1.3.sql": "/postgres/<PG_VERSION>/share/extension/pageinspect--1.2--1.3.sql",
+        "contrib/pageinspect/pageinspect--1.3--1.4.sql": "/postgres/<PG_VERSION>/share/extension/pageinspect--1.3--1.4.sql",
+        "contrib/pageinspect/pageinspect--1.4--1.5.sql": "/postgres/<PG_VERSION>/share/extension/pageinspect--1.4--1.5.sql",
+        "contrib/pageinspect/pageinspect--1.5--1.6.sql": "/postgres/<PG_VERSION>/share/extension/pageinspect--1.5--1.6.sql",
+        "contrib/pageinspect/pageinspect--1.5.sql": "/postgres/<PG_VERSION>/share/extension/pageinspect--1.5.sql",
+        "contrib/pageinspect/pageinspect--1.6--1.7.sql": "/postgres/<PG_VERSION>/share/extension/pageinspect--1.6--1.7.sql",
+        "contrib/pageinspect/pageinspect--1.7--1.8.sql": "/postgres/<PG_VERSION>/share/extension/pageinspect--1.7--1.8.sql",
+        "contrib/pageinspect/pageinspect--1.8--1.9.sql": "/postgres/<PG_VERSION>/share/extension/pageinspect--1.8--1.9.sql",
+        "contrib/pageinspect/pageinspect--1.9--1.10.sql": "/postgres/<PG_VERSION>/share/extension/pageinspect--1.9--1.10.sql",
+        "contrib/pageinspect/pageinspect.control": "/postgres/<PG_VERSION>/share/extension/pageinspect.control",
+        "contrib/pageinspect/pageinspect.so": "/postgres/<PG_VERSION>/lib/pageinspect.so",
+        "contrib/passwordcheck/passwordcheck.so": "/postgres/<PG_VERSION>/lib/passwordcheck.so",
+        "contrib/pg_buffercache/pg_buffercache--1.0--1.1.sql": "/postgres/<PG_VERSION>/share/extension/pg_buffercache--1.0--1.1.sql",
+        "contrib/pg_buffercache/pg_buffercache--1.1--1.2.sql": "/postgres/<PG_VERSION>/share/extension/pg_buffercache--1.1--1.2.sql",
+        "contrib/pg_buffercache/pg_buffercache--1.2--1.3.sql": "/postgres/<PG_VERSION>/share/extension/pg_buffercache--1.2--1.3.sql",
+        "contrib/pg_buffercache/pg_buffercache--1.2.sql": "/postgres/<PG_VERSION>/share/extension/pg_buffercache--1.2.sql",
+        "contrib/pg_buffercache/pg_buffercache.control": "/postgres/<PG_VERSION>/share/extension/pg_buffercache.control",
+        "contrib/pg_buffercache/pg_buffercache.so": "/postgres/<PG_VERSION>/lib/pg_buffercache.so",
+        "contrib/pg_freespacemap/pg_freespacemap--1.0--1.1.sql": "/postgres/<PG_VERSION>/share/extension/pg_freespacemap--1.0--1.1.sql",
+        "contrib/pg_freespacemap/pg_freespacemap--1.1--1.2.sql": "/postgres/<PG_VERSION>/share/extension/pg_freespacemap--1.1--1.2.sql",
+        "contrib/pg_freespacemap/pg_freespacemap--1.1.sql": "/postgres/<PG_VERSION>/share/extension/pg_freespacemap--1.1.sql",
+        "contrib/pg_freespacemap/pg_freespacemap.control": "/postgres/<PG_VERSION>/share/extension/pg_freespacemap.control",
+        "contrib/pg_freespacemap/pg_freespacemap.so": "/postgres/<PG_VERSION>/lib/pg_freespacemap.so",
+        "contrib/pg_prewarm/pg_prewarm--1.0--1.1.sql": "/postgres/<PG_VERSION>/share/extension/pg_prewarm--1.0--1.1.sql",
+        "contrib/pg_prewarm/pg_prewarm--1.1--1.2.sql": "/postgres/<PG_VERSION>/share/extension/pg_prewarm--1.1--1.2.sql",
+        "contrib/pg_prewarm/pg_prewarm--1.1.sql": "/postgres/<PG_VERSION>/share/extension/pg_prewarm--1.1.sql",
+        "contrib/pg_prewarm/pg_prewarm.control": "/postgres/<PG_VERSION>/share/extension/pg_prewarm.control",
+        "contrib/pg_prewarm/pg_prewarm.so": "/postgres/<PG_VERSION>/lib/pg_prewarm.so",
+        "contrib/pg_stat_statements/pg_stat_statements--1.0--1.1.sql": "/postgres/<PG_VERSION>/share/extension/pg_stat_statements--1.0--1.1.sql",
+        "contrib/pg_stat_statements/pg_stat_statements--1.1--1.2.sql": "/postgres/<PG_VERSION>/share/extension/pg_stat_statements--1.1--1.2.sql",
+        "contrib/pg_stat_statements/pg_stat_statements--1.2--1.3.sql": "/postgres/<PG_VERSION>/share/extension/pg_stat_statements--1.2--1.3.sql",
+        "contrib/pg_stat_statements/pg_stat_statements--1.3--1.4.sql": "/postgres/<PG_VERSION>/share/extension/pg_stat_statements--1.3--1.4.sql",
+        "contrib/pg_stat_statements/pg_stat_statements--1.4--1.5.sql": "/postgres/<PG_VERSION>/share/extension/pg_stat_statements--1.4--1.5.sql",
+        "contrib/pg_stat_statements/pg_stat_statements--1.4.sql": "/postgres/<PG_VERSION>/share/extension/pg_stat_statements--1.4.sql",
+        "contrib/pg_stat_statements/pg_stat_statements--1.5--1.6.sql": "/postgres/<PG_VERSION>/share/extension/pg_stat_statements--1.5--1.6.sql",
+        "contrib/pg_stat_statements/pg_stat_statements--1.6--1.7.sql": "/postgres/<PG_VERSION>/share/extension/pg_stat_statements--1.6--1.7.sql",
+        "contrib/pg_stat_statements/pg_stat_statements--1.7--1.8.sql": "/postgres/<PG_VERSION>/share/extension/pg_stat_statements--1.7--1.8.sql",
+        "contrib/pg_stat_statements/pg_stat_statements--1.8--1.9.sql": "/postgres/<PG_VERSION>/share/extension/pg_stat_statements--1.8--1.9.sql",
+        "contrib/pg_stat_statements/pg_stat_statements--1.9--1.10.sql": "/postgres/<PG_VERSION>/share/extension/pg_stat_statements--1.9--1.10.sql",
+        "contrib/pg_stat_statements/pg_stat_statements.control": "/postgres/<PG_VERSION>/share/extension/pg_stat_statements.control",
+        "contrib/pg_stat_statements/pg_stat_statements.so": "/postgres/<PG_VERSION>/lib/pg_stat_statements.so",
+        "contrib/pg_surgery/pg_surgery--1.0.sql": "/postgres/<PG_VERSION>/share/extension/pg_surgery--1.0.sql",
+        "contrib/pg_surgery/pg_surgery.control": "/postgres/<PG_VERSION>/share/extension/pg_surgery.control",
+        "contrib/pg_surgery/pg_surgery.so": "/postgres/<PG_VERSION>/lib/pg_surgery.so",
+        "contrib/pg_trgm/pg_trgm--1.0--1.1.sql": "/postgres/<PG_VERSION>/share/extension/pg_trgm--1.0--1.1.sql",
+        "contrib/pg_trgm/pg_trgm--1.1--1.2.sql": "/postgres/<PG_VERSION>/share/extension/pg_trgm--1.1--1.2.sql",
+        "contrib/pg_trgm/pg_trgm--1.2--1.3.sql": "/postgres/<PG_VERSION>/share/extension/pg_trgm--1.2--1.3.sql",
+        "contrib/pg_trgm/pg_trgm--1.3--1.4.sql": "/postgres/<PG_VERSION>/share/extension/pg_trgm--1.3--1.4.sql",
+        "contrib/pg_trgm/pg_trgm--1.3.sql": "/postgres/<PG_VERSION>/share/extension/pg_trgm--1.3.sql",
+        "contrib/pg_trgm/pg_trgm--1.4--1.5.sql": "/postgres/<PG_VERSION>/share/extension/pg_trgm--1.4--1.5.sql",
+        "contrib/pg_trgm/pg_trgm--1.5--1.6.sql": "/postgres/<PG_VERSION>/share/extension/pg_trgm--1.5--1.6.sql",
+        "contrib/pg_trgm/pg_trgm.control": "/postgres/<PG_VERSION>/share/extension/pg_trgm.control",
+        "contrib/pg_trgm/pg_trgm.so": "/postgres/<PG_VERSION>/lib/pg_trgm.so",
+        "contrib/pg_visibility/pg_visibility--1.0--1.1.sql": "/postgres/<PG_VERSION>/share/extension/pg_visibility--1.0--1.1.sql",
+        "contrib/pg_visibility/pg_visibility--1.1--1.2.sql": "/postgres/<PG_VERSION>/share/extension/pg_visibility--1.1--1.2.sql",
+        "contrib/pg_visibility/pg_visibility--1.1.sql": "/postgres/<PG_VERSION>/share/extension/pg_visibility--1.1.sql",
+        "contrib/pg_visibility/pg_visibility.control": "/postgres/<PG_VERSION>/share/extension/pg_visibility.control",
+        "contrib/pg_visibility/pg_visibility.so": "/postgres/<PG_VERSION>/lib/pg_visibility.so",
+        "contrib/pg_walinspect/pg_walinspect--1.0.sql": "/postgres/<PG_VERSION>/share/extension/pg_walinspect--1.0.sql",
+        "contrib/pg_walinspect/pg_walinspect.control": "/postgres/<PG_VERSION>/share/extension/pg_walinspect.control",
+        "contrib/pg_walinspect/pg_walinspect.so": "/postgres/<PG_VERSION>/lib/pg_walinspect.so",
+        "contrib/pgcrypto/pgcrypto--1.0--1.1.sql": "/postgres/<PG_VERSION>/share/extension/pgcrypto--1.0--1.1.sql",
+        "contrib/pgcrypto/pgcrypto--1.1--1.2.sql": "/postgres/<PG_VERSION>/share/extension/pgcrypto--1.1--1.2.sql",
+        "contrib/pgcrypto/pgcrypto--1.2--1.3.sql": "/postgres/<PG_VERSION>/share/extension/pgcrypto--1.2--1.3.sql",
+        "contrib/pgcrypto/pgcrypto--1.3.sql": "/postgres/<PG_VERSION>/share/extension/pgcrypto--1.3.sql",
+        "contrib/pgcrypto/pgcrypto.control": "/postgres/<PG_VERSION>/share/extension/pgcrypto.control",
+        "contrib/pgcrypto/pgcrypto.so": "/postgres/<PG_VERSION>/lib/pgcrypto.so",
+        "contrib/pgrowlocks/pgrowlocks--1.0--1.1.sql": "/postgres/<PG_VERSION>/share/extension/pgrowlocks--1.0--1.1.sql",
+        "contrib/pgrowlocks/pgrowlocks--1.1--1.2.sql": "/postgres/<PG_VERSION>/share/extension/pgrowlocks--1.1--1.2.sql",
+        "contrib/pgrowlocks/pgrowlocks--1.2.sql": "/postgres/<PG_VERSION>/share/extension/pgrowlocks--1.2.sql",
+        "contrib/pgrowlocks/pgrowlocks.control": "/postgres/<PG_VERSION>/share/extension/pgrowlocks.control",
+        "contrib/pgrowlocks/pgrowlocks.so": "/postgres/<PG_VERSION>/lib/pgrowlocks.so",
+        "contrib/pgstattuple/pgstattuple--1.0--1.1.sql": "/postgres/<PG_VERSION>/share/extension/pgstattuple--1.0--1.1.sql",
+        "contrib/pgstattuple/pgstattuple--1.1--1.2.sql": "/postgres/<PG_VERSION>/share/extension/pgstattuple--1.1--1.2.sql",
+        "contrib/pgstattuple/pgstattuple--1.2--1.3.sql": "/postgres/<PG_VERSION>/share/extension/pgstattuple--1.2--1.3.sql",
+        "contrib/pgstattuple/pgstattuple--1.3--1.4.sql": "/postgres/<PG_VERSION>/share/extension/pgstattuple--1.3--1.4.sql",
+        "contrib/pgstattuple/pgstattuple--1.4--1.5.sql": "/postgres/<PG_VERSION>/share/extension/pgstattuple--1.4--1.5.sql",
+        "contrib/pgstattuple/pgstattuple--1.4.sql": "/postgres/<PG_VERSION>/share/extension/pgstattuple--1.4.sql",
+        "contrib/pgstattuple/pgstattuple.control": "/postgres/<PG_VERSION>/share/extension/pgstattuple.control",
+        "contrib/pgstattuple/pgstattuple.so": "/postgres/<PG_VERSION>/lib/pgstattuple.so",
+        "contrib/postgres_fdw/postgres_fdw--1.0--1.1.sql": "/postgres/<PG_VERSION>/share/extension/postgres_fdw--1.0--1.1.sql",
+        "contrib/postgres_fdw/postgres_fdw--1.0.sql": "/postgres/<PG_VERSION>/share/extension/postgres_fdw--1.0.sql",
+        "contrib/postgres_fdw/postgres_fdw.control": "/postgres/<PG_VERSION>/share/extension/postgres_fdw.control",
+        "contrib/postgres_fdw/postgres_fdw.so": "/postgres/<PG_VERSION>/lib/postgres_fdw.so",
+        "contrib/seg/seg--1.0--1.1.sql": "/postgres/<PG_VERSION>/share/extension/seg--1.0--1.1.sql",
+        "contrib/seg/seg--1.1--1.2.sql": "/postgres/<PG_VERSION>/share/extension/seg--1.1--1.2.sql",
+        "contrib/seg/seg--1.1.sql": "/postgres/<PG_VERSION>/share/extension/seg--1.1.sql",
+        "contrib/seg/seg--1.2--1.3.sql": "/postgres/<PG_VERSION>/share/extension/seg--1.2--1.3.sql",
+        "contrib/seg/seg--1.3--1.4.sql": "/postgres/<PG_VERSION>/share/extension/seg--1.3--1.4.sql",
+        "contrib/seg/seg.control": "/postgres/<PG_VERSION>/share/extension/seg.control",
+        "contrib/seg/seg.so": "/postgres/<PG_VERSION>/lib/seg.so",
+        "contrib/seg/segdata.h": "/postgres/<PG_VERSION>/include/server/extension/seg/segdata.h",
+        "contrib/spi/autoinc--1.0.sql": "/postgres/<PG_VERSION>/share/extension/autoinc--1.0.sql",
+        "contrib/spi/autoinc.control": "/postgres/<PG_VERSION>/share/extension/autoinc.control",
+        "contrib/spi/autoinc.example": "/postgres/<PG_VERSION>/share/doc/extension/autoinc.example",
+        "contrib/spi/autoinc.so": "/postgres/<PG_VERSION>/lib/autoinc.so",
+        "contrib/spi/insert_username--1.0.sql": "/postgres/<PG_VERSION>/share/extension/insert_username--1.0.sql",
+        "contrib/spi/insert_username.control": "/postgres/<PG_VERSION>/share/extension/insert_username.control",
+        "contrib/spi/insert_username.example": "/postgres/<PG_VERSION>/share/doc/extension/insert_username.example",
+        "contrib/spi/insert_username.so": "/postgres/<PG_VERSION>/lib/insert_username.so",
+        "contrib/spi/moddatetime--1.0.sql": "/postgres/<PG_VERSION>/share/extension/moddatetime--1.0.sql",
+        "contrib/spi/moddatetime.control": "/postgres/<PG_VERSION>/share/extension/moddatetime.control",
+        "contrib/spi/moddatetime.example": "/postgres/<PG_VERSION>/share/doc/extension/moddatetime.example",
+        "contrib/spi/moddatetime.so": "/postgres/<PG_VERSION>/lib/moddatetime.so",
+        "contrib/spi/refint--1.0.sql": "/postgres/<PG_VERSION>/share/extension/refint--1.0.sql",
+        "contrib/spi/refint.control": "/postgres/<PG_VERSION>/share/extension/refint.control",
+        "contrib/spi/refint.example": "/postgres/<PG_VERSION>/share/doc/extension/refint.example",
+        "contrib/spi/refint.so": "/postgres/<PG_VERSION>/lib/refint.so",
         "contrib/spi/spi.h": "/postgres/<PG_VERSION>/include/server/executor/spi.h",
+        "contrib/sslinfo/sslinfo--1.0--1.1.sql": "/postgres/<PG_VERSION>/share/extension/sslinfo--1.0--1.1.sql",
+        "contrib/sslinfo/sslinfo--1.1--1.2.sql": "/postgres/<PG_VERSION>/share/extension/sslinfo--1.1--1.2.sql",
+        "contrib/sslinfo/sslinfo--1.2.sql": "/postgres/<PG_VERSION>/share/extension/sslinfo--1.2.sql",
+        "contrib/sslinfo/sslinfo.control": "/postgres/<PG_VERSION>/share/extension/sslinfo.control",
+        "contrib/sslinfo/sslinfo.so": "/postgres/<PG_VERSION>/lib/sslinfo.so",
+        "contrib/tablefunc/tablefunc--1.0.sql": "/postgres/<PG_VERSION>/share/extension/tablefunc--1.0.sql",
+        "contrib/tablefunc/tablefunc.control": "/postgres/<PG_VERSION>/share/extension/tablefunc.control",
         "contrib/tablefunc/tablefunc.h": "/postgres/<PG_VERSION>/include/server/executor/tablefunc.h",
+        "contrib/tablefunc/tablefunc.so": "/postgres/<PG_VERSION>/lib/tablefunc.so",
+        "contrib/tcn/tcn--1.0.sql": "/postgres/<PG_VERSION>/share/extension/tcn--1.0.sql",
+        "contrib/tcn/tcn.control": "/postgres/<PG_VERSION>/share/extension/tcn.control",
+        "contrib/tcn/tcn.so": "/postgres/<PG_VERSION>/lib/tcn.so",
+        "contrib/test_decoding/test_decoding.so": "/postgres/<PG_VERSION>/lib/test_decoding.so",
+        "contrib/tsm_system_rows/tsm_system_rows--1.0.sql": "/postgres/<PG_VERSION>/share/extension/tsm_system_rows--1.0.sql",
+        "contrib/tsm_system_rows/tsm_system_rows.control": "/postgres/<PG_VERSION>/share/extension/tsm_system_rows.control",
+        "contrib/tsm_system_rows/tsm_system_rows.so": "/postgres/<PG_VERSION>/lib/tsm_system_rows.so",
+        "contrib/tsm_system_time/tsm_system_time--1.0.sql": "/postgres/<PG_VERSION>/share/extension/tsm_system_time--1.0.sql",
+        "contrib/tsm_system_time/tsm_system_time.control": "/postgres/<PG_VERSION>/share/extension/tsm_system_time.control",
+        "contrib/tsm_system_time/tsm_system_time.so": "/postgres/<PG_VERSION>/lib/tsm_system_time.so",
+        "contrib/unaccent/unaccent--1.0--1.1.sql": "/postgres/<PG_VERSION>/share/extension/unaccent--1.0--1.1.sql",
+        "contrib/unaccent/unaccent--1.1.sql": "/postgres/<PG_VERSION>/share/extension/unaccent--1.1.sql",
+        "contrib/unaccent/unaccent.control": "/postgres/<PG_VERSION>/share/extension/unaccent.control",
+        "contrib/unaccent/unaccent.rules": "/postgres/<PG_VERSION>/share/tsearch_data/unaccent.rules",
+        "contrib/unaccent/unaccent.so": "/postgres/<PG_VERSION>/lib/unaccent.so",
+        "contrib/uuid-ossp/uuid-ossp--1.0--1.1.sql": "/postgres/<PG_VERSION>/share/extension/uuid-ossp--1.0--1.1.sql",
+        "contrib/uuid-ossp/uuid-ossp--1.1.sql": "/postgres/<PG_VERSION>/share/extension/uuid-ossp--1.1.sql",
+        "contrib/uuid-ossp/uuid-ossp.control": "/postgres/<PG_VERSION>/share/extension/uuid-ossp.control",
+        "contrib/uuid-ossp/uuid-ossp.so": "/postgres/<PG_VERSION>/lib/uuid-ossp.so",
+        "contrib/vacuumlo/vacuumlo": "/postgres/<PG_VERSION>/bin/vacuumlo",
         "src/backend/postgres": "/postgres/<PG_VERSION>/bin/postgres",
         "src/bin/clusterdb": "/postgres/<PG_VERSION>/bin/clusterdb",
         "src/bin/createdb": "/postgres/<PG_VERSION>/bin/createdb",
@@ -1729,6 +2038,456 @@
             ]
         },
         {
+            "kind": "regress",
+            "slug": "adminpack",
+            "subtree": "contrib/adminpack",
+            "tests": [
+                "adminpack"
+            ]
+        },
+        {
+            "kind": "regress",
+            "slug": "amcheck",
+            "subtree": "contrib/amcheck",
+            "tests": [
+                "check",
+                "check_btree",
+                "check_heap"
+            ]
+        },
+        {
+            "kind": "regress",
+            "slug": "auto_explain",
+            "subtree": "contrib/auto_explain",
+            "tests": [
+                "alter_reset"
+            ]
+        },
+        {
+            "kind": "regress",
+            "slug": "basic_archive",
+            "subtree": "contrib/basic_archive",
+            "temp_config_srcrel": "contrib/basic_archive/basic_archive.conf",
+            "tests": [
+                "basic_archive"
+            ]
+        },
+        {
+            "kind": "regress",
+            "slug": "bloom",
+            "subtree": "contrib/bloom",
+            "tests": [
+                "bloom"
+            ]
+        },
+        {
+            "kind": "regress",
+            "slug": "btree_gin",
+            "subtree": "contrib/btree_gin",
+            "tests": [
+                "install_btree_gin",
+                "int2",
+                "int4",
+                "int8",
+                "float4",
+                "float8",
+                "money",
+                "oid",
+                "timestamp",
+                "timestamptz",
+                "time",
+                "timetz",
+                "date",
+                "interval",
+                "macaddr",
+                "macaddr8",
+                "inet",
+                "cidr",
+                "text",
+                "varchar",
+                "char",
+                "bytea",
+                "bit",
+                "varbit",
+                "numeric",
+                "enum",
+                "uuid",
+                "name",
+                "bool",
+                "bpchar"
+            ]
+        },
+        {
+            "kind": "regress",
+            "slug": "btree_gist",
+            "subtree": "contrib/btree_gist",
+            "tests": [
+                "init",
+                "int2",
+                "int4",
+                "int8",
+                "float4",
+                "float8",
+                "cash",
+                "oid",
+                "timestamp",
+                "timestamptz",
+                "time",
+                "timetz",
+                "date",
+                "interval",
+                "macaddr",
+                "macaddr8",
+                "inet",
+                "cidr",
+                "text",
+                "varchar",
+                "char",
+                "bytea",
+                "bit",
+                "varbit",
+                "numeric",
+                "uuid",
+                "not_equal",
+                "enum",
+                "bool"
+            ]
+        },
+        {
+            "kind": "regress",
+            "slug": "citext",
+            "subtree": "contrib/citext",
+            "tests": [
+                "create_index_acl",
+                "citext",
+                "citext_utf8"
+            ]
+        },
+        {
+            "kind": "regress",
+            "slug": "cube",
+            "subtree": "contrib/cube",
+            "tests": [
+                "cube",
+                "cube_sci"
+            ]
+        },
+        {
+            "kind": "regress",
+            "slug": "dblink",
+            "subtree": "contrib/dblink",
+            "tests": [
+                "dblink"
+            ]
+        },
+        {
+            "kind": "regress",
+            "slug": "dict_int",
+            "subtree": "contrib/dict_int",
+            "tests": [
+                "dict_int"
+            ]
+        },
+        {
+            "kind": "regress",
+            "slug": "dict_xsyn",
+            "subtree": "contrib/dict_xsyn",
+            "tests": [
+                "dict_xsyn"
+            ]
+        },
+        {
+            "kind": "regress",
+            "slug": "earthdistance",
+            "subtree": "contrib/earthdistance",
+            "tests": [
+                "earthdistance"
+            ]
+        },
+        {
+            "kind": "regress",
+            "slug": "file_fdw",
+            "subtree": "contrib/file_fdw",
+            "tests": [
+                "file_fdw"
+            ]
+        },
+        {
+            "kind": "regress",
+            "slug": "fuzzystrmatch",
+            "subtree": "contrib/fuzzystrmatch",
+            "tests": [
+                "fuzzystrmatch"
+            ]
+        },
+        {
+            "kind": "regress",
+            "slug": "hstore",
+            "subtree": "contrib/hstore",
+            "tests": [
+                "hstore",
+                "hstore_utf8"
+            ]
+        },
+        {
+            "kind": "regress",
+            "slug": "intarray",
+            "subtree": "contrib/intarray",
+            "tests": [
+                "_int"
+            ]
+        },
+        {
+            "kind": "regress",
+            "slug": "isn",
+            "subtree": "contrib/isn",
+            "tests": [
+                "isn"
+            ]
+        },
+        {
+            "kind": "regress",
+            "slug": "lo",
+            "subtree": "contrib/lo",
+            "tests": [
+                "lo"
+            ]
+        },
+        {
+            "kind": "regress",
+            "slug": "ltree",
+            "subtree": "contrib/ltree",
+            "tests": [
+                "ltree"
+            ]
+        },
+        {
+            "kind": "regress",
+            "slug": "pageinspect",
+            "subtree": "contrib/pageinspect",
+            "tests": [
+                "page",
+                "btree",
+                "brin",
+                "gin",
+                "gist",
+                "hash",
+                "checksum",
+                "oldextversions"
+            ]
+        },
+        {
+            "kind": "regress",
+            "slug": "passwordcheck",
+            "subtree": "contrib/passwordcheck",
+            "tests": [
+                "passwordcheck"
+            ]
+        },
+        {
+            "kind": "regress",
+            "slug": "pg_freespacemap",
+            "subtree": "contrib/pg_freespacemap",
+            "temp_config_srcrel": "contrib/pg_freespacemap/pg_freespacemap.conf",
+            "tests": [
+                "pg_freespacemap"
+            ]
+        },
+        {
+            "kind": "regress",
+            "slug": "pg_stat_statements",
+            "subtree": "contrib/pg_stat_statements",
+            "temp_config_srcrel": "contrib/pg_stat_statements/pg_stat_statements.conf",
+            "tests": [
+                "pg_stat_statements",
+                "oldextversions"
+            ]
+        },
+        {
+            "kind": "regress",
+            "slug": "pg_surgery",
+            "subtree": "contrib/pg_surgery",
+            "tests": [
+                "heap_surgery"
+            ]
+        },
+        {
+            "kind": "regress",
+            "slug": "pg_trgm",
+            "subtree": "contrib/pg_trgm",
+            "tests": [
+                "pg_trgm",
+                "pg_word_trgm",
+                "pg_strict_word_trgm"
+            ]
+        },
+        {
+            "kind": "regress",
+            "slug": "pg_visibility",
+            "subtree": "contrib/pg_visibility",
+            "tests": [
+                "pg_visibility"
+            ]
+        },
+        {
+            "kind": "regress",
+            "slug": "pg_walinspect",
+            "subtree": "contrib/pg_walinspect",
+            "temp_config_srcrel": "contrib/pg_walinspect/walinspect.conf",
+            "tests": [
+                "pg_walinspect"
+            ]
+        },
+        {
+            "kind": "regress",
+            "slug": "pgcrypto",
+            "subtree": "contrib/pgcrypto",
+            "tests": [
+                "init",
+                "md5",
+                "sha1",
+                "hmac-md5",
+                "hmac-sha1",
+                "blowfish",
+                "rijndael",
+                "sha2",
+                "des",
+                "3des",
+                "cast5",
+                "crypt-des",
+                "crypt-md5",
+                "crypt-blowfish",
+                "crypt-xdes",
+                "pgp-armor",
+                "pgp-decrypt",
+                "pgp-encrypt",
+                "pgp-pubkey-decrypt",
+                "pgp-pubkey-encrypt",
+                "pgp-info"
+            ]
+        },
+        {
+            "kind": "regress",
+            "slug": "pgstattuple",
+            "subtree": "contrib/pgstattuple",
+            "tests": [
+                "pgstattuple"
+            ]
+        },
+        {
+            "kind": "regress",
+            "slug": "postgres_fdw",
+            "subtree": "contrib/postgres_fdw",
+            "tests": [
+                "postgres_fdw"
+            ]
+        },
+        {
+            "kind": "isolation",
+            "slug": "postgres_fdw",
+            "subtree": "contrib/postgres_fdw",
+            "tests": [
+                "eval_plan_qual"
+            ]
+        },
+        {
+            "kind": "regress",
+            "slug": "seg",
+            "subtree": "contrib/seg",
+            "tests": [
+                "security",
+                "seg"
+            ]
+        },
+        {
+            "kind": "regress",
+            "slug": "tablefunc",
+            "subtree": "contrib/tablefunc",
+            "tests": [
+                "tablefunc"
+            ]
+        },
+        {
+            "kind": "regress",
+            "slug": "test_decoding",
+            "subtree": "contrib/test_decoding",
+            "temp_config_srcrel": "contrib/test_decoding/logical.conf",
+            "tests": [
+                "ddl",
+                "xact",
+                "rewrite",
+                "toast",
+                "permissions",
+                "decoding_in_xact",
+                "decoding_into_rel",
+                "binary",
+                "prepared",
+                "replorigin",
+                "time",
+                "messages",
+                "spill",
+                "slot",
+                "truncate",
+                "stream",
+                "stats",
+                "twophase",
+                "twophase_stream"
+            ]
+        },
+        {
+            "kind": "isolation",
+            "slug": "test_decoding",
+            "subtree": "contrib/test_decoding",
+            "temp_config_srcrel": "contrib/test_decoding/logical.conf",
+            "tests": [
+                "mxact",
+                "delayed_startup",
+                "ondisk_startup",
+                "concurrent_ddl_dml",
+                "oldest_xmin",
+                "snapshot_transfer",
+                "subxact_without_top",
+                "concurrent_stream",
+                "twophase_snapshot",
+                "slot_creation_error",
+                "catalog_change_snapshot",
+                "skip_snapshot_restore",
+                "invalidation_distribution"
+            ]
+        },
+        {
+            "kind": "regress",
+            "slug": "tsm_system_rows",
+            "subtree": "contrib/tsm_system_rows",
+            "tests": [
+                "tsm_system_rows"
+            ]
+        },
+        {
+            "kind": "regress",
+            "slug": "tsm_system_time",
+            "subtree": "contrib/tsm_system_time",
+            "tests": [
+                "tsm_system_time"
+            ]
+        },
+        {
+            "kind": "regress",
+            "slug": "unaccent",
+            "subtree": "contrib/unaccent",
+            "tests": [
+                "unaccent"
+            ]
+        },
+        {
+            "kind": "regress",
+            "slug": "uuid-ossp",
+            "subtree": "contrib/uuid-ossp",
+            "tests": [
+                "uuid_ossp"
+            ]
+        },
+        {
             "kind": "tap",
             "slug": "initdb",
             "subtree": "src/bin/initdb",
@@ -2766,34 +3525,5 @@
                 "100_bugs"
             ]
         }
-    ],
-    "contrib_requires": {
-        "bool_plperl": [
-            "plperl",
-            "plperlu"
-        ],
-        "earthdistance": [
-            "cube"
-        ],
-        "hstore_plperl": [
-            "hstore",
-            "plperl",
-            "plperlu"
-        ],
-        "hstore_plpython": [
-            "hstore",
-            "plpython3u"
-        ],
-        "jsonb_plperl": [
-            "plperl",
-            "plperlu"
-        ],
-        "jsonb_plpython": [
-            "plpython3u"
-        ],
-        "ltree_plpython": [
-            "ltree",
-            "plpython3u"
-        ]
-    }
+    ]
 }
