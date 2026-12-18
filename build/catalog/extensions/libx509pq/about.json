@@ -1,0 +1,23 @@
+{
+  "latest": {
+    "version": "1.3",
+    "description": "X.509 certificate parsing library for PostgreSQL",
+    "long_description": "X.509 certificate parsing library for PostgreSQL",
+    "homepage": "https://github.com/crtsh/libx509pq",
+    "license": "GPL-3.0",
+    "repository": {
+      "url": "https://github.com/crtsh/libx509pq"
+    },
+    "ref": "bed05c6e87d79a98d79e42a1fac16386eead0c13",
+    "readme": "https://raw.githubusercontent.com/crtsh/libx509pq/bed05c6e87d79a98d79e42a1fac16386eead0c13/README.md",
+    "control": {
+      "libx509pq": {
+        "default_version": "1.3",
+        "module_pathname": "$libdir/libx509pq",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}

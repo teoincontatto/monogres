@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "name": "libx509pq",
+  "url": "https://github.com/crtsh/libx509pq",
+  "sources": {
+    "gh": {
+      "tag": "{commit}",
+      "gh_org": "crtsh",
+      "name": "libx509pq",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{commit}",
+      "url": "https://github.com/{gh_org}/{name}/archive/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": {
+      "1.3": {
+        "commit": "bed05c6e87d79a98d79e42a1fac16386eead0c13"
+      }
+    }
+  },
+  "about": {
+    "latest": {
+      "license": "GPL-3.0"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.3": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "libx509pq"
+        ]
+      }
+    }
+  }
+}
