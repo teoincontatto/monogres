@@ -182,6 +182,7 @@
     "pg_relusage",
     "pg_repack",
     "pg_rewrite",
+    "pg_roast",
     "pg_savior",
     "pg_search",
     "pg_show_plans",

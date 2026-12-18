@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "name": "pg_roast",
+  "url": "https://github.com/samirketema/pg_roast",
+  "sources": {
+    "gh": {
+      "tag": "{commit}",
+      "gh_org": "samirketema",
+      "name": "pg_roast",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{commit}",
+      "url": "https://github.com/{gh_org}/{name}/archive/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": {
+      "1.0": {
+        "commit": "ccbf012d01ebbb8edcb13b02add981705dab2308"
+      }
+    }
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.0": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "pg_roast"
+        ]
+      }
+    }
+  }
+}
