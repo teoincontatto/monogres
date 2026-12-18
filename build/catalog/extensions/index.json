@@ -83,6 +83,7 @@
     "asn1oid",
     "base36",
     "bedquilt",
+    "byteamagic",
     "cat_tools",
     "citus",
     "collection",

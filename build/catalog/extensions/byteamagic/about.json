@@ -1,0 +1,24 @@
+{
+  "latest": {
+    "version": "0.2.4",
+    "description": "extension to determinate the filetypes of bytea BLOBs",
+    "long_description": "PostgreSQL extension to determinate the filetypes of bytea BLOBs",
+    "homepage": "https://github.com/nmandery/pg_byteamagic",
+    "license": "BSD-2-Clause",
+    "maintainers": ["Nico Mandery <nico@nmandery.net>"],
+    "keywords": ["mimetype", "byteamagic", "bytea", "file type determination"],
+    "repository": {
+      "url": "https://github.com/nmandery/pg_byteamagic"
+    },
+    "ref": "v0.2.4",
+    "readme": "https://raw.githubusercontent.com/nmandery/pg_byteamagic/v0.2.4/README.md",
+    "control": {
+      "byteamagic": {
+        "default_version": "0.2.4",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}
