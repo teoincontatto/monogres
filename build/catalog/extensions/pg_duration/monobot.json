@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "name": "pg_duration",
+  "url": "https://github.com/jkosh44/pg_duration",
+  "sources": {
+    "gh": {
+      "tag": "{commit}",
+      "gh_org": "jkosh44",
+      "name": "pg_duration",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{commit}",
+      "url": "https://github.com/{gh_org}/{name}/archive/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": {
+      "1.0.2": {
+        "commit": "1e72de6ac6dd07a856e7812de2bdc08f74785429"
+      }
+    }
+  },
+  "about": {
+    "latest": {
+      "license": "MIT"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.0.2": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "pg_duration"
+        ]
+      }
+    }
+  }
+}

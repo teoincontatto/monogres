@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "1.0.2",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/jkosh44/pg_duration",
+      "description": "A PostgreSQL extension for a time based duration type.",
+      "license": "MIT",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}
