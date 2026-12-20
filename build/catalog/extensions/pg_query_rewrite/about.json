@@ -1,0 +1,33 @@
+{
+  "latest": {
+    "version": "0.0.5",
+    "description": "translate SQL statements",
+    "long_description": "PostgreSQL extension which allows to translate a given source SQL statement into another pre-defined SQL statement.",
+    "homepage": "https://github.pierreforstmann",
+    "license": "PostgreSQL",
+    "maintainers": ["Pierre Forstmann"],
+    "keywords": [
+      "performance",
+      "rewrite",
+      "translate",
+      "c",
+      "postgresql",
+      "postgresql-extension",
+      "sql"
+    ],
+    "repository": {
+      "url": "https://github.com/pierreforstmann/pg_query_rewrite"
+    },
+    "ref": "0d9dbff0c607f0652a37281a81b42abaf76cb905",
+    "readme": "https://raw.githubusercontent.com/pierreforstmann/pg_query_rewrite/0d9dbff0c607f0652a37281a81b42abaf76cb905/README.md",
+    "control": {
+      "pg_query_rewrite": {
+        "default_version": "0.0.5",
+        "module_pathname": "$libdir/pg_query_rewrite",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "pg_query_rewrite": {
+    "default_version": "0.0.5",
+    "comment": "translate SQL statements",
+    "module_pathname": "$libdir/pg_query_rewrite",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false
+  }
+}

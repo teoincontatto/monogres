@@ -1,0 +1,44 @@
+{
+  "name": "pg_query_rewrite",
+  "abstract": "rewrites SQL statement",
+  "version": "0.0.5",
+  "release_status": "testing",
+  "maintainer": ["Pierre Forstmann"],
+  "license": {
+    "PostgreSQL": "http://www.postgresql.org/about/licence"
+  },
+  "prereqs": {
+    "runtime": {
+      "requires": {
+        "PostgreSQL": "9.5.25"
+      },
+      "recommends": {
+        "PostgreSQL": "9.5.25"
+      }
+    }
+  },
+  "provides": {
+    "pg_query_rewrite": {
+      "abstract": "rewrites SQL statement",
+      "file": "pg_query_rewrite.c",
+      "docfile": "README.md",
+      "version": "0.0.5"
+    }
+  },
+  "resources": {
+    "bugtracker": {
+      "web": "http://github.com/pierreforstmann/pg_query_rewrite/issues"
+    },
+    "repository": {
+      "url": "https://github.com/pierreforstmann/pg_query_rewrite.git",
+      "web": "https://github.com/pierreforstmann/pg_query_rewrite",
+      "type": "git"
+    }
+  },
+  "generated_by": "Pierre Forstmann",
+  "meta-spec": {
+    "version": "1.0.0",
+    "url": "http://pgxn.org/meta/spec.txt"
+  },
+  "tags": ["performance", "rewrite", "translate"]
+}

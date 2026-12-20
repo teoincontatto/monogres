@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "name": "pg_query_rewrite",
+  "url": "https://github.com/pierreforstmann/pg_query_rewrite",
+  "sources": {
+    "gh": {
+      "tag": "{commit}",
+      "gh_org": "pierreforstmann",
+      "name": "pg_query_rewrite",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{commit}",
+      "url": "https://github.com/{gh_org}/{name}/archive/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": {
+      "0.0.5": {
+        "commit": "0d9dbff0c607f0652a37281a81b42abaf76cb905"
+      }
+    }
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.0.5": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "pg_query_rewrite"
+        ],
+        "preload": [
+          "pg_query_rewrite"
+        ]
+      }
+    }
+  }
+}
