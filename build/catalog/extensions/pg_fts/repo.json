@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "sources": {
+    "pgxn": {
+      "name": "pg_fts",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "1.18.7": {
+      "sha256": "79e073c4c6751aa2aa487f18ab062af40539844eee7ebaa1b07364f9160052bb"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.18.7": ">=16"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pg_fts"]
+      }
+    }
+  }
+}
