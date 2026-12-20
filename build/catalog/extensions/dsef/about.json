@@ -1,0 +1,23 @@
+{
+  "latest": {
+    "version": "2024.4.9",
+    "description": "DiffStats and ExplainFull",
+    "long_description": "DiffStats and ExplainFull: detailed SQL reports for third party help & support",
+    "homepage": "https://github.com/ardentperf/dsef",
+    "license": "PostgreSQL",
+    "maintainers": ["Jeremy Schneider <schneider@ardentperf.com>"],
+    "keywords": ["explain", "statistics", "stats", "performance", "sql", "plan"],
+    "repository": {
+      "url": "https://github.com/ardentperf/dsef"
+    },
+    "control": {
+      "dsef": {
+        "default_version": "2024.4.9",
+        "requires": ["plpgsql"],
+        "superuser": false,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}

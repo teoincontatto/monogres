@@ -1,0 +1,10 @@
+{
+  "dsef": {
+    "default_version": "2024.4.9",
+    "comment": "DiffStats and ExplainFull",
+    "requires": ["plpgsql"],
+    "superuser": false,
+    "trusted": false,
+    "relocatable": true
+  }
+}

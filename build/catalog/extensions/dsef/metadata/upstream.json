@@ -1,0 +1,12 @@
+{
+  "latest": {
+    "version": "2024.4.9",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/ardentperf/dsef",
+      "description": "DiffStats and ExplainFull: detailed SQL reports for third party help & support",
+      "license": "Apache-2.0",
+      "topics": []
+    }
+  }
+}

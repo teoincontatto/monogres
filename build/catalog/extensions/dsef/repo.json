@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "sources": {
+    "pgxn": {
+      "name": "dsef",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "2024.4.9": {
+      "sha256": "fafb651585fe8905415426085e1fa9d3fa149fa4e5493a51bfa7f777e2755282"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "2024.4.9": ">=16"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["dsef"]
+      }
+    }
+  }
+}
