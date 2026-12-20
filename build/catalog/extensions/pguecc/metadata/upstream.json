@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "1.0",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/ameensol/pg-ecdsa",
+      "description": "ECDSA for PostgreSQL",
+      "license": "NOASSERTION",
+      "topics": [],
+      "readme": "README.rst"
+    }
+  }
+}
