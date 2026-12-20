@@ -1,0 +1,10 @@
+{
+  "base62": {
+    "default_version": "0.0.1",
+    "comment": "Base62 extension for PostgreSQL",
+    "module_pathname": "$libdir/base62",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}

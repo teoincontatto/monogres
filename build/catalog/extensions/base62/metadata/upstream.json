@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "0.0.1",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/adjust/pg-base62",
+      "description": "Base62 extension for PostgreSQL",
+      "license": "MIT",
+      "topics": ["adjust-kpis-team", "adjust-pg-extension"],
+      "readme": "README.md"
+    }
+  }
+}

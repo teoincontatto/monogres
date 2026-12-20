@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "sources": {
+    "gh": {
+      "tag": "{commit}",
+      "gh_org": "adjust",
+      "name": "pg-base62",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{commit}",
+      "url": "https://github.com/{gh_org}/{name}/archive/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "0.0.1": {
+      "commit": "5058d5ad5f1cc85f305644a5dfea234f622c80d1",
+      "sha256": "56b026094edc5fa63b4ba25c02cdbe7315f2e703b060a79c87d11870faebc925"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.0.1": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["base62"]
+      }
+    }
+  }
+}

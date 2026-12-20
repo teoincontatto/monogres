@@ -1,0 +1,25 @@
+{
+  "latest": {
+    "version": "0.0.1",
+    "description": "Base62 extension for PostgreSQL",
+    "long_description": "Base62 extension for PostgreSQL",
+    "homepage": "https://github.com/adjust/pg-base62",
+    "license": "MIT",
+    "maintainers": ["adjustgmbh"],
+    "keywords": ["adjust-kpis-team", "adjust-pg-extension"],
+    "repository": {
+      "url": "https://github.com/adjust/pg-base62"
+    },
+    "ref": "5058d5ad5f1cc85f305644a5dfea234f622c80d1",
+    "readme": "https://raw.githubusercontent.com/adjust/pg-base62/5058d5ad5f1cc85f305644a5dfea234f622c80d1/README.md",
+    "control": {
+      "base62": {
+        "default_version": "0.0.1",
+        "module_pathname": "$libdir/base62",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}
