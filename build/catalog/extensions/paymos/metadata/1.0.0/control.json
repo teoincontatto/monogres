@@ -1,0 +1,11 @@
+{
+  "paymos": {
+    "default_version": "1.0.0",
+    "comment": "Paymos Merchant API HMAC-SHA256 signing, webhook verification, deduplication, and canonical validators",
+    "requires": ["pgcrypto"],
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false,
+    "schema": "paymos"
+  }
+}

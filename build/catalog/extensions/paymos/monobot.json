@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "name": "paymos",
+  "url": "https://github.com/Paymos-labs/pgxn-paymos",
+  "sources": {
+    "pgxn": {
+      "name": "paymos",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "pin": [
+      "1.0.0"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "MIT"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.0.0": ">=16"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "paymos"
+        ],
+        "cascade": true
+      },
+      "requires": [
+        "pgcrypto"
+      ]
+    }
+  }
+}

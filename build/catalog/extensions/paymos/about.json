@@ -1,0 +1,40 @@
+{
+  "latest": {
+    "version": "1.0.0",
+    "description": "Paymos Merchant API HMAC-SHA256 signing, webhook verification, deduplication, and canonical validators",
+    "long_description": "Official PostgreSQL 14-17 PGXN extension for Paymos crypto payments: HMAC-SHA256 X-Webhook-Signature verification, replay-safe event deduplication, and canonical validators",
+    "homepage": "https://paymos.io/docs/webhooks/verify",
+    "license": "MIT",
+    "maintainers": ["Paymos Labs <support@paymos.io>"],
+    "keywords": [
+      "paymos",
+      "payments",
+      "crypto",
+      "webhooks",
+      "hmac",
+      "stablecoins",
+      "fintech",
+      "security",
+      "idempotency",
+      "plpgsql",
+      "crypto-payments",
+      "hmac-sha256",
+      "pgxn",
+      "postgres-extension",
+      "postgresql"
+    ],
+    "repository": {
+      "url": "https://github.com/Paymos-labs/pgxn-paymos"
+    },
+    "control": {
+      "paymos": {
+        "default_version": "1.0.0",
+        "requires": ["pgcrypto"],
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false,
+        "schema": "paymos"
+      }
+    }
+  }
+}
