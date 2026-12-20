@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "0.1",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/hollobon/pagevis",
+      "description": "PostgreSQL data page visualisation",
+      "license": "MIT",
+      "topics": ["postgresql", "postgresql-extension"],
+      "readme": "README.md"
+    }
+  }
+}

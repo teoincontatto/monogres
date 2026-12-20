@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "name": "pagevis",
+  "url": "https://github.com/hollobon/pagevis",
+  "sources": {
+    "gh": {
+      "tag": "{commit}",
+      "gh_org": "hollobon",
+      "name": "pagevis",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{commit}",
+      "url": "https://github.com/{gh_org}/{name}/archive/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": {
+      "0.1": {
+        "commit": "16f0e5d45ad84e3e87ae985a297866eb4e39c90f"
+      }
+    }
+  },
+  "about": {
+    "latest": {
+      "license": "MIT"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.1": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "pagevis"
+        ]
+      }
+    }
+  }
+}

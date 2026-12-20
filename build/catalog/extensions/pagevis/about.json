@@ -1,0 +1,23 @@
+{
+  "latest": {
+    "version": "0.1",
+    "description": "visualise database pages",
+    "long_description": "PostgreSQL data page visualisation",
+    "homepage": "https://github.com/hollobon/pagevis",
+    "license": "MIT",
+    "keywords": ["postgresql", "postgresql-extension"],
+    "repository": {
+      "url": "https://github.com/hollobon/pagevis"
+    },
+    "ref": "16f0e5d45ad84e3e87ae985a297866eb4e39c90f",
+    "readme": "https://raw.githubusercontent.com/hollobon/pagevis/16f0e5d45ad84e3e87ae985a297866eb4e39c90f/README.md",
+    "control": {
+      "pagevis": {
+        "default_version": "0.1",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}

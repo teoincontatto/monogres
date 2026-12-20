@@ -1,0 +1,9 @@
+{
+  "pagevis": {
+    "default_version": "0.1",
+    "comment": "visualise database pages",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}
