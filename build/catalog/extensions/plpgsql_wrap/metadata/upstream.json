@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "1.0",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/HexaCluster/plpgsql_wrap",
+      "description": "Oracle-WRAP-equivalent procedural language for PostgreSQL.",
+      "license": "ISC",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}

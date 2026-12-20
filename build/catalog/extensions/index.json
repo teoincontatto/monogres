@@ -262,6 +262,7 @@
     "plan_filter",
     "pldbgapi",
     "plpgsql_check",
+    "plpgsql_wrap",
     "plprofiler",
     "plproxy",
     "plsh",

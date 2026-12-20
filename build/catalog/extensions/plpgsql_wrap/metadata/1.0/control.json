@@ -1,0 +1,10 @@
+{
+  "plpgsql_wrap": {
+    "default_version": "1.0",
+    "comment": "Oracle-WRAP equivalent: AES-256-GCM encrypted PL/pgSQL stored in pg_proc",
+    "requires": ["plpgsql"],
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false
+  }
+}
