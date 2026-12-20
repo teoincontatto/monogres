@@ -1,0 +1,32 @@
+{
+  "latest": {
+    "version": "1.0.4",
+    "description": "A bunch of trigger functions to help establish and/or maintain referential integrity for columns that reference PostgreSQL ROLE NAMEs.",
+    "long_description": "The pg_role_fkey_trigger_functions PostgreSQL extension offers a bunch of trigger functions to help establish and/or maintain referential integrity for columns that reference PostgreSQL ROLE NAMEs.",
+    "homepage": "https://blog.bigsmoke.us/tag/pg_role_fkey_trigger_functions",
+    "license": "PostgreSQL",
+    "maintainers": ["Rowan Rodrik van der Molen <rowan@bigsmoke.us>"],
+    "keywords": [
+      "function",
+      "functions",
+      "plpgsql",
+      "foreign key",
+      "referential integrity",
+      "trigger",
+      "postgres",
+      "postgresql",
+      "postgresql-extension"
+    ],
+    "repository": {
+      "url": "https://github.com/bigsmoke/pg_role_fkey_trigger_functions"
+    },
+    "control": {
+      "pg_role_fkey_trigger_functions": {
+        "default_version": "1.0.4",
+        "superuser": false,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}

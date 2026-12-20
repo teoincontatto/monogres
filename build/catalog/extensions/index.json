@@ -193,6 +193,7 @@
     "pg_repack",
     "pg_rewrite",
     "pg_roast",
+    "pg_role_fkey_trigger_functions",
     "pg_savior",
     "pg_search",
     "pg_show_plans",

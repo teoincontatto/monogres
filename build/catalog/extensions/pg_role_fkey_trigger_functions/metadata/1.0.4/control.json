@@ -1,0 +1,8 @@
+{
+  "pg_role_fkey_trigger_functions": {
+    "default_version": "1.0.4",
+    "superuser": false,
+    "trusted": false,
+    "relocatable": true
+  }
+}

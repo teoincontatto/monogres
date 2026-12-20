@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "name": "pg_role_fkey_trigger_functions",
+  "url": "https://github.com/bigsmoke/pg_role_fkey_trigger_functions",
+  "sources": {
+    "pgxn": {
+      "name": "pg_role_fkey_trigger_functions",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "pin": [
+      "1.0.4"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.0.4": ">=16"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "pg_role_fkey_trigger_functions"
+        ]
+      }
+    }
+  }
+}

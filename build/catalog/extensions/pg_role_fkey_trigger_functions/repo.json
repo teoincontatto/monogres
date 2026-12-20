@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "sources": {
+    "pgxn": {
+      "name": "pg_role_fkey_trigger_functions",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "1.0.4": {
+      "sha256": "2634a48e0dfa52dfe2d7e51326ccfcc487fa57edd83f84a8487ef3cf4be770ca"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.0.4": ">=16"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pg_role_fkey_trigger_functions"]
+      }
+    }
+  }
+}
