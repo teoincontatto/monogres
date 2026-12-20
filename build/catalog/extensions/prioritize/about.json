@@ -1,0 +1,25 @@
+{
+  "latest": {
+    "version": "1.0",
+    "description": "get and set the priority of PostgreSQL backends",
+    "long_description": "get and set the priority of PostgreSQL backends",
+    "homepage": "https://github.com/schmiddy/pg_prioritize",
+    "license": "PostgreSQL",
+    "maintainers": ["Josh Kupershmidt <schmiddy@gmail.com>"],
+    "keywords": ["priority", "prioritize", "nice", "renice"],
+    "repository": {
+      "url": "https://github.com/schmiddy/pg_prioritize"
+    },
+    "ref": "c160271202ca8a713dea10cf1cc30448db786533",
+    "readme": "https://raw.githubusercontent.com/schmiddy/pg_prioritize/c160271202ca8a713dea10cf1cc30448db786533/README.md",
+    "control": {
+      "prioritize": {
+        "default_version": "1.0",
+        "module_pathname": "$libdir/prioritize",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}

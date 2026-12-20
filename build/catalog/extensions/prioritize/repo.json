@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "sources": {
+    "gh": {
+      "tag": "{commit}",
+      "gh_org": "schmiddy",
+      "name": "pg_prioritize",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{commit}",
+      "url": "https://github.com/{gh_org}/{name}/archive/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "1.0": {
+      "commit": "c160271202ca8a713dea10cf1cc30448db786533",
+      "sha256": "cb650867eea2160742ca160353b92ba3748fe1dd5d5e61c9b2d60f00e9fecdb4"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.0": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["prioritize"]
+      }
+    }
+  }
+}

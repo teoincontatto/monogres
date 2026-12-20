@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "name": "prioritize",
+  "url": "https://github.com/schmiddy/pg_prioritize",
+  "sources": {
+    "gh": {
+      "tag": "{commit}",
+      "gh_org": "schmiddy",
+      "name": "pg_prioritize",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{commit}",
+      "url": "https://github.com/{gh_org}/{name}/archive/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": {
+      "1.0": {
+        "commit": "c160271202ca8a713dea10cf1cc30448db786533"
+      }
+    }
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.0": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "prioritize"
+        ]
+      }
+    }
+  }
+}
