@@ -1,0 +1,22 @@
+{
+  "latest": {
+    "version": "1.0",
+    "description": "deal with orphaned files",
+    "homepage": "https://github.com/bdrouvot/pg_orphaned",
+    "license": "PostgreSQL",
+    "repository": {
+      "url": "https://github.com/bdrouvot/pg_orphaned"
+    },
+    "ref": "4e23c9c3379bdedc878d585a3d81f7f4d5151993",
+    "readme": "https://raw.githubusercontent.com/bdrouvot/pg_orphaned/4e23c9c3379bdedc878d585a3d81f7f4d5151993/README.md",
+    "control": {
+      "pg_orphaned": {
+        "default_version": "1.0",
+        "module_pathname": "$libdir/pg_orphaned",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}

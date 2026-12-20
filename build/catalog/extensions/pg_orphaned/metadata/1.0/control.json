@@ -1,0 +1,10 @@
+{
+  "pg_orphaned": {
+    "default_version": "1.0",
+    "comment": "deal with orphaned files",
+    "module_pathname": "$libdir/pg_orphaned",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}

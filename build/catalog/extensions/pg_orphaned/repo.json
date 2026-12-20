@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "sources": {
+    "gh": {
+      "tag": "{commit}",
+      "gh_org": "bdrouvot",
+      "name": "pg_orphaned",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{commit}",
+      "url": "https://github.com/{gh_org}/{name}/archive/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "1.0": {
+      "commit": "4e23c9c3379bdedc878d585a3d81f7f4d5151993",
+      "sha256": "5531b98308ac14b6833b1fd371ee4a5b7d23bb7eadaee6e1efa7022adacd7969"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.0": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pg_orphaned"]
+      }
+    }
+  }
+}
