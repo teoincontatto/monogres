@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "sources": {
+    "gh": {
+      "tag": "{commit}",
+      "gh_org": "rogerwelin",
+      "name": "pg_column_tetris",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{commit}",
+      "url": "https://github.com/{gh_org}/{name}/archive/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "0.1.0": {
+      "commit": "e70f9867c63e932cdaf87b2d34b6504adad9ce12",
+      "sha256": "eb06092f4fb9f10791140da5d9a5d4222e5663f73bd1a53e11194ee683f05b29"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.1.0": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pg_column_tetris"]
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "pg_column_tetris": {
+    "default_version": "0.1.0",
+    "comment": "Enforce optimal column alignment to minimize row padding",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false
+  }
+}
