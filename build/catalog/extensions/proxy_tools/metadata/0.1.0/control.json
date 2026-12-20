@@ -1,0 +1,10 @@
+{
+  "proxy_tools": {
+    "default_version": "0.1.0",
+    "comment": "Parse, clean and build proxy strings",
+    "module_pathname": "$libdir/proxy_tools",
+    "superuser": true,
+    "trusted": true,
+    "relocatable": true
+  }
+}
