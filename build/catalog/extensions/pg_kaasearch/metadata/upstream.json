@@ -1,0 +1,19 @@
+{
+  "latest": {
+    "version": "1.0.1",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/erinshek/pg-kaasearch",
+      "description": "Karakalpak full-text search extension for PostgreSQL",
+      "homepage": "https://pgxn.org/dist/pg_kaasearch",
+      "license": "MIT",
+      "topics": [
+        "full-text-search",
+        "karakalpak",
+        "postgresql",
+        "stemmer",
+        "turkic-languages"
+      ]
+    }
+  }
+}
