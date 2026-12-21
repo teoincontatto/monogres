@@ -1,0 +1,9 @@
+{
+  "pg_freeimagetovideo": {
+    "default_version": "1.0.0",
+    "comment": "SQL helpers for Free Image to Video MCP JSON-RPC payloads and shot queues",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}

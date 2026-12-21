@@ -1,0 +1,24 @@
+{
+  "name": "pg_freeimagetovideo",
+  "abstract": "PostgreSQL SQL helpers for Free Image to Video MCP payloads and keyframe shot queues",
+  "description": "Free image to video AI with no daily cap: start with no sign-up, keep going on a free account. Every video comes with sound and no watermark. This lightweight SQL extension provides deterministic helper functions to build Streamable HTTP MCP JSON-RPC 2.0 payloads and validate storyboard aspect ratios directly inside PostgreSQL.",
+  "version": "1.0.0",
+  "maintainer": "Free Image to Video <support@freeimagetovideo.ai>",
+  "license": "mit",
+  "provides": {
+    "pg_freeimagetovideo": {
+      "abstract": "SQL helpers for building Free Image to Video MCP JSON-RPC payloads",
+      "file": "sql/pg_freeimagetovideo--1.0.0.sql",
+      "docfile": "doc/pg_freeimagetovideo.md",
+      "version": "1.0.0"
+    }
+  },
+  "resources": {
+    "homepage": "https://freeimagetovideo.ai/"
+  },
+  "meta-spec": {
+    "version": "1.0.0",
+    "url": "https://pgxn.org/meta/spec.txt"
+  },
+  "tags": ["ai", "video", "mcp", "jsonrpc", "api"]
+}

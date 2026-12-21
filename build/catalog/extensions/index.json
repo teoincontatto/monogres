@@ -166,6 +166,7 @@
     "pg_failover_slots",
     "pg_financial",
     "pg_fkpart",
+    "pg_freeimagetovideo",
     "pg_graphql",
     "pg_hashids",
     "pg_healpix",
