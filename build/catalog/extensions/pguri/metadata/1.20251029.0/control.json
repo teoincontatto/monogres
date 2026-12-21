@@ -1,0 +1,10 @@
+{
+  "uri": {
+    "default_version": "1",
+    "comment": "uri type",
+    "module_pathname": "$libdir/uri",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}
