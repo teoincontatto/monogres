@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "sources": {
+    "gh": {
+      "tag": "{commit}",
+      "gh_org": "michaelpq",
+      "name": "pg_plugins",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{commit}/pg_rusage",
+      "url": "https://github.com/{gh_org}/{name}/archive/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "1.0.0": {
+      "commit": "ae57c1f3df697fb942f4576f873a655187193ace",
+      "sha256": "8e977f51901e1cb5357a24d16b7385aff58da7883c606eff195fc2923c8d5c15"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.0.0": ">=16"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pg_rusage"]
+      }
+    }
+  }
+}
