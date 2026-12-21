@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "sources": {
+    "gh": {
+      "tag": "{version}",
+      "gh_org": "postgrespro",
+      "name": "pgsphere",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "1.5.2": {
+      "sha256": "6e37eb4adda422dfc2688123fc6c7f0a7d15c7ce0b42b4976fd1a2859c3a1b8a"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.5.2": ">=16"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pg_sphere"]
+      }
+    },
+    "deps": {
+      "buildtime": {
+        "debian": {
+          "12": {
+            "*": ["libhealpix-cxx-dev", "pkg-config"]
+          },
+          "13": {
+            "*": ["libhealpix-cxx-dev", "pkg-config"]
+          }
+        }
+      },
+      "runtime": {
+        "debian": {
+          "12": {
+            "*": ["libhealpix-cxx3"]
+          },
+          "13": {
+            "*": ["libhealpix-cxx4"]
+          }
+        }
+      }
+    }
+  }
+}
