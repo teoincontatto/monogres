@@ -167,6 +167,7 @@
     "pg_financial",
     "pg_fkpart",
     "pg_freeimagetovideo",
+    "pg_gaps",
     "pg_graphql",
     "pg_hashids",
     "pg_healpix",

@@ -1,0 +1,11 @@
+{
+  "pg_gaps": {
+    "default_version": "0.2.0",
+    "comment": "BayesStore-style probabilistic graphical models over incomplete relations",
+    "module_pathname": "$libdir/pg_gaps",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false,
+    "schema": "gaps"
+  }
+}

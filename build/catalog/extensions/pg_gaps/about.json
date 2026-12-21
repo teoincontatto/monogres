@@ -1,0 +1,32 @@
+{
+  "latest": {
+    "version": "0.2.0",
+    "description": "BayesStore-style probabilistic graphical models over incomplete relations",
+    "long_description": "pg_gaps brings BayesStore (Wang, Michelakis, Garofalakis and Hellerstein, VLDB 2008) to ordinary PostgreSQL tables. Columns may be missing values; a first-order Bayesian network stored in the gaps schema says how those values are distributed and correlated, and functions return the posterior distribution of every missing value, the most likely completion of each row, and maximum-likelihood CPTs learned from the data. Inference is exact (variable elimination over a bucket tree, cross-checked against brute force and pgmpy), with opt-in Gibbs sampling for components too large to solve exactly.",
+    "homepage": "https://codeberg.org/gregburd/pg_gaps",
+    "license": "PostgreSQL",
+    "maintainers": ["Gregory Burd <greg@burd.me>"],
+    "keywords": [
+      "probabilistic database",
+      "bayesian network",
+      "missing values",
+      "imputation",
+      "inference",
+      "bayesstore",
+      "graphical model"
+    ],
+    "repository": {
+      "url": "https://pgxn.org/dist/pg_gaps/"
+    },
+    "control": {
+      "pg_gaps": {
+        "default_version": "0.2.0",
+        "module_pathname": "$libdir/pg_gaps",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false,
+        "schema": "gaps"
+      }
+    }
+  }
+}
