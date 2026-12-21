@@ -19,7 +19,7 @@
   "metadata": {
     "compatible_with": {
       "postgres": {
-        "1.0.2": ">=16, <19"
+        "1.0.2": ">=17, <19"
       }
     },
     "test_ext": {
