@@ -1,0 +1,36 @@
+{
+  "latest": {
+    "version": "0.2.0",
+    "description": "SIMD-accelerated multi-vector late-interaction (MaxSim, 1-bit Hamming, localization, MUVERA) for PostgreSQL",
+    "long_description": "SIMD-accelerated multi-vector MaxSim, 1-bit Hamming, free argmax localization & MUVERA FDE companion to pgvector for PostgreSQL (ColBERT, ColPali, OmniEVIE)",
+    "homepage": "https://pgxn.org/dist/pg_maxsim/",
+    "license": "Apache-2.0",
+    "maintainers": ["Armin Khayyer <armin.khayyer@gmail.com>"],
+    "keywords": [
+      "vector",
+      "pgvector",
+      "multivector",
+      "maxsim",
+      "colbert",
+      "colpali",
+      "omnievie",
+      "muvera",
+      "late-interaction",
+      "rag",
+      "simd",
+      "postgresql"
+    ],
+    "repository": {
+      "url": "https://github.com/arminkhayyer/pg_maxsim"
+    },
+    "control": {
+      "pg_maxsim": {
+        "default_version": "0.2.0",
+        "module_pathname": "$libdir/pg_maxsim",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "latest": {
+    "version": "0.2.0",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/arminkhayyer/pg_maxsim",
+      "description": "SIMD-accelerated multi-vector MaxSim, 1-bit Hamming, free argmax localization & MUVERA FDE companion to pgvector for PostgreSQL (ColBERT, ColPali, OmniEVIE)",
+      "homepage": "https://pgxn.org/dist/pg_maxsim/",
+      "license": "Apache-2.0",
+      "topics": [
+        "colbert",
+        "colpali",
+        "maxsim",
+        "multivector",
+        "muvera",
+        "omnievie",
+        "pgvector",
+        "postgresql",
+        "rag",
+        "simd"
+      ]
+    }
+  }
+}

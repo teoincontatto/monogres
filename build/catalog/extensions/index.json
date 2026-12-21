@@ -179,6 +179,7 @@
     "pg_kpart",
     "pg_lease",
     "pg_local_cache",
+    "pg_maxsim",
     "pg_mockable",
     "pg_net",
     "pg_orphaned",

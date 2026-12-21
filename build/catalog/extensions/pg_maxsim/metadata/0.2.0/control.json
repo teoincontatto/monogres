@@ -1,0 +1,10 @@
+{
+  "pg_maxsim": {
+    "default_version": "0.2.0",
+    "comment": "SIMD-accelerated multi-vector late-interaction (MaxSim, 1-bit Hamming, localization, MUVERA) for PostgreSQL",
+    "module_pathname": "$libdir/pg_maxsim",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}
