@@ -1,0 +1,30 @@
+{
+  "latest": {
+    "version": "1.0.0",
+    "description": "Generate random slugs based on timestamp with cryptographic security",
+    "long_description": "PostgreSQL extension that generates unique random slugs based on timestamp with cryptographic randomness. Guarantees uniqueness when max 1 insert per time unit.",
+    "homepage": "https://pgxn.org/dist/pg_slug_gen/",
+    "license": "MIT",
+    "maintainers": ["Fernando Olle"],
+    "keywords": [
+      "slug",
+      "unique",
+      "random",
+      "timestamp",
+      "generator",
+      "url-friendly"
+    ],
+    "repository": {
+      "url": "https://pgxn.org/dist/pg_slug_gen/"
+    },
+    "control": {
+      "pg_slug_gen": {
+        "default_version": "1.0",
+        "module_pathname": "$libdir/pg_slug_gen",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}

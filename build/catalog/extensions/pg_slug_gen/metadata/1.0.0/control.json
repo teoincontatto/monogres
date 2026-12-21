@@ -1,0 +1,10 @@
+{
+  "pg_slug_gen": {
+    "default_version": "1.0",
+    "comment": "Generate random slugs based on timestamp with cryptographic security",
+    "module_pathname": "$libdir/pg_slug_gen",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}
