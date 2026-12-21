@@ -274,6 +274,7 @@
     "timestamp9",
     "toastinfo",
     "topn",
+    "uint",
     "unit",
     "unnest_ordinality",
     "url_encode",

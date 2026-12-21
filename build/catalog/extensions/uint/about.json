@@ -1,0 +1,23 @@
+{
+  "latest": {
+    "version": "1.20260630.0",
+    "description": "unsigned integer types",
+    "long_description": "unsigned integer types extension for PostgreSQL",
+    "homepage": "https://github.com/petere/pguint",
+    "license": "PostgreSQL",
+    "repository": {
+      "url": "https://github.com/petere/pguint"
+    },
+    "ref": "1.20260630",
+    "readme": "https://raw.githubusercontent.com/petere/pguint/1.20260630/README.md",
+    "control": {
+      "uint": {
+        "default_version": "0",
+        "module_pathname": "$libdir/uint",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}

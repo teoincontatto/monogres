@@ -1,0 +1,10 @@
+{
+  "uint": {
+    "default_version": "0",
+    "comment": "unsigned integer types",
+    "module_pathname": "$libdir/uint",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}
