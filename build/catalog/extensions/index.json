@@ -236,6 +236,7 @@
     "pgtelemetry",
     "pgtt",
     "pgvector",
+    "pgx_ulid",
     "plan_filter",
     "pldbgapi",
     "plpgsql_check",
