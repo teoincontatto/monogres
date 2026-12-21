@@ -13,7 +13,7 @@
     }
   },
   "versions": {
-    "pin": ["1.27.0"]
+    "pin": ["1.29.0", "1.27.0"]
   },
   "about": {
     "latest": {
@@ -21,6 +21,11 @@
     }
   },
   "control": {
+    "1.29.0": {
+      "timescaledb_toolkit": {
+        "default_version": "1.29.0"
+      }
+    },
     "1.27.0": {
       "timescaledb_toolkit": {
         "default_version": "1.27.0"
@@ -32,7 +37,8 @@
     "crate_dir": "extension",
     "compatible_with": {
       "postgres": {
-        "1.27.0": ">=16"
+        "1.29.0": ">=19",
+        "1.27.0": ">=16, <19"
       }
     },
     "test_ext": {
