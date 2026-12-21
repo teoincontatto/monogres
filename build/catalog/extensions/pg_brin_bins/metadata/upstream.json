@@ -1,0 +1,12 @@
+{
+  "latest": {
+    "version": "1.0.0",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/iderihatakeshi/pg_brin_bins",
+      "description": "BRIN operator classes storing a bitmap of value bins per block range",
+      "license": "PostgreSQL",
+      "topics": ["brin", "index", "postgresql", "postgresql-extension"]
+    }
+  }
+}

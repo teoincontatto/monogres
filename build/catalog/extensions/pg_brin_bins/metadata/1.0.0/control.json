@@ -1,0 +1,10 @@
+{
+  "pg_brin_bins": {
+    "default_version": "1.0",
+    "comment": "BRIN operator class storing a bitmap of the bins in each block range",
+    "module_pathname": "$libdir/pg_brin_bins",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}
