@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "bitner",
+      "name": "pg_table_range",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "0.1.2": {
+      "sha256": "b08e41ce0e4a4e3cf6981effac492ba0b1d2edaab07e637fc03a3fef825738cb"
+    }
+  },
+  "metadata": {
+    "build_system": "pgrx",
+    "compatible_with": {
+      "postgres": {
+        "0.1.2": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pg_table_range"]
+      }
+    }
+  }
+}

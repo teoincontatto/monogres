@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "name": "pg_table_range",
+  "url": "https://github.com/bitner/pg_table_range",
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "bitner",
+      "name": "pg_table_range",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": ["0.1.2"]
+  },
+  "control": {
+    "0.1.2": {
+      "pg_table_range": {
+        "default_version": "0.1.2"
+      }
+    }
+  },
+  "metadata": {
+    "build_system": "pgrx",
+    "compatible_with": {
+      "postgres": {
+        "0.1.2": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pg_table_range"]
+      }
+    }
+  }
+}

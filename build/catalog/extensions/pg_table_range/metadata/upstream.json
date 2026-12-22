@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "0.1.2",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/bitner/pg_table_range",
+      "description": "Creates an index access method and planner hooks to be able to use a BRIN comparable index type to prune partitions during query planning by indexed ranges.",
+      "license": "MIT",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}

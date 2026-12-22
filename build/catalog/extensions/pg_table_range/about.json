@@ -1,0 +1,33 @@
+{
+  "latest": {
+    "version": "0.1.2",
+    "description": "Planning-time partition pruning by per-partition data ranges",
+    "long_description": "Creates an index access method and planner hooks to be able to use a BRIN comparable index type to prune partitions during query planning by indexed ranges.",
+    "homepage": "https://github.com/bitner/pg_table_range",
+    "license": "MIT",
+    "maintainers": ["David Bitner <bitner@dbspatial.com>"],
+    "keywords": [
+      "partitioning",
+      "partition pruning",
+      "performance",
+      "planner",
+      "brin",
+      "postgis",
+      "index access method"
+    ],
+    "repository": {
+      "url": "https://github.com/bitner/pg_table_range"
+    },
+    "ref": "v0.1.2",
+    "readme": "https://raw.githubusercontent.com/bitner/pg_table_range/v0.1.2/README.md",
+    "control": {
+      "pg_table_range": {
+        "default_version": "0.1.2",
+        "module_pathname": "pg_table_range",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false
+      }
+    }
+  }
+}
