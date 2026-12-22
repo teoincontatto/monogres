@@ -1,0 +1,32 @@
+{
+  "latest": {
+    "version": "0.9.0",
+    "description": "The dist_emaj extension add distributed features to E-Maj.",
+    "long_description": "Adds distributed features to E-Maj (see the emaj project). It allows \"distributed E-Maj rollbacks\" to your distributed databases.",
+    "homepage": "http://dist_emaj.readthedocs.io",
+    "license": "GPL-3.0-only",
+    "maintainers": ["Philippe Beaudoin - phb<dot>emaj<at>free<dot>fr"],
+    "keywords": [
+      "emaj",
+      "E-Maj",
+      "distributed",
+      "2PC",
+      "2 phase commit",
+      "consistency"
+    ],
+    "repository": {
+      "url": "https://github.com/dalibo/dist_emaj"
+    },
+    "control": {
+      "dist_emaj": {
+        "directory": "dist_emaj",
+        "default_version": "0.9.0",
+        "requires": ["dblink"],
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false,
+        "schema": "dist_emaj"
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "sources": {
+    "pgxn": {
+      "name": "dist_emaj",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "0.9.0": {
+      "sha256": "36fa89881542d2077742f18cc5bdfe6507b187e51898a64917ba3f1d0d87234d"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.9.0": ">=16"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["dist_emaj"],
+        "cascade": true
+      },
+      "requires": ["dblink"]
+    }
+  }
+}
