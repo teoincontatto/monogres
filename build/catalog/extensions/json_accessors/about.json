@@ -1,0 +1,23 @@
+{
+  "latest": {
+    "version": "1.3.6",
+    "description": "postgresql json accessor functions",
+    "long_description": "PostgreSQL JSON accessors",
+    "homepage": "https://github.com/theirix/json_accessors",
+    "license": "PostgreSQL",
+    "maintainers": ["Eugene Seliverstov <theirix@gmail.com>"],
+    "keywords": ["json", "function"],
+    "repository": {
+      "url": "https://github.com/theirix/json_accessors"
+    },
+    "control": {
+      "json_accessors": {
+        "default_version": "1.3.6",
+        "module_pathname": "$libdir/json_accessors",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}

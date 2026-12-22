@@ -121,6 +121,7 @@
     "inetrange",
     "ip4r",
     "is_jsonb_valid",
+    "json_accessors",
     "jsonb_deep_sum",
     "jsonschema",
     "jsquery",
