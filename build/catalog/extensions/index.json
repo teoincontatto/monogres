@@ -229,6 +229,7 @@
     "pg_track_settings",
     "pg_try_cast",
     "pg_ttl_index",
+    "pg_utility_trigger_functions",
     "pg_utl_smtp",
     "pg_uuidv7",
     "pg_variables",

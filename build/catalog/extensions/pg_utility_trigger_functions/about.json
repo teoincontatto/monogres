@@ -1,0 +1,33 @@
+{
+  "latest": {
+    "version": "1.9.3",
+    "description": "Some pet trigger functions that the extension author likes to follow him through various PostgreSQL projects.",
+    "long_description": "The pg_utility_trigger_functions PostgreSQL extensions bundles together some pet trigger functions that the extension author—BigSmoke—likes to walk through various PostgreSQL projects.",
+    "homepage": "https://blog.bigsmoke.us/tag/pg_utility_trigger_functions",
+    "license": "PostgreSQL",
+    "maintainers": ["Rowan Rodrik van der Molen <rowan@bigsmoke.us>"],
+    "keywords": [
+      "plpgsql",
+      "function",
+      "functions",
+      "trigger",
+      "triggers",
+      "utility",
+      "postgres",
+      "postgresql",
+      "postgresql-extension"
+    ],
+    "repository": {
+      "url": "https://github.com/bigsmoke/pg_utility_trigger_functions"
+    },
+    "control": {
+      "pg_utility_trigger_functions": {
+        "default_version": "1.9.3",
+        "requires": ["hstore"],
+        "superuser": false,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}

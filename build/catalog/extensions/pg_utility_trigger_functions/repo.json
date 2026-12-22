@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "sources": {
+    "pgxn": {
+      "name": "pg_utility_trigger_functions",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "1.9.3": {
+      "sha256": "397172a57b19d0da48ed844df67ae614b74f488c690f872e7db07cf3df077163"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.9.3": ">=16"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pg_utility_trigger_functions"],
+        "cascade": true
+      },
+      "requires": ["hstore"]
+    }
+  }
+}

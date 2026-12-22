@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "name": "pg_utility_trigger_functions",
+  "url": "https://github.com/bigsmoke/pg_utility_trigger_functions",
+  "sources": {
+    "pgxn": {
+      "name": "pg_utility_trigger_functions",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "pin": [
+      "1.9.3"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.9.3": ">=16"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "pg_utility_trigger_functions"
+        ],
+        "cascade": true
+      },
+      "requires": [
+        "hstore"
+      ]
+    }
+  }
+}
