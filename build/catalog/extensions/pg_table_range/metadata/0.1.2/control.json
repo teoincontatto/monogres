@@ -1,0 +1,10 @@
+{
+  "pg_table_range": {
+    "default_version": "@CARGO_VERSION@",
+    "comment": "Planning-time partition pruning by per-partition data ranges",
+    "module_pathname": "pg_table_range",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false
+  }
+}

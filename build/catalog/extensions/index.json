@@ -220,6 +220,7 @@
     "pg_stl",
     "pg_store_plans",
     "pg_synonym",
+    "pg_table_range",
     "pg_text_semver",
     "pg_textsearch",
     "pg_timeout",
