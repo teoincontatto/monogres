@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "name": "pg_money",
+  "url": "https://github.com/RustedBytes/pg-money",
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "RustedBytes",
+      "name": "pg-money",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": ["0.3.0"]
+  },
+  "about": {
+    "latest": {
+      "license": "MIT"
+    }
+  },
+  "metadata": {
+    "build_system": "pgrx",
+    "compatible_with": {
+      "postgres": {
+        "0.3.0": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pg_money"]
+      }
+    }
+  }
+}

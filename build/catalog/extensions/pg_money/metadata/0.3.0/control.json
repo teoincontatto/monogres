@@ -1,0 +1,10 @@
+{
+  "pg_money": {
+    "default_version": "0.3.0",
+    "comment": "Precise, currency-aware money type backed by rusty-money",
+    "module_pathname": "$libdir/pg_money",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}

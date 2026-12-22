@@ -189,6 +189,7 @@
     "pg_local_cache",
     "pg_maxsim",
     "pg_mockable",
+    "pg_money",
     "pg_net",
     "pg_orphaned",
     "pg_partman",
