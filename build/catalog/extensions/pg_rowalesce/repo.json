@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "sources": {
+    "pgxn": {
+      "name": "pg_rowalesce",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "0.1.12": {
+      "sha256": "f8a3c2722dedc1155f7dd1c14925225b38bbcb6dbb4488f31ac5296b1ec95879"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.1.12": ">=16"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pg_rowalesce"],
+        "cascade": true
+      },
+      "requires": ["hstore"]
+    }
+  }
+}

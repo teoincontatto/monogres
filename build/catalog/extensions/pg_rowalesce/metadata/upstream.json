@@ -1,0 +1,12 @@
+{
+  "latest": {
+    "version": "0.1.12",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/bigsmoke/pg_rowalesce",
+      "description": "rowalesce() is like coalesce(), but for rows and other composite types.",
+      "license": "NOASSERTION",
+      "topics": ["postgres", "postgresql", "postgresql-extension"]
+    }
+  }
+}

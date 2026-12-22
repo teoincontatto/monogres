@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "name": "pg_rowalesce",
+  "url": "https://github.com/bigsmoke/pg_rowalesce",
+  "sources": {
+    "pgxn": {
+      "name": "pg_rowalesce",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "pin": [
+      "0.1.12"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.1.12": ">=16"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "pg_rowalesce"
+        ],
+        "cascade": true
+      },
+      "requires": [
+        "hstore"
+      ]
+    }
+  }
+}
