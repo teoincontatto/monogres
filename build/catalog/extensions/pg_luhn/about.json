@@ -1,0 +1,22 @@
+{
+  "latest": {
+    "version": "0.0.1",
+    "description": "Luhn algorithm implementation for Postgres",
+    "long_description": "Check a number using the Luhn formula",
+    "homepage": "https://gitlab.com/dalibo/pg_luhn",
+    "license": "PostgreSQL",
+    "maintainers": ["Damien Clochard <damien@dalibo.com>"],
+    "keywords": ["checksum"],
+    "repository": {
+      "url": "https://pgxn.org/dist/pg_luhn/"
+    },
+    "control": {
+      "pg_luhn": {
+        "default_version": "0.0.1",
+        "superuser": false,
+        "trusted": false,
+        "relocatable": false
+      }
+    }
+  }
+}
