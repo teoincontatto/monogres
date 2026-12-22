@@ -4109,7 +4109,53 @@
     },
     {
       "arch": "amd64",
-      "dependencies": [],
+      "dependencies": [
+        {
+          "key": "libssl3t64_3.5.7-1_deb13u3_amd64",
+          "name": "libssl3t64",
+          "version": "3.5.7-1~deb13u3"
+        },
+        {
+          "key": "openssl-provider-legacy_3.5.7-1_deb13u3_amd64",
+          "name": "openssl-provider-legacy",
+          "version": "3.5.7-1~deb13u3"
+        },
+        {
+          "key": "libc6_2.41-12-p-deb13u4_amd64",
+          "name": "libc6",
+          "version": "2.41-12+deb13u4"
+        },
+        {
+          "key": "libgcc-s1_14.2.0-19_amd64",
+          "name": "libgcc-s1",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "gcc-14-base_14.2.0-19_amd64",
+          "name": "gcc-14-base",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "zlib1g_1-1.3.dfsg-p-really1.3.1-1-p-deb13u1_amd64",
+          "name": "zlib1g",
+          "version": "1:1.3.dfsg+really1.3.1-1+deb13u1"
+        },
+        {
+          "key": "libzstd1_1.5.7-p-dfsg-1_amd64",
+          "name": "libzstd1",
+          "version": "1.5.7+dfsg-1"
+        },
+        {
+          "key": "libsasl2-modules-db_2.1.28-p-dfsg1-9_amd64",
+          "name": "libsasl2-modules-db",
+          "version": "2.1.28+dfsg1-9"
+        },
+        {
+          "key": "libdb5.3t64_5.3.28-p-dfsg2-9_amd64",
+          "name": "libdb5.3t64",
+          "version": "5.3.28+dfsg2-9"
+        }
+      ],
       "key": "libsasl2-2_2.1.28-p-dfsg1-9_amd64",
       "name": "libsasl2-2",
       "sha256": "66e49d7ae026811b49a0050f18b0325960a2625ffd1ff60d91b7844a815fa9d2",
@@ -11350,6 +11396,335 @@
       "arch": "amd64",
       "dependencies": [
         {
+          "key": "libsasl2-dev_2.1.28-p-dfsg1-9_amd64",
+          "name": "libsasl2-dev",
+          "version": "2.1.28+dfsg1-9"
+        },
+        {
+          "key": "libssl-dev_3.5.7-1_deb13u3_amd64",
+          "name": "libssl-dev",
+          "version": "3.5.7-1~deb13u3"
+        },
+        {
+          "key": "libssl3t64_3.5.7-1_deb13u3_amd64",
+          "name": "libssl3t64",
+          "version": "3.5.7-1~deb13u3"
+        },
+        {
+          "key": "openssl-provider-legacy_3.5.7-1_deb13u3_amd64",
+          "name": "openssl-provider-legacy",
+          "version": "3.5.7-1~deb13u3"
+        },
+        {
+          "key": "libc6_2.41-12-p-deb13u4_amd64",
+          "name": "libc6",
+          "version": "2.41-12+deb13u4"
+        },
+        {
+          "key": "libgcc-s1_14.2.0-19_amd64",
+          "name": "libgcc-s1",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "gcc-14-base_14.2.0-19_amd64",
+          "name": "gcc-14-base",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "zlib1g_1-1.3.dfsg-p-really1.3.1-1-p-deb13u1_amd64",
+          "name": "zlib1g",
+          "version": "1:1.3.dfsg+really1.3.1-1+deb13u1"
+        },
+        {
+          "key": "libzstd1_1.5.7-p-dfsg-1_amd64",
+          "name": "libzstd1",
+          "version": "1.5.7+dfsg-1"
+        },
+        {
+          "key": "libsasl2-2_2.1.28-p-dfsg1-9_amd64",
+          "name": "libsasl2-2",
+          "version": "2.1.28+dfsg1-9"
+        },
+        {
+          "key": "libsasl2-modules-db_2.1.28-p-dfsg1-9_amd64",
+          "name": "libsasl2-modules-db",
+          "version": "2.1.28+dfsg1-9"
+        },
+        {
+          "key": "libdb5.3t64_5.3.28-p-dfsg2-9_amd64",
+          "name": "libdb5.3t64",
+          "version": "5.3.28+dfsg2-9"
+        },
+        {
+          "key": "libc6-dev_2.41-12-p-deb13u4_amd64",
+          "name": "libc6-dev",
+          "version": "2.41-12+deb13u4"
+        },
+        {
+          "key": "rpcsvc-proto_1.4.3-1_amd64",
+          "name": "rpcsvc-proto",
+          "version": "1.4.3-1"
+        },
+        {
+          "key": "libcrypt-dev_1-4.4.38-1_amd64",
+          "name": "libcrypt-dev",
+          "version": "1:4.4.38-1"
+        },
+        {
+          "key": "libcrypt1_1-4.4.38-1_amd64",
+          "name": "libcrypt1",
+          "version": "1:4.4.38-1"
+        },
+        {
+          "key": "linux-libc-dev_6.12.116-1_amd64",
+          "name": "linux-libc-dev",
+          "version": "6.12.116-1"
+        },
+        {
+          "key": "libc-dev-bin_2.41-12-p-deb13u4_amd64",
+          "name": "libc-dev-bin",
+          "version": "2.41-12+deb13u4"
+        },
+        {
+          "key": "libmemcachedutil2t64_1.1.4-1.1-p-b2_amd64",
+          "name": "libmemcachedutil2t64",
+          "version": "1.1.4-1.1+b2"
+        },
+        {
+          "key": "libstdc-p--p-6_14.2.0-19_amd64",
+          "name": "libstdc++6",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "libmemcached11t64_1.1.4-1.1-p-b2_amd64",
+          "name": "libmemcached11t64",
+          "version": "1.1.4-1.1+b2"
+        },
+        {
+          "key": "libhashkit2t64_1.1.4-1.1-p-b2_amd64",
+          "name": "libhashkit2t64",
+          "version": "1.1.4-1.1+b2"
+        },
+        {
+          "key": "libhashkit-dev_1.1.4-1.1-p-b2_amd64",
+          "name": "libhashkit-dev",
+          "version": "1.1.4-1.1+b2"
+        }
+      ],
+      "key": "libmemcached-dev_1.1.4-1.1-p-b2_amd64",
+      "name": "libmemcached-dev",
+      "sha256": "99f269d05d72999508cd79c3057b0da8594db20fbe0c74c65f538455657c5c22",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libm/libmemcached/libmemcached-dev_1.1.4-1.1+b2_amd64.deb"
+      ],
+      "version": "1.1.4-1.1+b2"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [
+        {
+          "key": "libssl-dev_3.5.7-1_deb13u3_amd64",
+          "name": "libssl-dev",
+          "version": "3.5.7-1~deb13u3"
+        },
+        {
+          "key": "libssl3t64_3.5.7-1_deb13u3_amd64",
+          "name": "libssl3t64",
+          "version": "3.5.7-1~deb13u3"
+        },
+        {
+          "key": "openssl-provider-legacy_3.5.7-1_deb13u3_amd64",
+          "name": "openssl-provider-legacy",
+          "version": "3.5.7-1~deb13u3"
+        },
+        {
+          "key": "libc6_2.41-12-p-deb13u4_amd64",
+          "name": "libc6",
+          "version": "2.41-12+deb13u4"
+        },
+        {
+          "key": "libgcc-s1_14.2.0-19_amd64",
+          "name": "libgcc-s1",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "gcc-14-base_14.2.0-19_amd64",
+          "name": "gcc-14-base",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "zlib1g_1-1.3.dfsg-p-really1.3.1-1-p-deb13u1_amd64",
+          "name": "zlib1g",
+          "version": "1:1.3.dfsg+really1.3.1-1+deb13u1"
+        },
+        {
+          "key": "libzstd1_1.5.7-p-dfsg-1_amd64",
+          "name": "libzstd1",
+          "version": "1.5.7+dfsg-1"
+        },
+        {
+          "key": "libsasl2-2_2.1.28-p-dfsg1-9_amd64",
+          "name": "libsasl2-2",
+          "version": "2.1.28+dfsg1-9"
+        },
+        {
+          "key": "libsasl2-modules-db_2.1.28-p-dfsg1-9_amd64",
+          "name": "libsasl2-modules-db",
+          "version": "2.1.28+dfsg1-9"
+        },
+        {
+          "key": "libdb5.3t64_5.3.28-p-dfsg2-9_amd64",
+          "name": "libdb5.3t64",
+          "version": "5.3.28+dfsg2-9"
+        },
+        {
+          "key": "libc6-dev_2.41-12-p-deb13u4_amd64",
+          "name": "libc6-dev",
+          "version": "2.41-12+deb13u4"
+        },
+        {
+          "key": "rpcsvc-proto_1.4.3-1_amd64",
+          "name": "rpcsvc-proto",
+          "version": "1.4.3-1"
+        },
+        {
+          "key": "libcrypt-dev_1-4.4.38-1_amd64",
+          "name": "libcrypt-dev",
+          "version": "1:4.4.38-1"
+        },
+        {
+          "key": "libcrypt1_1-4.4.38-1_amd64",
+          "name": "libcrypt1",
+          "version": "1:4.4.38-1"
+        },
+        {
+          "key": "linux-libc-dev_6.12.116-1_amd64",
+          "name": "linux-libc-dev",
+          "version": "6.12.116-1"
+        },
+        {
+          "key": "libc-dev-bin_2.41-12-p-deb13u4_amd64",
+          "name": "libc-dev-bin",
+          "version": "2.41-12+deb13u4"
+        }
+      ],
+      "key": "libsasl2-dev_2.1.28-p-dfsg1-9_amd64",
+      "name": "libsasl2-dev",
+      "sha256": "ffb10079c52733a6073f1e0f5df88f19ca8e89dd959edee725515b0075391851",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/c/cyrus-sasl2/libsasl2-dev_2.1.28+dfsg1-9_amd64.deb"
+      ],
+      "version": "2.1.28+dfsg1-9"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "libmemcachedutil2t64_1.1.4-1.1-p-b2_amd64",
+      "name": "libmemcachedutil2t64",
+      "sha256": "c30b51617758cf5730a9e2e74753b18594e7f5d3d23893ce48b063d43f3aaf58",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libm/libmemcached/libmemcachedutil2t64_1.1.4-1.1+b2_amd64.deb"
+      ],
+      "version": "1.1.4-1.1+b2"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [
+        {
+          "key": "libstdc-p--p-6_14.2.0-19_amd64",
+          "name": "libstdc++6",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "libgcc-s1_14.2.0-19_amd64",
+          "name": "libgcc-s1",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "libc6_2.41-12-p-deb13u4_amd64",
+          "name": "libc6",
+          "version": "2.41-12+deb13u4"
+        },
+        {
+          "key": "gcc-14-base_14.2.0-19_amd64",
+          "name": "gcc-14-base",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "libsasl2-2_2.1.28-p-dfsg1-9_amd64",
+          "name": "libsasl2-2",
+          "version": "2.1.28+dfsg1-9"
+        },
+        {
+          "key": "libssl3t64_3.5.7-1_deb13u3_amd64",
+          "name": "libssl3t64",
+          "version": "3.5.7-1~deb13u3"
+        },
+        {
+          "key": "openssl-provider-legacy_3.5.7-1_deb13u3_amd64",
+          "name": "openssl-provider-legacy",
+          "version": "3.5.7-1~deb13u3"
+        },
+        {
+          "key": "zlib1g_1-1.3.dfsg-p-really1.3.1-1-p-deb13u1_amd64",
+          "name": "zlib1g",
+          "version": "1:1.3.dfsg+really1.3.1-1+deb13u1"
+        },
+        {
+          "key": "libzstd1_1.5.7-p-dfsg-1_amd64",
+          "name": "libzstd1",
+          "version": "1.5.7+dfsg-1"
+        },
+        {
+          "key": "libsasl2-modules-db_2.1.28-p-dfsg1-9_amd64",
+          "name": "libsasl2-modules-db",
+          "version": "2.1.28+dfsg1-9"
+        },
+        {
+          "key": "libdb5.3t64_5.3.28-p-dfsg2-9_amd64",
+          "name": "libdb5.3t64",
+          "version": "5.3.28+dfsg2-9"
+        },
+        {
+          "key": "libhashkit2t64_1.1.4-1.1-p-b2_amd64",
+          "name": "libhashkit2t64",
+          "version": "1.1.4-1.1+b2"
+        }
+      ],
+      "key": "libmemcached11t64_1.1.4-1.1-p-b2_amd64",
+      "name": "libmemcached11t64",
+      "sha256": "fe348032fc0f890f0084e73bfe627fce155a807800df561736f5f0a3f9897b4b",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libm/libmemcached/libmemcached11t64_1.1.4-1.1+b2_amd64.deb"
+      ],
+      "version": "1.1.4-1.1+b2"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "libhashkit2t64_1.1.4-1.1-p-b2_amd64",
+      "name": "libhashkit2t64",
+      "sha256": "15ab3ffef038f85b7bd3d0731c23ddd9873bea34b9eabac91863fc987c7b9177",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libm/libmemcached/libhashkit2t64_1.1.4-1.1+b2_amd64.deb"
+      ],
+      "version": "1.1.4-1.1+b2"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "libhashkit-dev_1.1.4-1.1-p-b2_amd64",
+      "name": "libhashkit-dev",
+      "sha256": "7e1d6d8288a8b1830e9f9cd8f0e1addd3ae673b049c0a0fa242c8a19f7870ea4",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libm/libmemcached/libhashkit-dev_1.1.4-1.1+b2_amd64.deb"
+      ],
+      "version": "1.1.4-1.1+b2"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [
+        {
           "key": "libossp-uuid16_1.6.4-1_amd64",
           "name": "libossp-uuid16",
           "version": "1.6.4-1"
@@ -17815,7 +18190,53 @@
     },
     {
       "arch": "arm64",
-      "dependencies": [],
+      "dependencies": [
+        {
+          "key": "libssl3t64_3.5.7-1_deb13u3_arm64",
+          "name": "libssl3t64",
+          "version": "3.5.7-1~deb13u3"
+        },
+        {
+          "key": "openssl-provider-legacy_3.5.7-1_deb13u3_arm64",
+          "name": "openssl-provider-legacy",
+          "version": "3.5.7-1~deb13u3"
+        },
+        {
+          "key": "libc6_2.41-12-p-deb13u4_arm64",
+          "name": "libc6",
+          "version": "2.41-12+deb13u4"
+        },
+        {
+          "key": "libgcc-s1_14.2.0-19_arm64",
+          "name": "libgcc-s1",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "gcc-14-base_14.2.0-19_arm64",
+          "name": "gcc-14-base",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "zlib1g_1-1.3.dfsg-p-really1.3.1-1-p-deb13u1_arm64",
+          "name": "zlib1g",
+          "version": "1:1.3.dfsg+really1.3.1-1+deb13u1"
+        },
+        {
+          "key": "libzstd1_1.5.7-p-dfsg-1_arm64",
+          "name": "libzstd1",
+          "version": "1.5.7+dfsg-1"
+        },
+        {
+          "key": "libsasl2-modules-db_2.1.28-p-dfsg1-9_arm64",
+          "name": "libsasl2-modules-db",
+          "version": "2.1.28+dfsg1-9"
+        },
+        {
+          "key": "libdb5.3t64_5.3.28-p-dfsg2-9_arm64",
+          "name": "libdb5.3t64",
+          "version": "5.3.28+dfsg2-9"
+        }
+      ],
       "key": "libsasl2-2_2.1.28-p-dfsg1-9_arm64",
       "name": "libsasl2-2",
       "sha256": "6431628c62524c8397255c1c4a7c7ef63661b801f3be9a59ad41e7a2e46e6210",
@@ -25051,6 +25472,335 @@
       "arch": "arm64",
       "dependencies": [
         {
+          "key": "libsasl2-dev_2.1.28-p-dfsg1-9_arm64",
+          "name": "libsasl2-dev",
+          "version": "2.1.28+dfsg1-9"
+        },
+        {
+          "key": "libssl-dev_3.5.7-1_deb13u3_arm64",
+          "name": "libssl-dev",
+          "version": "3.5.7-1~deb13u3"
+        },
+        {
+          "key": "libssl3t64_3.5.7-1_deb13u3_arm64",
+          "name": "libssl3t64",
+          "version": "3.5.7-1~deb13u3"
+        },
+        {
+          "key": "openssl-provider-legacy_3.5.7-1_deb13u3_arm64",
+          "name": "openssl-provider-legacy",
+          "version": "3.5.7-1~deb13u3"
+        },
+        {
+          "key": "libc6_2.41-12-p-deb13u4_arm64",
+          "name": "libc6",
+          "version": "2.41-12+deb13u4"
+        },
+        {
+          "key": "libgcc-s1_14.2.0-19_arm64",
+          "name": "libgcc-s1",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "gcc-14-base_14.2.0-19_arm64",
+          "name": "gcc-14-base",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "zlib1g_1-1.3.dfsg-p-really1.3.1-1-p-deb13u1_arm64",
+          "name": "zlib1g",
+          "version": "1:1.3.dfsg+really1.3.1-1+deb13u1"
+        },
+        {
+          "key": "libzstd1_1.5.7-p-dfsg-1_arm64",
+          "name": "libzstd1",
+          "version": "1.5.7+dfsg-1"
+        },
+        {
+          "key": "libsasl2-2_2.1.28-p-dfsg1-9_arm64",
+          "name": "libsasl2-2",
+          "version": "2.1.28+dfsg1-9"
+        },
+        {
+          "key": "libsasl2-modules-db_2.1.28-p-dfsg1-9_arm64",
+          "name": "libsasl2-modules-db",
+          "version": "2.1.28+dfsg1-9"
+        },
+        {
+          "key": "libdb5.3t64_5.3.28-p-dfsg2-9_arm64",
+          "name": "libdb5.3t64",
+          "version": "5.3.28+dfsg2-9"
+        },
+        {
+          "key": "libc6-dev_2.41-12-p-deb13u4_arm64",
+          "name": "libc6-dev",
+          "version": "2.41-12+deb13u4"
+        },
+        {
+          "key": "rpcsvc-proto_1.4.3-1-p-b1_arm64",
+          "name": "rpcsvc-proto",
+          "version": "1.4.3-1+b1"
+        },
+        {
+          "key": "libcrypt-dev_1-4.4.38-1_arm64",
+          "name": "libcrypt-dev",
+          "version": "1:4.4.38-1"
+        },
+        {
+          "key": "libcrypt1_1-4.4.38-1_arm64",
+          "name": "libcrypt1",
+          "version": "1:4.4.38-1"
+        },
+        {
+          "key": "linux-libc-dev_6.12.116-1_arm64",
+          "name": "linux-libc-dev",
+          "version": "6.12.116-1"
+        },
+        {
+          "key": "libc-dev-bin_2.41-12-p-deb13u4_arm64",
+          "name": "libc-dev-bin",
+          "version": "2.41-12+deb13u4"
+        },
+        {
+          "key": "libmemcachedutil2t64_1.1.4-1.1-p-b2_arm64",
+          "name": "libmemcachedutil2t64",
+          "version": "1.1.4-1.1+b2"
+        },
+        {
+          "key": "libstdc-p--p-6_14.2.0-19_arm64",
+          "name": "libstdc++6",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "libmemcached11t64_1.1.4-1.1-p-b2_arm64",
+          "name": "libmemcached11t64",
+          "version": "1.1.4-1.1+b2"
+        },
+        {
+          "key": "libhashkit2t64_1.1.4-1.1-p-b2_arm64",
+          "name": "libhashkit2t64",
+          "version": "1.1.4-1.1+b2"
+        },
+        {
+          "key": "libhashkit-dev_1.1.4-1.1-p-b2_arm64",
+          "name": "libhashkit-dev",
+          "version": "1.1.4-1.1+b2"
+        }
+      ],
+      "key": "libmemcached-dev_1.1.4-1.1-p-b2_arm64",
+      "name": "libmemcached-dev",
+      "sha256": "bbf28f4b4de90e468f6ffc6ccdc1a646f4fdb7acf2e0c78ef45d923c7abecfbb",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libm/libmemcached/libmemcached-dev_1.1.4-1.1+b2_arm64.deb"
+      ],
+      "version": "1.1.4-1.1+b2"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [
+        {
+          "key": "libssl-dev_3.5.7-1_deb13u3_arm64",
+          "name": "libssl-dev",
+          "version": "3.5.7-1~deb13u3"
+        },
+        {
+          "key": "libssl3t64_3.5.7-1_deb13u3_arm64",
+          "name": "libssl3t64",
+          "version": "3.5.7-1~deb13u3"
+        },
+        {
+          "key": "openssl-provider-legacy_3.5.7-1_deb13u3_arm64",
+          "name": "openssl-provider-legacy",
+          "version": "3.5.7-1~deb13u3"
+        },
+        {
+          "key": "libc6_2.41-12-p-deb13u4_arm64",
+          "name": "libc6",
+          "version": "2.41-12+deb13u4"
+        },
+        {
+          "key": "libgcc-s1_14.2.0-19_arm64",
+          "name": "libgcc-s1",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "gcc-14-base_14.2.0-19_arm64",
+          "name": "gcc-14-base",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "zlib1g_1-1.3.dfsg-p-really1.3.1-1-p-deb13u1_arm64",
+          "name": "zlib1g",
+          "version": "1:1.3.dfsg+really1.3.1-1+deb13u1"
+        },
+        {
+          "key": "libzstd1_1.5.7-p-dfsg-1_arm64",
+          "name": "libzstd1",
+          "version": "1.5.7+dfsg-1"
+        },
+        {
+          "key": "libsasl2-2_2.1.28-p-dfsg1-9_arm64",
+          "name": "libsasl2-2",
+          "version": "2.1.28+dfsg1-9"
+        },
+        {
+          "key": "libsasl2-modules-db_2.1.28-p-dfsg1-9_arm64",
+          "name": "libsasl2-modules-db",
+          "version": "2.1.28+dfsg1-9"
+        },
+        {
+          "key": "libdb5.3t64_5.3.28-p-dfsg2-9_arm64",
+          "name": "libdb5.3t64",
+          "version": "5.3.28+dfsg2-9"
+        },
+        {
+          "key": "libc6-dev_2.41-12-p-deb13u4_arm64",
+          "name": "libc6-dev",
+          "version": "2.41-12+deb13u4"
+        },
+        {
+          "key": "rpcsvc-proto_1.4.3-1-p-b1_arm64",
+          "name": "rpcsvc-proto",
+          "version": "1.4.3-1+b1"
+        },
+        {
+          "key": "libcrypt-dev_1-4.4.38-1_arm64",
+          "name": "libcrypt-dev",
+          "version": "1:4.4.38-1"
+        },
+        {
+          "key": "libcrypt1_1-4.4.38-1_arm64",
+          "name": "libcrypt1",
+          "version": "1:4.4.38-1"
+        },
+        {
+          "key": "linux-libc-dev_6.12.116-1_arm64",
+          "name": "linux-libc-dev",
+          "version": "6.12.116-1"
+        },
+        {
+          "key": "libc-dev-bin_2.41-12-p-deb13u4_arm64",
+          "name": "libc-dev-bin",
+          "version": "2.41-12+deb13u4"
+        }
+      ],
+      "key": "libsasl2-dev_2.1.28-p-dfsg1-9_arm64",
+      "name": "libsasl2-dev",
+      "sha256": "581c2106b41e16b9e9b7b51adde1f2d3c7428daac345782a94d2b36a896ffee9",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/c/cyrus-sasl2/libsasl2-dev_2.1.28+dfsg1-9_arm64.deb"
+      ],
+      "version": "2.1.28+dfsg1-9"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "libmemcachedutil2t64_1.1.4-1.1-p-b2_arm64",
+      "name": "libmemcachedutil2t64",
+      "sha256": "361d96a4a5cf58fa6bc18ae9cb560ed11baecec384482aaa28147e6f4a8cf49a",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libm/libmemcached/libmemcachedutil2t64_1.1.4-1.1+b2_arm64.deb"
+      ],
+      "version": "1.1.4-1.1+b2"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [
+        {
+          "key": "libstdc-p--p-6_14.2.0-19_arm64",
+          "name": "libstdc++6",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "libgcc-s1_14.2.0-19_arm64",
+          "name": "libgcc-s1",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "libc6_2.41-12-p-deb13u4_arm64",
+          "name": "libc6",
+          "version": "2.41-12+deb13u4"
+        },
+        {
+          "key": "gcc-14-base_14.2.0-19_arm64",
+          "name": "gcc-14-base",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "libsasl2-2_2.1.28-p-dfsg1-9_arm64",
+          "name": "libsasl2-2",
+          "version": "2.1.28+dfsg1-9"
+        },
+        {
+          "key": "libssl3t64_3.5.7-1_deb13u3_arm64",
+          "name": "libssl3t64",
+          "version": "3.5.7-1~deb13u3"
+        },
+        {
+          "key": "openssl-provider-legacy_3.5.7-1_deb13u3_arm64",
+          "name": "openssl-provider-legacy",
+          "version": "3.5.7-1~deb13u3"
+        },
+        {
+          "key": "zlib1g_1-1.3.dfsg-p-really1.3.1-1-p-deb13u1_arm64",
+          "name": "zlib1g",
+          "version": "1:1.3.dfsg+really1.3.1-1+deb13u1"
+        },
+        {
+          "key": "libzstd1_1.5.7-p-dfsg-1_arm64",
+          "name": "libzstd1",
+          "version": "1.5.7+dfsg-1"
+        },
+        {
+          "key": "libsasl2-modules-db_2.1.28-p-dfsg1-9_arm64",
+          "name": "libsasl2-modules-db",
+          "version": "2.1.28+dfsg1-9"
+        },
+        {
+          "key": "libdb5.3t64_5.3.28-p-dfsg2-9_arm64",
+          "name": "libdb5.3t64",
+          "version": "5.3.28+dfsg2-9"
+        },
+        {
+          "key": "libhashkit2t64_1.1.4-1.1-p-b2_arm64",
+          "name": "libhashkit2t64",
+          "version": "1.1.4-1.1+b2"
+        }
+      ],
+      "key": "libmemcached11t64_1.1.4-1.1-p-b2_arm64",
+      "name": "libmemcached11t64",
+      "sha256": "15e0821ee58c2d3f95434d5eef46c5157a1e42141f3d5912edef3f9f471fcffe",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libm/libmemcached/libmemcached11t64_1.1.4-1.1+b2_arm64.deb"
+      ],
+      "version": "1.1.4-1.1+b2"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "libhashkit2t64_1.1.4-1.1-p-b2_arm64",
+      "name": "libhashkit2t64",
+      "sha256": "02ee7cf933f149ed2e65fb62b2882a7daa7ede567db462d99ab6f25ba9836304",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libm/libmemcached/libhashkit2t64_1.1.4-1.1+b2_arm64.deb"
+      ],
+      "version": "1.1.4-1.1+b2"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "libhashkit-dev_1.1.4-1.1-p-b2_arm64",
+      "name": "libhashkit-dev",
+      "sha256": "84f7be750fb277d52e675bf105ecb6c1c33014cde82126df11734987216f7c61",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libm/libmemcached/libhashkit-dev_1.1.4-1.1+b2_arm64.deb"
+      ],
+      "version": "1.1.4-1.1+b2"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [
+        {
           "key": "libossp-uuid16_1.6.4-1_arm64",
           "name": "libossp-uuid16",
           "version": "1.6.4-1"
@@ -27518,6 +28268,8 @@
     "libllvm19",
     "liblz4-1",
     "liblz4-dev",
+    "libmemcached-dev",
+    "libmemcached11t64",
     "libossp-uuid-dev",
     "libossp-uuid16",
     "libpam0g",
@@ -27531,6 +28283,8 @@
     "libprotobuf-c1",
     "libpython3-dev",
     "libpython3.13",
+    "libsasl2-2",
+    "libsasl2-dev",
     "libselinux1",
     "libselinux1-dev",
     "libsodium-dev",
