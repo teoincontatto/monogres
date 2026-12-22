@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "name": "codesystem",
+  "url": "https://github.com/John-Cameron-Burns/pg-codesystem",
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "John-Cameron-Burns",
+      "name": "pg-codesystem",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": ["0.2.1"]
+  },
+  "about": {
+    "latest": {
+      "license": "BSD-2-Clause"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.2.1": ">=16, <19"
+      }
+    }
+  }
+}

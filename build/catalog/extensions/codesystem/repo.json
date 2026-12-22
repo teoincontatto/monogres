@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "John-Cameron-Burns",
+      "name": "pg-codesystem",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "0.2.1": {
+      "sha256": "d4c8fadbb386086e46e1b95417a1c451f6ae7faf488c9a54ee75a6ad664abaf2"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.2.1": ">=16, <19"
+      }
+    }
+  }
+}

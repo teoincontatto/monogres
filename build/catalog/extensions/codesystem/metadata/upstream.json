@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "0.2.1",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/John-Cameron-Burns/pg-codesystem",
+      "description": "Classification codes (SIC, SOC, ISIC, NACE, ISCO) and company numbers as a PostgreSQL column type that checks every value and knows its place in the hierarchy",
+      "license": "BSD-2-Clause",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}

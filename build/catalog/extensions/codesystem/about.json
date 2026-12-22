@@ -1,0 +1,34 @@
+{
+  "latest": {
+    "version": "0.2.1",
+    "description": "Classification codes (SIC, SOC, ISIC, NACE, ISCO) and company numbers: validated, with their hierarchy",
+    "long_description": "Classification codes (SIC, SOC, ISIC, NACE, ISCO) and company numbers as a PostgreSQL column type that checks every value and knows its place in the hierarchy",
+    "homepage": "https://github.com/John-Cameron-Burns/pg-codesystem",
+    "license": "BSD-2-Clause",
+    "maintainers": ["John Burns <john@impactdatametrics.com>"],
+    "keywords": [
+      "classification",
+      "SIC",
+      "SOC",
+      "ISIC",
+      "ISCO",
+      "NACE",
+      "hierarchy",
+      "codes"
+    ],
+    "repository": {
+      "url": "https://github.com/John-Cameron-Burns/pg-codesystem"
+    },
+    "ref": "v0.2.1",
+    "readme": "https://raw.githubusercontent.com/John-Cameron-Burns/pg-codesystem/v0.2.1/README.md",
+    "control": {
+      "codesystem": {
+        "default_version": "0.2.0",
+        "module_pathname": "$libdir/codesystem",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}
