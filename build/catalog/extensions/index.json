@@ -262,6 +262,7 @@
     "pgsentinel",
     "pgsodium",
     "pgsql_http",
+    "pgsqlmock",
     "pgtap",
     "pgtelemetry",
     "pgtt",

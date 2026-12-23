@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "sources": {
+    "pgxn": {
+      "name": "pgsqlmock",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "1.0.1": {
+      "sha256": "3688fcdac5a089cc2965abb4d6e04e6108950b18d215ff2a44c61cee68aa7d5e"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.0.1": ">=16"
+      }
+    },
+    "test_ext": {
+      "requires": ["pgtap"],
+      "smoke": {
+        "extensions": ["pgsqlmock"],
+        "cascade": true
+      }
+    }
+  }
+}

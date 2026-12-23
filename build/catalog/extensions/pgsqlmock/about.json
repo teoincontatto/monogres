@@ -1,0 +1,33 @@
+{
+  "latest": {
+    "version": "1.0.1",
+    "description": "Faking and mocking functionality extending pgTap (Unit testing for PostgreSQL)",
+    "long_description": "Faking and mocking functionality extending pgTap (Unit testing for PostgreSQL)",
+    "homepage": "https://pgsqlmock.ru/",
+    "license": "PostgreSQL",
+    "maintainers": ["Slava Maliutin <v-maliutin@pgsqlmock.ru>"],
+    "keywords": [
+      "testing",
+      "unit testing",
+      "tap",
+      "tddd",
+      "test driven database development",
+      "mock",
+      "fake",
+      "stub"
+    ],
+    "repository": {
+      "url": "https://github.com/v-maliutin/pgSQLMock"
+    },
+    "control": {
+      "pgsqlmock": {
+        "default_version": "1.0.1",
+        "module_pathname": "$libdir/pgsqlmock",
+        "requires": ["plpgsql", "pgTap"],
+        "superuser": false,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}
