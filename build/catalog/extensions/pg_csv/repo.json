@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "sources": {
+    "gh": {
+      "gh_org": "PostgREST",
+      "name": "pg_csv",
+      "strip_prefix": "{name}-{tag_dir}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{tag}.tar.gz"
+    }
+  },
+  "versions": {
+    "1.0.2": {
+      "tag": "v1.0.2",
+      "tag_dir": "1.0.2",
+      "sha256": "e97ee6d8699137bf11cc0b73814b1d255aaf72f3867df42e8c283405bd3e2c4f"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.0.2": ">=16"
+      }
+    }
+  }
+}

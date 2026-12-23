@@ -1,0 +1,24 @@
+{
+  "latest": {
+    "version": "1.0.2",
+    "description": "Flexible CSV processing for Postgres",
+    "long_description": "Flexible CSV processing for Postgres",
+    "homepage": "https://github.com/PostgREST/pg_csv",
+    "license": "MIT",
+    "keywords": ["csv", "postgres", "postgresql", "postgresql-extension"],
+    "repository": {
+      "url": "https://github.com/PostgREST/pg_csv"
+    },
+    "ref": "v1.0.2",
+    "readme": "https://raw.githubusercontent.com/PostgREST/pg_csv/v1.0.2/README.md",
+    "control": {
+      "pg_csv": {
+        "default_version": "1.0.1",
+        "module_pathname": "$libdir/pg_csv",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}

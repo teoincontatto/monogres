@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "name": "pg_csv",
+  "url": "https://github.com/PostgREST/pg_csv",
+  "sources": {
+    "gh": {
+      "gh_org": "PostgREST",
+      "name": "pg_csv",
+      "strip_prefix": "{name}-{tag_dir}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{tag}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": {
+      "1.0.2": {
+        "tag": "v1.0.2",
+        "tag_dir": "1.0.2"
+      }
+    }
+  },
+  "about": {
+    "latest": {
+      "license": "MIT"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.0.2": ">=16"
+      }
+    }
+  },
+  "control": {
+    "1.0.2": {
+      "pg_csv": {
+        "default_version": "1.0.1",
+        "module_pathname": "$libdir/pg_csv"
+      }
+    }
+  }
+}
