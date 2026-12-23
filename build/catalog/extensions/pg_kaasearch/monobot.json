@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "name": "pg_kaasearch",
+  "url": "https://github.com/erinshek/pg-kaasearch",
+  "sources": {
+    "pgxn": {
+      "name": "pg_kaasearch",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "pin": [
+      "1.0.1"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "MIT"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.0.1": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "pg_kaasearch"
+        ]
+      }
+    }
+  }
+}

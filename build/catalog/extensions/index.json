@@ -184,6 +184,7 @@
     "pg_jobmon",
     "pg_json_utils",
     "pg_jsonschema",
+    "pg_kaasearch",
     "pg_kpart",
     "pg_lease",
     "pg_local_cache",
