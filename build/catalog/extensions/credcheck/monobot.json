@@ -16,6 +16,12 @@
     "pin": ["6.0"]
   },
   "metadata": {
+    "patches": [
+      {
+        "label": "//catalog/extensions/credcheck/patches:0001-6.0-regress-postgres-role.patch",
+        "spec": ">=6.0.0/*"
+      }
+    ],
     "compatible_with": {
       "postgres": {
         "6.0": ">=16"

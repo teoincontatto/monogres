@@ -24,6 +24,10 @@
       {
         "label": "//catalog/extensions/wal2json/patches:0001-2.6-hermetic-logical-decoding-conf.patch",
         "spec": ">=2.6.0/*"
+      },
+      {
+        "label": "//catalog/extensions/wal2json/patches:0002-2.6-allow-output-plugin.patch",
+        "spec": ">=2.6.0/*"
       }
     ],
     "compatible_with": {

@@ -20,6 +20,10 @@
       {
         "label": "//catalog/extensions/pg_track_settings/patches:0001-2.1.2-deterministic-reboot-age-test.patch",
         "spec": ">=2.1.2/*"
+      },
+      {
+        "label": "//catalog/extensions/pg_track_settings/patches:0002-2.1.2-regress-postgres-role.patch",
+        "spec": ">=2.1.2/*"
       }
     ],
     "compatible_with": {
