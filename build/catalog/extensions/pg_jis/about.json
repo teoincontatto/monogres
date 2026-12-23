@@ -1,0 +1,33 @@
+{
+  "latest": {
+    "version": "1.0.0",
+    "description": "Fast Unicode repertoire validation for JIS X 0208, JIS X 0213:2004, and CP932",
+    "long_description": "PostgreSQL extension to check JIS X 0208, JIS X 0213:2004 and CP932 repertoires, fixed-width CP932 records and character-set audits in SQL",
+    "homepage": "https://shutenoishi.github.io/pg_jis/",
+    "license": "PostgreSQL",
+    "maintainers": ["Shuten Oishi"],
+    "keywords": [
+      "jis",
+      "cp932",
+      "encoding",
+      "validation",
+      "japanese",
+      "postgresql",
+      "postgresql-extension",
+      "shift-jis"
+    ],
+    "repository": {
+      "url": "https://github.com/ShutenOishi/pg_jis"
+    },
+    "control": {
+      "pg_jis": {
+        "default_version": "1.0",
+        "module_pathname": "$libdir/pg_jis",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false,
+        "schema": "jis_ext"
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "latest": {
+    "version": "1.0.0",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/ShutenOishi/pg_jis",
+      "description": "PostgreSQL extension to check JIS X 0208, JIS X 0213:2004 and CP932 repertoires, fixed-width CP932 records and character-set audits in SQL",
+      "homepage": "https://shutenoishi.github.io/pg_jis/",
+      "license": "PostgreSQL",
+      "topics": [
+        "cp932",
+        "japanese",
+        "jis",
+        "postgresql",
+        "postgresql-extension",
+        "shift-jis"
+      ]
+    }
+  }
+}
