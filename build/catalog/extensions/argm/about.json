@@ -1,0 +1,39 @@
+{
+  "latest": {
+    "version": "1.1.1",
+    "description": "Custom aggregate functions: argmax, argmin, and anyold",
+    "long_description": "Argm postgresql extension: argmax/argmin and anyold aggregate functions",
+    "homepage": "http://github.com/bashtanov/argm",
+    "license": "PostgreSQL",
+    "maintainers": ["Alexey Bashtanov <bashtanov@imap.cc>"],
+    "keywords": [
+      "aggregate function",
+      "aggregate",
+      "max",
+      "min",
+      "argmax",
+      "argmin",
+      "grouping",
+      "anyold",
+      "distinct",
+      "group by",
+      "distinct on",
+      "speedup",
+      "speed up"
+    ],
+    "repository": {
+      "url": "https://github.com/bashtanov/argm"
+    },
+    "ref": "1.1.1",
+    "readme": "https://raw.githubusercontent.com/bashtanov/argm/1.1.1/README.md",
+    "control": {
+      "argm": {
+        "default_version": "1.1.1",
+        "module_pathname": "$libdir/argm",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}
