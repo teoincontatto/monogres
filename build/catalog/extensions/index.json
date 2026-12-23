@@ -137,6 +137,7 @@
     "meta",
     "meta_triggers",
     "mimeo",
+    "nominatim_fdw",
     "noset",
     "numeral",
     "orafce",
