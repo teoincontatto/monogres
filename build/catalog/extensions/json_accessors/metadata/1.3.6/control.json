@@ -1,0 +1,10 @@
+{
+  "json_accessors": {
+    "default_version": "1.3.6",
+    "comment": "postgresql json accessor functions",
+    "module_pathname": "$libdir/json_accessors",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}

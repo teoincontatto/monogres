@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "name": "json_accessors",
+  "url": "https://github.com/theirix/json_accessors",
+  "sources": {
+    "pgxn": {
+      "name": "json_accessors",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "pin": [
+      "1.3.6"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.3.6": ">=16"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "json_accessors"
+        ]
+      }
+    }
+  }
+}
