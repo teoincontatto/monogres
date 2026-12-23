@@ -285,6 +285,7 @@
     "pre_prepare",
     "prefix",
     "prioritize",
+    "psl",
     "psql_bm25s",
     "q3c",
     "qdgc",

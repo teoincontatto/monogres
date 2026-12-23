@@ -1,0 +1,10 @@
+{
+  "psl": {
+    "default_version": "1.0.0",
+    "comment": "A public suffix list function",
+    "module_pathname": "$libdir/psl",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}

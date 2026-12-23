@@ -1,0 +1,30 @@
+{
+  "latest": {
+    "version": "1.0.0",
+    "description": "A public suffix list function",
+    "long_description": "Public Suffix List support for PostgreSQL",
+    "homepage": "https://github.com/wttw/pgpsl",
+    "license": "PostgreSQL",
+    "maintainers": ["Steve Atkins <steve@wordtothewise.com>"],
+    "keywords": [
+      "psl",
+      "public suffix list",
+      "domain",
+      "domainname",
+      "hostname",
+      "canonical"
+    ],
+    "repository": {
+      "url": "https://github.com/wttw/pgpsl"
+    },
+    "control": {
+      "psl": {
+        "default_version": "1.0.0",
+        "module_pathname": "$libdir/psl",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}
