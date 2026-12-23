@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "sources": {
+    "pgxn": {
+      "name": "datafly_anon",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "1.0.30": {
+      "sha256": "dd2cc30fc8b0627a90fb70355b56d839a542f096af9ee2a933c51558b0e59984"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.0.30": ">=16"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["datafly_anon"]
+      }
+    }
+  }
+}

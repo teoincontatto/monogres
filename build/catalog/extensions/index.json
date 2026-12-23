@@ -95,6 +95,7 @@
     "cron_utils",
     "cryptint",
     "currency",
+    "datafly_anon",
     "db2fce",
     "db_info",
     "ddl_historization",
