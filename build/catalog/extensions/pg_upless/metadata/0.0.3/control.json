@@ -1,0 +1,10 @@
+{
+  "pg_upless": {
+    "default_version": "EXTVERSION",
+    "comment": "Detect useless UPDATEs",
+    "requires": ["plpgsql"],
+    "superuser": false,
+    "trusted": false,
+    "relocatable": false
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "latest": {
+    "version": "0.0.3",
+    "description": "Detect useless UPDATEs",
+    "long_description": "PostgreSQL Extension to Detect Useless UPDATE",
+    "homepage": "https://github.com/rodo/pg_upless",
+    "license": "PostgreSQL",
+    "maintainers": ["Rodolphe Quiédeville <rodolphe@quiedeville.org>"],
+    "keywords": ["audit"],
+    "repository": {
+      "url": "https://github.com/rodo/pg_upless"
+    },
+    "control": {
+      "pg_upless": {
+        "default_version": "0.0.3",
+        "requires": ["plpgsql"],
+        "superuser": false,
+        "trusted": false,
+        "relocatable": false
+      }
+    }
+  }
+}
