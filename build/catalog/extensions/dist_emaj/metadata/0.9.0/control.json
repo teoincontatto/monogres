@@ -1,0 +1,12 @@
+{
+  "dist_emaj": {
+    "directory": "dist_emaj",
+    "default_version": "0.9.0",
+    "comment": "The dist_emaj extension add distributed features to E-Maj.",
+    "requires": ["dblink"],
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false,
+    "schema": "dist_emaj"
+  }
+}

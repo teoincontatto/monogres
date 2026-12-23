@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "name": "dist_emaj",
+  "url": "https://github.com/dalibo/dist_emaj",
+  "sources": {
+    "pgxn": {
+      "name": "dist_emaj",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "pin": [
+      "0.9.0"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "GPL-3.0-only"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.9.0": ">=16"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "dist_emaj"
+        ],
+        "cascade": true
+      },
+      "requires": [
+        "dblink"
+      ]
+    }
+  }
+}

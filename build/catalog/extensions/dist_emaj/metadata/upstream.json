@@ -1,0 +1,12 @@
+{
+  "latest": {
+    "version": "0.9.0",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/dalibo/dist_emaj",
+      "description": "Adds distributed features to E-Maj (see the emaj project). It allows \"distributed E-Maj rollbacks\" to your distributed databases.",
+      "license": "NOASSERTION",
+      "topics": []
+    }
+  }
+}
