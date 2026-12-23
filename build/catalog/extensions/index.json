@@ -271,6 +271,7 @@
     "plpgsql_wrap",
     "plprofiler",
     "plproxy",
+    "plprql",
     "plsh",
     "plxslt",
     "postgis",

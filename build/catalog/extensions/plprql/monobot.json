@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "name": "plprql",
+  "url": "https://github.com/kaspermarstal/plprql",
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "kaspermarstal",
+      "name": "plprql",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": [
+      "18.0.2"
+    ]
+  },
+  "control": {
+    "18.0.2": {
+      "plprql": {
+        "default_version": "18.0.2"
+      },
+      "plprql_tests": null
+    }
+  },
+  "about": {
+    "latest": {
+      "license": "Apache-2.0"
+    }
+  },
+  "metadata": {
+    "build_system": "pgrx",
+    "crate_dir": "plprql",
+    "compatible_with": {
+      "postgres": {
+        "18.0.2": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "plprql"
+        ]
+      }
+    }
+  }
+}

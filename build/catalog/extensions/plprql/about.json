@@ -1,0 +1,24 @@
+{
+  "latest": {
+    "version": "18.0.2",
+    "description": "plprql",
+    "long_description": "Use PRQL in PostgreSQL",
+    "homepage": "https://prql-lang.org/",
+    "license": "Apache-2.0",
+    "keywords": ["extension", "pgrx", "postgresql", "prql", "sql"],
+    "repository": {
+      "url": "https://github.com/kaspermarstal/plprql"
+    },
+    "ref": "v18.0.2",
+    "readme": "https://raw.githubusercontent.com/kaspermarstal/plprql/v18.0.2/README.md",
+    "control": {
+      "plprql": {
+        "default_version": "18.0.2",
+        "module_pathname": "$libdir/plprql",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false
+      }
+    }
+  }
+}
