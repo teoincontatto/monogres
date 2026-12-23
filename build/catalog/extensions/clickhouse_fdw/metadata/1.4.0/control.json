@@ -1,0 +1,10 @@
+{
+  "clickhouse_fdw": {
+    "default_version": "1.4",
+    "comment": "foreign-data wrapper for remote ClickHouse servers",
+    "module_pathname": "$libdir/clickhouse_fdw",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}

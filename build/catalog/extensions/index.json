@@ -86,6 +86,7 @@
     "bedquilt",
     "cat_tools",
     "citus",
+    "clickhouse_fdw",
     "collection",
     "colnames",
     "column_encrypt",
