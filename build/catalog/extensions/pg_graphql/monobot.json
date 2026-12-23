@@ -28,6 +28,10 @@
       {
         "label": "//catalog/extensions/pg_graphql/patches:0002-1.6.1-regress-fixtures.patch",
         "spec": ">=1.6.1/*"
+      },
+      {
+        "label": "//catalog/extensions/pg_graphql/patches:0003-1.6.3-regress-postgres-role.patch",
+        "spec": ">=1.6.3/*"
       }
     ],
     "compatible_with": {
