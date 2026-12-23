@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "name": "proxy_tools",
+  "url": "https://github.com/proxmint/pg-proxy-tools",
+  "sources": {
+    "pgxn": {
+      "name": "proxy_tools",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "pin": [
+      "0.1.0"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "MIT"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.1.0": ">=16"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "proxy_tools"
+        ]
+      }
+    }
+  }
+}

@@ -278,6 +278,7 @@
     "pre_prepare",
     "prefix",
     "prioritize",
+    "proxy_tools",
     "psql_bm25s",
     "q3c",
     "qdgc",
