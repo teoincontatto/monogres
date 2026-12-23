@@ -1,0 +1,10 @@
+{
+  "iif": {
+    "default_version": "0.0.1",
+    "comment": "Module for adding iif.",
+    "module_pathname": "$libdir/iif",
+    "superuser": false,
+    "trusted": false,
+    "relocatable": false
+  }
+}
