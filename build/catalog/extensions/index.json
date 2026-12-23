@@ -112,6 +112,7 @@
     "geoip",
     "graph",
     "gzip",
+    "hashtypes",
     "hdr_histogram",
     "hll",
     "hostname",

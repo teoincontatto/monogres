@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "sources": {
+    "pgxn": {
+      "name": "hashtypes",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "0.1.5": {
+      "sha256": "3c2a44038de22872b4747140fa835f97ad98c5549d9da0831d79260becea61b4"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.1.5": ">=16"
+      }
+    },
+    "patches": [
+      {
+        "label": "//catalog/extensions/hashtypes/patches:0001-0.1.5-pg16.patch",
+        "spec": ">=0.1.5/*"
+      }
+    ]
+  }
+}
