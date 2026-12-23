@@ -1,0 +1,33 @@
+{
+  "name": "datafly_anon",
+  "abstract": "Datafly anonymizer",
+  "version": "1.0.30",
+  "maintainer": "Nedas Jankauskas <nedasj44@gmail.com>",
+  "license": "postgresql",
+  "prereqs": {
+    "runtime": {
+      "requires": {
+        "PostgreSQL": "12.9.0"
+      }
+    }
+  },
+  "provides": {
+    "datafly_anon": {
+      "abstract": "Datafly anonymizer",
+      "file": "sql/datafly_anon--1.25.sql",
+      "version": "1.0.27"
+    }
+  },
+  "resources": {
+    "repository": {
+      "url": "git://github.com/neja5785/datafly-anon.git",
+      "web": "https://github.com/neja5785/datafly-anon",
+      "type": "git"
+    }
+  },
+  "meta-spec": {
+    "version": "1.0.0",
+    "url": "https://pgxn.org/meta/spec.txt"
+  },
+  "tags": ["anonymization", "gdpr"]
+}

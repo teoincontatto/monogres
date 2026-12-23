@@ -1,0 +1,10 @@
+{
+  "datafly_anon": {
+    "default_version": "1.25",
+    "comment": "A semantic version data type",
+    "module_pathname": "$libdir/datafly_anon",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}

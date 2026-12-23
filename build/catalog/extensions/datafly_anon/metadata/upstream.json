@@ -1,0 +1,10 @@
+{
+  "latest": {
+    "version": "1.0.30",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/neja5785/datafly-anon",
+      "topics": []
+    }
+  }
+}

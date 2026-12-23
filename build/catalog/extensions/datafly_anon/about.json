@@ -1,0 +1,23 @@
+{
+  "latest": {
+    "version": "1.0.30",
+    "description": "A semantic version data type",
+    "long_description": "Datafly anonymizer",
+    "homepage": "https://github.com/neja5785/datafly-anon",
+    "license": "PostgreSQL",
+    "maintainers": ["Nedas Jankauskas <nedasj44@gmail.com>"],
+    "keywords": ["anonymization", "gdpr"],
+    "repository": {
+      "url": "https://github.com/neja5785/datafly-anon"
+    },
+    "control": {
+      "datafly_anon": {
+        "default_version": "1.25",
+        "module_pathname": "$libdir/datafly_anon",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}
