@@ -105,6 +105,7 @@
     "envvar",
     "extra_window_functions",
     "fio",
+    "first_last",
     "first_last_agg",
     "floatfile",
     "floatvec",

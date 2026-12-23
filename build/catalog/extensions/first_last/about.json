@@ -1,0 +1,22 @@
+{
+  "latest": {
+    "version": "0.1.1",
+    "description": "Aggregate functions to return first or last \"n\" elements in a group",
+    "long_description": "Provides first(anyelement), first(anyelement, int4), last(anyelement) and last(anyelement, int4) aggregates. Dual-argument aggregates return arrays of base type, while single-argument aggregats return just single value",
+    "homepage": "https://pgxn.org/dist/first_last/",
+    "license": "PostgreSQL",
+    "maintainers": ["<depesz@depesz.com>"],
+    "keywords": ["aggregate", "first", "last"],
+    "repository": {
+      "url": "https://pgxn.org/dist/first_last/"
+    },
+    "control": {
+      "first_last": {
+        "default_version": "0.1.1",
+        "superuser": false,
+        "trusted": false,
+        "relocatable": false
+      }
+    }
+  }
+}

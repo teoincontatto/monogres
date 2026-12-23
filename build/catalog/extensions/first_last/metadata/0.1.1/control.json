@@ -1,0 +1,9 @@
+{
+  "first_last": {
+    "default_version": "0.1.1",
+    "comment": "Aggregate functions to return first or last \"n\" elements in a group",
+    "superuser": false,
+    "trusted": false,
+    "relocatable": false
+  }
+}
