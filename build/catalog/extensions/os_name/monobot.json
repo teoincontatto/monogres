@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "name": "os_name",
+  "url": "https://pgxn.org/dist/os_name/",
+  "sources": {
+    "pgxn": {
+      "name": "os_name",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "pin": [
+      "0.0.3"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.0.3": ">=16"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "os_name"
+        ]
+      }
+    }
+  }
+}

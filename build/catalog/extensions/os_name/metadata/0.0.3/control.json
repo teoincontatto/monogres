@@ -1,0 +1,9 @@
+{
+  "os_name": {
+    "default_version": "0.0.3",
+    "comment": "Enum of mobile operating systens",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}
