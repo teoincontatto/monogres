@@ -1,0 +1,23 @@
+{
+  "latest": {
+    "version": "0.0.1",
+    "description": "Module for adding iif.",
+    "long_description": "Adds iif function compatibility",
+    "homepage": "https://gitlab.com/ongresinc/extensions/iif/-/tree/main/",
+    "license": "BSD-3-Clause",
+    "maintainers": ["Emanuel Calvo <3manuek@gmail.com>"],
+    "keywords": ["iif", "compatibility"],
+    "repository": {
+      "url": "https://pgxn.org/dist/iif/"
+    },
+    "control": {
+      "iif": {
+        "default_version": "0.0.1",
+        "module_pathname": "$libdir/iif",
+        "superuser": false,
+        "trusted": false,
+        "relocatable": false
+      }
+    }
+  }
+}

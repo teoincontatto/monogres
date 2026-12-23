@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "sources": {
+    "pgxn": {
+      "name": "iif",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "0.0.1": {
+      "sha256": "b2e391cb1afc670b359add2252b6d2bb482e7f206a919b1b6e15703b268d871a"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.0.1": ">=16"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["iif"]
+      }
+    }
+  }
+}
