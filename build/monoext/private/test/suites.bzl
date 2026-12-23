@@ -1578,7 +1578,7 @@ def _ext_regress_test(
         # concurrent CPU/IO contention (pgmq asserts a read completes within
         # 100ms), and a regress suite's tests share one target, so the whole
         # suite goes into bazel's exclusive phase.
-        tags.append("exclusive")
+        tags.append("exclusive-if-local")
     return Star.igen(Star.fn("sh_test", **dict(
         name = target_name,
         srcs = [rlocs.runner],
@@ -1636,7 +1636,7 @@ def _ext_tap_test(
         # A timing-sensitive .pl is deterministic only without concurrent CPU
         # contention (pg_stat_monitor's histogram buckets by real response
         # time), so run it in bazel's exclusive phase, alone.
-        tags.append("exclusive")
+        tags.append("exclusive-if-local")
     return Star.igen(Star.fn("sh_test", **dict(
         name = target_name,
         srcs = [rlocs.runner],
