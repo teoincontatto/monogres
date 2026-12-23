@@ -1,0 +1,9 @@
+{
+  "pg_doctest": {
+    "default_version": "0.0.2",
+    "comment": "doctest for PostgreSQL functions",
+    "superuser": false,
+    "trusted": false,
+    "relocatable": false
+  }
+}

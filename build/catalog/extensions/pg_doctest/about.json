@@ -1,0 +1,22 @@
+{
+  "latest": {
+    "version": "0.0.2",
+    "description": "doctest for PostgreSQL functions",
+    "long_description": "Write unit test inside your Postgres functions",
+    "homepage": "https://gitlab.com/daamien/pg_doctest",
+    "license": "PostgreSQL",
+    "maintainers": ["Damien Clochard <damien@dalibo.com>"],
+    "keywords": ["Unit testing, doctest, documentation"],
+    "repository": {
+      "url": "https://pgxn.org/dist/pg_doctest/"
+    },
+    "control": {
+      "pg_doctest": {
+        "default_version": "0.0.2",
+        "superuser": false,
+        "trusted": false,
+        "relocatable": false
+      }
+    }
+  }
+}

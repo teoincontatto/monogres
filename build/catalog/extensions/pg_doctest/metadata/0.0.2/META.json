@@ -1,0 +1,42 @@
+{
+  "name": "pg_doctest",
+  "abstract": "doctest for Postgres functions",
+  "description": "Write unit test inside your Postgres functions",
+  "version": "0.0.2",
+  "maintainer": ["Damien Clochard <damien@dalibo.com>"],
+  "license": {
+    "PostgreSQL": "https://gitlab.com/daamien/pg_doctest/blob/master/LICENSE.md"
+  },
+  "prereqs": {
+    "runtime": {
+      "requires": {
+        "PostgreSQL": "11.0.0"
+      }
+    }
+  },
+  "provides": {
+    "anon": {
+      "file": "pg_doctest.sql",
+      "docfile": "README.md",
+      "version": "0.0.1",
+      "abstract": "doctest for Postgres functions"
+    }
+  },
+  "resources": {
+    "homepage": "https://gitlab.com/daamien/pg_doctest",
+    "bugtracker": {
+      "web": "https://gitlab.com/daamien/pg_doctest/issues"
+    },
+    "repository": {
+      "url": "https://gitlab.com/daamien/pg_doctest.git",
+      "web": "https://gitlab.com/daamien/pg_doctest",
+      "type": "git"
+    }
+  },
+  "generated_by": "Damien Clochard",
+  "meta-spec": {
+    "version": "1.0.0",
+    "url": "https://pgxn.org/meta/spec.txt"
+  },
+  "tags": ["Unit testing, doctest, documentation"]
+}
