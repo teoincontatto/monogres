@@ -247,6 +247,7 @@
     "pgaudit",
     "pgauditlogtofile",
     "pgbouncer_fdw",
+    "pgcat",
     "pgclone",
     "pgcontext",
     "pgcozy",
