@@ -81,6 +81,7 @@
     "aggs_for_arrays",
     "aggs_for_vecs",
     "asn1oid",
+    "aws_s3",
     "base36",
     "base62",
     "bedquilt",

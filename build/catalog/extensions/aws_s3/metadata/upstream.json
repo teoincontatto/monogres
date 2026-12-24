@@ -1,0 +1,25 @@
+{
+  "latest": {
+    "version": "0.0.1",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/chimpler/postgres-aws-s3",
+      "description": "aws_s3 postgres extension to import/export data from/to s3 (compatible with aws_s3 extension on AWS RDS)",
+      "license": "Apache-2.0",
+      "topics": [
+        "aws",
+        "aws-rds",
+        "boto3",
+        "export",
+        "extension",
+        "import",
+        "postgres",
+        "postgresql",
+        "postgresql-extension",
+        "rds",
+        "s3"
+      ],
+      "readme": "README.md"
+    }
+  }
+}

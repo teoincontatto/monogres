@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "name": "aws_s3",
+  "url": "https://github.com/chimpler/postgres-aws-s3",
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "chimpler",
+      "name": "postgres-aws-s3",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": [
+      "0.0.1"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "Apache-2.0"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.0.1": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "aws_s3"
+        ]
+      }
+    }
+  }
+}
