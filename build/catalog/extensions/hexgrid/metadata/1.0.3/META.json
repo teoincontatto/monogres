@@ -1,0 +1,40 @@
+{
+  "name": "hexgrid",
+  "abstract": "Hexgrid",
+  "description": "Configurable hex grid on abstract surface",
+  "version": "1.0.3",
+  "maintainer": ["Alexander Verbitsky <averbitsky@gojuno.com>"],
+  "license": "bsd",
+  "prereqs": {
+    "runtime": {
+      "requires": {
+        "PostgreSQL": "9.6.0",
+        "PostGIS": "2.3.0"
+      }
+    }
+  },
+  "provides": {
+    "hexgrid": {
+      "abstract": "Configurable hex grid on abstract surface",
+      "file": "sql/hexgrid.sql",
+      "docfile": "doc/hexgrid.md",
+      "version": "1.0.3"
+    }
+  },
+  "resources": {
+    "bugtracker": {
+      "web": "https://github.com/gojuno/hexgrid-pgsql/issues/"
+    },
+    "repository": {
+      "url": "git://github.com/gojuno/hexgrid-pgsql.git",
+      "web": "https://github.com/gojuno/hexgrid-pgsql",
+      "type": "git"
+    }
+  },
+  "generated_by": "Alexander Verbitsky",
+  "meta-spec": {
+    "version": "1.0.0",
+    "url": "http://pgxn.org/meta/spec.txt"
+  },
+  "tags": ["hexgrid", "morton code"]
+}

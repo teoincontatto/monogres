@@ -114,6 +114,7 @@
     "graph",
     "gzip",
     "hdr_histogram",
+    "hexgrid",
     "hll",
     "hostname",
     "hypopg",
