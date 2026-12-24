@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "83ab65bc9ae7b919bd99de1ebf3e2177bdea607",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/joelonsql/pg-timeit",
+      "description": "PostgreSQL extension that provides high-accuracy timing of SQL expressions.",
+      "license": "PostgreSQL",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}
