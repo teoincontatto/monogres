@@ -1,0 +1,21 @@
+{
+  "name": "graph_component",
+  "abstract": "Compute graph components efficiently",
+  "description": "A PostgreSQL extension to compute graph components on PostgreSQL",
+  "version": "1.0.1",
+  "maintainer": ["Artur Formella <pg_graph_component@arczi.info>"],
+  "license": "mit",
+  "provides": {
+    "graph_component": {
+      "abstract": "Compute graph components",
+      "file": "graph_component--1.0.0.sql",
+      "docfile": "README.md",
+      "version": "1.0.0"
+    }
+  },
+  "meta-spec": {
+    "version": "1.0.0",
+    "url": "http://pgxn.org/meta/spec.txt"
+  },
+  "tags": ["math", "aggregate", "arrays", "graphs", "component", "vectors"]
+}
