@@ -1,0 +1,9 @@
+{
+  "pgwaffles": {
+    "default_version": "1.0.1",
+    "module_pathname": "$libdir/pgwaffles",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false
+  }
+}

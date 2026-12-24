@@ -1,0 +1,23 @@
+{
+  "latest": {
+    "version": "1.0.1",
+    "description": "A postgres extension to display the best waffles recipe",
+    "long_description": "A postgres extension to display the best waffles recipe",
+    "homepage": "https://pgxn.org/dist/pgwaffles/",
+    "license": "PostgreSQL",
+    "maintainers": ["Lætitia Avrot <pgxn@arkhena.33mail.com>"],
+    "keywords": ["waffles", "fosdem"],
+    "repository": {
+      "url": "https://pgxn.org/dist/pgwaffles/"
+    },
+    "control": {
+      "pgwaffles": {
+        "default_version": "1.0.1",
+        "module_pathname": "$libdir/pgwaffles",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false
+      }
+    }
+  }
+}
