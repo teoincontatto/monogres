@@ -1,0 +1,11 @@
+{
+  "timeit": {
+    "default_version": "1.0",
+    "comment": "measure runtime of built-in functions",
+    "module_pathname": "$libdir/timeit",
+    "superuser": false,
+    "trusted": false,
+    "relocatable": false,
+    "schema": "timeit"
+  }
+}
