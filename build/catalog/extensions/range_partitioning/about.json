@@ -1,0 +1,21 @@
+{
+  "latest": {
+    "version": "1.2.2",
+    "description": "Partition a table by static ranges",
+    "long_description": "Convert ordinary tables into partitioned tables based on an arbitrary column. Add partitions by splitting an existing partition into two adjacent sub-ranges. Combine two adjacent partitions into a single partition.",
+    "homepage": "https://pgxn.org/dist/range_partitioning/",
+    "license": "PostgreSQL",
+    "maintainers": ["Corey Huinker <corey.huinker@moat.com>"],
+    "repository": {
+      "url": "https://pgxn.org/dist/range_partitioning/"
+    },
+    "control": {
+      "range_partitioning": {
+        "default_version": "1.2.2",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}

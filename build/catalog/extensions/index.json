@@ -290,6 +290,7 @@
     "q3c",
     "qdgc",
     "quantile",
+    "range_partitioning",
     "resetsequence",
     "roaringbitmap",
     "roleman",

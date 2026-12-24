@@ -1,0 +1,9 @@
+{
+  "range_partitioning": {
+    "default_version": "1.2.2",
+    "comment": "Partition a table by static ranges",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}
