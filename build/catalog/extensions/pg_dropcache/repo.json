@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "sources": {
+    "pgxn": {
+      "name": "pg_dropcache",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "1.0.0": {
+      "sha256": "ee98e2191bbe82aec9a5c60b34239ff239e7ef7dc936757139aa637e930e75e9"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.0.0": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pg_dropcache"]
+      }
+    }
+  }
+}

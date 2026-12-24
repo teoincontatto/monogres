@@ -1,0 +1,12 @@
+{
+  "latest": {
+    "version": "1.0.0",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/pierreforstmann/pg_dropcache",
+      "description": "pg_dropcache is a PostgreSQL extension that invalidates shared_buffers cache",
+      "license": "NOASSERTION",
+      "topics": []
+    }
+  }
+}

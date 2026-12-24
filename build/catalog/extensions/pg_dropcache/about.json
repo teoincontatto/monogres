@@ -1,0 +1,23 @@
+{
+  "latest": {
+    "version": "1.0.0",
+    "description": "clears buffer cache",
+    "long_description": "pg_dropcache is a PostgreSQL extension that invalidates shared_buffers cache",
+    "homepage": "https://github.com/pierreforstmann/pg_dropcache",
+    "license": "PostgreSQL",
+    "maintainers": ["Pierre Forstmann"],
+    "keywords": ["drop buffer cache", "evict buffer cache"],
+    "repository": {
+      "url": "https://github.com/pierreforstmann/pg_dropcache"
+    },
+    "control": {
+      "pg_dropcache": {
+        "default_version": "1.0.0",
+        "module_pathname": "$libdir/pg_dropcache",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}
