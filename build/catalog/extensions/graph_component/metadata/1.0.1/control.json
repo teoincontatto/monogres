@@ -1,0 +1,10 @@
+{
+  "graph_component": {
+    "default_version": "1.0.0",
+    "comment": "graph_component",
+    "module_pathname": "$libdir/graph_component",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}

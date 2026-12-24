@@ -112,6 +112,7 @@
     "generate_date_series",
     "geoip",
     "graph",
+    "graph_component",
     "gzip",
     "hdr_histogram",
     "hll",

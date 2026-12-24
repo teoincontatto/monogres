@@ -1,0 +1,30 @@
+{
+  "latest": {
+    "version": "1.0.1",
+    "description": "graph_component",
+    "long_description": "A PostgreSQL extension to compute graph components on PostgreSQL",
+    "homepage": "https://pgxn.org/dist/graph_component/",
+    "license": "MIT",
+    "maintainers": ["Artur Formella <pg_graph_component@arczi.info>"],
+    "keywords": [
+      "math",
+      "aggregate",
+      "arrays",
+      "graphs",
+      "component",
+      "vectors"
+    ],
+    "repository": {
+      "url": "https://pgxn.org/dist/graph_component/"
+    },
+    "control": {
+      "graph_component": {
+        "default_version": "1.0.0",
+        "module_pathname": "$libdir/graph_component",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}
