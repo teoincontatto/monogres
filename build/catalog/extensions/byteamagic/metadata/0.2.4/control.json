@@ -1,0 +1,9 @@
+{
+  "byteamagic": {
+    "default_version": "0.2.4",
+    "comment": "extension to determinate the filetypes of bytea BLOBs",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}
