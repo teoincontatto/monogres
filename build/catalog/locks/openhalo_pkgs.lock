@@ -6,7 +6,8 @@
   "package_name_map": {
     "libcurl4": "libcurl4t64",
     "libssl3": "libssl3t64",
-    "make": "make-guile"
+    "make": "make-guile",
+    "pkg-config": "pkgconf"
   },
   "packages": [
     {
@@ -7209,7 +7210,28 @@
     },
     {
       "arch": "amd64",
-      "dependencies": [],
+      "dependencies": [
+        {
+          "key": "liburiparser1_0.9.8-p-dfsg-2_amd64",
+          "name": "liburiparser1",
+          "version": "0.9.8+dfsg-2"
+        },
+        {
+          "key": "libc6_2.41-12-p-deb13u4_amd64",
+          "name": "libc6",
+          "version": "2.41-12+deb13u4"
+        },
+        {
+          "key": "libgcc-s1_14.2.0-19_amd64",
+          "name": "libgcc-s1",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "gcc-14-base_14.2.0-19_amd64",
+          "name": "gcc-14-base",
+          "version": "14.2.0-19"
+        }
+      ],
       "key": "liburiparser-dev_0.9.8-p-dfsg-2_amd64",
       "name": "liburiparser-dev",
       "sha256": "38525847fa11b1da0be670c1bba37fc137b80ba2345c4975b68de91f39199be0",
@@ -7220,7 +7242,23 @@
     },
     {
       "arch": "amd64",
-      "dependencies": [],
+      "dependencies": [
+        {
+          "key": "libc6_2.41-12-p-deb13u4_amd64",
+          "name": "libc6",
+          "version": "2.41-12+deb13u4"
+        },
+        {
+          "key": "libgcc-s1_14.2.0-19_amd64",
+          "name": "libgcc-s1",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "gcc-14-base_14.2.0-19_amd64",
+          "name": "gcc-14-base",
+          "version": "14.2.0-19"
+        }
+      ],
       "key": "liburiparser1_0.9.8-p-dfsg-2_amd64",
       "name": "liburiparser1",
       "sha256": "fd8f461644a9f6016e69ca41820d8789749d6b84b0ae5843bc48bdc5966310cf",
@@ -20910,7 +20948,28 @@
     },
     {
       "arch": "arm64",
-      "dependencies": [],
+      "dependencies": [
+        {
+          "key": "liburiparser1_0.9.8-p-dfsg-2_arm64",
+          "name": "liburiparser1",
+          "version": "0.9.8+dfsg-2"
+        },
+        {
+          "key": "libc6_2.41-12-p-deb13u4_arm64",
+          "name": "libc6",
+          "version": "2.41-12+deb13u4"
+        },
+        {
+          "key": "libgcc-s1_14.2.0-19_arm64",
+          "name": "libgcc-s1",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "gcc-14-base_14.2.0-19_arm64",
+          "name": "gcc-14-base",
+          "version": "14.2.0-19"
+        }
+      ],
       "key": "liburiparser-dev_0.9.8-p-dfsg-2_arm64",
       "name": "liburiparser-dev",
       "sha256": "0cb976d9289e13e3d1b67383a3b141c8c8d7847bd726b64cba515b9bf86d6287",
@@ -20921,7 +20980,23 @@
     },
     {
       "arch": "arm64",
-      "dependencies": [],
+      "dependencies": [
+        {
+          "key": "libc6_2.41-12-p-deb13u4_arm64",
+          "name": "libc6",
+          "version": "2.41-12+deb13u4"
+        },
+        {
+          "key": "libgcc-s1_14.2.0-19_arm64",
+          "name": "libgcc-s1",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "gcc-14-base_14.2.0-19_arm64",
+          "name": "gcc-14-base",
+          "version": "14.2.0-19"
+        }
+      ],
       "key": "liburiparser1_0.9.8-p-dfsg-2_arm64",
       "name": "liburiparser1",
       "sha256": "5159450f4f1d14a4a604d9727e9291474b3bdd36952d32b28b9a6817913704dc",
@@ -27542,6 +27617,8 @@
     "libsybdb5",
     "libsystemd-dev",
     "libsystemd0",
+    "liburiparser-dev",
+    "liburiparser1",
     "libuuid1",
     "libxml2",
     "libxml2-dev",
@@ -27555,6 +27632,7 @@
     "m4",
     "make",
     "ncurses-term",
+    "pkg-config",
     "pkgconf",
     "protobuf-c-compiler",
     "tcl",
