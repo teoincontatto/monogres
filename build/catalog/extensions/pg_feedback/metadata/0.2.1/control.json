@@ -1,0 +1,10 @@
+{
+  "pg_feedback": {
+    "default_version": "1.0",
+    "comment": "PostgreSQL feedback plugin",
+    "module_pathname": "$libdir/pg_feedback",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}

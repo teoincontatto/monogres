@@ -170,6 +170,7 @@
     "pg_embedding",
     "pg_extra_time",
     "pg_failover_slots",
+    "pg_feedback",
     "pg_financial",
     "pg_fkpart",
     "pg_freeimagetovideo",
