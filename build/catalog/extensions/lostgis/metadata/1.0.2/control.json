@@ -1,0 +1,9 @@
+{
+  "lostgis": {
+    "default_version": "1.0.2",
+    "comment": "LostGIS",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}

@@ -132,6 +132,7 @@
     "logical_ddl",
     "login_hook",
     "lolor",
+    "lostgis",
     "lower_quantile",
     "macavity",
     "md5hash",
