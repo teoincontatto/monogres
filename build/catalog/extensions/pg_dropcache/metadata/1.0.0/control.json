@@ -1,0 +1,10 @@
+{
+  "pg_dropcache": {
+    "default_version": "1.0.0",
+    "comment": "clears buffer cache",
+    "module_pathname": "$libdir/pg_dropcache",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}
