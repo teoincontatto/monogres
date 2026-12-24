@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "sources": {
+    "gh": {
+      "tag": "{commit}",
+      "gh_org": "RafiaSabih",
+      "name": "pg_mon",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{commit}",
+      "url": "https://github.com/{gh_org}/{name}/archive/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "1.0": {
+      "commit": "e49626862d19300412ee4bdcec8d7bac65ebd4b4",
+      "sha256": "384439e7fd526bdbdd5c12a2b6011073d44ad724204e56f45d7f98c998b416e0"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.0": ">=16, <19"
+      }
+    },
+    "deps": {
+      "buildtime": {
+        "debian": {
+          "12": {
+            "*": [""]
+          },
+          "13": {
+            "*": [""]
+          }
+        }
+      },
+      "runtime": {
+        "debian": {
+          "12": {
+            "*": []
+          },
+          "13": {
+            "*": []
+          }
+        }
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pg_mon"]
+      }
+    }
+  }
+}
