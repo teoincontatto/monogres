@@ -229,6 +229,7 @@
     "pg_synonym",
     "pg_text_semver",
     "pg_textsearch",
+    "pg_timeit",
     "pg_timeout",
     "pg_timeseries",
     "pg_tle",

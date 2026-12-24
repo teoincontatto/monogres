@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "name": "pg_timeit",
+  "url": "https://github.com/joelonsql/pg-timeit",
+  "sources": {
+    "gh": {
+      "tag": "{commit}",
+      "gh_org": "joelonsql",
+      "name": "pg-timeit",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{commit}",
+      "url": "https://github.com/{gh_org}/{name}/archive/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": {
+      "83ab65bc9ae7b919bd99de1ebf3e2177bdea607": {
+        "commit": "d83ab65bc9ae7b919bd99de1ebf3e2177bdea607"
+      }
+    }
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "83ab65bc9ae7b919bd99de1ebf3e2177bdea607": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "timeit"
+        ]
+      }
+    }
+  }
+}
