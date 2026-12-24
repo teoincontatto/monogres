@@ -292,6 +292,7 @@
     "qdgc",
     "quantile",
     "range_partitioning",
+    "rdf_fdw",
     "resetsequence",
     "roaringbitmap",
     "roleman",

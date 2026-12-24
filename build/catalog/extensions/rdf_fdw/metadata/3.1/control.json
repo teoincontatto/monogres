@@ -1,0 +1,10 @@
+{
+  "rdf_fdw": {
+    "default_version": "3.1",
+    "comment": "Foreign-data wrapper for RDF Triplestores",
+    "module_pathname": "$libdir/rdf_fdw",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false
+  }
+}

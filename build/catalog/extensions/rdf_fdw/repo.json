@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "jimjonesbr",
+      "name": "rdf_fdw",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "3.1": {
+      "sha256": "00a32466e54dd1b3eeb3faa0d489118029ef323bd30890c7c39a60facd4e0af7"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "3.1": ">=16, <19"
+      }
+    },
+    "deps": {
+      "buildtime": {
+        "debian": {
+          "12": {
+            "*": [""]
+          },
+          "13": {
+            "*": [""]
+          }
+        }
+      },
+      "runtime": {
+        "debian": {
+          "12": {
+            "*": []
+          },
+          "13": {
+            "*": []
+          }
+        }
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["rdf_fdw"]
+      }
+    }
+  }
+}
