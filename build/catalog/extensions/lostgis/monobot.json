@@ -30,7 +30,10 @@
         "extensions": [
           "lostgis"
         ]
-      }
+      },
+      "requires": [
+        "postgis"
+      ]
     }
   }
 }
