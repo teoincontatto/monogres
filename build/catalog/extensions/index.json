@@ -314,6 +314,7 @@
     "textsearch_intl",
     "timescaledb",
     "timescaledb_toolkit",
+    "timeseries",
     "timestamp9",
     "toastinfo",
     "topn",

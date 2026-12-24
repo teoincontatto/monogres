@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "ChuckHend",
+      "name": "pg_timeseries",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "0.2.1": {
+      "sha256": "9d18429e3f2a0d1b749bea54b61b5e659152bec289f18cd6ad8b8520b04ae62a"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.2.1": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["timeseries"],
+        "cascade": true
+      },
+      "requires": ["pg_cron", "pg_partman"]
+    }
+  }
+}
