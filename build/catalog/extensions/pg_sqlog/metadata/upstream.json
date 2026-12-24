@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "1.7",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/kouber/pg_sqlog",
+      "description": "Provide SQL interface to PostgreSQL logs",
+      "license": "BSD-3-Clause",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}

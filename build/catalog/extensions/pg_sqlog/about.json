@@ -1,0 +1,26 @@
+{
+  "latest": {
+    "version": "1.7",
+    "description": "Provide SQL interface to logs",
+    "long_description": "Provide SQL interface to PostgreSQL logs",
+    "homepage": "https://github.com/kouber/pg_sqlog",
+    "license": "BSD-3-Clause",
+    "maintainers": ["Kouber Saparev <kouber@gmail.com>"],
+    "keywords": ["csvlog", "csv", "logging", "log", "fdw"],
+    "repository": {
+      "url": "https://github.com/kouber/pg_sqlog"
+    },
+    "ref": "b016539f6448c2d01a3aec5067b4f1fc2bebb9be",
+    "readme": "https://raw.githubusercontent.com/kouber/pg_sqlog/b016539f6448c2d01a3aec5067b4f1fc2bebb9be/README.md",
+    "control": {
+      "pg_sqlog": {
+        "default_version": "1.7",
+        "requires": ["file_fdw"],
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false,
+        "schema": "sqlog"
+      }
+    }
+  }
+}

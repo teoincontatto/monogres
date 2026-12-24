@@ -1,0 +1,11 @@
+{
+  "pg_sqlog": {
+    "default_version": "1.7",
+    "comment": "Provide SQL interface to logs",
+    "requires": ["file_fdw"],
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false,
+    "schema": "sqlog"
+  }
+}
