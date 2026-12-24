@@ -9395,7 +9395,103 @@
     },
     {
       "arch": "amd64",
-      "dependencies": [],
+      "dependencies": [
+        {
+          "key": "libmariadb-dev_1-11.8.6-0-p-deb13u1_amd64",
+          "name": "libmariadb-dev",
+          "version": "1:11.8.6-0+deb13u1"
+        },
+        {
+          "key": "libc6_2.41-12-p-deb13u4_amd64",
+          "name": "libc6",
+          "version": "2.41-12+deb13u4"
+        },
+        {
+          "key": "libgcc-s1_14.2.0-19_amd64",
+          "name": "libgcc-s1",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "gcc-14-base_14.2.0-19_amd64",
+          "name": "gcc-14-base",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "zlib1g-dev_1-1.3.dfsg-p-really1.3.1-1-p-deb13u1_amd64",
+          "name": "zlib1g-dev",
+          "version": "1:1.3.dfsg+really1.3.1-1+deb13u1"
+        },
+        {
+          "key": "libc6-dev_2.41-12-p-deb13u4_amd64",
+          "name": "libc6-dev",
+          "version": "2.41-12+deb13u4"
+        },
+        {
+          "key": "rpcsvc-proto_1.4.3-1_amd64",
+          "name": "rpcsvc-proto",
+          "version": "1.4.3-1"
+        },
+        {
+          "key": "libcrypt-dev_1-4.4.38-1_amd64",
+          "name": "libcrypt-dev",
+          "version": "1:4.4.38-1"
+        },
+        {
+          "key": "libcrypt1_1-4.4.38-1_amd64",
+          "name": "libcrypt1",
+          "version": "1:4.4.38-1"
+        },
+        {
+          "key": "linux-libc-dev_6.12.116-1_amd64",
+          "name": "linux-libc-dev",
+          "version": "6.12.116-1"
+        },
+        {
+          "key": "libc-dev-bin_2.41-12-p-deb13u4_amd64",
+          "name": "libc-dev-bin",
+          "version": "2.41-12+deb13u4"
+        },
+        {
+          "key": "zlib1g_1-1.3.dfsg-p-really1.3.1-1-p-deb13u1_amd64",
+          "name": "zlib1g",
+          "version": "1:1.3.dfsg+really1.3.1-1+deb13u1"
+        },
+        {
+          "key": "libssl-dev_3.5.7-1_deb13u3_amd64",
+          "name": "libssl-dev",
+          "version": "3.5.7-1~deb13u3"
+        },
+        {
+          "key": "libssl3t64_3.5.7-1_deb13u3_amd64",
+          "name": "libssl3t64",
+          "version": "3.5.7-1~deb13u3"
+        },
+        {
+          "key": "openssl-provider-legacy_3.5.7-1_deb13u3_amd64",
+          "name": "openssl-provider-legacy",
+          "version": "3.5.7-1~deb13u3"
+        },
+        {
+          "key": "libzstd1_1.5.7-p-dfsg-1_amd64",
+          "name": "libzstd1",
+          "version": "1.5.7+dfsg-1"
+        },
+        {
+          "key": "libmariadb3_1-11.8.6-0-p-deb13u1_amd64",
+          "name": "libmariadb3",
+          "version": "1:11.8.6-0+deb13u1"
+        },
+        {
+          "key": "mariadb-common_1-11.8.6-0-p-deb13u1_amd64",
+          "name": "mariadb-common",
+          "version": "1:11.8.6-0+deb13u1"
+        },
+        {
+          "key": "mysql-common_5.8-p-1.1.1_amd64",
+          "name": "mysql-common",
+          "version": "5.8+1.1.1"
+        }
+      ],
       "key": "libmariadb-dev-compat_1-11.8.6-0-p-deb13u1_amd64",
       "name": "libmariadb-dev-compat",
       "sha256": "ef65d8ab5f8f975fe1774afb90521f267cc161c0cc45320f3e98e8c0bcfa9418",
@@ -9406,7 +9502,98 @@
     },
     {
       "arch": "amd64",
-      "dependencies": [],
+      "dependencies": [
+        {
+          "key": "libc6_2.41-12-p-deb13u4_amd64",
+          "name": "libc6",
+          "version": "2.41-12+deb13u4"
+        },
+        {
+          "key": "libgcc-s1_14.2.0-19_amd64",
+          "name": "libgcc-s1",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "gcc-14-base_14.2.0-19_amd64",
+          "name": "gcc-14-base",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "zlib1g-dev_1-1.3.dfsg-p-really1.3.1-1-p-deb13u1_amd64",
+          "name": "zlib1g-dev",
+          "version": "1:1.3.dfsg+really1.3.1-1+deb13u1"
+        },
+        {
+          "key": "libc6-dev_2.41-12-p-deb13u4_amd64",
+          "name": "libc6-dev",
+          "version": "2.41-12+deb13u4"
+        },
+        {
+          "key": "rpcsvc-proto_1.4.3-1_amd64",
+          "name": "rpcsvc-proto",
+          "version": "1.4.3-1"
+        },
+        {
+          "key": "libcrypt-dev_1-4.4.38-1_amd64",
+          "name": "libcrypt-dev",
+          "version": "1:4.4.38-1"
+        },
+        {
+          "key": "libcrypt1_1-4.4.38-1_amd64",
+          "name": "libcrypt1",
+          "version": "1:4.4.38-1"
+        },
+        {
+          "key": "linux-libc-dev_6.12.116-1_amd64",
+          "name": "linux-libc-dev",
+          "version": "6.12.116-1"
+        },
+        {
+          "key": "libc-dev-bin_2.41-12-p-deb13u4_amd64",
+          "name": "libc-dev-bin",
+          "version": "2.41-12+deb13u4"
+        },
+        {
+          "key": "zlib1g_1-1.3.dfsg-p-really1.3.1-1-p-deb13u1_amd64",
+          "name": "zlib1g",
+          "version": "1:1.3.dfsg+really1.3.1-1+deb13u1"
+        },
+        {
+          "key": "libssl-dev_3.5.7-1_deb13u3_amd64",
+          "name": "libssl-dev",
+          "version": "3.5.7-1~deb13u3"
+        },
+        {
+          "key": "libssl3t64_3.5.7-1_deb13u3_amd64",
+          "name": "libssl3t64",
+          "version": "3.5.7-1~deb13u3"
+        },
+        {
+          "key": "openssl-provider-legacy_3.5.7-1_deb13u3_amd64",
+          "name": "openssl-provider-legacy",
+          "version": "3.5.7-1~deb13u3"
+        },
+        {
+          "key": "libzstd1_1.5.7-p-dfsg-1_amd64",
+          "name": "libzstd1",
+          "version": "1.5.7+dfsg-1"
+        },
+        {
+          "key": "libmariadb3_1-11.8.6-0-p-deb13u1_amd64",
+          "name": "libmariadb3",
+          "version": "1:11.8.6-0+deb13u1"
+        },
+        {
+          "key": "mariadb-common_1-11.8.6-0-p-deb13u1_amd64",
+          "name": "mariadb-common",
+          "version": "1:11.8.6-0+deb13u1"
+        },
+        {
+          "key": "mysql-common_5.8-p-1.1.1_amd64",
+          "name": "mysql-common",
+          "version": "5.8+1.1.1"
+        }
+      ],
       "key": "libmariadb-dev_1-11.8.6-0-p-deb13u1_amd64",
       "name": "libmariadb-dev",
       "sha256": "f980a7ab01598d5129256c55cf24479153f8bd2274a9fa96c3bcfb8d2d57e852",
@@ -9417,7 +9604,53 @@
     },
     {
       "arch": "amd64",
-      "dependencies": [],
+      "dependencies": [
+        {
+          "key": "zlib1g_1-1.3.dfsg-p-really1.3.1-1-p-deb13u1_amd64",
+          "name": "zlib1g",
+          "version": "1:1.3.dfsg+really1.3.1-1+deb13u1"
+        },
+        {
+          "key": "libc6_2.41-12-p-deb13u4_amd64",
+          "name": "libc6",
+          "version": "2.41-12+deb13u4"
+        },
+        {
+          "key": "libgcc-s1_14.2.0-19_amd64",
+          "name": "libgcc-s1",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "gcc-14-base_14.2.0-19_amd64",
+          "name": "gcc-14-base",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "libssl3t64_3.5.7-1_deb13u3_amd64",
+          "name": "libssl3t64",
+          "version": "3.5.7-1~deb13u3"
+        },
+        {
+          "key": "openssl-provider-legacy_3.5.7-1_deb13u3_amd64",
+          "name": "openssl-provider-legacy",
+          "version": "3.5.7-1~deb13u3"
+        },
+        {
+          "key": "libzstd1_1.5.7-p-dfsg-1_amd64",
+          "name": "libzstd1",
+          "version": "1.5.7+dfsg-1"
+        },
+        {
+          "key": "mariadb-common_1-11.8.6-0-p-deb13u1_amd64",
+          "name": "mariadb-common",
+          "version": "1:11.8.6-0+deb13u1"
+        },
+        {
+          "key": "mysql-common_5.8-p-1.1.1_amd64",
+          "name": "mysql-common",
+          "version": "5.8+1.1.1"
+        }
+      ],
       "key": "libmariadb3_1-11.8.6-0-p-deb13u1_amd64",
       "name": "libmariadb3",
       "sha256": "b2a2d1cdf7493c75d43916a18947700740964513ff5ff603cf5cbbf61e9e6385",
@@ -23096,7 +23329,103 @@
     },
     {
       "arch": "arm64",
-      "dependencies": [],
+      "dependencies": [
+        {
+          "key": "libmariadb-dev_1-11.8.6-0-p-deb13u1_arm64",
+          "name": "libmariadb-dev",
+          "version": "1:11.8.6-0+deb13u1"
+        },
+        {
+          "key": "libc6_2.41-12-p-deb13u4_arm64",
+          "name": "libc6",
+          "version": "2.41-12+deb13u4"
+        },
+        {
+          "key": "libgcc-s1_14.2.0-19_arm64",
+          "name": "libgcc-s1",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "gcc-14-base_14.2.0-19_arm64",
+          "name": "gcc-14-base",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "zlib1g-dev_1-1.3.dfsg-p-really1.3.1-1-p-deb13u1_arm64",
+          "name": "zlib1g-dev",
+          "version": "1:1.3.dfsg+really1.3.1-1+deb13u1"
+        },
+        {
+          "key": "libc6-dev_2.41-12-p-deb13u4_arm64",
+          "name": "libc6-dev",
+          "version": "2.41-12+deb13u4"
+        },
+        {
+          "key": "rpcsvc-proto_1.4.3-1-p-b1_arm64",
+          "name": "rpcsvc-proto",
+          "version": "1.4.3-1+b1"
+        },
+        {
+          "key": "libcrypt-dev_1-4.4.38-1_arm64",
+          "name": "libcrypt-dev",
+          "version": "1:4.4.38-1"
+        },
+        {
+          "key": "libcrypt1_1-4.4.38-1_arm64",
+          "name": "libcrypt1",
+          "version": "1:4.4.38-1"
+        },
+        {
+          "key": "linux-libc-dev_6.12.116-1_arm64",
+          "name": "linux-libc-dev",
+          "version": "6.12.116-1"
+        },
+        {
+          "key": "libc-dev-bin_2.41-12-p-deb13u4_arm64",
+          "name": "libc-dev-bin",
+          "version": "2.41-12+deb13u4"
+        },
+        {
+          "key": "zlib1g_1-1.3.dfsg-p-really1.3.1-1-p-deb13u1_arm64",
+          "name": "zlib1g",
+          "version": "1:1.3.dfsg+really1.3.1-1+deb13u1"
+        },
+        {
+          "key": "libssl-dev_3.5.7-1_deb13u3_arm64",
+          "name": "libssl-dev",
+          "version": "3.5.7-1~deb13u3"
+        },
+        {
+          "key": "libssl3t64_3.5.7-1_deb13u3_arm64",
+          "name": "libssl3t64",
+          "version": "3.5.7-1~deb13u3"
+        },
+        {
+          "key": "openssl-provider-legacy_3.5.7-1_deb13u3_arm64",
+          "name": "openssl-provider-legacy",
+          "version": "3.5.7-1~deb13u3"
+        },
+        {
+          "key": "libzstd1_1.5.7-p-dfsg-1_arm64",
+          "name": "libzstd1",
+          "version": "1.5.7+dfsg-1"
+        },
+        {
+          "key": "libmariadb3_1-11.8.6-0-p-deb13u1_arm64",
+          "name": "libmariadb3",
+          "version": "1:11.8.6-0+deb13u1"
+        },
+        {
+          "key": "mariadb-common_1-11.8.6-0-p-deb13u1_arm64",
+          "name": "mariadb-common",
+          "version": "1:11.8.6-0+deb13u1"
+        },
+        {
+          "key": "mysql-common_5.8-p-1.1.1_arm64",
+          "name": "mysql-common",
+          "version": "5.8+1.1.1"
+        }
+      ],
       "key": "libmariadb-dev-compat_1-11.8.6-0-p-deb13u1_arm64",
       "name": "libmariadb-dev-compat",
       "sha256": "c998579e81801da6d370ad1aa332fcadbe6d2c5a7e5470f7702f4eb2050d3fcc",
@@ -23107,7 +23436,98 @@
     },
     {
       "arch": "arm64",
-      "dependencies": [],
+      "dependencies": [
+        {
+          "key": "libc6_2.41-12-p-deb13u4_arm64",
+          "name": "libc6",
+          "version": "2.41-12+deb13u4"
+        },
+        {
+          "key": "libgcc-s1_14.2.0-19_arm64",
+          "name": "libgcc-s1",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "gcc-14-base_14.2.0-19_arm64",
+          "name": "gcc-14-base",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "zlib1g-dev_1-1.3.dfsg-p-really1.3.1-1-p-deb13u1_arm64",
+          "name": "zlib1g-dev",
+          "version": "1:1.3.dfsg+really1.3.1-1+deb13u1"
+        },
+        {
+          "key": "libc6-dev_2.41-12-p-deb13u4_arm64",
+          "name": "libc6-dev",
+          "version": "2.41-12+deb13u4"
+        },
+        {
+          "key": "rpcsvc-proto_1.4.3-1-p-b1_arm64",
+          "name": "rpcsvc-proto",
+          "version": "1.4.3-1+b1"
+        },
+        {
+          "key": "libcrypt-dev_1-4.4.38-1_arm64",
+          "name": "libcrypt-dev",
+          "version": "1:4.4.38-1"
+        },
+        {
+          "key": "libcrypt1_1-4.4.38-1_arm64",
+          "name": "libcrypt1",
+          "version": "1:4.4.38-1"
+        },
+        {
+          "key": "linux-libc-dev_6.12.116-1_arm64",
+          "name": "linux-libc-dev",
+          "version": "6.12.116-1"
+        },
+        {
+          "key": "libc-dev-bin_2.41-12-p-deb13u4_arm64",
+          "name": "libc-dev-bin",
+          "version": "2.41-12+deb13u4"
+        },
+        {
+          "key": "zlib1g_1-1.3.dfsg-p-really1.3.1-1-p-deb13u1_arm64",
+          "name": "zlib1g",
+          "version": "1:1.3.dfsg+really1.3.1-1+deb13u1"
+        },
+        {
+          "key": "libssl-dev_3.5.7-1_deb13u3_arm64",
+          "name": "libssl-dev",
+          "version": "3.5.7-1~deb13u3"
+        },
+        {
+          "key": "libssl3t64_3.5.7-1_deb13u3_arm64",
+          "name": "libssl3t64",
+          "version": "3.5.7-1~deb13u3"
+        },
+        {
+          "key": "openssl-provider-legacy_3.5.7-1_deb13u3_arm64",
+          "name": "openssl-provider-legacy",
+          "version": "3.5.7-1~deb13u3"
+        },
+        {
+          "key": "libzstd1_1.5.7-p-dfsg-1_arm64",
+          "name": "libzstd1",
+          "version": "1.5.7+dfsg-1"
+        },
+        {
+          "key": "libmariadb3_1-11.8.6-0-p-deb13u1_arm64",
+          "name": "libmariadb3",
+          "version": "1:11.8.6-0+deb13u1"
+        },
+        {
+          "key": "mariadb-common_1-11.8.6-0-p-deb13u1_arm64",
+          "name": "mariadb-common",
+          "version": "1:11.8.6-0+deb13u1"
+        },
+        {
+          "key": "mysql-common_5.8-p-1.1.1_arm64",
+          "name": "mysql-common",
+          "version": "5.8+1.1.1"
+        }
+      ],
       "key": "libmariadb-dev_1-11.8.6-0-p-deb13u1_arm64",
       "name": "libmariadb-dev",
       "sha256": "3620ba83aefdf4e77b9b1b0d052df022f9b03241ed5ff4c72b5309360023d2d7",
@@ -23118,7 +23538,53 @@
     },
     {
       "arch": "arm64",
-      "dependencies": [],
+      "dependencies": [
+        {
+          "key": "zlib1g_1-1.3.dfsg-p-really1.3.1-1-p-deb13u1_arm64",
+          "name": "zlib1g",
+          "version": "1:1.3.dfsg+really1.3.1-1+deb13u1"
+        },
+        {
+          "key": "libc6_2.41-12-p-deb13u4_arm64",
+          "name": "libc6",
+          "version": "2.41-12+deb13u4"
+        },
+        {
+          "key": "libgcc-s1_14.2.0-19_arm64",
+          "name": "libgcc-s1",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "gcc-14-base_14.2.0-19_arm64",
+          "name": "gcc-14-base",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "libssl3t64_3.5.7-1_deb13u3_arm64",
+          "name": "libssl3t64",
+          "version": "3.5.7-1~deb13u3"
+        },
+        {
+          "key": "openssl-provider-legacy_3.5.7-1_deb13u3_arm64",
+          "name": "openssl-provider-legacy",
+          "version": "3.5.7-1~deb13u3"
+        },
+        {
+          "key": "libzstd1_1.5.7-p-dfsg-1_arm64",
+          "name": "libzstd1",
+          "version": "1.5.7+dfsg-1"
+        },
+        {
+          "key": "mariadb-common_1-11.8.6-0-p-deb13u1_arm64",
+          "name": "mariadb-common",
+          "version": "1:11.8.6-0+deb13u1"
+        },
+        {
+          "key": "mysql-common_5.8-p-1.1.1_arm64",
+          "name": "mysql-common",
+          "version": "5.8+1.1.1"
+        }
+      ],
       "key": "libmariadb3_1-11.8.6-0-p-deb13u1_arm64",
       "name": "libmariadb3",
       "sha256": "29acd0080b3ea32440a8ebd0445bb13e88ff564c408faf2bfb70c129c2048503",
@@ -27518,6 +27984,9 @@
     "libllvm19",
     "liblz4-1",
     "liblz4-dev",
+    "libmariadb-dev",
+    "libmariadb-dev-compat",
+    "libmariadb3",
     "libossp-uuid-dev",
     "libossp-uuid16",
     "libpam0g",
