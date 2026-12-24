@@ -1,0 +1,33 @@
+{
+  "latest": {
+    "version": "1.0.0",
+    "description": "pg_uuid_v8: UUID v8 extension providing steganographic UUIDs with hidden timestamps",
+    "long_description": "pg_uuid_v8 implements steganographic UUIDs that maintain UUID v4 compatibility while embedding hidden timestamps for improved indexing performance. The extension addresses the trade-off between UUID v4 (random but inefficient for indexing) and UUID v7 (efficient but exposes creation time). Features include configurable encryption modes (XOR, AES128, AES256), functional indexing support, and microsecond timestamp precision.",
+    "homepage": "https://github.com/ineron/pg_uuid_v8",
+    "license": "PostgreSQL",
+    "keywords": [
+      "uuid",
+      "uuid8",
+      "steganographic",
+      "indexing",
+      "performance",
+      "privacy",
+      "cryptography",
+      "timestamps"
+    ],
+    "repository": {
+      "url": "https://github.com/ineron/pg_uuid_v8"
+    },
+    "ref": "v1.0.0",
+    "readme": "https://raw.githubusercontent.com/ineron/pg_uuid_v8/v1.0.0/README.md",
+    "control": {
+      "pg_uuid_v8": {
+        "default_version": "1.0",
+        "module_pathname": "$libdir/pg_uuid_v8",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}
