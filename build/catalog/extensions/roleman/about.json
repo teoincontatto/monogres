@@ -1,0 +1,25 @@
+{
+  "latest": {
+    "version": "0.3.0",
+    "description": "Role management extension for PostgreSQL",
+    "long_description": "Role Management Extension with some Nice Common Functions",
+    "homepage": "http://big-elephants.com/pg-roleman/",
+    "license": "PostgreSQL",
+    "maintainers": ["Chris Travers <christravers@adjust.com>"],
+    "keywords": ["administration"],
+    "repository": {
+      "url": "https://github.com/adjust/pg-roleman"
+    },
+    "control": {
+      "roleman": {
+        "directory": "extension",
+        "default_version": "0.2.1",
+        "requires": ["plpgsql"],
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false,
+        "schema": "roleman"
+      }
+    }
+  }
+}

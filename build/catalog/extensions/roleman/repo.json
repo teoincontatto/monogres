@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "sources": {
+    "pgxn": {
+      "name": "roleman",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "0.3.0": {
+      "sha256": "cd807f17cd032432710dd9c4f25021c4c99bd2ed2f87eb8b2f9bbbf982992555"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.3.0": ">=16"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["roleman"],
+        "cascade": true
+      },
+      "requires": ["plpgsql"]
+    }
+  }
+}

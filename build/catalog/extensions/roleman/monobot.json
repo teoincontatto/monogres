@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "name": "roleman",
+  "url": "https://github.com/adjust/pg-roleman",
+  "sources": {
+    "pgxn": {
+      "name": "roleman",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "pin": [
+      "0.3.0"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.3.0": ">=16"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "roleman"
+        ],
+        "cascade": true
+      },
+      "requires": [
+        "plpgsql"
+      ]
+    }
+  }
+}
