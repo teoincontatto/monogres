@@ -1,0 +1,36 @@
+{
+  "latest": {
+    "version": "0.0.1",
+    "description": "aws s3 wrapper for non rds postgres",
+    "long_description": "aws_s3 postgres extension to import/export data from/to s3 (compatible with aws_s3 extension on AWS RDS)",
+    "homepage": "https://github.com/chimpler/postgres-aws-s3",
+    "license": "Apache-2.0",
+    "keywords": [
+      "aws",
+      "aws-rds",
+      "boto3",
+      "export",
+      "extension",
+      "import",
+      "postgres",
+      "postgresql",
+      "postgresql-extension",
+      "rds",
+      "s3"
+    ],
+    "repository": {
+      "url": "https://github.com/chimpler/postgres-aws-s3"
+    },
+    "ref": "v0.0.1",
+    "readme": "https://raw.githubusercontent.com/chimpler/postgres-aws-s3/v0.0.1/README.md",
+    "control": {
+      "aws_s3": {
+        "default_version": "0.0.1",
+        "module_pathname": "$libdir/aws_s3",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}

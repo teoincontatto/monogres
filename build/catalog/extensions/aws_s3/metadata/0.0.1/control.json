@@ -1,0 +1,10 @@
+{
+  "aws_s3": {
+    "default_version": "0.0.1",
+    "comment": "aws s3 wrapper for non rds postgres",
+    "module_pathname": "$libdir/aws_s3",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}
