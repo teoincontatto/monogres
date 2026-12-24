@@ -1,0 +1,31 @@
+{
+  "latest": {
+    "version": "3.1",
+    "description": "Foreign-data wrapper for RDF Triplestores",
+    "long_description": "PostgreSQL Foreign Data Wrapper for RDF Triplestores",
+    "homepage": "https://github.com/jimjonesbr/rdf_fdw",
+    "license": "MIT",
+    "maintainers": ["Jim Jones <jim.jones@uni-muenster.de>"],
+    "keywords": [
+      "foreign data wrapper",
+      "rdf",
+      "triplestore",
+      "sparql endpoint",
+      "linked open data"
+    ],
+    "repository": {
+      "url": "https://github.com/jimjonesbr/rdf_fdw"
+    },
+    "ref": "v3.1",
+    "readme": "https://raw.githubusercontent.com/jimjonesbr/rdf_fdw/v3.1/README.md",
+    "control": {
+      "rdf_fdw": {
+        "default_version": "3.1",
+        "module_pathname": "$libdir/rdf_fdw",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false
+      }
+    }
+  }
+}
