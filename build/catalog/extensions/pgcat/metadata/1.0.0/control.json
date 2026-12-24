@@ -1,0 +1,11 @@
+{
+  "pgcat": {
+    "default_version": "1.0",
+    "comment": "pgcat: enhanced logical replication",
+    "module_pathname": "$libdir/pgcat",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false,
+    "schema": "pgcat"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "latest": {
+    "version": "1.0.0",
+    "description": "pgcat: enhanced logical replication",
+    "long_description": "Enhanced PostgreSQL logical replication",
+    "homepage": "https://github.com/kingluo/pgcat",
+    "license": "Apache-2.0",
+    "maintainers": ["kingluo <luajit.io@gmail.com>"],
+    "keywords": [
+      "replication",
+      "table",
+      "per-table",
+      "logical",
+      "golang",
+      "logical-replication",
+      "postgresql"
+    ],
+    "repository": {
+      "url": "https://github.com/kingluo/pgcat"
+    },
+    "control": {
+      "pgcat": {
+        "default_version": "1.0",
+        "module_pathname": "$libdir/pgcat",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false,
+        "schema": "pgcat"
+      }
+    }
+  }
+}

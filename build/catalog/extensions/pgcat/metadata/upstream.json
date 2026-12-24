@@ -1,0 +1,12 @@
+{
+  "latest": {
+    "version": "1.0.0",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/kingluo/pgcat",
+      "description": "Enhanced PostgreSQL logical replication",
+      "license": "Apache-2.0",
+      "topics": ["golang", "logical-replication", "postgresql"]
+    }
+  }
+}
