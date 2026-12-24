@@ -1,0 +1,10 @@
+{
+  "pg_mon": {
+    "default_version": "1.0",
+    "comment": "monitor queries",
+    "module_pathname": "$libdir/pg_mon",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}

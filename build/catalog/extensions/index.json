@@ -196,6 +196,7 @@
     "pg_maxsim",
     "pg_metricus",
     "pg_mockable",
+    "pg_mon",
     "pg_net",
     "pg_orphaned",
     "pg_partman",
