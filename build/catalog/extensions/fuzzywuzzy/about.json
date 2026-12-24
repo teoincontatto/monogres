@@ -1,0 +1,22 @@
+{
+  "latest": {
+    "version": "0.0.2",
+    "description": "fuzzywuzzy ratio for postgres",
+    "long_description": "Fuzzy string matching like a boss. It uses Levenshtein Distance to calculate the differences between sequences in a simple-to-use package",
+    "homepage": "https://pgxn.org/dist/fuzzywuzzy/",
+    "license": "PostgreSQL",
+    "maintainers": ["Hooopo"],
+    "keywords": ["match", "ratio", "similar"],
+    "repository": {
+      "url": "https://pgxn.org/dist/fuzzywuzzy/"
+    },
+    "control": {
+      "fuzzywuzzy": {
+        "default_version": "0.0.2",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}

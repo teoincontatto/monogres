@@ -109,6 +109,7 @@
     "first_last_agg",
     "floatfile",
     "floatvec",
+    "fuzzywuzzy",
     "generate_date_series",
     "geoip",
     "graph",
