@@ -1,0 +1,10 @@
+{
+  "notify_now": {
+    "default_version": "1.0",
+    "comment": "notify_now extenstion for PostgreSQL",
+    "module_pathname": "$libdir/notify_now",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}
