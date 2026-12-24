@@ -290,6 +290,7 @@
     "q3c",
     "qdgc",
     "quantile",
+    "redis_fdw",
     "resetsequence",
     "roaringbitmap",
     "roleman",
