@@ -273,6 +273,7 @@
     "pgtt",
     "pguecc",
     "pgvector",
+    "pgwaffles",
     "plan_filter",
     "pldbgapi",
     "plpgsql_check",
