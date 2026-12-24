@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "sources": {
+    "gh": {
+      "tag": "{commit}",
+      "gh_org": "pramsey",
+      "name": "pgsql-arraymath",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{commit}",
+      "url": "https://github.com/{gh_org}/{name}/archive/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "1.1": {
+      "commit": "4822319968a5fa9000a521e2f46cc18ff737af66",
+      "sha256": "879bdddde22f551e506c16f5292ef09a7cf932cd7fbce6ad1cb25c7bfcb352aa"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.1": ">=16, <20"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["arraymath"]
+      }
+    }
+  }
+}

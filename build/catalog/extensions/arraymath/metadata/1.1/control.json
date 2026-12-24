@@ -1,0 +1,10 @@
+{
+  "arraymath": {
+    "default_version": "1.1",
+    "comment": "Array math and operators that work element by element on the contents of arrays.",
+    "module_pathname": "$libdir/arraymath",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}
