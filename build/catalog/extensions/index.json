@@ -194,6 +194,7 @@
     "pg_local_cache",
     "pg_luhn",
     "pg_maxsim",
+    "pg_metricus",
     "pg_mockable",
     "pg_net",
     "pg_orphaned",

@@ -1,0 +1,29 @@
+{
+  "name": "pg_metricus",
+  "abstract": "Sending metrics in the socket from pl/pgsql code.",
+  "description": "This extension for sending metrics in the socket (Brubeck aggregator, Graphite, etc.) from pl/pgsql code.",
+  "version": "1.0.2",
+  "release_status": "stable",
+  "maintainer": "Nikolay Vorobev <na.vorobyev@gmail.com>",
+  "license": "postgresql",
+  "provides": {
+    "pg_metricus": {
+      "abstract": "Sending metrics in the socket from pl/pgsql code.",
+      "file": "pg_metricus.c",
+      "docfile": "README",
+      "version": "1.0.2"
+    }
+  },
+  "meta-spec": {
+    "version": "1.0.0",
+    "url": "http://pgxn.org/meta/spec.txt"
+  },
+  "tags": ["metrics", "monitoring", "socket", "brubeck", "graphite"],
+  "resources": {
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/nvorobev/pg_metricus_c.git",
+      "web": "http://github.com/nvorobev/pg_metricus_c"
+    }
+  }
+}

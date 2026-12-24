@@ -1,0 +1,23 @@
+{
+  "latest": {
+    "version": "1.0.2",
+    "description": "pg_metricus",
+    "long_description": "Sending metrics in the socket (Brubeck, Graphite, etc.) from pl/pgsql code",
+    "homepage": "https://github.com/nvorobev/pg_metricus_c",
+    "license": "PostgreSQL",
+    "maintainers": ["Nikolay Vorobev <na.vorobyev@gmail.com>"],
+    "keywords": ["metrics", "monitoring", "socket", "brubeck", "graphite"],
+    "repository": {
+      "url": "https://github.com/nvorobev/pg_metricus_c"
+    },
+    "control": {
+      "pg_metricus": {
+        "default_version": "1.0",
+        "module_pathname": "$libdir/pg_metricus",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}

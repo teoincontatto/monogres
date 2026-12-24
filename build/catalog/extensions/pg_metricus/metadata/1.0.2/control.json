@@ -1,0 +1,10 @@
+{
+  "pg_metricus": {
+    "default_version": "1.0",
+    "comment": "pg_metricus",
+    "module_pathname": "$libdir/pg_metricus",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}
