@@ -1,0 +1,12 @@
+{
+  "latest": {
+    "version": "1.0.0",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/ArturFormella/notify_now",
+      "description": "PostgreSQL Extension to send multiple responses from one SQL Query using LISTEN/NOTIFY API",
+      "license": "MIT",
+      "topics": ["extension", "postgres", "postgresql"]
+    }
+  }
+}
