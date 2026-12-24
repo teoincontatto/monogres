@@ -1,0 +1,25 @@
+{
+  "latest": {
+    "version": "1.0.2",
+    "description": "LostGIS",
+    "long_description": "LostGIS",
+    "homepage": "https://github.com/gojuno/lostgis",
+    "license": "BSD-3-Clause",
+    "maintainers": [
+      "Darafei Praliaskouski <komzpa@gmail.com>",
+      "Alexander Verbitsky <habibutsu@gmail.com>"
+    ],
+    "keywords": ["gis", "tpv", "spatial", "temporal", "spatiotemporal"],
+    "repository": {
+      "url": "https://github.com/gojuno/lostgis"
+    },
+    "control": {
+      "lostgis": {
+        "default_version": "1.0.2",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}
