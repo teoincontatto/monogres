@@ -33,7 +33,10 @@
         "extensions": [
           "timeseries"
         ],
-        "cascade": true
+        "cascade": true,
+        "preload": [
+          "pg_cron"
+        ]
       },
       "requires": [
         "pg_cron",

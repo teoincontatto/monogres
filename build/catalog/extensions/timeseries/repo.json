@@ -24,7 +24,8 @@
     "test_ext": {
       "smoke": {
         "extensions": ["timeseries"],
-        "cascade": true
+        "cascade": true,
+        "preload": ["pg_cron"]
       },
       "requires": ["pg_cron", "pg_partman"]
     }
