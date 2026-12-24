@@ -1,0 +1,23 @@
+{
+  "latest": {
+    "version": "1.0.3",
+    "description": "Hexgrid",
+    "long_description": "Configurable hexgrid",
+    "homepage": "https://github.com/gojuno/hexgrid-pgsql",
+    "license": "BSD-3-Clause",
+    "maintainers": ["Alexander Verbitsky <averbitsky@gojuno.com>"],
+    "keywords": ["hexgrid", "morton code"],
+    "repository": {
+      "url": "https://github.com/gojuno/hexgrid-pgsql"
+    },
+    "control": {
+      "hexgrid": {
+        "default_version": "1.0.3",
+        "module_pathname": "$libdir/hexgrid",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}

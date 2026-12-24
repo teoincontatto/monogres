@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "name": "hexgrid",
+  "url": "https://github.com/gojuno/hexgrid-pgsql",
+  "sources": {
+    "pgxn": {
+      "name": "hexgrid",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "pin": [
+      "1.0.3"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "BSD-3-Clause"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.0.3": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "hexgrid"
+        ]
+      }
+    }
+  }
+}

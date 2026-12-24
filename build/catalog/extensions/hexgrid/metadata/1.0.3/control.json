@@ -1,0 +1,10 @@
+{
+  "hexgrid": {
+    "default_version": "1.0.3",
+    "comment": "Hexgrid",
+    "module_pathname": "$libdir/hexgrid",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}
