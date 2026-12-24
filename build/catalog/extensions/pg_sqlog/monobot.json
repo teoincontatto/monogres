@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "name": "pg_sqlog",
+  "url": "https://github.com/kouber/pg_sqlog",
+  "sources": {
+    "gh": {
+      "tag": "{commit}",
+      "gh_org": "kouber",
+      "name": "pg_sqlog",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{commit}",
+      "url": "https://github.com/{gh_org}/{name}/archive/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": {
+      "1.7": {
+        "commit": "b016539f6448c2d01a3aec5067b4f1fc2bebb9be"
+      }
+    }
+  },
+  "about": {
+    "latest": {
+      "license": "BSD-3-Clause"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.7": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "pg_sqlog"
+        ],
+        "cascade": true
+      },
+      "requires": [
+        "file_fdw"
+      ]
+    }
+  }
+}

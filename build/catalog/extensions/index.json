@@ -216,6 +216,7 @@
     "pg_similarity",
     "pg_slug_gen",
     "pg_sorted_heap",
+    "pg_sqlog",
     "pg_squeeze",
     "pg_stat_kcache",
     "pg_stat_log",
