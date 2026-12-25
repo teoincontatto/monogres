@@ -1,0 +1,31 @@
+{
+  "latest": {
+    "version": "0.0.6",
+    "description": "Mapcodes (mapcode.com) in the database",
+    "long_description": "postgresql extension for mapcodes",
+    "homepage": "https://github.com/matlads/mapcode-postgres",
+    "license": "PostgreSQL",
+    "maintainers": ["Martin Atukunda <martin@afriadd.com>"],
+    "keywords": [
+      "mapcode",
+      "mapcodes",
+      "location",
+      "map code",
+      "longitude",
+      "latitude",
+      "geospatial"
+    ],
+    "repository": {
+      "url": "https://github.com/matlads/mapcode-postgres"
+    },
+    "control": {
+      "mapcode": {
+        "default_version": "0.0.6",
+        "module_pathname": "$libdir/mapcode",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}

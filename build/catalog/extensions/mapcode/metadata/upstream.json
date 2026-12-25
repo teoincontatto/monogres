@@ -1,0 +1,12 @@
+{
+  "latest": {
+    "version": "0.0.6",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/matlads/mapcode-postgres",
+      "description": "postgresql extension for mapcodes",
+      "license": "NOASSERTION",
+      "topics": []
+    }
+  }
+}
