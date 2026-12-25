@@ -207,6 +207,7 @@
     "pg_readonly",
     "pg_relusage",
     "pg_repack",
+    "pg_retry",
     "pg_rewrite",
     "pg_roast",
     "pg_role_fkey_trigger_functions",

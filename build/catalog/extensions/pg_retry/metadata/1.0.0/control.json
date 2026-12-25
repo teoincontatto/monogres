@@ -1,0 +1,10 @@
+{
+  "pg_retry": {
+    "default_version": "1.0.0",
+    "comment": "Retry SQL statements on transient errors with exponential backoff",
+    "module_pathname": "$libdir/pg_retry",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}
