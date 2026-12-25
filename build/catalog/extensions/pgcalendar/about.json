@@ -1,0 +1,41 @@
+{
+  "latest": {
+    "version": "1.0.0",
+    "description": "Infinite Calendar Extension for PostgreSQL with recurring events, schedules, and exception handling",
+    "long_description": "A PostgreSQL extension that provides infinite calendar functionality for recurring schedules with exceptions.",
+    "homepage": "https://github.com/huseyinakbas/pgcalendar",
+    "license": "MIT",
+    "maintainers": ["Huseyin Akbas"],
+    "keywords": [
+      "calendar",
+      "recurring",
+      "events",
+      "scheduling",
+      "projections",
+      "exceptions",
+      "calendar-engine",
+      "event-management",
+      "pgxn",
+      "postgresql",
+      "postgresql-extension",
+      "recurrence",
+      "recurring-events",
+      "sql"
+    ],
+    "repository": {
+      "url": "https://github.com/h4kbas/pgcalendar"
+    },
+    "ref": "v1.0.0",
+    "readme": "https://raw.githubusercontent.com/h4kbas/pgcalendar/v1.0.0/README.md",
+    "control": {
+      "pgcalendar": {
+        "default_version": "1.0.0",
+        "module_pathname": "$libdir/pgcalendar",
+        "superuser": false,
+        "trusted": false,
+        "relocatable": false,
+        "schema": "pgcalendar"
+      }
+    }
+  }
+}

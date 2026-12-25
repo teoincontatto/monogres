@@ -1,0 +1,25 @@
+{
+  "latest": {
+    "version": "1.0.0",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/h4kbas/pgcalendar",
+      "description": "A PostgreSQL extension that provides infinite calendar functionality for recurring schedules with exceptions.",
+      "license": "MIT",
+      "topics": [
+        "calendar",
+        "calendar-engine",
+        "event-management",
+        "exceptions",
+        "pgxn",
+        "postgresql",
+        "postgresql-extension",
+        "recurrence",
+        "recurring-events",
+        "scheduling",
+        "sql"
+      ],
+      "readme": "README.md"
+    }
+  }
+}
