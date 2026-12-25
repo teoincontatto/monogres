@@ -1,0 +1,9 @@
+{
+  "pg_natural_sort_order": {
+    "default_version": "1.0.1",
+    "comment": "pg_natural_sort_order allows for natural sort ordering on a standard index.",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}

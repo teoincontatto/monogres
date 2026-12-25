@@ -1,0 +1,22 @@
+{
+  "latest": {
+    "version": "1.0.1",
+    "description": "pg_natural_sort_order allows for natural sort ordering on a standard index.",
+    "long_description": "Implements Natural Sort Order as an ANSI C PostgreSQL extension.",
+    "homepage": "https://github.com/Bjond/pg_natural_sort_order",
+    "license": "MIT",
+    "maintainers": ["Stephen 'Crash' Agneta <sagneta@gmail.com>"],
+    "keywords": ["natural sort order", "sorting", "human-friendly"],
+    "repository": {
+      "url": "https://github.com/Zeleo/pg_natural_sort_order"
+    },
+    "control": {
+      "pg_natural_sort_order": {
+        "default_version": "1.0.1",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}

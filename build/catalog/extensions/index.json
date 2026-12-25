@@ -196,6 +196,7 @@
     "pg_maxsim",
     "pg_metricus",
     "pg_mockable",
+    "pg_natural_sort_order",
     "pg_net",
     "pg_orphaned",
     "pg_partman",
