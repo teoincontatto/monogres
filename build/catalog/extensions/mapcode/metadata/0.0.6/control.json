@@ -1,0 +1,10 @@
+{
+  "mapcode": {
+    "default_version": "0.0.6",
+    "comment": "Mapcodes (mapcode.com) in the database",
+    "module_pathname": "$libdir/mapcode",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "name": "mapcode",
+  "url": "https://github.com/matlads/mapcode-postgres",
+  "sources": {
+    "pgxn": {
+      "name": "mapcode",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "pin": [
+      "0.0.6"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.0.6": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "mapcode"
+        ]
+      }
+    }
+  }
+}
