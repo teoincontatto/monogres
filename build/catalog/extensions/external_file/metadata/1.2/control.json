@@ -1,0 +1,11 @@
+{
+  "external_file": {
+    "default_version": "1.2",
+    "comment": "functions to read or write files from postgresql server filesystems",
+    "encoding": "utf8",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false,
+    "schema": "external_file"
+  }
+}

@@ -103,6 +103,7 @@
     "decoderbufs",
     "dsef",
     "envvar",
+    "external_file",
     "extra_window_functions",
     "fio",
     "first_last",

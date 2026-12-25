@@ -1,0 +1,24 @@
+{
+  "latest": {
+    "version": "1.2",
+    "description": "functions to read or write files from postgresql server filesystems",
+    "long_description": "Allow access to \"external files\" from PostgreSQL server file systems.",
+    "homepage": "https://github.com/darold/external_file",
+    "license": "PostgreSQL",
+    "repository": {
+      "url": "https://github.com/darold/external_file"
+    },
+    "ref": "v1.2",
+    "readme": "https://raw.githubusercontent.com/darold/external_file/v1.2/README.md",
+    "control": {
+      "external_file": {
+        "default_version": "1.2",
+        "encoding": "utf8",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false,
+        "schema": "external_file"
+      }
+    }
+  }
+}
