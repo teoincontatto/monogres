@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "3.1.0",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/commandprompt/plx",
+      "description": "PostgreSQL extension: write stored functions in Ruby, PHP, JavaScript, or Python dialects that transpile to plpgsql.",
+      "license": "MIT",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "plx": {
+    "default_version": "3.1.0",
+    "comment": "plx (plExcellent): dialect-pluggable procedural language over plpgsql",
+    "module_pathname": "$libdir/plx",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false
+  }
+}
