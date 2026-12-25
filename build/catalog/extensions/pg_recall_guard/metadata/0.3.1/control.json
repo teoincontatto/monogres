@@ -1,0 +1,9 @@
+{
+  "pg_recall_guard": {
+    "default_version": "0.3.1",
+    "comment": "Notice when a vector index starts missing nearest neighbours it used to find",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "latest": {
+    "version": "0.3.1",
+    "description": "Notice when a vector index starts missing nearest neighbours it used to find",
+    "long_description": "Watch vector indexes for recall drift against a baseline you approved. Works with pgvector, pgvectorscale and any index with distance ordering operators.",
+    "homepage": "https://github.com/Manuelreyesbravo/pg_recall_guard",
+    "license": "Apache-2.0",
+    "maintainers": ["Manuel Reyes Bravo <manuelreyesbravo@gmail.com>"],
+    "keywords": [
+      "vector",
+      "recall",
+      "monitoring",
+      "observability",
+      "pgvector",
+      "ann",
+      "hnsw",
+      "diskann"
+    ],
+    "repository": {
+      "url": "https://github.com/Manuelreyesbravo/pg_recall_guard"
+    },
+    "control": {
+      "pg_recall_guard": {
+        "default_version": "0.3.1",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false
+      }
+    }
+  }
+}

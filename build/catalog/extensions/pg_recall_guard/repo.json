@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "sources": {
+    "pgxn": {
+      "name": "pg_recall_guard",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "0.3.1": {
+      "sha256": "fe15c7937c0c35d4754e35473054995f12d6fc6b08d82ab355f1ef29f4f6e886"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.3.1": ">=16, <20"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pg_recall_guard"]
+      }
+    }
+  }
+}

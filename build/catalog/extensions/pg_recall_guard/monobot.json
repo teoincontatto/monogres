@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "name": "pg_recall_guard",
+  "url": "https://github.com/Manuelreyesbravo/pg_recall_guard",
+  "sources": {
+    "pgxn": {
+      "name": "pg_recall_guard",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "pin": [
+      "0.3.1"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "Apache-2.0"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.3.1": ">=16, <20"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "pg_recall_guard"
+        ]
+      }
+    }
+  }
+}

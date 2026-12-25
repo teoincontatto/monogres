@@ -1,0 +1,12 @@
+{
+  "latest": {
+    "version": "0.3.1",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/Manuelreyesbravo/pg_recall_guard",
+      "description": "Watch vector indexes for recall drift against a baseline you approved. Works with pgvector, pgvectorscale and any index with distance ordering operators.",
+      "license": "Apache-2.0",
+      "topics": []
+    }
+  }
+}
