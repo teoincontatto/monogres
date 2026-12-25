@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "sources": {
+    "pgxn": {
+      "name": "pg_diffix",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "1.2.0": {
+      "sha256": "f44bbb623eb0bfd0089f360a54bea1872cace0d71e064ee1ee3f9bc750bd3709"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.2.0": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pg_diffix"]
+      }
+    }
+  }
+}

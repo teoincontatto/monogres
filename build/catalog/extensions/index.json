@@ -166,6 +166,7 @@
     "pg_dbms_job",
     "pg_dbms_lock",
     "pg_dbms_metadata",
+    "pg_diffix",
     "pg_dirtyread",
     "pg_doctest",
     "pg_drop_events",

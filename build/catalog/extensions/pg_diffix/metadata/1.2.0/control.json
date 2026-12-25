@@ -1,0 +1,11 @@
+{
+  "pg_diffix": {
+    "default_version": "fir",
+    "comment": "Open Diffix PostgreSQL extension",
+    "module_pathname": "$libdir/pg_diffix",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false,
+    "schema": "diffix"
+  }
+}
