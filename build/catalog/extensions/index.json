@@ -281,6 +281,7 @@
     "plproxy",
     "plsh",
     "plxslt",
+    "popcount",
     "postgis",
     "powa",
     "pre_prepare",

@@ -1,0 +1,33 @@
+{
+  "latest": {
+    "version": "1.0.0",
+    "description": "popcount function for bit(n).",
+    "long_description": "PostgreSQL Extension introducing popcount[|32|64|Asm|Asm64|256](bit(n)).",
+    "homepage": "https://github.com/eschmar/postgresql-popcount",
+    "license": "MIT",
+    "maintainers": ["Marcel Eschmann"],
+    "keywords": [
+      "popcnt",
+      "population count",
+      "bit count",
+      "bitwise",
+      "bitcount",
+      "extension",
+      "hamming-weight",
+      "look-up-table",
+      "popcount",
+      "postgresql"
+    ],
+    "repository": {
+      "url": "https://github.com/eschmar/postgresql-popcount"
+    },
+    "control": {
+      "popcount": {
+        "default_version": "1.0.0",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}
