@@ -1,0 +1,9 @@
+{
+  "logfmt": {
+    "default_version": "1.0.0",
+    "comment": "logfmt log collector",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false
+  }
+}

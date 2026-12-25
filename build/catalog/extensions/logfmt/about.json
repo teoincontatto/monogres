@@ -1,0 +1,22 @@
+{
+  "latest": {
+    "version": "1.0.0",
+    "description": "logfmt log collector",
+    "long_description": "Enable standard logfmt style log format with a single shared preload library.",
+    "homepage": "https://gitlab.com/dalibo/logfmt/",
+    "license": "PostgreSQL",
+    "maintainers": ["Étienne BERSAC <etienne.bersac@dalibo.com>"],
+    "keywords": ["log", "logging", "monitoring"],
+    "repository": {
+      "url": "https://pgxn.org/dist/logfmt/"
+    },
+    "control": {
+      "logfmt": {
+        "default_version": "1.0.0",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false
+      }
+    }
+  }
+}

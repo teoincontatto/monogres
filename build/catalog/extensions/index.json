@@ -129,6 +129,7 @@
     "libx509pq",
     "log_fdw",
     "logerrors",
+    "logfmt",
     "logical_ddl",
     "login_hook",
     "lolor",
