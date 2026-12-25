@@ -20,7 +20,7 @@
     },
     "test_ext": {
       "smoke": {
-        "extensions": ["hexgrid"]
+        "extensions": ["postgis", "hexgrid"]
       },
       "requires": ["postgis"]
     }

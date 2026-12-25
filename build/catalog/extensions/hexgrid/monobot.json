@@ -28,6 +28,7 @@
     "test_ext": {
       "smoke": {
         "extensions": [
+          "postgis",
           "hexgrid"
         ]
       },
