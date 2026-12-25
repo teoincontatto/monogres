@@ -1,0 +1,21 @@
+{
+  "latest": {
+    "version": "1.2.0",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/diffix/pg_diffix",
+      "description": "Implementation of the Open Diffix anonymization mechanism for PostgreSQL.",
+      "homepage": "https://www.open-diffix.org",
+      "license": "MIT",
+      "topics": [
+        "anonymisation",
+        "anonymity",
+        "anonymization",
+        "anonymize",
+        "anonymous",
+        "privacy-protection",
+        "privacy-tools"
+      ]
+    }
+  }
+}

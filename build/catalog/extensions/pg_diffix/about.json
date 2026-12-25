@@ -1,0 +1,33 @@
+{
+  "latest": {
+    "version": "1.2.0",
+    "description": "Open Diffix PostgreSQL extension",
+    "long_description": "Implementation of the Open Diffix anonymization mechanism for PostgreSQL.",
+    "homepage": "https://www.open-diffix.org",
+    "license": "PostgreSQL",
+    "maintainers": ["Open Diffix <hello@open-diffix.org>"],
+    "keywords": [
+      "anonymity",
+      "anonymous",
+      "anonymization",
+      "anonymize",
+      "privacy",
+      "privacy-protection",
+      "privacy-tools",
+      "anonymisation"
+    ],
+    "repository": {
+      "url": "https://github.com/diffix/pg_diffix"
+    },
+    "control": {
+      "pg_diffix": {
+        "default_version": "fir",
+        "module_pathname": "$libdir/pg_diffix",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false,
+        "schema": "diffix"
+      }
+    }
+  }
+}
