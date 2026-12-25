@@ -1,0 +1,10 @@
+{
+  "postbis": {
+    "default_version": "1.0",
+    "comment": "PostgreSQL BioInformationSystem",
+    "module_pathname": "$libdir/postbis",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}
