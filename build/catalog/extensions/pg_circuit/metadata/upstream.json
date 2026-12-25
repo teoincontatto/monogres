@@ -1,0 +1,33 @@
+{
+  "latest": {
+    "version": "0.1.0",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/PG-Circuit/pg-circuit",
+      "description": "Circuit breaker for production PostgreSQL. Native extension that can ALLOW, WARN, or BLOCK dangerous SQL based on live database state. Apache 2.0.",
+      "homepage": "https://pgcircuit.com",
+      "license": "Apache-2.0",
+      "topics": [
+        "apache2",
+        "c",
+        "circuit-breaker",
+        "database-safety",
+        "database-security",
+        "dba",
+        "devops",
+        "observability",
+        "open-source",
+        "postgres",
+        "postgresql",
+        "postgresql-extension",
+        "production",
+        "query-firewall",
+        "runtime-protection",
+        "sql",
+        "sql-guardrails",
+        "sre"
+      ],
+      "readme": "README.md"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "pg_circuit": {
+    "default_version": "0.1.0",
+    "comment": "PG Circuit Community — adaptive runtime protection for PostgreSQL",
+    "module_pathname": "$libdir/pg_circuit",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false
+  }
+}
