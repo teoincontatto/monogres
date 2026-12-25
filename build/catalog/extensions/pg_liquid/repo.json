@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "michael-golfi",
+      "name": "pg_liquid",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "0.1.7": {
+      "sha256": "6657a7eb6c40d6bf697062cf289d46c23517dc7290ebc3e73f17c02df04aea04"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.1.7": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pg_liquid"]
+      }
+    }
+  }
+}

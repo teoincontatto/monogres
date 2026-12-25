@@ -1,0 +1,26 @@
+{
+  "latest": {
+    "version": "0.1.7",
+    "description": "Liquid-inspired Datalog graph query extension for PostgreSQL",
+    "long_description": "pg_liquid brings LIquid-style graph querying, assertions, recursive closure, compounds, and row normalizers to PostgreSQL as a native extension.",
+    "homepage": "https://github.com/michael-golfi/pg_liquid",
+    "license": "MIT",
+    "maintainers": ["Michael Golfi <michael.golfi@gmail.com>"],
+    "keywords": ["postgresql", "extension", "graph", "datalog", "liquid"],
+    "repository": {
+      "url": "https://github.com/michael-golfi/pg_liquid"
+    },
+    "ref": "v0.1.7",
+    "readme": "https://raw.githubusercontent.com/michael-golfi/pg_liquid/v0.1.7/README.md",
+    "control": {
+      "pg_liquid": {
+        "default_version": "0.1.7",
+        "module_pathname": "$libdir/pg_liquid",
+        "superuser": false,
+        "trusted": false,
+        "relocatable": false,
+        "schema": "liquid"
+      }
+    }
+  }
+}

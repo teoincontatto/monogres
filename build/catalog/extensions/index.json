@@ -191,6 +191,7 @@
     "pg_jsonschema",
     "pg_kpart",
     "pg_lease",
+    "pg_liquid",
     "pg_local_cache",
     "pg_luhn",
     "pg_maxsim",

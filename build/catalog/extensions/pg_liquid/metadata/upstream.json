@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "0.1.7",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/michael-golfi/pg_liquid",
+      "description": "pg_liquid brings LIquid-style graph querying, assertions, recursive closure, compounds, and row normalizers to PostgreSQL as a native extension.",
+      "license": "MIT",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}
