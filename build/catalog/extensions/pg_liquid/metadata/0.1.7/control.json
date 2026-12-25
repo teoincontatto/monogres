@@ -1,0 +1,11 @@
+{
+  "pg_liquid": {
+    "default_version": "0.1.7",
+    "comment": "Liquid-inspired Datalog graph query extension for PostgreSQL",
+    "module_pathname": "$libdir/pg_liquid",
+    "superuser": false,
+    "trusted": false,
+    "relocatable": false,
+    "schema": "liquid"
+  }
+}
