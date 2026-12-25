@@ -14,7 +14,7 @@
   },
   "versions": {
     "pin": {
-      "83ab65bc9ae7b919bd99de1ebf3e2177bdea607": {
+      "1.0": {
         "commit": "d83ab65bc9ae7b919bd99de1ebf3e2177bdea607"
       }
     }
@@ -27,7 +27,7 @@
   "metadata": {
     "compatible_with": {
       "postgres": {
-        "83ab65bc9ae7b919bd99de1ebf3e2177bdea607": ">=16, <19"
+        "1.0": ">=16, <19"
       }
     },
     "test_ext": {

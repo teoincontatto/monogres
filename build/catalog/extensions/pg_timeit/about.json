@@ -1,6 +1,6 @@
 {
   "latest": {
-    "version": "83ab65bc9ae7b919bd99de1ebf3e2177bdea607",
+    "version": "1.0",
     "description": "measure runtime of built-in functions",
     "long_description": "PostgreSQL extension that provides high-accuracy timing of SQL expressions.",
     "homepage": "https://github.com/joelonsql/pg-timeit",

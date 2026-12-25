@@ -11,7 +11,7 @@
     }
   },
   "versions": {
-    "83ab65bc9ae7b919bd99de1ebf3e2177bdea607": {
+    "1.0": {
       "commit": "d83ab65bc9ae7b919bd99de1ebf3e2177bdea607",
       "sha256": "612a914aea6c8f1705911d67e3f9399a361981f937eb784fcbda5ccb864499fc"
     }
@@ -19,7 +19,7 @@
   "metadata": {
     "compatible_with": {
       "postgres": {
-        "83ab65bc9ae7b919bd99de1ebf3e2177bdea607": ">=16, <19"
+        "1.0": ">=16, <19"
       }
     },
     "test_ext": {
