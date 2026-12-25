@@ -1,0 +1,12 @@
+{
+  "latest": {
+    "version": "0.0.7",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/2ndQuadrant/mysqlcompat",
+      "description": "A reimplemenation of as many MySQL functions as possible in PostgreSQL, as an aid to porting",
+      "homepage": "http://pgfoundry.org/projects/mysqlcompat",
+      "topics": []
+    }
+  }
+}

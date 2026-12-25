@@ -1,0 +1,32 @@
+{
+  "name": "mysqlcompat",
+  "abstract": "MySQL compatibility functions",
+  "description": "A reimplemenation of as many MySQL functions as possible in PostgreSQL, as an aid to porting",
+  "version": "0.0.7",
+  "release_status": "stable",
+  "maintainer": "Marc G Fournier <marc.fournier@2ndquadrant.com>",
+  "generated_by": "Marc G Fournier <marc.fournier@2ndquadrant.com>",
+  "license": "unrestricted",
+  "provides": {
+    "mysqlcompat": {
+      "abstract": "MySQL compatibility functions",
+      "file": "all.sql",
+      "version": "0.0.7"
+    }
+  },
+  "resources": {
+    "bugtracker": {
+      "web": "https://github.com/2ndQuadrant/mysqlcompat/issues"
+    },
+    "repository": {
+      "url": "https://github.com/2ndQuadrant/mysqlcompat.git",
+      "web": "https://github.com/2ndQuadrant/mysqlcompat",
+      "type": "git"
+    }
+  },
+  "meta-spec": {
+    "version": "1.0.0",
+    "url": "http://pgxn.org/meta/spec.txt"
+  },
+  "tags": ["mysql", "compatibility", "conversion", "functions", "2ndQuadrant"]
+}

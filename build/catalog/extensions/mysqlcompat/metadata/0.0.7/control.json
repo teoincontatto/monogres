@@ -1,0 +1,10 @@
+{
+  "mysqlcompat": {
+    "default_version": "0.0.7",
+    "comment": "MySQL compatibility functions",
+    "module_pathname": "$libdir/mysqlcompat",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}
