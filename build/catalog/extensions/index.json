@@ -80,6 +80,7 @@
     "age",
     "aggs_for_arrays",
     "aggs_for_vecs",
+    "ajbool",
     "asn1oid",
     "base36",
     "base62",

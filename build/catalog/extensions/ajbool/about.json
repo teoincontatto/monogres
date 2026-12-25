@@ -1,0 +1,23 @@
+{
+  "latest": {
+    "version": "0.0.3",
+    "description": "a non null bool type",
+    "long_description": "triple bool for postgres",
+    "homepage": "https://github.com/adjust/ajbool",
+    "license": "PostgreSQL",
+    "maintainers": ["adjustgmbh"],
+    "keywords": ["adjust-kpis-team", "adjust-pg-extension"],
+    "repository": {
+      "url": "https://github.com/adjust/ajbool"
+    },
+    "control": {
+      "ajbool": {
+        "default_version": "0.0.2",
+        "module_pathname": "$libdir/ajbool",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}
