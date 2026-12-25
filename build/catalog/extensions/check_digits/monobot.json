@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "name": "check_digits",
+  "url": "https://pgxn.org/dist/check_digits/",
+  "sources": {
+    "pgxn": {
+      "name": "check_digits",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "pin": [
+      "0.3.3"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "MIT"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.3.3": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "check_digits"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "sources": {
+    "pgxn": {
+      "name": "check_digits",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "0.3.3": {
+      "sha256": "69eb016a11cc12705b75ea0d8c5e7499b5652af4591358668edd6b8735a9e182"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.3.3": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["check_digits"]
+      }
+    }
+  }
+}

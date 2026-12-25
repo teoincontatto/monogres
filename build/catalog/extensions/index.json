@@ -85,6 +85,7 @@
     "base62",
     "bedquilt",
     "cat_tools",
+    "check_digits",
     "citus",
     "collection",
     "colnames",

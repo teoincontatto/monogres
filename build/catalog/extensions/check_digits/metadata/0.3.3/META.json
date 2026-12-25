@@ -1,0 +1,29 @@
+{
+  "name": "check_digits",
+  "abstract": "Functions to check various identification numbers",
+  "version": "0.3.3",
+  "maintainer": "Dmitriy Olshevskiy <olshevskiy87@bk.ru>",
+  "license": "mit",
+  "release_status": "stable",
+  "tags": ["check", "digit", "identification", "number"],
+  "provides": {
+    "check_digits": {
+      "file": "sql/check_digits--0.3.2.sql",
+      "docfile": "README.md",
+      "version": "0.3.2",
+      "abstract": "Functions to check various identification numbers"
+    }
+  },
+  "resources": {
+    "repository": {
+      "url": "https://github.com/olshevskiy87/check_digits.git",
+      "web": "https://github.com/olshevskiy87/check_digits",
+      "type": "git"
+    }
+  },
+  "generated_by": "Dmitriy Olshevskiy",
+  "meta-spec": {
+    "version": "1.0.0",
+    "url": "http://pgxn.org/meta/spec.txt"
+  }
+}
