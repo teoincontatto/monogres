@@ -126,6 +126,7 @@
     "jsonschema",
     "jsquery",
     "jx_io",
+    "language",
     "libx509pq",
     "log_fdw",
     "logerrors",

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "name": "language",
+  "url": "https://github.com/adjust/pg-language",
+  "sources": {
+    "pgxn": {
+      "name": "language",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "pin": [
+      "0.0.4"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.0.4": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "language"
+        ]
+      }
+    }
+  }
+}

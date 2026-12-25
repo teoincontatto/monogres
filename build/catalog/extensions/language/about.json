@@ -1,0 +1,25 @@
+{
+  "latest": {
+    "version": "0.0.4",
+    "description": "Custom PostgreSQL language enumeration type",
+    "long_description": "Postgres extension of language enumeration type",
+    "homepage": "https://github.com/adjust/pg-language",
+    "license": "PostgreSQL",
+    "maintainers": [
+      "Chris Travers <chris.travers@adjust.com>",
+      "Manuel Kniep <rapimo@adjust.com>"
+    ],
+    "keywords": ["adjust-kpis-team", "adjust-pg-extension"],
+    "repository": {
+      "url": "https://github.com/adjust/pg-language"
+    },
+    "control": {
+      "language": {
+        "default_version": "0.0.4",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}
