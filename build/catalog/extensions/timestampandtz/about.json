@@ -1,0 +1,23 @@
+{
+  "latest": {
+    "version": "1.0.2",
+    "description": "Timestamp stored with timezone type",
+    "long_description": "timestampandtz is a data type for PostgreSQL that stores the timestamp and the source timezone",
+    "homepage": "https://github.com/mweber26/timestampandtz",
+    "license": "MIT",
+    "maintainers": ["Michael Weber <mtweber@gmail.com>"],
+    "keywords": ["timestamp", "time", "datetime", "timezone"],
+    "repository": {
+      "url": "https://github.com/mweber26/timestampandtz"
+    },
+    "control": {
+      "timestampandtz": {
+        "default_version": "1.0.0",
+        "module_pathname": "$libdir/timestampandtz",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}

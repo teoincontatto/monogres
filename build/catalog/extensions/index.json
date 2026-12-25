@@ -315,6 +315,7 @@
     "timescaledb",
     "timescaledb_toolkit",
     "timestamp9",
+    "timestampandtz",
     "toastinfo",
     "topn",
     "unit",
