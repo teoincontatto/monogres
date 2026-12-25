@@ -1,0 +1,9 @@
+{
+  "popcount": {
+    "default_version": "1.0.0",
+    "comment": "popcount function for bit(n).",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}
