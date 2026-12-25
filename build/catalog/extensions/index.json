@@ -307,6 +307,7 @@
     "sslutils",
     "supautils",
     "system_stats",
+    "tab_tier",
     "table_log",
     "tdigest",
     "tds_fdw",
