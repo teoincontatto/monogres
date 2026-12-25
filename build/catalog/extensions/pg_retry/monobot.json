@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "name": "pg_retry",
+  "url": "https://github.com/Agent-Hellboy/pg_retry",
+  "sources": {
+    "gh": {
+      "tag": "{commit}",
+      "gh_org": "Agent-Hellboy",
+      "name": "pg_retry",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{commit}",
+      "url": "https://github.com/{gh_org}/{name}/archive/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": {
+      "1.0.0": {
+        "commit": "60adb334b50c493857171dedc45a4b93538017bb"
+      }
+    }
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.0.0": ">=16, <20"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "pg_retry"
+        ]
+      }
+    }
+  }
+}
