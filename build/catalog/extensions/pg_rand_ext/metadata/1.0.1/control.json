@@ -1,0 +1,10 @@
+{
+  "pg_rand_ext": {
+    "default_version": "1.0",
+    "comment": "generate random number extension",
+    "module_pathname": "$libdir/pg_rand_ext",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}

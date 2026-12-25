@@ -1,0 +1,23 @@
+{
+  "latest": {
+    "version": "1.0.1",
+    "description": "generate random number extension",
+    "long_description": "An extension to provide some random value generation functions for PostgreSQL.",
+    "homepage": "https://github.com/kasaharatt/pg_rand_ext",
+    "license": "PostgreSQL",
+    "maintainers": ["Tatsuhito Kasahara <kasahara.tatsuhito@gmail.com>"],
+    "keywords": ["random", "pgbench", "extension", "postgresql"],
+    "repository": {
+      "url": "https://github.com/kasaharatt/pg_rand_ext"
+    },
+    "control": {
+      "pg_rand_ext": {
+        "default_version": "1.0",
+        "module_pathname": "$libdir/pg_rand_ext",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}
