@@ -1,0 +1,29 @@
+{
+  "latest": {
+    "version": "0.0.7",
+    "description": "MySQL compatibility functions",
+    "long_description": "A reimplemenation of as many MySQL functions as possible in PostgreSQL, as an aid to porting",
+    "homepage": "http://pgfoundry.org/projects/mysqlcompat",
+    "license": "PostgreSQL",
+    "maintainers": ["Marc G Fournier <marc.fournier@2ndquadrant.com>"],
+    "keywords": [
+      "mysql",
+      "compatibility",
+      "conversion",
+      "functions",
+      "2ndQuadrant"
+    ],
+    "repository": {
+      "url": "https://github.com/2ndQuadrant/mysqlcompat"
+    },
+    "control": {
+      "mysqlcompat": {
+        "default_version": "0.0.7",
+        "module_pathname": "$libdir/mysqlcompat",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}

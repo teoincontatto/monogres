@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "name": "mysqlcompat",
+  "url": "https://github.com/2ndQuadrant/mysqlcompat",
+  "sources": {
+    "pgxn": {
+      "name": "mysqlcompat",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "pin": [
+      "0.0.7"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.0.7": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "mysqlcompat"
+        ]
+      }
+    }
+  }
+}
