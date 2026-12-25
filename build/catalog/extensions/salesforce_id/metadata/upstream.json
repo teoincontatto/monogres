@@ -1,0 +1,11 @@
+{
+  "latest": {
+    "version": "1.0.0",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/sylvainv/pg-salesforce-id",
+      "description": "Postgresql Salesforce ID plugin",
+      "topics": ["postgresql", "postgresql-extension"]
+    }
+  }
+}
