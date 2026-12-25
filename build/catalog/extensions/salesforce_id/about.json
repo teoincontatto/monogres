@@ -1,0 +1,28 @@
+{
+  "latest": {
+    "version": "1.0.0",
+    "description": "Salesforce id",
+    "long_description": "Postgresql Salesforce ID plugin",
+    "homepage": "https://github.com/sylvainv/pg-salesforce-id",
+    "license": "PostgreSQL",
+    "maintainers": ["Sylvain Verly <sylvain.verly@gmail.com>"],
+    "keywords": [
+      "salesforce",
+      "SalesforceId",
+      "salesforce id",
+      "postgresql",
+      "postgresql-extension"
+    ],
+    "repository": {
+      "url": "https://github.com/sylvainv/pg-salesforce-id"
+    },
+    "control": {
+      "salesforce_id": {
+        "default_version": "1.0",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}

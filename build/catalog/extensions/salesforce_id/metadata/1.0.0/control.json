@@ -1,0 +1,9 @@
+{
+  "salesforce_id": {
+    "default_version": "1.0",
+    "comment": "Salesforce id",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}
