@@ -1,0 +1,43 @@
+{
+  "latest": {
+    "version": "0.1.0",
+    "description": "PG Circuit Community — adaptive runtime protection for PostgreSQL",
+    "long_description": "Circuit breaker for production PostgreSQL. Native extension that can ALLOW, WARN, or BLOCK dangerous SQL based on live database state. Apache 2.0.",
+    "homepage": "https://pgcircuit.com",
+    "license": "Apache-2.0",
+    "keywords": [
+      "apache2",
+      "c",
+      "circuit-breaker",
+      "database-safety",
+      "database-security",
+      "dba",
+      "devops",
+      "observability",
+      "open-source",
+      "postgres",
+      "postgresql",
+      "postgresql-extension",
+      "production",
+      "query-firewall",
+      "runtime-protection",
+      "sql",
+      "sql-guardrails",
+      "sre"
+    ],
+    "repository": {
+      "url": "https://github.com/PG-Circuit/pg-circuit"
+    },
+    "ref": "v0.1.0",
+    "readme": "https://raw.githubusercontent.com/PG-Circuit/pg-circuit/v0.1.0/README.md",
+    "control": {
+      "pg_circuit": {
+        "default_version": "0.1.0",
+        "module_pathname": "$libdir/pg_circuit",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false
+      }
+    }
+  }
+}

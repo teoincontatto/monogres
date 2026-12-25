@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "name": "pg_circuit",
+  "url": "https://github.com/PG-Circuit/pg-circuit",
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "PG-Circuit",
+      "name": "pg-circuit",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": [
+      "0.1.0"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "Apache-2.0"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.1.0": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "pg_circuit"
+        ],
+        "preload": [
+          "pg_circuit"
+        ]
+      }
+    }
+  }
+}

@@ -156,6 +156,7 @@
     "pg_bikram_sambat",
     "pg_brin_bins",
     "pg_bulkload",
+    "pg_circuit",
     "pg_clickhouse",
     "pg_column_tetris",
     "pg_crash",
