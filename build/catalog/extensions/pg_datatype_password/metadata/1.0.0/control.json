@@ -1,0 +1,9 @@
+{
+  "pg_datatype_password": {
+    "default_version": "0.0.1",
+    "comment": "A short description",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}
