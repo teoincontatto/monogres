@@ -1,0 +1,10 @@
+{
+  "timestampandtz": {
+    "default_version": "1.0.0",
+    "comment": "Timestamp stored with timezone type",
+    "module_pathname": "$libdir/timestampandtz",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}

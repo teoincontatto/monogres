@@ -1,0 +1,11 @@
+{
+  "latest": {
+    "version": "1.0.2",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/mweber26/timestampandtz",
+      "license": "MIT",
+      "topics": []
+    }
+  }
+}
