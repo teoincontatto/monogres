@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "name": "constraint_uniform",
+  "url": "https://github.com/katrinaibast/constraint_uniform",
+  "sources": {
+    "pgxn": {
+      "name": "constraint_uniform",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "pin": [
+      "1.0.0"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "MIT"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.0.0": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "constraint_uniform"
+        ]
+      }
+    }
+  }
+}

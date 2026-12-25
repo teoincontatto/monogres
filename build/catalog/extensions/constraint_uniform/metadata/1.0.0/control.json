@@ -1,0 +1,9 @@
+{
+  "constraint_uniform": {
+    "default_version": "1.0.0",
+    "comment": "Extension for uniforming the names of different constraints in base tables",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}
