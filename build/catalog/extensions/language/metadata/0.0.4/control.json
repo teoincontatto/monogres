@@ -1,0 +1,9 @@
+{
+  "language": {
+    "default_version": "0.0.4",
+    "comment": "Custom PostgreSQL language enumeration type",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}
