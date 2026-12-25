@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "ineron",
+      "name": "pg_uuid_v8",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "1.0.0": {
+      "sha256": "4b5003304618ac476a78eca5b5d820a9e73669efbaec4144b4f2373d097945e3"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.0.0": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pg_uuid_v8"]
+      }
+    }
+  }
+}

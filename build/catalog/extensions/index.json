@@ -238,6 +238,7 @@
     "pg_ttl_index",
     "pg_upless",
     "pg_utl_smtp",
+    "pg_uuid_v8",
     "pg_uuidv7",
     "pg_variables",
     "pg_wait_sampling",

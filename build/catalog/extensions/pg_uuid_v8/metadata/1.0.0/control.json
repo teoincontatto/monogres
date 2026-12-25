@@ -1,0 +1,10 @@
+{
+  "pg_uuid_v8": {
+    "default_version": "1.0",
+    "comment": "pg_uuid_v8: UUID v8 extension providing steganographic UUIDs with hidden timestamps",
+    "module_pathname": "$libdir/pg_uuid_v8",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}
