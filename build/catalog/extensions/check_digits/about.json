@@ -1,0 +1,23 @@
+{
+  "latest": {
+    "version": "0.3.3",
+    "description": "functions to check various identification numbers",
+    "long_description": "Functions to check various identification numbers",
+    "homepage": "https://pgxn.org/dist/check_digits/",
+    "license": "MIT",
+    "maintainers": ["Dmitriy Olshevskiy <olshevskiy87@bk.ru>"],
+    "keywords": ["check", "digit", "identification", "number"],
+    "repository": {
+      "url": "https://pgxn.org/dist/check_digits/"
+    },
+    "control": {
+      "check_digits": {
+        "default_version": "0.3.3",
+        "module_pathname": "$libdir/check_digits",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}
