@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "name": "logfmt",
+  "url": "https://pgxn.org/dist/logfmt/",
+  "sources": {
+    "pgxn": {
+      "name": "logfmt",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "pin": [
+      "1.0.0"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.0.0": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "logfmt"
+        ]
+      }
+    }
+  }
+}
