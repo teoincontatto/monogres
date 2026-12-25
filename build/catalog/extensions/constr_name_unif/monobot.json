@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "name": "constr_name_unif",
+  "url": "https://github.com/katrinaibast/constr_name_unif",
+  "sources": {
+    "pgxn": {
+      "name": "constr_name_unif",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "pin": [
+      "1.0.1"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "MIT"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.0.1": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "constr_name_unif"
+        ]
+      }
+    }
+  }
+}
