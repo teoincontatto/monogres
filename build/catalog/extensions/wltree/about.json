@@ -1,0 +1,23 @@
+{
+  "latest": {
+    "version": "0.2.0",
+    "description": "data type for hierarchical tree-like structures with wide character support",
+    "long_description": "adjust's patched version of postgres ltree",
+    "homepage": "https://github.com/adjust/wltree",
+    "license": "MIT",
+    "maintainers": ["adjustgmbh"],
+    "keywords": ["adjust-pg-extension"],
+    "repository": {
+      "url": "https://github.com/adjust/wltree"
+    },
+    "control": {
+      "wltree": {
+        "default_version": "2.0",
+        "module_pathname": "$libdir/wltree",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}

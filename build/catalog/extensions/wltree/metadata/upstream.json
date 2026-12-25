@@ -1,0 +1,12 @@
+{
+  "latest": {
+    "version": "0.2.0",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/adjust/wltree",
+      "description": "adjust's patched version of postgres ltree",
+      "license": "NOASSERTION",
+      "topics": ["adjust-pg-extension"]
+    }
+  }
+}

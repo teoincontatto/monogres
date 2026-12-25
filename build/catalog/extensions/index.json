@@ -327,6 +327,7 @@
     "vectors",
     "vectorscale",
     "wal2json",
+    "wltree",
     "xxhash"
   ],
   "version": 1
