@@ -1,0 +1,29 @@
+{
+  "latest": {
+    "version": "1.0.0",
+    "description": "A short description",
+    "long_description": "PostgreSQL data type for storing blowfish encrypted and salted passwords which can be queried against clear text.",
+    "homepage": "https://github.com/ozum/pg_datatype_password",
+    "license": "MIT",
+    "maintainers": ["Özüm Eldoğan"],
+    "keywords": [
+      "encryption",
+      "password",
+      "type",
+      "custom type",
+      "pgcrypto",
+      "postgresql-extension"
+    ],
+    "repository": {
+      "url": "https://github.com/ozum/pg_datatype_password"
+    },
+    "control": {
+      "pg_datatype_password": {
+        "default_version": "0.0.1",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}
