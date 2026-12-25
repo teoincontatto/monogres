@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "name": "ajbool",
+  "url": "https://github.com/adjust/ajbool",
+  "sources": {
+    "pgxn": {
+      "name": "ajbool",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "pin": [
+      "0.0.3"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.0.3": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "ajbool"
+        ]
+      }
+    }
+  }
+}

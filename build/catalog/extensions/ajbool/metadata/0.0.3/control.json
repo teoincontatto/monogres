@@ -1,0 +1,10 @@
+{
+  "ajbool": {
+    "default_version": "0.0.2",
+    "comment": "a non null bool type",
+    "module_pathname": "$libdir/ajbool",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}

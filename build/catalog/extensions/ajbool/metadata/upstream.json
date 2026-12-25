@@ -1,0 +1,11 @@
+{
+  "latest": {
+    "version": "0.0.3",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/adjust/ajbool",
+      "description": "triple bool for postgres",
+      "topics": ["adjust-kpis-team", "adjust-pg-extension"]
+    }
+  }
+}
