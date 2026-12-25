@@ -1,0 +1,11 @@
+{
+  "pgcalendar": {
+    "default_version": "1.0.0",
+    "comment": "Infinite Calendar Extension for PostgreSQL with recurring events, schedules, and exception handling",
+    "module_pathname": "$libdir/pgcalendar",
+    "superuser": false,
+    "trusted": false,
+    "relocatable": false,
+    "schema": "pgcalendar"
+  }
+}

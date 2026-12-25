@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "name": "pgcalendar",
+  "url": "https://github.com/h4kbas/pgcalendar",
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "h4kbas",
+      "name": "pgcalendar",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": [
+      "1.0.0"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "MIT"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.0.0": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "pgcalendar"
+        ]
+      }
+    }
+  }
+}
