@@ -1,0 +1,31 @@
+{
+  "latest": {
+    "version": "1.0.0",
+    "description": "tsvector2 - extended format of tsvector",
+    "long_description": "Extended tsvector type for PostgreSQL",
+    "homepage": "https://www.postgresql.org/",
+    "license": "PostgreSQL",
+    "maintainers": ["Ildus Kurbangaliev <i.kurbangaliev@gmail.com>"],
+    "keywords": [
+      "tsvector",
+      "fulltext",
+      "search",
+      "tsvector2",
+      "1mb",
+      "postgresql"
+    ],
+    "repository": {
+      "url": "https://github.com/postgrespro/tsvector2"
+    },
+    "control": {
+      "tsvector2": {
+        "default_version": "1.0",
+        "module_pathname": "$libdir/tsvector2",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false,
+        "schema": "public"
+      }
+    }
+  }
+}
