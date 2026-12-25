@@ -1,0 +1,10 @@
+{
+  "wltree": {
+    "default_version": "2.0",
+    "comment": "data type for hierarchical tree-like structures with wide character support",
+    "module_pathname": "$libdir/wltree",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}
