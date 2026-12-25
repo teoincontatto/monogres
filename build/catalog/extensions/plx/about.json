@@ -1,0 +1,43 @@
+{
+  "latest": {
+    "version": "3.1.0",
+    "description": "plx (plExcellent): dialect-pluggable procedural language over plpgsql",
+    "long_description": "PostgreSQL extension: write stored functions in Ruby, PHP, JavaScript, or Python dialects that transpile to plpgsql.",
+    "homepage": "https://github.com/commandprompt/plx",
+    "license": "MIT",
+    "maintainers": ["Command Prompt, Inc. <pgxn@commandprompt.com>"],
+    "keywords": [
+      "plpgsql",
+      "procedural language",
+      "transpiler",
+      "ruby",
+      "php",
+      "javascript",
+      "typescript",
+      "python",
+      "go",
+      "csharp",
+      "lua",
+      "cobol",
+      "oracle",
+      "plsql",
+      "transact-sql",
+      "sql server",
+      "string builder"
+    ],
+    "repository": {
+      "url": "https://github.com/commandprompt/plx"
+    },
+    "ref": "v3.1.0",
+    "readme": "https://raw.githubusercontent.com/commandprompt/plx/v3.1.0/README.md",
+    "control": {
+      "plx": {
+        "default_version": "3.1.0",
+        "module_pathname": "$libdir/plx",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false
+      }
+    }
+  }
+}

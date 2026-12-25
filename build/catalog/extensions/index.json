@@ -280,6 +280,7 @@
     "plprofiler",
     "plproxy",
     "plsh",
+    "plx",
     "plxslt",
     "postgis",
     "powa",
