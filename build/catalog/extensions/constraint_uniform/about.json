@@ -1,0 +1,30 @@
+{
+  "latest": {
+    "version": "1.0.0",
+    "description": "Extension for uniforming the names of different constraints in base tables",
+    "long_description": "This is an extension for uniforming the names of base table constraints.",
+    "homepage": "https://github.com/katrinaibast/constr_name_unif",
+    "license": "MIT",
+    "maintainers": ["Katrin Aibast <katrin.aibast@gmail.com>"],
+    "keywords": [
+      "constraint uniform",
+      "naming convention",
+      "constraint name",
+      "name",
+      "renaming",
+      "constraint renaming",
+      "reformat constraint names"
+    ],
+    "repository": {
+      "url": "https://github.com/katrinaibast/constr_name_unif"
+    },
+    "control": {
+      "constraint_uniform": {
+        "default_version": "1.0.0",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}
