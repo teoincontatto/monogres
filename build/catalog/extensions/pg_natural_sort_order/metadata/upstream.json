@@ -1,0 +1,12 @@
+{
+  "latest": {
+    "version": "1.0.1",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/Zeleo/pg_natural_sort_order",
+      "description": "Implements Natural Sort Order as an ANSI C PostgreSQL extension.",
+      "license": "MIT",
+      "topics": []
+    }
+  }
+}
