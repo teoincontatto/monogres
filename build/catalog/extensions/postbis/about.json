@@ -1,0 +1,23 @@
+{
+  "latest": {
+    "version": "1.0",
+    "description": "PostgreSQL BioInformationSystem",
+    "long_description": "A copy of postbis",
+    "homepage": "https://github.com/no0p/postbis",
+    "license": "PostgreSQL",
+    "repository": {
+      "url": "https://github.com/no0p/postbis"
+    },
+    "ref": "ce454ebfbc27e0b6c8357ef6bfc8da1c4b2967c8",
+    "readme": "https://raw.githubusercontent.com/no0p/postbis/ce454ebfbc27e0b6c8357ef6bfc8da1c4b2967c8/README.txt",
+    "control": {
+      "postbis": {
+        "default_version": "1.0",
+        "module_pathname": "$libdir/postbis",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}

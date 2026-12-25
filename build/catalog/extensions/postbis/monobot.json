@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "name": "postbis",
+  "url": "https://github.com/no0p/postbis",
+  "sources": {
+    "gh": {
+      "tag": "{commit}",
+      "gh_org": "no0p",
+      "name": "postbis",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{commit}",
+      "url": "https://github.com/{gh_org}/{name}/archive/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": {
+      "1.0": {
+        "commit": "ce454ebfbc27e0b6c8357ef6bfc8da1c4b2967c8"
+      }
+    }
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.0": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "postbis"
+        ]
+      }
+    }
+  }
+}
