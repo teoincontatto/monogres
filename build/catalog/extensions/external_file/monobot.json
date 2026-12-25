@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "name": "external_file",
+  "url": "https://github.com/darold/external_file",
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "darold",
+      "name": "external_file",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": [
+      "1.2"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.2": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "external_file"
+        ]
+      }
+    }
+  }
+}

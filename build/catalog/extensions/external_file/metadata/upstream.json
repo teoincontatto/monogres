@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "1.2",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/darold/external_file",
+      "description": "Allow access to \"external files\" from PostgreSQL server file systems.",
+      "license": "NOASSERTION",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}
