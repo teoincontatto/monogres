@@ -1,0 +1,11 @@
+{
+  "tsvector2": {
+    "default_version": "1.0",
+    "comment": "tsvector2 - extended format of tsvector",
+    "module_pathname": "$libdir/tsvector2",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false,
+    "schema": "public"
+  }
+}
