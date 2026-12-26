@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "sources": {
+    "pgxn": {
+      "name": "pg_agent_gate",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "0.4.5": {
+      "sha256": "26a852ecf75acda636f06c155609f9e899f9eb90b75809aa3addaeca01e2d9b2"
+    }
+  },
+  "metadata": {
+    "build_system": "pgrx",
+    "compatible_with": {
+      "postgres": {
+        "0.4.5": ">=16"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pg_agent_gate"],
+        "preload": ["pg_agent_gate"]
+      }
+    }
+  }
+}

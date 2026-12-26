@@ -1,0 +1,53 @@
+{
+  "name": "pg_agent_gate",
+  "abstract": "Agents propose, PostgreSQL decides: a native gate between LLM agents and the database",
+  "description": "With pg_agent_gate an LLM agent proposes one SQL statement instead of running it; PostgreSQL checks it against its own parser, catalog and privileges, shows the before/after of the rows the statement writes, runs it under the agent's own rights, and records every proposal and refusal append-only. Once the library is loaded, hooks in the server leave a non-superuser agent session no other way to the data.",
+  "version": "0.4.5",
+  "maintainer": ["Manuel Reyes Bravo <manuelreyesbravo@gmail.com>"],
+  "license": "apache_2_0",
+  "provides": {
+    "pg_agent_gate": {
+      "abstract": "Agents propose, PostgreSQL verifies, runs and records -- and an agent session reaches the data no other way",
+      "file": "src/lib.rs",
+      "docfile": "README.md",
+      "version": "0.4.5"
+    }
+  },
+  "prereqs": {
+    "runtime": {
+      "requires": {
+        "PostgreSQL": "18.0.0"
+      },
+      "recommends": {
+        "pg_living_assertions": "0.5.6"
+      }
+    }
+  },
+  "resources": {
+    "bugtracker": {
+      "web": "https://github.com/Manuelreyesbravo/pg_agent_gate/issues"
+    },
+    "repository": {
+      "url": "https://github.com/Manuelreyesbravo/pg_agent_gate.git",
+      "web": "https://github.com/Manuelreyesbravo/pg_agent_gate",
+      "type": "git"
+    }
+  },
+  "generated_by": "Manuel Reyes Bravo",
+  "meta-spec": {
+    "version": "1.0.0",
+    "url": "https://pgxn.org/meta/spec.txt"
+  },
+  "tags": [
+    "agents",
+    "llm",
+    "mcp",
+    "ai",
+    "security",
+    "verification",
+    "guard",
+    "auditing",
+    "hooks",
+    "pgrx"
+  ]
+}

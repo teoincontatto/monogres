@@ -1,0 +1,23 @@
+{
+  "latest": {
+    "version": "0.4.5",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/Manuelreyesbravo/pg_agent_gate",
+      "description": "Agents propose, PostgreSQL decides: a native gate between AI agents and the database",
+      "homepage": "https://manuelreyesbravo.github.io/agent-gate-demo/",
+      "license": "Apache-2.0",
+      "topics": [
+        "agents",
+        "ai",
+        "database",
+        "llm",
+        "mcp",
+        "pgrx",
+        "pgxn",
+        "postgresql",
+        "security"
+      ]
+    }
+  }
+}

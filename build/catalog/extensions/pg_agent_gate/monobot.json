@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "name": "pg_agent_gate",
+  "url": "https://github.com/Manuelreyesbravo/pg_agent_gate",
+  "sources": {
+    "pgxn": {
+      "name": "pg_agent_gate",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "pin": [
+      "0.4.5"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "Apache-2.0"
+    }
+  },
+  "metadata": {
+    "build_system": "pgrx",
+    "compatible_with": {
+      "postgres": {
+        "0.4.5": ">=16"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "pg_agent_gate"
+        ],
+        "preload": [
+          "pg_agent_gate"
+        ]
+      }
+    }
+  },
+  "control": {
+    "0.4.5": {
+      "pg_agent_gate": {
+        "default_version": "0.4.5"
+      }
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "latest": {
+    "version": "0.4.5",
+    "description": "Agents propose, PostgreSQL decides: a native gate between LLM agents and the database",
+    "long_description": "Agents propose, PostgreSQL decides: a native gate between AI agents and the database",
+    "homepage": "https://manuelreyesbravo.github.io/agent-gate-demo/",
+    "license": "Apache-2.0",
+    "maintainers": ["Manuel Reyes Bravo <manuelreyesbravo@gmail.com>"],
+    "keywords": [
+      "agents",
+      "llm",
+      "mcp",
+      "ai",
+      "security",
+      "verification",
+      "guard",
+      "auditing",
+      "hooks",
+      "pgrx",
+      "database",
+      "pgxn",
+      "postgresql"
+    ],
+    "repository": {
+      "url": "https://github.com/Manuelreyesbravo/pg_agent_gate"
+    },
+    "control": {
+      "pg_agent_gate": {
+        "default_version": "0.4.5",
+        "module_pathname": "pg_agent_gate",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false,
+        "schema": "agent_gate"
+      }
+    }
+  }
+}
