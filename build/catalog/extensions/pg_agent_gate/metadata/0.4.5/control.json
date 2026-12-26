@@ -1,0 +1,11 @@
+{
+  "pg_agent_gate": {
+    "default_version": "@CARGO_VERSION@",
+    "comment": "Agents propose, PostgreSQL decides: a native gate between LLM agents and the database",
+    "module_pathname": "pg_agent_gate",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false,
+    "schema": "agent_gate"
+  }
+}
