@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "sources": {
+    "gh": {
+      "tag": "{version}",
+      "gh_org": "pgexporter",
+      "name": "pgexporter_ext",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "0.2.5": {
+      "sha256": "f22af4223814858d61892037daa81ff85105fa9ac95c2c6082981c15ff76904e"
+    }
+  },
+  "metadata": {
+    "build_system": "cmake",
+    "compatible_with": {
+      "postgres": {
+        "0.2.5": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pgexporter_ext"]
+      }
+    }
+  }
+}

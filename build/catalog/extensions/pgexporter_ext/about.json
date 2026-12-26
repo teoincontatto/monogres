@@ -1,0 +1,23 @@
+{
+  "latest": {
+    "version": "0.2.5",
+    "description": "pgexporter extension for extra metrics",
+    "long_description": "PostgreSQL extension for pgexporter",
+    "homepage": "https://pgexporter.github.io/",
+    "license": "BSD-3-Clause",
+    "repository": {
+      "url": "https://github.com/pgexporter/pgexporter_ext"
+    },
+    "ref": "0.2.5",
+    "readme": "https://raw.githubusercontent.com/pgexporter/pgexporter_ext/0.2.5/README.md",
+    "control": {
+      "pgexporter_ext": {
+        "default_version": "0.2.5",
+        "module_pathname": "$libdir/pgexporter_ext",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}

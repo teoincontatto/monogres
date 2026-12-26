@@ -1,0 +1,14 @@
+{
+  "latest": {
+    "version": "0.2.5",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/pgexporter/pgexporter_ext",
+      "description": "PostgreSQL extension for pgexporter",
+      "homepage": "https://pgexporter.github.io/",
+      "license": "BSD-3-Clause",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}

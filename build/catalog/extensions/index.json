@@ -251,6 +251,7 @@
     "pgcontext",
     "pgcozy",
     "pgdisablelogerror",
+    "pgexporter_ext",
     "pgextwlist",
     "pgfaceting",
     "pgfincore",
