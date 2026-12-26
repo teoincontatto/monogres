@@ -4,18 +4,20 @@
   "url": "https://github.com/knizhnik/online_advisor",
   "sources": {
     "gh": {
-      "tag": "{version}",
+      "tag": "{commit}",
       "gh_org": "knizhnik",
       "name": "online_advisor",
       "filename": "{tag}",
-      "strip_prefix": "{name}-{version}",
-      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+      "strip_prefix": "{name}-{commit}",
+      "url": "https://github.com/{gh_org}/{name}/archive/{filename}.tar.gz"
     }
   },
   "versions": {
-    "pin": [
-      "1.0"
-    ]
+    "pin": {
+      "1.0": {
+        "commit": "e24652f824ffac872141634394ea76320fbae4f0"
+      }
+    }
   },
   "about": {
     "latest": {
@@ -31,6 +33,9 @@
     "test_ext": {
       "smoke": {
         "extensions": [
+          "online_advisor"
+        ],
+        "preload": [
           "online_advisor"
         ]
       }

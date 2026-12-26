@@ -10,8 +10,8 @@
     "repository": {
       "url": "https://github.com/knizhnik/online_advisor"
     },
-    "ref": "1.0",
-    "readme": "https://raw.githubusercontent.com/knizhnik/online_advisor/1.0/README.md",
+    "ref": "e24652f824ffac872141634394ea76320fbae4f0",
+    "readme": "https://raw.githubusercontent.com/knizhnik/online_advisor/e24652f824ffac872141634394ea76320fbae4f0/README.md",
     "control": {
       "online_advisor": {
         "default_version": "1.0",
