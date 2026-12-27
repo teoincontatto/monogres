@@ -1,0 +1,12 @@
+{
+  "vectorize": {
+    "default_version": "@CARGO_VERSION@",
+    "comment": "The simplest way to do vector search on Postgres",
+    "module_pathname": "$libdir/vectorize",
+    "requires": ["pg_cron", "pgmq", "vector"],
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false,
+    "schema": "vectorize"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "name": "vectorize",
+  "url": "https://github.com/ChuckHend/pg_vectorize",
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "ChuckHend",
+      "name": "pg_vectorize",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": [
+      "0.27.1"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.27.1": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "vectorize"
+        ]
+      }
+    }
+  },
+  "control": {
+    "0.27.1": {
+      "vectorize": {
+        "default_version": "0.27.1"
+      }
+    }
+  }
+}
