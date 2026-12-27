@@ -212,6 +212,7 @@
     "pg_role_fkey_trigger_functions",
     "pg_savior",
     "pg_search",
+    "pg_set_acl",
     "pg_show_plans",
     "pg_similarity",
     "pg_slug_gen",

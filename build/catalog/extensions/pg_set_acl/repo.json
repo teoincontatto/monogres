@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "sources": {
+    "pgxn": {
+      "name": "pg_set_acl",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "0.0.2": {
+      "sha256": "20b7a99dc96c3cc213055947b0e626227b83284fe5b6307ea2ccf33491d7d9ee"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.0.2": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pg_set_acl"],
+        "preload": ["pg_set_acl"]
+      }
+    }
+  }
+}

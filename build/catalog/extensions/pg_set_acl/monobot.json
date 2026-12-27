@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "name": "pg_set_acl",
+  "url": "https://github.com/pierreforstmann/pg_set_acl",
+  "sources": {
+    "pgxn": {
+      "name": "pg_set_acl",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "pin": [
+      "0.0.2"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.0.2": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "pg_set_acl"
+        ],
+        "preload": [
+          "pg_set_acl"
+        ]
+      }
+    }
+  }
+}
