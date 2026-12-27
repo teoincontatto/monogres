@@ -1,0 +1,14 @@
+{
+  "latest": {
+    "version": "4.1.1",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/pgroonga/pgroonga",
+      "description": "PGroonga is a PostgreSQL extension to use Groonga as index. PGroonga makes PostgreSQL fast full text search platform for all languages!",
+      "homepage": "https://pgroonga.github.io/",
+      "license": "NOASSERTION",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}
