@@ -1,0 +1,31 @@
+{
+  "latest": {
+    "version": "5.0.0",
+    "description": "Async server library",
+    "long_description": "Background query execution library",
+    "homepage": "https://github.com/merlinm/pgasync",
+    "license": "BSD-3-Clause",
+    "maintainers": ["Merlin Moncure"],
+    "keywords": [
+      "async",
+      "dblink",
+      "queue",
+      "task queue",
+      "orchestration",
+      "background",
+      "scheduler"
+    ],
+    "repository": {
+      "url": "https://github.com/merlinm/pgasync"
+    },
+    "control": {
+      "async": {
+        "default_version": "5.0.0",
+        "requires": ["dblink"],
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false
+      }
+    }
+  }
+}

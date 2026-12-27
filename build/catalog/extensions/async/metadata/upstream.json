@@ -1,0 +1,12 @@
+{
+  "latest": {
+    "version": "5.0.0",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/merlinm/pgasync",
+      "description": "Background query execution library",
+      "license": "BSD-3-Clause",
+      "topics": []
+    }
+  }
+}

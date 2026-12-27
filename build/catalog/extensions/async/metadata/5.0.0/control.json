@@ -1,0 +1,18 @@
+{
+  "async": {
+    "default_version": "5.0",
+    "comment": "Async server library",
+    "requires": ["dblink"],
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false
+  },
+  "async_client": {
+    "default_version": "5.0",
+    "comment": "Client library for async automation framework",
+    "requires": ["dblink"],
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false
+  }
+}
