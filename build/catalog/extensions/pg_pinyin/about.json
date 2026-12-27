@@ -1,0 +1,24 @@
+{
+  "latest": {
+    "version": "0.0.11",
+    "description": "Pinyin romanization and search helpers",
+    "long_description": "postgresql extension to transform chinese into pinyin, by character or by word",
+    "homepage": "https://github.com/aiyou178/pg_pinyin",
+    "license": "MIT",
+    "keywords": ["extension", "parser", "pinyin", "postgresql"],
+    "repository": {
+      "url": "https://github.com/aiyou178/pg_pinyin"
+    },
+    "ref": "v0.0.11",
+    "readme": "https://raw.githubusercontent.com/aiyou178/pg_pinyin/v0.0.11/readme.md",
+    "control": {
+      "pg_pinyin": {
+        "default_version": "0.0.11",
+        "module_pathname": "$libdir/pg_pinyin",
+        "superuser": false,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}

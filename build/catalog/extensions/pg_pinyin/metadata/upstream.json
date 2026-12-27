@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "0.0.11",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/aiyou178/pg_pinyin",
+      "description": "postgresql extension to transform chinese into pinyin, by character or by word",
+      "license": "MIT",
+      "topics": ["extension", "parser", "pinyin", "postgresql"],
+      "readme": "readme.md"
+    }
+  }
+}

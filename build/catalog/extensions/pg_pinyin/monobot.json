@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "name": "pg_pinyin",
+  "url": "https://github.com/aiyou178/pg_pinyin",
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "aiyou178",
+      "name": "pg_pinyin",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": [
+      "0.0.11"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "MIT"
+    }
+  },
+  "metadata": {
+    "build_system": "pgrx",
+    "compatible_with": {
+      "postgres": {
+        "0.0.11": ">=16"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "pg_pinyin"
+        ]
+      }
+    }
+  }
+}
