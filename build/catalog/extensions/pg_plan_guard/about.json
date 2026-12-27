@@ -1,0 +1,30 @@
+{
+  "latest": {
+    "version": "1.2.0",
+    "description": "Watch query plans for drift against captured baselines (companion to pg_plan_advice)",
+    "long_description": "Detect when a query plan drifts away from the plan you approved (PostgreSQL 19+)",
+    "homepage": "https://github.com/Manuelreyesbravo/pg_plan_guard",
+    "license": "Apache-2.0",
+    "maintainers": ["Manuel Reyes Bravo <manuelreyesbravo@gmail.com>"],
+    "keywords": [
+      "plan",
+      "planner",
+      "monitoring",
+      "regression",
+      "pg_plan_advice",
+      "observability"
+    ],
+    "repository": {
+      "url": "https://github.com/Manuelreyesbravo/pg_plan_guard"
+    },
+    "control": {
+      "pg_plan_guard": {
+        "default_version": "1.2.0",
+        "superuser": false,
+        "trusted": false,
+        "relocatable": false,
+        "schema": "plan_guard"
+      }
+    }
+  }
+}

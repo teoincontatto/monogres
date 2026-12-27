@@ -1,0 +1,51 @@
+{
+  "name": "pg_plan_guard",
+  "abstract": "Detect when a query plan drifts away from the plan you approved",
+  "description": "pg_plan_guard records the plan you approved for a query and tells you when the planner stops using it: the regression that still answers, more slowly, and is not logged by default. Baselines are compared as plan advice, so they move only when the planner's decision changes, not when row estimates do. Requires PostgreSQL 19 and its contrib module pg_plan_advice.",
+  "version": "1.2.0",
+  "maintainer": ["Manuel Reyes Bravo <manuelreyesbravo@gmail.com>"],
+  "license": "apache_2_0",
+  "provides": {
+    "pg_plan_guard": {
+      "abstract": "Watch query plans for drift against captured baselines",
+      "file": "pg_plan_guard--1.1.sql",
+      "docfile": "README.md",
+      "version": "1.2.0"
+    }
+  },
+  "prereqs": {
+    "runtime": {
+      "requires": {
+        "PostgreSQL": "19.0.0",
+        "pg_plan_advice": 0
+      },
+      "recommends": {
+        "pg_living_assertions": "0.5.6",
+        "pg_stash_advice": 0
+      }
+    }
+  },
+  "resources": {
+    "bugtracker": {
+      "web": "https://github.com/Manuelreyesbravo/pg_plan_guard/issues"
+    },
+    "repository": {
+      "url": "https://github.com/Manuelreyesbravo/pg_plan_guard.git",
+      "web": "https://github.com/Manuelreyesbravo/pg_plan_guard",
+      "type": "git"
+    }
+  },
+  "generated_by": "Manuel Reyes Bravo",
+  "meta-spec": {
+    "version": "1.0.0",
+    "url": "https://pgxn.org/meta/spec.txt"
+  },
+  "tags": [
+    "plan",
+    "planner",
+    "monitoring",
+    "regression",
+    "pg_plan_advice",
+    "observability"
+  ]
+}
