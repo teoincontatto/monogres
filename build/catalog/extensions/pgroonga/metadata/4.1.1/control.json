@@ -1,0 +1,18 @@
+{
+  "pgroonga": {
+    "default_version": "4.1.1",
+    "comment": "Super fast and all languages supported full text search index based on Groonga",
+    "module_pathname": "$libdir/pgroonga",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false
+  },
+  "pgroonga_database": {
+    "default_version": "4.1.1",
+    "comment": "PGroonga database management module",
+    "module_pathname": "$libdir/pgroonga_database",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false
+  }
+}

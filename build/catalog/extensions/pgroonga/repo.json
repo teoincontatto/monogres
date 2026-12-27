@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "sources": {
+    "gh": {
+      "tag": "{version}",
+      "gh_org": "pgroonga",
+      "name": "pgroonga",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "4.1.1": {
+      "sha256": "ad2855b247a90510e9d3fafcb49a0db259932aa7d386a3e0c4e0085f9eee6525"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "4.1.1": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pgroonga"]
+      }
+    }
+  }
+}

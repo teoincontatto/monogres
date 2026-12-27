@@ -1,0 +1,23 @@
+{
+  "latest": {
+    "version": "4.1.1",
+    "description": "Super fast and all languages supported full text search index based on Groonga",
+    "long_description": "PGroonga is a PostgreSQL extension to use Groonga as index. PGroonga makes PostgreSQL fast full text search platform for all languages!",
+    "homepage": "https://pgroonga.github.io/",
+    "license": "PostgreSQL",
+    "repository": {
+      "url": "https://github.com/pgroonga/pgroonga"
+    },
+    "ref": "4.1.1",
+    "readme": "https://raw.githubusercontent.com/pgroonga/pgroonga/4.1.1/README.md",
+    "control": {
+      "pgroonga": {
+        "default_version": "4.1.1",
+        "module_pathname": "$libdir/pgroonga",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false
+      }
+    }
+  }
+}

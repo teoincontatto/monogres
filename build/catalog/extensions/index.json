@@ -263,6 +263,7 @@
     "pgmonitor",
     "pgmq",
     "pgq",
+    "pgroonga",
     "pgrouting",
     "pgsentinel",
     "pgsodium",
