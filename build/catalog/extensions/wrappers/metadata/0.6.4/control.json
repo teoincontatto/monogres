@@ -1,0 +1,9 @@
+{
+  "wrappers": {
+    "default_version": "@CARGO_VERSION@",
+    "comment": "Foreign data wrappers developed by Supabase",
+    "superuser": false,
+    "trusted": false,
+    "relocatable": true
+  }
+}
