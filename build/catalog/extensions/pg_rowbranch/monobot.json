@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "name": "pg_rowbranch",
+  "url": "https://github.com/JoongHyuk-Shin/pg_rowbranch",
+  "sources": {
+    "pgxn": {
+      "name": "pg_rowbranch",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "pin": [
+      "0.1.2"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.1.2": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "pg_rowbranch"
+        ],
+        "preload": [
+          "pg_rowbranch"
+        ]
+      }
+    }
+  }
+}

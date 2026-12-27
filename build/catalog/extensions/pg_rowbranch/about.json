@@ -1,0 +1,34 @@
+{
+  "latest": {
+    "version": "0.1.2",
+    "description": "row-level git-style branches",
+    "long_description": "Git-style branches for table rows inside PostgreSQL",
+    "homepage": "https://github.com/JoongHyuk-Shin/pg_rowbranch",
+    "license": "PostgreSQL",
+    "maintainers": ["JoongHyuk Shin <sjh910805@gmail.com>"],
+    "keywords": [
+      "branch",
+      "branching",
+      "version control",
+      "diff",
+      "merge",
+      "row level",
+      "development workflow",
+      "postgresql",
+      "postgresql-extension"
+    ],
+    "repository": {
+      "url": "https://github.com/JoongHyuk-Shin/pg_rowbranch"
+    },
+    "control": {
+      "pg_rowbranch": {
+        "default_version": "0.1",
+        "module_pathname": "pg_rowbranch",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false,
+        "schema": "rowbranch"
+      }
+    }
+  }
+}
