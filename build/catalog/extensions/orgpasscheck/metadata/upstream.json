@@ -1,0 +1,20 @@
+{
+  "latest": {
+    "version": "5.0.0",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/mbpcore/orgpasscheck",
+      "description": "Password policy enforcement extension for PostgreSQL 16+",
+      "license": "NOASSERTION",
+      "topics": [
+        "database-management",
+        "database-security",
+        "enterprise",
+        "password-policy",
+        "pgxs",
+        "postgresql-extension",
+        "security"
+      ]
+    }
+  }
+}

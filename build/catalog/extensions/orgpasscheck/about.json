@@ -1,0 +1,38 @@
+{
+  "latest": {
+    "version": "5.0.0",
+    "description": "Enterprise password policy enforcement for PostgreSQL 16+",
+    "long_description": "Password policy enforcement extension for PostgreSQL 16+",
+    "homepage": "https://github.com/mbpcore/orgpasscheck",
+    "license": "PostgreSQL",
+    "maintainers": ["Md. Masum Billah <mbpcore@gmail.com>"],
+    "keywords": [
+      "password",
+      "security",
+      "policy",
+      "authentication",
+      "compliance",
+      "enterprise",
+      "audit",
+      "hook",
+      "database-management",
+      "database-security",
+      "password-policy",
+      "pgxs",
+      "postgresql-extension"
+    ],
+    "repository": {
+      "url": "https://github.com/mbpcore/orgpasscheck"
+    },
+    "control": {
+      "orgpasscheck": {
+        "default_version": "5.0",
+        "module_pathname": "$libdir/orgpasscheck",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false,
+        "schema": "orgpasscheck"
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "orgpasscheck": {
+    "default_version": "5.0",
+    "comment": "Enterprise password policy enforcement for PostgreSQL 16+",
+    "module_pathname": "$libdir/orgpasscheck",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false,
+    "schema": "orgpasscheck"
+  }
+}

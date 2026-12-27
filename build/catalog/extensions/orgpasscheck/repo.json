@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "sources": {
+    "pgxn": {
+      "name": "orgpasscheck",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "5.0.0": {
+      "sha256": "07515039eb3c7638773b91e3e2995ca8d6818a188931da9462547705c1dbe29c"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "5.0.0": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["orgpasscheck"],
+        "preload": ["orgpasscheck"]
+      }
+    }
+  }
+}
