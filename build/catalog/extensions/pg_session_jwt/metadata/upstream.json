@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "0.5.0",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/neondatabase/pg_session_jwt",
+      "description": "Postgres Extension for JWT Sessions",
+      "license": "Apache-2.0",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}

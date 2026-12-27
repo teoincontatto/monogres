@@ -1,0 +1,23 @@
+{
+  "latest": {
+    "version": "0.5.0",
+    "description": "pg_session_jwt: manage authentication sessions using JWTs",
+    "long_description": "Postgres Extension for JWT Sessions",
+    "homepage": "https://github.com/neondatabase/pg_session_jwt",
+    "license": "Apache-2.0",
+    "repository": {
+      "url": "https://github.com/neondatabase/pg_session_jwt"
+    },
+    "ref": "v0.5.0",
+    "readme": "https://raw.githubusercontent.com/neondatabase/pg_session_jwt/v0.5.0/README.md",
+    "control": {
+      "pg_session_jwt": {
+        "default_version": "0.5.0",
+        "module_pathname": "$libdir/pg_session_jwt",
+        "superuser": true,
+        "trusted": true,
+        "relocatable": false
+      }
+    }
+  }
+}
