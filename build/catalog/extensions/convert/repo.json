@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "sources": {
+    "gh": {
+      "tag": "{version}",
+      "gh_org": "rustprooflabs",
+      "name": "convert",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "0.1.0": {
+      "sha256": "fb018dd5ad5f3a51507d5e8742cdb1ba0b56eefb69f1aef98fa0c105acb9c7f4"
+    }
+  },
+  "metadata": {
+    "build_system": "pgrx",
+    "compatible_with": {
+      "postgres": {
+        "0.1.0": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["convert"]
+      }
+    }
+  }
+}

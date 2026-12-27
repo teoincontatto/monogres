@@ -1,0 +1,24 @@
+{
+  "latest": {
+    "version": "0.1.0",
+    "description": "Helpful conversion functions for spatial, routing and other specialized uses: Created with pgrx by RustProof Labs",
+    "long_description": "Postgres extension for common conversions when working with spatial data.",
+    "homepage": "https://github.com/rustprooflabs/convert",
+    "license": "MIT",
+    "repository": {
+      "url": "https://github.com/rustprooflabs/convert"
+    },
+    "ref": "0.1.0",
+    "readme": "https://raw.githubusercontent.com/rustprooflabs/convert/0.1.0/README.md",
+    "control": {
+      "convert": {
+        "default_version": "0.1.0",
+        "module_pathname": "$libdir/convert",
+        "superuser": false,
+        "trusted": false,
+        "relocatable": false,
+        "schema": "convert"
+      }
+    }
+  }
+}
