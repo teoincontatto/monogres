@@ -1,0 +1,11 @@
+{
+  "pg_rowbranch": {
+    "default_version": "0.1",
+    "comment": "row-level git-style branches",
+    "module_pathname": "pg_rowbranch",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false,
+    "schema": "rowbranch"
+  }
+}

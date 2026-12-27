@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "sources": {
+    "pgxn": {
+      "name": "pg_rowbranch",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "0.1.2": {
+      "sha256": "be870bdda4c16e3b5b541b36aec3692ccc115b48226ac6bccfce80c788a71b1c"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.1.2": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pg_rowbranch"],
+        "preload": ["pg_rowbranch"]
+      }
+    }
+  }
+}

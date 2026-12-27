@@ -1,0 +1,22 @@
+{
+  "latest": {
+    "version": "0.1.2",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/JoongHyuk-Shin/pg_rowbranch",
+      "description": "Git-style branches for table rows inside PostgreSQL",
+      "license": "PostgreSQL",
+      "topics": [
+        "branch",
+        "branching",
+        "development-workflow",
+        "diff",
+        "merge",
+        "postgresql",
+        "postgresql-extension",
+        "row-level",
+        "version-control"
+      ]
+    }
+  }
+}
