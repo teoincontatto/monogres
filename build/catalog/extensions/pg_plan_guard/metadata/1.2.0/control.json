@@ -1,0 +1,10 @@
+{
+  "pg_plan_guard": {
+    "default_version": "1.2.0",
+    "comment": "Watch query plans for drift against captured baselines (companion to pg_plan_advice)",
+    "superuser": false,
+    "trusted": false,
+    "relocatable": false,
+    "schema": "plan_guard"
+  }
+}

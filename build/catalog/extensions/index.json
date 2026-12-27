@@ -200,6 +200,7 @@
     "pg_orphaned",
     "pg_partman",
     "pg_permissions",
+    "pg_plan_guard",
     "pg_profile",
     "pg_qualstats",
     "pg_query_rewrite",

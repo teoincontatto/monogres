@@ -1,0 +1,12 @@
+{
+  "latest": {
+    "version": "1.2.0",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/Manuelreyesbravo/pg_plan_guard",
+      "description": "Detect when a query plan drifts away from the plan you approved (PostgreSQL 19+)",
+      "license": "Apache-2.0",
+      "topics": []
+    }
+  }
+}
