@@ -217,6 +217,7 @@
     "pg_slug_gen",
     "pg_sorted_heap",
     "pg_squeeze",
+    "pg_stat_ch",
     "pg_stat_kcache",
     "pg_stat_log",
     "pg_stat_monitor",

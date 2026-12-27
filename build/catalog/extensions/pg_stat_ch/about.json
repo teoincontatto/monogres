@@ -1,0 +1,36 @@
+{
+  "latest": {
+    "version": "0.4.3",
+    "description": "Query telemetry exporter to ClickHouse",
+    "long_description": "A PostgreSQL extension that captures per-query execution telemetry and exports it to ClickHouse in real-time.",
+    "homepage": "https://pg-stat-ch.clickhouse.com/",
+    "license": "Apache-2.0",
+    "maintainers": [
+      "Kaushik Iska <iska.kaushik@gmail.com>",
+      "Kevin Biju Kizhake Kanichery <kevin.biju@clickhouse.com>"
+    ],
+    "keywords": [
+      "stats",
+      "statistics",
+      "metrics",
+      "clickhouse",
+      "monitoring",
+      "postgresql",
+      "postgresql-extension"
+    ],
+    "repository": {
+      "url": "https://github.com/ClickHouse/pg_stat_ch"
+    },
+    "ref": "v0.4.3",
+    "readme": "https://raw.githubusercontent.com/ClickHouse/pg_stat_ch/v0.4.3/README.md",
+    "control": {
+      "pg_stat_ch": {
+        "default_version": "0.4",
+        "module_pathname": "$libdir/pg_stat_ch",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false
+      }
+    }
+  }
+}

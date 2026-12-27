@@ -1,0 +1,10 @@
+{
+  "pg_stat_ch": {
+    "default_version": "0.4",
+    "comment": "Query telemetry exporter to ClickHouse",
+    "module_pathname": "$libdir/pg_stat_ch",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false
+  }
+}
