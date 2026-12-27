@@ -1,0 +1,21 @@
+{
+  "latest": {
+    "version": "1.0",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/lacanoid/pgsparql",
+      "description": "SPARQL utilities for PostgreSQL",
+      "license": "NOASSERTION",
+      "topics": [
+        "database",
+        "postgresql",
+        "postgresql-extension",
+        "rdf",
+        "semantic-web",
+        "sparql",
+        "sql"
+      ],
+      "readme": "README.md"
+    }
+  }
+}

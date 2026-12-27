@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "sources": {
+    "gh": {
+      "tag": "{version}",
+      "gh_org": "lacanoid",
+      "name": "pgsparql",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "1.0": {
+      "sha256": "06a575ffb9313b71886e56f1b11f048513156c3f315c255b3e0bfb5293da5faf"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.0": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["sparql"],
+        "cascade": true
+      },
+      "requires": ["plperlu", "plperl"]
+    }
+  }
+}

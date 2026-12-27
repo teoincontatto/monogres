@@ -1,0 +1,23 @@
+{
+  "latest": {
+    "version": "1.0",
+    "description": "SPARQL utilities for PostgreSQL",
+    "long_description": "SPARQL utilities for PostgreSQL",
+    "homepage": "https://github.com/lacanoid/pgsparql",
+    "license": "PostgreSQL",
+    "keywords": [
+      "database",
+      "postgresql",
+      "postgresql-extension",
+      "rdf",
+      "semantic-web",
+      "sparql",
+      "sql"
+    ],
+    "repository": {
+      "url": "https://github.com/lacanoid/pgsparql"
+    },
+    "ref": "1.0",
+    "readme": "https://raw.githubusercontent.com/lacanoid/pgsparql/1.0/README.md"
+  }
+}
