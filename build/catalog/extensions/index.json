@@ -89,6 +89,7 @@
     "collection",
     "colnames",
     "column_encrypt",
+    "convert",
     "count_distinct",
     "country",
     "credcheck",
