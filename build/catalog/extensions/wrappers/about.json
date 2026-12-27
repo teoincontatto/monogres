@@ -1,0 +1,30 @@
+{
+  "latest": {
+    "version": "0.6.4",
+    "description": "Foreign data wrappers developed by Supabase",
+    "long_description": "Postgres Foreign Data Wrapper development framework in Rust.",
+    "homepage": "http://fdw.dev",
+    "license": "Apache-2.0",
+    "keywords": [
+      "database",
+      "foreign-data-wrapper",
+      "postgres",
+      "postgresql",
+      "postgresql-extension",
+      "rust"
+    ],
+    "repository": {
+      "url": "https://github.com/supabase/wrappers"
+    },
+    "ref": "v0.6.4",
+    "readme": "https://raw.githubusercontent.com/supabase/wrappers/v0.6.4/README.md",
+    "control": {
+      "wrappers": {
+        "default_version": "0.6.4",
+        "superuser": false,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "supabase",
+      "name": "wrappers",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "0.6.4": {
+      "sha256": "9e1a7f0d1ea9fc623ecd77d22c5d2ed23a1692b504012773636b7414db17aaec"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.6.4": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["wrappers"]
+      }
+    }
+  }
+}

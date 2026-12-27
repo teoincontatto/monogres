@@ -327,6 +327,7 @@
     "vectors",
     "vectorscale",
     "wal2json",
+    "wrappers",
     "xxhash"
   ],
   "version": 1
