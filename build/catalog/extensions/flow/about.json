@@ -1,0 +1,31 @@
+{
+  "latest": {
+    "version": "3.2.0",
+    "description": "Flow automation framework server library",
+    "long_description": "Orchestration library built on top of the pgasync library",
+    "homepage": "https://github.com/merlinm/pgflow",
+    "license": "BSD-3-Clause",
+    "maintainers": ["Merlin Moncure"],
+    "keywords": [
+      "workflow",
+      "dag",
+      "orchestration",
+      "etl",
+      "dependency",
+      "async",
+      "dblink"
+    ],
+    "repository": {
+      "url": "https://github.com/merlinm/pgflow"
+    },
+    "control": {
+      "flow": {
+        "default_version": "3.2.0",
+        "requires": ["async"],
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false
+      }
+    }
+  }
+}

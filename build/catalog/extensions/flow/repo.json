@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "sources": {
+    "pgxn": {
+      "name": "flow",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "3.2.0": {
+      "sha256": "37c6106f2fbf509374279061adf6c390588b3cd6b2a3f1dcd28ec82d380494cc"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "3.2.0": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["flow"],
+        "cascade": true
+      },
+      "requires": ["async"]
+    }
+  }
+}

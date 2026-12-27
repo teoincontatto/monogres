@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "name": "flow",
+  "url": "https://github.com/merlinm/pgflow",
+  "sources": {
+    "pgxn": {
+      "name": "flow",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "pin": [
+      "3.2.0"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "BSD-3-Clause"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "3.2.0": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "flow"
+        ],
+        "cascade": true
+      },
+      "requires": [
+        "async"
+      ]
+    }
+  },
+  "control": {
+    "3.2.0": {
+      "flow": {
+        "default_version": "3.2.0"
+      },
+      "flow_client": null
+    }
+  }
+}
