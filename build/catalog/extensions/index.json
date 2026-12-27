@@ -304,6 +304,7 @@
     "shacrypt",
     "short_ids",
     "snowflake",
+    "sparql",
     "sslutils",
     "supautils",
     "system_stats",
