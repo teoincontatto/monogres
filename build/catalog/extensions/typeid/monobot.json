@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "name": "typeid",
+  "url": "https://github.com/blitss/typeid-postgres",
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "blitss",
+      "name": "typeid-postgres",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": [
+      "0.4.1"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "MIT"
+    }
+  },
+  "metadata": {
+    "build_system": "pgrx",
+    "compatible_with": {
+      "postgres": {
+        "0.4.1": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "typeid"
+        ]
+      }
+    }
+  },
+  "control": {
+    "0.4.1": {
+      "typeid": {
+        "default_version": "0.4.1"
+      }
+    }
+  }
+}

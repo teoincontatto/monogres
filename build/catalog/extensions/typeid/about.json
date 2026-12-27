@@ -1,0 +1,24 @@
+{
+  "latest": {
+    "version": "0.4.1",
+    "description": "typeid for postgres",
+    "long_description": "Allows to use TypeIDs in Postgres natively",
+    "homepage": "https://github.com/blitss/typeid-postgres",
+    "license": "MIT",
+    "keywords": ["base32", "pgrx", "postgres", "rust", "uuidv7"],
+    "repository": {
+      "url": "https://github.com/blitss/typeid-postgres"
+    },
+    "ref": "v0.4.1",
+    "readme": "https://raw.githubusercontent.com/blitss/typeid-postgres/v0.4.1/Readme.md",
+    "control": {
+      "typeid": {
+        "default_version": "0.4.1",
+        "module_pathname": "$libdir/typeid",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false
+      }
+    }
+  }
+}
