@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "ChuckHend",
+      "name": "pg_vectorize",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "0.27.1": {
+      "sha256": "0da56003fe9371669dd318aff0b9b19e6367e97188008903c13548d98cee3f96"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.27.1": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["vectorize"]
+      }
+    }
+  }
+}
