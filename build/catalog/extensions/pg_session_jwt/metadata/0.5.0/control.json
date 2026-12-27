@@ -1,0 +1,10 @@
+{
+  "pg_session_jwt": {
+    "default_version": "@CARGO_VERSION@",
+    "comment": "pg_session_jwt: manage authentication sessions using JWTs",
+    "module_pathname": "$libdir/pg_session_jwt",
+    "superuser": true,
+    "trusted": true,
+    "relocatable": false
+  }
+}
