@@ -1,0 +1,25 @@
+{
+  "latest": {
+    "version": "0.0.3",
+    "description": "Look up IP-address info in MaxMind's GeoIP2 MMDB files",
+    "long_description": "A PL/Perl based extension for PostgreSQL for lookup in data in geoip2 dos for PostgreSQL",
+    "homepage": "http://big-elephants.com/pg-geoip2lookup",
+    "license": "BSD-2-Clause",
+    "maintainers": ["Chris Travers <christravers@adjust.com>"],
+    "keywords": ["geolocation"],
+    "repository": {
+      "url": "https://github.com/adjust/pg-geoip2lookup"
+    },
+    "control": {
+      "geoip2lookup": {
+        "directory": "extension",
+        "default_version": "0.0.3",
+        "requires": ["plperlu"],
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false,
+        "schema": "geoip2lookup"
+      }
+    }
+  }
+}

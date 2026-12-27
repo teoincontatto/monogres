@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "sources": {
+    "pgxn": {
+      "name": "geoip2lookup",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "0.0.3": {
+      "sha256": "9c663d57cc478d5a0174aadf5561d746c00dacc138266c497bcf7cf8e8c62e3a"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.0.3": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["geoip2lookup"],
+        "cascade": true
+      },
+      "requires": ["plperlu"]
+    }
+  }
+}

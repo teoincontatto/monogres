@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "name": "geoip2lookup",
+  "url": "https://github.com/adjust/pg-geoip2lookup",
+  "sources": {
+    "pgxn": {
+      "name": "geoip2lookup",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "pin": [
+      "0.0.3"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "BSD-2-Clause"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.0.3": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "geoip2lookup"
+        ],
+        "cascade": true
+      },
+      "requires": [
+        "plperlu"
+      ]
+    }
+  }
+}
