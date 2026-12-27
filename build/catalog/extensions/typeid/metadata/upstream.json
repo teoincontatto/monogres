@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "0.4.1",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/blitss/typeid-postgres",
+      "description": "Allows to use TypeIDs in Postgres natively",
+      "license": "MIT",
+      "topics": ["base32", "pgrx", "postgres", "rust", "uuidv7"],
+      "readme": "Readme.md"
+    }
+  }
+}

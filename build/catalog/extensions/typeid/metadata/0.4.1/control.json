@@ -1,0 +1,10 @@
+{
+  "typeid": {
+    "default_version": "@CARGO_VERSION@",
+    "comment": "typeid for postgres",
+    "module_pathname": "$libdir/typeid",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false
+  }
+}
