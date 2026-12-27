@@ -1,0 +1,15 @@
+{
+  "latest": {
+    "version": "4.5.0",
+    "description": "PostgreSQL bindings for H3, a hierarchical hexagonal geospatial indexing system",
+    "long_description": "PostgreSQL bindings for H3, a hierarchical hexagonal geospatial indexing system",
+    "homepage": "https://github.com/postgis/h3-pg",
+    "license": "Apache-2.0",
+    "keywords": ["geospatial", "h3", "postgis", "postgresql"],
+    "repository": {
+      "url": "https://github.com/postgis/h3-pg"
+    },
+    "ref": "v4.5.0",
+    "readme": "https://raw.githubusercontent.com/postgis/h3-pg/v4.5.0/README.md"
+  }
+}

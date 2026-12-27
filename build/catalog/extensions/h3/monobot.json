@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "name": "h3",
+  "url": "https://github.com/postgis/h3-pg",
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "postgis",
+      "name": "h3-pg",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": [
+      "4.5.0"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "Apache-2.0"
+    }
+  },
+  "metadata": {
+    "build_system": "cmake",
+    "compatible_with": {
+      "postgres": {
+        "4.5.0": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "h3"
+        ]
+      }
+    }
+  }
+}

@@ -113,6 +113,7 @@
     "geoip",
     "graph",
     "gzip",
+    "h3",
     "hdr_histogram",
     "hll",
     "hostname",
