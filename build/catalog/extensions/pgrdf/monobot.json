@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "name": "pgrdf",
+  "url": "https://github.com/styk-tv/pgRDF",
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "styk-tv",
+      "name": "pgRDF",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": [
+      "0.6.44"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "MIT"
+    }
+  },
+  "metadata": {
+    "build_system": "pgrx",
+    "compatible_with": {
+      "postgres": {
+        "0.6.44": ">=16"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "pgrdf"
+        ],
+        "preload": [
+          "pgrdf"
+        ]
+      }
+    }
+  }
+}

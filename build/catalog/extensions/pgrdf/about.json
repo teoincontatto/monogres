@@ -1,0 +1,34 @@
+{
+  "latest": {
+    "version": "0.6.44",
+    "description": "Rust-native PostgreSQL extension for RDF, SPARQL, SHACL and OWL reasoning",
+    "long_description": "Rust-native PostgreSQL extension for RDF, SPARQL, SHACL and OWL reasoning. pgrx 0.16, PG 14-17.",
+    "homepage": "https://pgrdf.styk.tv/",
+    "license": "MIT",
+    "maintainers": ["Peter Styk"],
+    "keywords": [
+      "rdf",
+      "sparql",
+      "shacl",
+      "owl",
+      "postgresql",
+      "pgrx",
+      "knowledge graph"
+    ],
+    "repository": {
+      "url": "https://github.com/styk-tv/pgRDF"
+    },
+    "ref": "v0.6.44",
+    "readme": "https://raw.githubusercontent.com/styk-tv/pgRDF/v0.6.44/README.md",
+    "control": {
+      "pgrdf": {
+        "default_version": "0.6.44",
+        "module_pathname": "pgrdf",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false,
+        "schema": "pgrdf"
+      }
+    }
+  }
+}

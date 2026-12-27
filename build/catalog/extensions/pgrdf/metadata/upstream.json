@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "0.6.44",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/styk-tv/pgRDF",
+      "description": "Rust-native PostgreSQL extension for RDF, SPARQL, SHACL and OWL reasoning. pgrx 0.16, PG 14-17.",
+      "license": "NOASSERTION",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}
