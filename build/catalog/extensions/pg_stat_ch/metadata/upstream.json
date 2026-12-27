@@ -1,0 +1,19 @@
+{
+  "latest": {
+    "version": "0.4.3",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/ClickHouse/pg_stat_ch",
+      "homepage": "https://pg-stat-ch.clickhouse.com/",
+      "license": "Apache-2.0",
+      "topics": [
+        "clickhouse",
+        "metrics",
+        "monitoring",
+        "postgresql",
+        "postgresql-extension"
+      ],
+      "readme": "README.md"
+    }
+  }
+}

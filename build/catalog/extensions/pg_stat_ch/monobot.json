@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "name": "pg_stat_ch",
+  "url": "https://github.com/ClickHouse/pg_stat_ch",
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "ClickHouse",
+      "name": "pg_stat_ch",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": [
+      "0.4.3"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "Apache-2.0"
+    }
+  },
+  "metadata": {
+    "build_system": "cmake",
+    "compatible_with": {
+      "postgres": {
+        "0.4.3": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "pg_stat_ch"
+        ],
+        "preload": [
+          "pg_stat_ch"
+        ]
+      }
+    }
+  }
+}
