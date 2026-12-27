@@ -1,0 +1,12 @@
+{
+  "latest": {
+    "version": "0.0.2",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/pierreforstmann/pg_set_acl",
+      "description": "PostgreSQL set statement access control list",
+      "license": "NOASSERTION",
+      "topics": ["c", "postgresql", "postgresql-extension"]
+    }
+  }
+}

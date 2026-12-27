@@ -1,0 +1,31 @@
+{
+  "latest": {
+    "version": "0.0.2",
+    "description": "pg_set_acl",
+    "long_description": "PostgreSQL set statement access control list",
+    "homepage": "https://github.com/pierreforstmann/pg_set_acl",
+    "license": "PostgreSQL",
+    "maintainers": ["Pierre Forstmann"],
+    "keywords": [
+      "SET",
+      "privilege",
+      "access control list",
+      "ACL",
+      "c",
+      "postgresql",
+      "postgresql-extension"
+    ],
+    "repository": {
+      "url": "https://github.com/pierreforstmann/pg_set_acl"
+    },
+    "control": {
+      "pg_set_acl": {
+        "default_version": "0.0.1",
+        "module_pathname": "$libdir/pg_set_acl",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false
+      }
+    }
+  }
+}
