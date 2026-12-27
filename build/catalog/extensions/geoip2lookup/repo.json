@@ -23,7 +23,7 @@
         "extensions": ["geoip2lookup"],
         "cascade": true
       },
-      "requires": ["plperlu"]
+      "requires": ["plperl", "plperlu"]
     }
   }
 }

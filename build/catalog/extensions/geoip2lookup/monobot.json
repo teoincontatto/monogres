@@ -33,6 +33,7 @@
         "cascade": true
       },
       "requires": [
+        "plperl",
         "plperlu"
       ]
     }
