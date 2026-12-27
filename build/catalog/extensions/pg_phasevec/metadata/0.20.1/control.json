@@ -1,0 +1,11 @@
+{
+  "pg_phasevec": {
+    "default_version": "0.20.1",
+    "comment": "A 0.x preview: vector search in PostgreSQL that notices when a row changed after it was embedded, and does not answer from the old embedding",
+    "module_pathname": "pg_phasevec",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false,
+    "schema": "phasevec"
+  }
+}

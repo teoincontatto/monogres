@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "sources": {
+    "pgxn": {
+      "name": "pg_phasevec",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "0.20.1": {
+      "sha256": "12228e9932f47ece51f0fef4554579402dd0c1b6f29947120120fbd4b1640989"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.20.1": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pg_phasevec"]
+      }
+    }
+  }
+}
