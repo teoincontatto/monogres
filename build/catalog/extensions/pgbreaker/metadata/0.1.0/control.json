@@ -1,0 +1,11 @@
+{
+  "pgbreaker": {
+    "default_version": "0.1.0",
+    "comment": "Minimal, lock-free circuit breaker and SQL concurrency/QPS limiter",
+    "module_pathname": "$libdir/pgbreaker",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false,
+    "schema": "pgbreaker"
+  }
+}

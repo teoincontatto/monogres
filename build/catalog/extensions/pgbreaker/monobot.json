@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "name": "pgbreaker",
+  "url": "https://github.com/cwj2001/pgbreaker",
+  "sources": {
+    "pgxn": {
+      "name": "pgbreaker",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "pin": [
+      "0.1.0"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.1.0": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "pgbreaker"
+        ],
+        "preload": [
+          "pgbreaker"
+        ]
+      }
+    }
+  }
+}
