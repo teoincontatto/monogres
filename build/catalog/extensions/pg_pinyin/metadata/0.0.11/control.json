@@ -1,0 +1,10 @@
+{
+  "pg_pinyin": {
+    "default_version": "0.0.11",
+    "comment": "Pinyin romanization and search helpers",
+    "module_pathname": "$libdir/pg_pinyin",
+    "superuser": false,
+    "trusted": false,
+    "relocatable": true
+  }
+}
