@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "name": "pg_session_jwt",
+  "url": "https://github.com/neondatabase/pg_session_jwt",
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "neondatabase",
+      "name": "pg_session_jwt",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": [
+      "0.5.0"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "Apache-2.0"
+    }
+  },
+  "metadata": {
+    "build_system": "pgrx",
+    "compatible_with": {
+      "postgres": {
+        "0.5.0": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "pg_session_jwt"
+        ]
+      }
+    }
+  },
+  "control": {
+    "0.5.0": {
+      "pg_session_jwt": {
+        "default_version": "0.5.0"
+      }
+    }
+  }
+}
