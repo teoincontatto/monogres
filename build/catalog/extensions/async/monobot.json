@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "name": "async",
+  "url": "https://github.com/merlinm/pgasync",
+  "sources": {
+    "pgxn": {
+      "name": "async",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "pin": [
+      "5.0.0"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "BSD-3-Clause"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "5.0.0": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "async"
+        ],
+        "cascade": true
+      },
+      "requires": [
+        "dblink"
+      ]
+    }
+  },
+  "control": {
+    "5.0.0": {
+      "async": {
+        "default_version": "5.0.0"
+      },
+      "async_client": null
+    }
+  }
+}

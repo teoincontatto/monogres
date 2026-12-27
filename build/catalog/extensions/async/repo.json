@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "sources": {
+    "pgxn": {
+      "name": "async",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "5.0.0": {
+      "sha256": "ce30f768e8fb90540f8a679e6ad5ddc2ab54be1e19b744dfd173d8f84aef3062"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "5.0.0": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["async"],
+        "cascade": true
+      },
+      "requires": ["dblink"]
+    }
+  }
+}
