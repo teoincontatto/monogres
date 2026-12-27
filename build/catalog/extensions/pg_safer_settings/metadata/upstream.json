@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "1.0.0",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/bigsmoke/pg_safer_settings",
+      "description": "A handful of functions and mechanisms to make dealing with settings in Postgres a bit … safer.",
+      "homepage": "https://blog.bigsmoke.us/tag/pg_safer_settings",
+      "license": "NOASSERTION",
+      "topics": ["postgres", "postgresql", "postgresql-extension"]
+    }
+  }
+}
