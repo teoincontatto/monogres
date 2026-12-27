@@ -1,0 +1,11 @@
+{
+  "pgrdf": {
+    "default_version": "0.6.44",
+    "comment": "Rust-native PostgreSQL extension for RDF, SPARQL, SHACL and OWL reasoning",
+    "module_pathname": "pgrdf",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false,
+    "schema": "pgrdf"
+  }
+}

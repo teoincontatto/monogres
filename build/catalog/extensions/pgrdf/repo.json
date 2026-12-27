@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "styk-tv",
+      "name": "pgRDF",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "0.6.44": {
+      "sha256": "ea436a2a5a3620ec20702faa8105fd7b5e2beda7f201ef63759ef0d9492b9b2b"
+    }
+  },
+  "metadata": {
+    "build_system": "pgrx",
+    "compatible_with": {
+      "postgres": {
+        "0.6.44": ">=16"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pgrdf"],
+        "preload": ["pgrdf"]
+      }
+    }
+  }
+}
