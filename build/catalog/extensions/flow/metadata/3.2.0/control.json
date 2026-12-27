@@ -1,0 +1,18 @@
+{
+  "flow": {
+    "default_version": "3.2",
+    "comment": "Flow automation framework server library",
+    "requires": ["async"],
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false
+  },
+  "flow_client": {
+    "default_version": "3.2",
+    "comment": "Client library for flow automation framework",
+    "requires": ["async_client"],
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "latest": {
+    "version": "3.2.0",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/merlinm/pgflow",
+      "description": "Orchestration library built on top of the pgasync library",
+      "license": "BSD-3-Clause",
+      "topics": []
+    }
+  }
+}
