@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "sources": {
+    "pgxn": {
+      "name": "pgbreaker",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "0.1.0": {
+      "sha256": "1ca7e842e1916cfc2bcc64d23b7ebad760cb87deb70ba8c5cdd608db512b4b03"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.1.0": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pgbreaker"],
+        "preload": ["pgbreaker"]
+      }
+    }
+  }
+}

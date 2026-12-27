@@ -1,0 +1,39 @@
+{
+  "latest": {
+    "version": "0.1.0",
+    "description": "Minimal, lock-free circuit breaker and SQL concurrency/QPS limiter",
+    "long_description": "Minimal, lock-free circuit breaker and SQL concurrency/QPS limiter for PostgreSQL 14-18 (Pure C99)",
+    "homepage": "https://github.com/cwj2001/pgbreaker",
+    "license": "PostgreSQL",
+    "maintainers": ["cwj2001 <2965241316@qq.com>"],
+    "keywords": [
+      "circuit breaker",
+      "rate limit",
+      "concurrency",
+      "qps",
+      "gcra",
+      "overload protection",
+      "lock-free",
+      "c99",
+      "concurrency-control",
+      "database",
+      "postgres",
+      "postgresql",
+      "postgresql-extension",
+      "rate-limiter"
+    ],
+    "repository": {
+      "url": "https://github.com/cwj2001/pgbreaker"
+    },
+    "control": {
+      "pgbreaker": {
+        "default_version": "0.1.0",
+        "module_pathname": "$libdir/pgbreaker",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false,
+        "schema": "pgbreaker"
+      }
+    }
+  }
+}
