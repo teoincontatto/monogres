@@ -1,0 +1,12 @@
+{
+  "latest": {
+    "version": "0.2.1",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/decibel/pgerror",
+      "description": "Improved error handling for Postgres",
+      "license": "MIT",
+      "topics": []
+    }
+  }
+}

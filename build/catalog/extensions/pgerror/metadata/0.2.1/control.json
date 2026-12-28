@@ -1,0 +1,9 @@
+{
+  "pgerror": {
+    "default_version": "0.2.1",
+    "comment": "Tools for improved error handling",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false
+  }
+}
