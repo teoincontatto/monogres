@@ -1,0 +1,24 @@
+{
+  "latest": {
+    "version": "2.2.1",
+    "description": "automated ddl deployment using pglogical",
+    "long_description": "Transparent Logical DDL Replication",
+    "homepage": "https://github.com/enova/pgl_ddl_deploy",
+    "license": "MIT",
+    "repository": {
+      "url": "https://github.com/enova/pgl_ddl_deploy"
+    },
+    "ref": "v2.2.1",
+    "readme": "https://raw.githubusercontent.com/enova/pgl_ddl_deploy/v2.2.1/README.md",
+    "control": {
+      "pgl_ddl_deploy": {
+        "default_version": "2.2",
+        "module_pathname": "$libdir/pgl_ddl_deploy",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false,
+        "schema": "pgl_ddl_deploy"
+      }
+    }
+  }
+}

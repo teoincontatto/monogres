@@ -255,6 +255,7 @@
     "pgfaceting",
     "pgfincore",
     "pgjwt",
+    "pgl_ddl_deploy",
     "pglite_fusion",
     "pglogical",
     "pgmemento",
