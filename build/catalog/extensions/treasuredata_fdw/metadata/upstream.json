@@ -1,0 +1,12 @@
+{
+  "latest": {
+    "version": "1.2.15",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/treasure-data/treasuredata_fdw",
+      "description": "PostgreSQL Foreign Data Wrapper for Treasure Data",
+      "license": "Apache-2.0",
+      "topics": ["fdw", "postgresql", "rust", "treasuredata"]
+    }
+  }
+}
