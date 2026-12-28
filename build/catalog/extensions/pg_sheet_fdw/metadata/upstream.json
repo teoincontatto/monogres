@@ -1,0 +1,11 @@
+{
+  "latest": {
+    "version": "0.1.2",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/polydbms/pg_sheet_fdw",
+      "license": "MIT",
+      "topics": []
+    }
+  }
+}

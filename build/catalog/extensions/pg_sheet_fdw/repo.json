@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "sources": {
+    "pgxn": {
+      "name": "pg_sheet_fdw",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "0.1.2": {
+      "sha256": "4dd3192ee6e6a84d1106d0c22092715233b2250eeb0eb692d078b020107a2f6e"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.1.2": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pg_sheet_fdw"]
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "latest": {
+    "version": "0.1.2",
+    "description": "foreign data wrapper for access to SheetReader",
+    "long_description": "This Foreign Data Wrapper gives Postgresql access to SheetReader, which is a fast Excel sheet reader. It enables Postgresql to access local .xlsx files (Excel Sheets) as foreign tables.",
+    "homepage": "https://github.com/polydbms/pg_sheet_fdw",
+    "license": "MIT",
+    "maintainers": ["polydbms"],
+    "keywords": ["fdw", "excel", "xlsx", "foreign data wrapper"],
+    "repository": {
+      "url": "https://github.com/polydbms/pg_sheet_fdw"
+    },
+    "control": {
+      "pg_sheet_fdw": {
+        "default_version": "0.1.2",
+        "module_pathname": "$libdir/pg_sheet_fdw",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}
