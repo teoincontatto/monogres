@@ -1,0 +1,25 @@
+{
+  "latest": {
+    "version": "1.4.1",
+    "description": "Have an accurate view on pglogical replication delay",
+    "long_description": "Time-based replication delay for pglogical",
+    "homepage": "https://github.com/enova/pglogical_ticker",
+    "license": "MIT",
+    "repository": {
+      "url": "https://github.com/enova/pglogical_ticker"
+    },
+    "ref": "v1.4.1",
+    "readme": "https://raw.githubusercontent.com/enova/pglogical_ticker/v1.4.1/README.md",
+    "control": {
+      "pglogical_ticker": {
+        "default_version": "1.4",
+        "module_pathname": "$libdir/pglogical_ticker",
+        "requires": ["pglogical"],
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false,
+        "schema": "pglogical_ticker"
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "enova",
+      "name": "pglogical_ticker",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "1.4.1": {
+      "sha256": "11cbdf8d11b992a816d4422f17911507dee65b6826768f1de128cc877a62d2b2"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.4.1": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pglogical_ticker"],
+        "cascade": true,
+        "preload": ["pglogical_ticker"]
+      },
+      "requires": ["pglogical"]
+    }
+  }
+}
