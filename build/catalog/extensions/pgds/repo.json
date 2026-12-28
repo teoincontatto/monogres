@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "sources": {
+    "pgxn": {
+      "name": "pgds",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "0.0.2": {
+      "sha256": "b83973ac4d959e4dec34f210946565d8475e1b6e5d95ac6447b010138af8bccc"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.0.2": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pgds"],
+        "preload": ["pgds"]
+      }
+    }
+  }
+}

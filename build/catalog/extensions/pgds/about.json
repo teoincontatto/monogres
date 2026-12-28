@@ -1,0 +1,23 @@
+{
+  "latest": {
+    "version": "0.0.2",
+    "description": "PostgreSQL dynamic statistics",
+    "long_description": "PostgreSQL extension to allow dynamic statistics for ANALYZE",
+    "homepage": "https://github.com/pierreforstmann/pgds",
+    "license": "PostgreSQL",
+    "maintainers": ["Pierre Forstmann"],
+    "keywords": ["dynamic statistics", "analyze"],
+    "repository": {
+      "url": "https://github.com/pierreforstmann/pgds"
+    },
+    "control": {
+      "pgds": {
+        "default_version": "0.0.1",
+        "module_pathname": "$libdir/pgds",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false
+      }
+    }
+  }
+}
