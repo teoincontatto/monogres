@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "sources": {
+    "pgxn": {
+      "name": "pg_sampletolog",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "2.0.0": {
+      "sha256": "ad890d87bf8fe4b019fad3699d6bb43edd498f71f537e7bffea9d2eaef0fb95b"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "2.0.0": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pg_sampletolog"]
+      }
+    }
+  }
+}
