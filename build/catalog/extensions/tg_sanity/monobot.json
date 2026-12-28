@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "name": "tg_sanity",
+  "url": "https://github.com/decibel/tg_sanity",
+  "sources": {
+    "pgxn": {
+      "name": "tg_sanity",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "pin": [
+      "0.1.0"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "MIT"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.1.0": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "tg_sanity"
+        ]
+      }
+    }
+  },
+  "control": {
+    "0.1.0": {
+      "tg_sanity": {
+        "default_version": "0.1.0"
+      },
+      "tg_sanity_tap": null
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "sources": {
+    "pgxn": {
+      "name": "tg_sanity",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "0.1.0": {
+      "sha256": "8599bbe7bc7ad818b58fb391cfe592582c63e7b37cf97e67471f16ea3c2e1d72"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.1.0": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["tg_sanity"]
+      }
+    }
+  }
+}

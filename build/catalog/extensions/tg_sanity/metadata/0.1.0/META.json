@@ -1,0 +1,63 @@
+{
+  "X_WARNING": "Generated from META.in.json by pgxntool/build_meta.sh",
+  "X_comment": "Here for good formatting in vi.",
+  "name": "tg_sanity",
+  "version": "0.1.0",
+  "abstract": "Trigger function for enforcing data quality",
+  "description": "tg_sanity allows you to run arbitrary SQL to validate data being added, updated or deleted from a table.",
+  "maintainer": ["Jim Nasby <Jim.Nasby@BlueTreble.com>"],
+  "release_status": "stable",
+  "license": "mit",
+  "provides": {
+    "tg_sanity": {
+      "X_comment": "Optional: \"docfile\": filesystem path to document file for extension.",
+      "file": "sql/tg_sanity.sql",
+      "version": "0.1.0",
+      "abstract": "Trigger function for enforcing data quality.",
+      "X_end": ""
+    },
+    "tg_sanity_tap": {
+      "X_comment": "Optional: \"docfile\": filesystem path to document file for extension.",
+      "file": "sql/tg_sanity_tap.sql",
+      "version": "0.1.0",
+      "abstract": "pgtap testing function for tg_sanity triggers",
+      "X_end": ""
+    }
+  },
+  "tags": ["data quality", "constraint", "trigger"],
+  "resources": {
+    "homepage": "http://github.com/decibel/tg_sanity/",
+    "bugtracker": {
+      "web": "http://github.com/decibel/tg_sanity/issues"
+    },
+    "repository": {
+      "url": "git://github.com/decibel/tg_sanity.git",
+      "web": "http://github.com/decibel/tg_sanity/",
+      "type": "git"
+    }
+  },
+  "prereqs": {
+    "build": {
+      "requires": {
+        "PostgreSQL": "9.5.0"
+      }
+    },
+    "runtime": {
+      "requires": {
+        "plpgsql": 0
+      }
+    },
+    "test": {
+      "requires": {
+        "pgtap": 0
+      }
+    }
+  },
+  "generated_by": "pgxntool https://github.com/decibel/pgxntool",
+  "meta-spec": {
+    "version": "1.0.0",
+    "url": "http://pgxn.org/meta/spec.txt"
+  },
+  "X_vi": "vi: expandtab ts=4 sw=4",
+  "X_end": ""
+}

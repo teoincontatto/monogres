@@ -1,0 +1,17 @@
+{
+  "tg_sanity": {
+    "default_version": "0.1.0",
+    "comment": "Trigger function for enforcing data quality.",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  },
+  "tg_sanity_tap": {
+    "default_version": "0.1.0",
+    "comment": "pgtap testing function for tg_sanity triggers",
+    "requires": ["tg_sanity", "pgtap"],
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}

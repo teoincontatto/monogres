@@ -312,6 +312,7 @@
     "tds_fdw",
     "temporal_tables",
     "textsearch_intl",
+    "tg_sanity",
     "timescaledb",
     "timescaledb_toolkit",
     "timestamp9",
