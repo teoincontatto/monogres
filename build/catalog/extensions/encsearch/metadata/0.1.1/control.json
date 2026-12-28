@@ -1,0 +1,10 @@
+{
+  "encsearch": {
+    "default_version": "@CARGO_VERSION@",
+    "comment": "Searchable encryption: AEAD-encrypted text with keyed blind indexes for exact, word, prefix and substring search",
+    "module_pathname": "encsearch",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false
+  }
+}

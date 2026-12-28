@@ -1,0 +1,35 @@
+{
+  "latest": {
+    "version": "0.1.1",
+    "description": "Searchable encryption: AEAD-encrypted text with keyed blind indexes for exact, word, prefix and substring search",
+    "long_description": "Searchable encryption for PostgreSQL: encrypted text with blind indexes for exact, word, prefix and substring search (Rust + pgrx)",
+    "homepage": "https://github.com/lokeshmulpuru/encsearch",
+    "license": "PostgreSQL",
+    "maintainers": ["Lokesh Mulpuru <lokesh.mullpuri@gmail.com>"],
+    "keywords": [
+      "encryption",
+      "searchable encryption",
+      "blind index",
+      "aes",
+      "security",
+      "pgrx",
+      "rust",
+      "postgres-extension",
+      "postgresql"
+    ],
+    "repository": {
+      "url": "https://github.com/lokeshmulpuru/encsearch"
+    },
+    "ref": "v0.1.1",
+    "readme": "https://raw.githubusercontent.com/lokeshmulpuru/encsearch/v0.1.1/README.md",
+    "control": {
+      "encsearch": {
+        "default_version": "0.1.1",
+        "module_pathname": "encsearch",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false
+      }
+    }
+  }
+}
