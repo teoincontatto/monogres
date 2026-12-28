@@ -1,0 +1,21 @@
+{
+  "latest": {
+    "version": "0.1.5",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/Snehil-Shah/pg_dispatch",
+      "description": "A TLE-compliant asynchronous SQL dispatcher for PostgreSQL.",
+      "homepage": "https://database.dev/Snehil_Shah/pg_dispatch",
+      "license": "PostgreSQL",
+      "topics": [
+        "async",
+        "pg-later",
+        "pg-tle",
+        "postgresql",
+        "postgresql-extension",
+        "sql"
+      ],
+      "readme": "README.md"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "pg_dispatch": {
+    "default_version": "0.1.5",
+    "comment": "Asynchronous SQL dispatcher",
+    "requires": ["pgcrypto", "pg_cron"],
+    "superuser": false,
+    "trusted": false,
+    "relocatable": false
+  }
+}

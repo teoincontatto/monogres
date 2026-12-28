@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "Snehil-Shah",
+      "name": "pg_dispatch",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "0.1.5": {
+      "sha256": "bd43b2af47aae253ebbd599c8e513d60dd8411ce1d00b78a430ce60c7808d563"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.1.5": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pg_dispatch"],
+        "cascade": true
+      },
+      "requires": ["pgcrypto", "pg_cron"]
+    }
+  }
+}
