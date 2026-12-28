@@ -275,6 +275,7 @@
     "pgvector",
     "plan_filter",
     "pldbgapi",
+    "pljs",
     "plpgsql_check",
     "plpgsql_wrap",
     "plprofiler",

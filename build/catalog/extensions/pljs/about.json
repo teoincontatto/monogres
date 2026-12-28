@@ -1,0 +1,24 @@
+{
+  "latest": {
+    "version": "1.0.7",
+    "description": "PL/JS trusted procedural language",
+    "long_description": "PLJS - Javascript Language Plugin for PostgreSQL",
+    "homepage": "https://github.com/plv8/pljs",
+    "license": "PostgreSQL",
+    "maintainers": ["Jerry Sievert <code@legitimatesounding.com>"],
+    "keywords": ["PL", "JavaScript", "QuickJS", "pljs"],
+    "repository": {
+      "url": "https://github.com/plv8/pljs"
+    },
+    "control": {
+      "pljs": {
+        "default_version": "1.0.7",
+        "module_pathname": "$libdir/pljs",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false,
+        "schema": "pg_catalog"
+      }
+    }
+  }
+}
