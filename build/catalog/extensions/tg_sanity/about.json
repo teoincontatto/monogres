@@ -1,0 +1,22 @@
+{
+  "latest": {
+    "version": "0.1.0",
+    "description": "Trigger function for enforcing data quality.",
+    "long_description": "Sanity checking trigger for Postgres",
+    "homepage": "http://github.com/decibel/tg_sanity/",
+    "license": "MIT",
+    "maintainers": ["Jim Nasby <Jim.Nasby@BlueTreble.com>"],
+    "keywords": ["data quality", "constraint", "trigger"],
+    "repository": {
+      "url": "https://github.com/decibel/tg_sanity"
+    },
+    "control": {
+      "tg_sanity": {
+        "default_version": "0.1.0",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}
