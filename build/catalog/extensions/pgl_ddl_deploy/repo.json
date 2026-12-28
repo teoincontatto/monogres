@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "enova",
+      "name": "pgl_ddl_deploy",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "2.2.1": {
+      "sha256": "e8b43c2549e586eb24365926c5c128749c0ec13cf8609b744ceabb2d14ef4620"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "2.2.1": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pgl_ddl_deploy"]
+      }
+    }
+  }
+}

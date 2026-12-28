@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "2.2.1",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/enova/pgl_ddl_deploy",
+      "description": "Transparent Logical DDL Replication",
+      "license": "MIT",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}
