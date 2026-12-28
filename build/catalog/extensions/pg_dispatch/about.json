@@ -1,0 +1,31 @@
+{
+  "latest": {
+    "version": "0.1.5",
+    "description": "Asynchronous SQL dispatcher",
+    "long_description": "A TLE-compliant asynchronous SQL dispatcher for PostgreSQL.",
+    "homepage": "https://database.dev/Snehil_Shah/pg_dispatch",
+    "license": "PostgreSQL",
+    "keywords": [
+      "async",
+      "pg-later",
+      "pg-tle",
+      "postgresql",
+      "postgresql-extension",
+      "sql"
+    ],
+    "repository": {
+      "url": "https://github.com/Snehil-Shah/pg_dispatch"
+    },
+    "ref": "v0.1.5",
+    "readme": "https://raw.githubusercontent.com/Snehil-Shah/pg_dispatch/v0.1.5/README.md",
+    "control": {
+      "pg_dispatch": {
+        "default_version": "0.1.5",
+        "requires": ["pgcrypto", "pg_cron"],
+        "superuser": false,
+        "trusted": false,
+        "relocatable": false
+      }
+    }
+  }
+}
