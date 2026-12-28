@@ -1,0 +1,10 @@
+{
+  "pg_ai_query": {
+    "default_version": "1.0",
+    "comment": "AI-powered SQL query generation for PostgreSQL",
+    "module_pathname": "$libdir/pg_ai_query",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}
