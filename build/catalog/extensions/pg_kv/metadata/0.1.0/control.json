@@ -1,0 +1,10 @@
+{
+  "pg_kv": {
+    "default_version": "@CARGO_VERSION@",
+    "comment": "Redis-style key/value cache in shared memory (no WAL, no MVCC bloat, enforced TTL)",
+    "module_pathname": "pg_kv",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false
+  }
+}
