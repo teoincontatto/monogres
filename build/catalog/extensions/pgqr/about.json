@@ -1,0 +1,23 @@
+{
+  "latest": {
+    "version": "1.0",
+    "description": "qr code generator",
+    "long_description": "PostgreSQL extension to generate QR code",
+    "homepage": "https://github.com/AbdulYadi/pgqr",
+    "license": "BSD-3-Clause",
+    "repository": {
+      "url": "https://github.com/AbdulYadi/pgqr"
+    },
+    "ref": "v1.0",
+    "readme": "https://raw.githubusercontent.com/AbdulYadi/pgqr/v1.0/README.md",
+    "control": {
+      "pgqr": {
+        "default_version": "1.0",
+        "module_pathname": "$libdir/pgqr",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}

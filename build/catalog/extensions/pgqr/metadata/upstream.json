@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "1.0",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/AbdulYadi/pgqr",
+      "description": "PostgreSQL extension to generate QR code",
+      "license": "BSD-3-Clause",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}
