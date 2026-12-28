@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "1.4.1",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/enova/pglogical_ticker",
+      "description": "Time-based replication delay for pglogical",
+      "license": "MIT",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}

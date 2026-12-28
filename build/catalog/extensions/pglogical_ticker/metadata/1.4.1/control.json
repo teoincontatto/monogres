@@ -1,0 +1,12 @@
+{
+  "pglogical_ticker": {
+    "default_version": "1.4",
+    "comment": "Have an accurate view on pglogical replication delay",
+    "module_pathname": "$libdir/pglogical_ticker",
+    "requires": ["pglogical"],
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false,
+    "schema": "pglogical_ticker"
+  }
+}

@@ -257,6 +257,7 @@
     "pgjwt",
     "pglite_fusion",
     "pglogical",
+    "pglogical_ticker",
     "pgmemento",
     "pgmeminfo",
     "pgmnemo",
