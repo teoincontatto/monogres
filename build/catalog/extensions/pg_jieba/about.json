@@ -1,0 +1,23 @@
+{
+  "latest": {
+    "version": "2.0.1",
+    "description": "a parser for full-text search of Chinese",
+    "long_description": "Postgresql full-text search extension for chinese",
+    "homepage": "https://github.com/jaiminpan/pg_jieba",
+    "license": "BSD-3-Clause",
+    "repository": {
+      "url": "https://github.com/jaiminpan/pg_jieba"
+    },
+    "ref": "v2.0.1",
+    "readme": "https://raw.githubusercontent.com/jaiminpan/pg_jieba/v2.0.1/README.md",
+    "control": {
+      "pg_jieba": {
+        "default_version": "1.1.0",
+        "module_pathname": "$libdir/pg_jieba",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}

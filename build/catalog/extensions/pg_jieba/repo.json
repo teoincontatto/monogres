@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "jaiminpan",
+      "name": "pg_jieba",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "2.0.1": {
+      "sha256": "4affea9a73f0bd93b9d403a64fcc8cfa29faf3fb7e149a14a44371199ba36325"
+    }
+  },
+  "metadata": {
+    "build_system": "cmake",
+    "compatible_with": {
+      "postgres": {
+        "2.0.1": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pg_jieba"]
+      }
+    }
+  }
+}

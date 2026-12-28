@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "2.0.1",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/jaiminpan/pg_jieba",
+      "description": "Postgresql full-text search extension for chinese",
+      "license": "BSD-3-Clause",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}
