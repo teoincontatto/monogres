@@ -1,0 +1,10 @@
+{
+  "pgds": {
+    "default_version": "0.0.1",
+    "comment": "PostgreSQL dynamic statistics",
+    "module_pathname": "$libdir/pgds",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false
+  }
+}

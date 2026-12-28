@@ -1,0 +1,43 @@
+{
+  "name": "pgds",
+  "abstract": "dynamic statistics",
+  "version": "0.0.2",
+  "maintainer": ["Pierre Forstmann"],
+  "license": {
+    "PostgreSQL": "http://www.postgresql.org/about/licence"
+  },
+  "prereqs": {
+    "runtime": {
+      "requires": {
+        "PostgreSQL": "13.0.0"
+      },
+      "recommends": {
+        "PostgreSQL": "14.0.0"
+      }
+    }
+  },
+  "provides": {
+    "pgds": {
+      "abstract": "dynamic statistics",
+      "file": "pgds.c",
+      "docfile": "README.md",
+      "version": "0.0.2"
+    }
+  },
+  "resources": {
+    "bugtracker": {
+      "web": "http://github.com/pierreforstmann/pgds/issues"
+    },
+    "repository": {
+      "url": "https://github.com/pierreforstmann/pgds.git",
+      "web": "https://github.com/pierreforstmann/pgds",
+      "type": "git"
+    }
+  },
+  "generated_by": "Pierre Forstmann",
+  "meta-spec": {
+    "version": "1.0.0",
+    "url": "http://pgxn.org/meta/spec.txt"
+  },
+  "tags": ["dynamic statistics", "analyze"]
+}

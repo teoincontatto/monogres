@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "name": "pgds",
+  "url": "https://github.com/pierreforstmann/pgds",
+  "sources": {
+    "pgxn": {
+      "name": "pgds",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "pin": [
+      "0.0.2"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.0.2": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "pgds"
+        ],
+        "preload": [
+          "pgds"
+        ]
+      }
+    }
+  }
+}

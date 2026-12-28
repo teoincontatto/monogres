@@ -1,0 +1,12 @@
+{
+  "latest": {
+    "version": "0.0.2",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/pierreforstmann/pgds",
+      "description": "PostgreSQL extension to allow dynamic statistics for ANALYZE",
+      "license": "NOASSERTION",
+      "topics": []
+    }
+  }
+}

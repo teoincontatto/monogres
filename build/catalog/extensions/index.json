@@ -251,6 +251,7 @@
     "pgcontext",
     "pgcozy",
     "pgdisablelogerror",
+    "pgds",
     "pgextwlist",
     "pgfaceting",
     "pgfincore",
