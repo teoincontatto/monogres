@@ -1,0 +1,10 @@
+{
+  "pg_sheet_fdw": {
+    "default_version": "0.1.2",
+    "comment": "foreign data wrapper for access to SheetReader",
+    "module_pathname": "$libdir/pg_sheet_fdw",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}
