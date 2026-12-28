@@ -1,0 +1,19 @@
+{
+  "latest": {
+    "version": "1.0.0",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/datastone-inc/pg_repack_safe",
+      "description": "Stops PostgreSQL 19's REPACK (CONCURRENTLY) from making a table look empty to transactions already running: they get an error instead.",
+      "homepage": "https://pgxn.org/dist/pg_repack_safe/",
+      "license": "MIT",
+      "topics": [
+        "mvcc",
+        "pg-dump",
+        "postgresql",
+        "postgresql-extension",
+        "repack"
+      ]
+    }
+  }
+}

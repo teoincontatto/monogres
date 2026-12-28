@@ -1,0 +1,12 @@
+{
+  "pg_repack_safe": {
+    "default_version": "1.0",
+    "comment": "Stops PostgreSQL 19's REPACK (CONCURRENTLY) from making a table look empty to transactions already running: they get an error instead. In force only where SELECT repack_safe.status() returns true. SELECT * FROM pg_get_loaded_modules() shows the library version",
+    "module_pathname": "$libdir/pg_repack_safe",
+    "requires": ["plpgsql"],
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false,
+    "schema": "repack_safe"
+  }
+}
