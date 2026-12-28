@@ -1,0 +1,33 @@
+{
+  "latest": {
+    "version": "1.2.0",
+    "description": "pgespresso extension for Barman backups",
+    "long_description": "Optional Extension for Barman, Backup and Recovery Manager for PostgreSQL",
+    "homepage": "https://github.com/2ndquadrant-it/pgespresso",
+    "license": "PostgreSQL",
+    "maintainers": [
+      "Gabriele Bartolini <gabriele.bartolini@2ndQuadrant.it>",
+      "Giulio Calacoci <giulio.calacoci@2ndQuadrant.it>",
+      "Marco Nenciarini <marco.nenciarini@2ndQuadrant.it>"
+    ],
+    "keywords": [
+      "Barman",
+      "concurrent backup",
+      "backup",
+      "backup from standby",
+      "pgespresso"
+    ],
+    "repository": {
+      "url": "https://github.com/2ndquadrant-it/pgespresso"
+    },
+    "control": {
+      "pgespresso": {
+        "default_version": "1.2",
+        "module_pathname": "$libdir/pgespresso",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false
+      }
+    }
+  }
+}
