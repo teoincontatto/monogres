@@ -11133,6 +11133,2593 @@
       "arch": "amd64",
       "dependencies": [
         {
+          "key": "gir1.2-poppler-0.18_25.03.0-5-p-deb13u4_amd64",
+          "name": "gir1.2-poppler-0.18",
+          "version": "25.03.0-5+deb13u4"
+        },
+        {
+          "key": "libpoppler-glib8t64_25.03.0-5-p-deb13u4_amd64",
+          "name": "libpoppler-glib8t64",
+          "version": "25.03.0-5+deb13u4"
+        },
+        {
+          "key": "libstdc-p--p-6_14.2.0-19_amd64",
+          "name": "libstdc++6",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "libgcc-s1_14.2.0-19_amd64",
+          "name": "libgcc-s1",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "libc6_2.41-12-p-deb13u4_amd64",
+          "name": "libc6",
+          "version": "2.41-12+deb13u4"
+        },
+        {
+          "key": "gcc-14-base_14.2.0-19_amd64",
+          "name": "gcc-14-base",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "libglib2.0-0t64_2.84.4-3_deb13u5_amd64",
+          "name": "libglib2.0-0t64",
+          "version": "2.84.4-3~deb13u5"
+        },
+        {
+          "key": "zlib1g_1-1.3.dfsg-p-really1.3.1-1-p-deb13u1_amd64",
+          "name": "zlib1g",
+          "version": "1:1.3.dfsg+really1.3.1-1+deb13u1"
+        },
+        {
+          "key": "libselinux1_3.8.1-1_amd64",
+          "name": "libselinux1",
+          "version": "3.8.1-1"
+        },
+        {
+          "key": "libpcre2-8-0_10.46-1_deb13u3_amd64",
+          "name": "libpcre2-8-0",
+          "version": "10.46-1~deb13u3"
+        },
+        {
+          "key": "libmount1_2.41.5-0-p-deb13u1_amd64",
+          "name": "libmount1",
+          "version": "2.41.5-0+deb13u1"
+        },
+        {
+          "key": "libblkid1_2.41.5-0-p-deb13u1_amd64",
+          "name": "libblkid1",
+          "version": "2.41.5-0+deb13u1"
+        },
+        {
+          "key": "libffi8_3.4.8-2_amd64",
+          "name": "libffi8",
+          "version": "3.4.8-2"
+        },
+        {
+          "key": "libatomic1_14.2.0-19_amd64",
+          "name": "libatomic1",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "libfreetype6_2.13.3-p-dfsg-1-p-deb13u1_amd64",
+          "name": "libfreetype6",
+          "version": "2.13.3+dfsg-1+deb13u1"
+        },
+        {
+          "key": "libpng16-16t64_1.6.48-1-p-deb13u6_amd64",
+          "name": "libpng16-16t64",
+          "version": "1.6.48-1+deb13u6"
+        },
+        {
+          "key": "libbz2-1.0_1.0.8-6_amd64",
+          "name": "libbz2-1.0",
+          "version": "1.0.8-6"
+        },
+        {
+          "key": "libbrotli1_1.1.0-2-p-deb13u1_amd64",
+          "name": "libbrotli1",
+          "version": "1.1.0-2+deb13u1"
+        },
+        {
+          "key": "libcairo2_1.18.4-1-p-b1_amd64",
+          "name": "libcairo2",
+          "version": "1.18.4-1+b1"
+        },
+        {
+          "key": "libxrender1_1-0.9.12-1_amd64",
+          "name": "libxrender1",
+          "version": "1:0.9.12-1"
+        },
+        {
+          "key": "libx11-6_2-1.8.12-1_amd64",
+          "name": "libx11-6",
+          "version": "2:1.8.12-1"
+        },
+        {
+          "key": "libx11-data_2-1.8.12-1_amd64",
+          "name": "libx11-data",
+          "version": "2:1.8.12-1"
+        },
+        {
+          "key": "libxcb1_1.17.0-2-p-b1_amd64",
+          "name": "libxcb1",
+          "version": "1.17.0-2+b1"
+        },
+        {
+          "key": "libxdmcp6_1-1.1.5-1_amd64",
+          "name": "libxdmcp6",
+          "version": "1:1.1.5-1"
+        },
+        {
+          "key": "libxau6_1-1.0.11-1_amd64",
+          "name": "libxau6",
+          "version": "1:1.0.11-1"
+        },
+        {
+          "key": "libxext6_2-1.3.4-1-p-b3_amd64",
+          "name": "libxext6",
+          "version": "2:1.3.4-1+b3"
+        },
+        {
+          "key": "libxcb-shm0_1.17.0-2-p-b1_amd64",
+          "name": "libxcb-shm0",
+          "version": "1.17.0-2+b1"
+        },
+        {
+          "key": "libxcb-render0_1.17.0-2-p-b1_amd64",
+          "name": "libxcb-render0",
+          "version": "1.17.0-2+b1"
+        },
+        {
+          "key": "libpixman-1-0_0.44.0-3_amd64",
+          "name": "libpixman-1-0",
+          "version": "0.44.0-3"
+        },
+        {
+          "key": "libfontconfig1_2.15.0-2.3_amd64",
+          "name": "libfontconfig1",
+          "version": "2.15.0-2.3"
+        },
+        {
+          "key": "fontconfig-config_2.15.0-2.3_amd64",
+          "name": "fontconfig-config",
+          "version": "2.15.0-2.3"
+        },
+        {
+          "key": "fonts-dejavu-core_2.37-8_amd64",
+          "name": "fonts-dejavu-core",
+          "version": "2.37-8"
+        },
+        {
+          "key": "fonts-dejavu-mono_2.37-8_amd64",
+          "name": "fonts-dejavu-mono",
+          "version": "2.37-8"
+        },
+        {
+          "key": "debconf_1.5.91_amd64",
+          "name": "debconf",
+          "version": "1.5.91"
+        },
+        {
+          "key": "libexpat1_2.9.0-1_deb13u1_amd64",
+          "name": "libexpat1",
+          "version": "2.9.0-1~deb13u1"
+        },
+        {
+          "key": "libpoppler147_25.03.0-5-p-deb13u4_amd64",
+          "name": "libpoppler147",
+          "version": "25.03.0-5+deb13u4"
+        },
+        {
+          "key": "libtiff6_4.7.0-3-p-deb13u3_amd64",
+          "name": "libtiff6",
+          "version": "4.7.0-3+deb13u3"
+        },
+        {
+          "key": "libzstd1_1.5.7-p-dfsg-1_amd64",
+          "name": "libzstd1",
+          "version": "1.5.7+dfsg-1"
+        },
+        {
+          "key": "libwebp7_1.5.0-0.1_amd64",
+          "name": "libwebp7",
+          "version": "1.5.0-0.1"
+        },
+        {
+          "key": "libsharpyuv0_1.5.0-0.1_amd64",
+          "name": "libsharpyuv0",
+          "version": "1.5.0-0.1"
+        },
+        {
+          "key": "liblzma5_5.8.1-1-p-deb13u2_amd64",
+          "name": "liblzma5",
+          "version": "5.8.1-1+deb13u2"
+        },
+        {
+          "key": "liblerc4_4.0.0-p-ds-5_amd64",
+          "name": "liblerc4",
+          "version": "4.0.0+ds-5"
+        },
+        {
+          "key": "libjpeg62-turbo_1-2.1.5-4_amd64",
+          "name": "libjpeg62-turbo",
+          "version": "1:2.1.5-4"
+        },
+        {
+          "key": "libjbig0_2.1-6.1-p-b2_amd64",
+          "name": "libjbig0",
+          "version": "2.1-6.1+b2"
+        },
+        {
+          "key": "libdeflate0_1.23-2_amd64",
+          "name": "libdeflate0",
+          "version": "1.23-2"
+        },
+        {
+          "key": "libopenjp2-7_2.5.3-2.1_deb13u2_amd64",
+          "name": "libopenjp2-7",
+          "version": "2.5.3-2.1~deb13u2"
+        },
+        {
+          "key": "libnss3_2-3.110-1-p-deb13u5_amd64",
+          "name": "libnss3",
+          "version": "2:3.110-1+deb13u5"
+        },
+        {
+          "key": "libsqlite3-0_3.46.1-7-p-deb13u2_amd64",
+          "name": "libsqlite3-0",
+          "version": "3.46.1-7+deb13u2"
+        },
+        {
+          "key": "libnspr4_2-4.36-1_amd64",
+          "name": "libnspr4",
+          "version": "2:4.36-1"
+        },
+        {
+          "key": "liblcms2-2_2.16-2-p-deb13u2_amd64",
+          "name": "liblcms2-2",
+          "version": "2.16-2+deb13u2"
+        },
+        {
+          "key": "libgpgmepp6t64_1.24.2-3_amd64",
+          "name": "libgpgmepp6t64",
+          "version": "1.24.2-3"
+        },
+        {
+          "key": "libgpgme11t64_1.24.2-3_amd64",
+          "name": "libgpgme11t64",
+          "version": "1.24.2-3"
+        },
+        {
+          "key": "libgpg-error0_1.51-4_amd64",
+          "name": "libgpg-error0",
+          "version": "1.51-4"
+        },
+        {
+          "key": "libassuan9_3.0.2-2_amd64",
+          "name": "libassuan9",
+          "version": "3.0.2-2"
+        },
+        {
+          "key": "gnupg_2.4.7-21-p-deb13u1_amd64",
+          "name": "gnupg",
+          "version": "2.4.7-21+deb13u1"
+        },
+        {
+          "key": "gpgsm_2.4.7-21-p-deb13u1-p-b5_amd64",
+          "name": "gpgsm",
+          "version": "2.4.7-21+deb13u1+b5"
+        },
+        {
+          "key": "libreadline8t64_8.2-6_amd64",
+          "name": "libreadline8t64",
+          "version": "8.2-6"
+        },
+        {
+          "key": "libtinfo6_6.5-p-20250216-2_amd64",
+          "name": "libtinfo6",
+          "version": "6.5+20250216-2"
+        },
+        {
+          "key": "readline-common_8.2-6_amd64",
+          "name": "readline-common",
+          "version": "8.2-6"
+        },
+        {
+          "key": "libnpth0t64_1.8-3_amd64",
+          "name": "libnpth0t64",
+          "version": "1.8-3"
+        },
+        {
+          "key": "libksba8_1.6.7-2-p-b1_amd64",
+          "name": "libksba8",
+          "version": "1.6.7-2+b1"
+        },
+        {
+          "key": "libgcrypt20_1.11.0-7-p-deb13u1_amd64",
+          "name": "libgcrypt20",
+          "version": "1.11.0-7+deb13u1"
+        },
+        {
+          "key": "gpgconf_2.4.7-21-p-deb13u1-p-b5_amd64",
+          "name": "gpgconf",
+          "version": "2.4.7-21+deb13u1+b5"
+        },
+        {
+          "key": "gpg-agent_2.4.7-21-p-deb13u1-p-b5_amd64",
+          "name": "gpg-agent",
+          "version": "2.4.7-21+deb13u1+b5"
+        },
+        {
+          "key": "init-system-helpers_1.69_deb13u1_amd64",
+          "name": "init-system-helpers",
+          "version": "1.69~deb13u1"
+        },
+        {
+          "key": "pinentry-curses_1.3.1-2_amd64",
+          "name": "pinentry-curses",
+          "version": "1.3.1-2"
+        },
+        {
+          "key": "libncursesw6_6.5-p-20250216-2_amd64",
+          "name": "libncursesw6",
+          "version": "6.5+20250216-2"
+        },
+        {
+          "key": "gpg_2.4.7-21-p-deb13u1-p-b5_amd64",
+          "name": "gpg",
+          "version": "2.4.7-21+deb13u1+b5"
+        },
+        {
+          "key": "gpg-from-sq_0.13.1-3_amd64",
+          "name": "gpg-from-sq",
+          "version": "0.13.1-3"
+        },
+        {
+          "key": "gpg-sq_0.13.1-3-p-b2_amd64",
+          "name": "gpg-sq",
+          "version": "0.13.1-3+b2"
+        },
+        {
+          "key": "libssl3t64_3.5.7-1_deb13u3_amd64",
+          "name": "libssl3t64",
+          "version": "3.5.7-1~deb13u3"
+        },
+        {
+          "key": "openssl-provider-legacy_3.5.7-1_deb13u3_amd64",
+          "name": "openssl-provider-legacy",
+          "version": "3.5.7-1~deb13u3"
+        },
+        {
+          "key": "libnettle8t64_3.10.1-1_amd64",
+          "name": "libnettle8t64",
+          "version": "3.10.1-1"
+        },
+        {
+          "key": "libhogweed6t64_3.10.1-1_amd64",
+          "name": "libhogweed6t64",
+          "version": "3.10.1-1"
+        },
+        {
+          "key": "libgmp10_2-6.3.0-p-dfsg-3_amd64",
+          "name": "libgmp10",
+          "version": "2:6.3.0+dfsg-3"
+        },
+        {
+          "key": "gnupg-l10n_2.4.7-21-p-deb13u1_amd64",
+          "name": "gnupg-l10n",
+          "version": "2.4.7-21+deb13u1"
+        },
+        {
+          "key": "dirmngr_2.4.7-21-p-deb13u1-p-b5_amd64",
+          "name": "dirmngr",
+          "version": "2.4.7-21+deb13u1+b5"
+        },
+        {
+          "key": "libldap2_2.6.10-p-dfsg-1_amd64",
+          "name": "libldap2",
+          "version": "2.6.10+dfsg-1"
+        },
+        {
+          "key": "libsasl2-2_2.1.28-p-dfsg1-9_amd64",
+          "name": "libsasl2-2",
+          "version": "2.1.28+dfsg1-9"
+        },
+        {
+          "key": "libsasl2-modules-db_2.1.28-p-dfsg1-9_amd64",
+          "name": "libsasl2-modules-db",
+          "version": "2.1.28+dfsg1-9"
+        },
+        {
+          "key": "libdb5.3t64_5.3.28-p-dfsg2-9_amd64",
+          "name": "libdb5.3t64",
+          "version": "5.3.28+dfsg2-9"
+        },
+        {
+          "key": "libgnutls30t64_3.8.9-3-p-deb13u4_amd64",
+          "name": "libgnutls30t64",
+          "version": "3.8.9-3+deb13u4"
+        },
+        {
+          "key": "libunistring5_1.3-2_amd64",
+          "name": "libunistring5",
+          "version": "1.3-2"
+        },
+        {
+          "key": "libtasn1-6_4.20.0-2-p-deb13u1_amd64",
+          "name": "libtasn1-6",
+          "version": "4.20.0-2+deb13u1"
+        },
+        {
+          "key": "libp11-kit0_0.25.5-3_amd64",
+          "name": "libp11-kit0",
+          "version": "0.25.5-3"
+        },
+        {
+          "key": "libidn2-0_2.3.8-2_amd64",
+          "name": "libidn2-0",
+          "version": "2.3.8-2"
+        },
+        {
+          "key": "adduser_3.152_amd64",
+          "name": "adduser",
+          "version": "3.152"
+        },
+        {
+          "key": "passwd_1-4.17.4-2_amd64",
+          "name": "passwd",
+          "version": "1:4.17.4-2"
+        },
+        {
+          "key": "libsemanage2_3.8.1-1_amd64",
+          "name": "libsemanage2",
+          "version": "3.8.1-1"
+        },
+        {
+          "key": "libsepol2_3.8.1-1_amd64",
+          "name": "libsepol2",
+          "version": "3.8.1-1"
+        },
+        {
+          "key": "libaudit1_1-4.0.2-2-p-deb13u1_amd64",
+          "name": "libaudit1",
+          "version": "1:4.0.2-2+deb13u1"
+        },
+        {
+          "key": "libcap-ng0_0.8.5-4-p-b1_amd64",
+          "name": "libcap-ng0",
+          "version": "0.8.5-4+b1"
+        },
+        {
+          "key": "libaudit-common_1-4.0.2-2-p-deb13u1_amd64",
+          "name": "libaudit-common",
+          "version": "1:4.0.2-2+deb13u1"
+        },
+        {
+          "key": "libsemanage-common_3.8.1-1_amd64",
+          "name": "libsemanage-common",
+          "version": "3.8.1-1"
+        },
+        {
+          "key": "libpam0g_1.7.0-5_amd64",
+          "name": "libpam0g",
+          "version": "1.7.0-5"
+        },
+        {
+          "key": "libcrypt1_1-4.4.38-1_amd64",
+          "name": "libcrypt1",
+          "version": "1:4.4.38-1"
+        },
+        {
+          "key": "libbsd0_0.12.2-2_amd64",
+          "name": "libbsd0",
+          "version": "0.12.2-2"
+        },
+        {
+          "key": "libmd0_1.1.0-2-p-b1_amd64",
+          "name": "libmd0",
+          "version": "1.1.0-2+b1"
+        },
+        {
+          "key": "libattr1_1-2.5.2-3_amd64",
+          "name": "libattr1",
+          "version": "1:2.5.2-3"
+        },
+        {
+          "key": "libacl1_2.3.2-2-p-b1_amd64",
+          "name": "libacl1",
+          "version": "2.3.2-2+b1"
+        },
+        {
+          "key": "login.defs_1-4.17.4-2_amd64",
+          "name": "login.defs",
+          "version": "1:4.17.4-2"
+        },
+        {
+          "key": "libpam-modules_1.7.0-5_amd64",
+          "name": "libpam-modules",
+          "version": "1.7.0-5"
+        },
+        {
+          "key": "libpam-modules-bin_1.7.0-5_amd64",
+          "name": "libpam-modules-bin",
+          "version": "1.7.0-5"
+        },
+        {
+          "key": "libsystemd0_257.13-1_deb13u1_amd64",
+          "name": "libsystemd0",
+          "version": "257.13-1~deb13u1"
+        },
+        {
+          "key": "libcap2_1-2.75-10-p-deb13u1-p-b3_amd64",
+          "name": "libcap2",
+          "version": "1:2.75-10+deb13u1+b3"
+        },
+        {
+          "key": "base-passwd_3.6.7_amd64",
+          "name": "base-passwd",
+          "version": "3.6.7"
+        },
+        {
+          "key": "libdebconfclient0_0.280_amd64",
+          "name": "libdebconfclient0",
+          "version": "0.280"
+        },
+        {
+          "key": "libcurl3t64-gnutls_8.14.1-2-p-deb13u7_amd64",
+          "name": "libcurl3t64-gnutls",
+          "version": "8.14.1-2+deb13u7"
+        },
+        {
+          "key": "libssh2-1t64_1.11.1-1-p-deb13u2_amd64",
+          "name": "libssh2-1t64",
+          "version": "1.11.1-1+deb13u2"
+        },
+        {
+          "key": "librtmp1_2.4-p-20151223.gitfa8646d.1-2-p-b5_amd64",
+          "name": "librtmp1",
+          "version": "2.4+20151223.gitfa8646d.1-2+b5"
+        },
+        {
+          "key": "libpsl5t64_0.21.2-1.1-p-b1_amd64",
+          "name": "libpsl5t64",
+          "version": "0.21.2-1.1+b1"
+        },
+        {
+          "key": "libngtcp2-crypto-gnutls8_1.11.0-1-p-deb13u1_amd64",
+          "name": "libngtcp2-crypto-gnutls8",
+          "version": "1.11.0-1+deb13u1"
+        },
+        {
+          "key": "libngtcp2-16_1.11.0-1-p-deb13u1_amd64",
+          "name": "libngtcp2-16",
+          "version": "1.11.0-1+deb13u1"
+        },
+        {
+          "key": "libnghttp3-9_1.8.0-1_amd64",
+          "name": "libnghttp3-9",
+          "version": "1.8.0-1"
+        },
+        {
+          "key": "libnghttp2-14_1.64.0-1.1-p-deb13u1_amd64",
+          "name": "libnghttp2-14",
+          "version": "1.64.0-1.1+deb13u1"
+        },
+        {
+          "key": "libgssapi-krb5-2_1.21.3-5-p-deb13u1_amd64",
+          "name": "libgssapi-krb5-2",
+          "version": "1.21.3-5+deb13u1"
+        },
+        {
+          "key": "libkrb5support0_1.21.3-5-p-deb13u1_amd64",
+          "name": "libkrb5support0",
+          "version": "1.21.3-5+deb13u1"
+        },
+        {
+          "key": "libk5crypto3_1.21.3-5-p-deb13u1_amd64",
+          "name": "libk5crypto3",
+          "version": "1.21.3-5+deb13u1"
+        },
+        {
+          "key": "libcom-err2_1.47.2-3-p-b12_amd64",
+          "name": "libcom-err2",
+          "version": "1.47.2-3+b12"
+        },
+        {
+          "key": "libkrb5-3_1.21.3-5-p-deb13u1_amd64",
+          "name": "libkrb5-3",
+          "version": "1.21.3-5+deb13u1"
+        },
+        {
+          "key": "libkeyutils1_1.6.3-6_amd64",
+          "name": "libkeyutils1",
+          "version": "1.6.3-6"
+        },
+        {
+          "key": "gir1.2-glib-2.0_2.84.4-3_deb13u5_amd64",
+          "name": "gir1.2-glib-2.0",
+          "version": "2.84.4-3~deb13u5"
+        },
+        {
+          "key": "gir1.2-freedesktop_1.84.0-1_amd64",
+          "name": "gir1.2-freedesktop",
+          "version": "1.84.0-1"
+        },
+        {
+          "key": "libcairo-gobject2_1.18.4-1-p-b1_amd64",
+          "name": "libcairo-gobject2",
+          "version": "1.18.4-1+b1"
+        },
+        {
+          "key": "gir1.2-glib-2.0-dev_2.84.4-3_deb13u5_amd64",
+          "name": "gir1.2-glib-2.0-dev",
+          "version": "2.84.4-3~deb13u5"
+        },
+        {
+          "key": "gir1.2-freedesktop-dev_1.84.0-1_amd64",
+          "name": "gir1.2-freedesktop-dev",
+          "version": "1.84.0-1"
+        },
+        {
+          "key": "libpoppler-dev_25.03.0-5-p-deb13u4_amd64",
+          "name": "libpoppler-dev",
+          "version": "25.03.0-5+deb13u4"
+        },
+        {
+          "key": "libglib2.0-dev_2.84.4-3_deb13u5_amd64",
+          "name": "libglib2.0-dev",
+          "version": "2.84.4-3~deb13u5"
+        },
+        {
+          "key": "libglib2.0-dev-bin_2.84.4-3_deb13u5_amd64",
+          "name": "libglib2.0-dev-bin",
+          "version": "2.84.4-3~deb13u5"
+        },
+        {
+          "key": "libgio-2.0-dev-bin_2.84.4-3_deb13u5_amd64",
+          "name": "libgio-2.0-dev-bin",
+          "version": "2.84.4-3~deb13u5"
+        },
+        {
+          "key": "python3_3.13.5-1_amd64",
+          "name": "python3",
+          "version": "3.13.5-1"
+        },
+        {
+          "key": "libpython3-stdlib_3.13.5-1_amd64",
+          "name": "libpython3-stdlib",
+          "version": "3.13.5-1"
+        },
+        {
+          "key": "libpython3.13-stdlib_3.13.5-2-p-deb13u5_amd64",
+          "name": "libpython3.13-stdlib",
+          "version": "3.13.5-2+deb13u5"
+        },
+        {
+          "key": "libuuid1_2.41.5-0-p-deb13u1_amd64",
+          "name": "libuuid1",
+          "version": "2.41.5-0+deb13u1"
+        },
+        {
+          "key": "tzdata_2026f-0-p-deb13u1_amd64",
+          "name": "tzdata",
+          "version": "2026f-0+deb13u1"
+        },
+        {
+          "key": "netbase_6.5_amd64",
+          "name": "netbase",
+          "version": "6.5"
+        },
+        {
+          "key": "media-types_13.0.0_amd64",
+          "name": "media-types",
+          "version": "13.0.0"
+        },
+        {
+          "key": "libpython3.13-minimal_3.13.5-2-p-deb13u5_amd64",
+          "name": "libpython3.13-minimal",
+          "version": "3.13.5-2+deb13u5"
+        },
+        {
+          "key": "python3.13_3.13.5-2-p-deb13u5_amd64",
+          "name": "python3.13",
+          "version": "3.13.5-2+deb13u5"
+        },
+        {
+          "key": "python3.13-minimal_3.13.5-2-p-deb13u5_amd64",
+          "name": "python3.13-minimal",
+          "version": "3.13.5-2+deb13u5"
+        },
+        {
+          "key": "python3-minimal_3.13.5-1_amd64",
+          "name": "python3-minimal",
+          "version": "3.13.5-1"
+        },
+        {
+          "key": "dpkg_1.22.22_amd64",
+          "name": "dpkg",
+          "version": "1.22.22"
+        },
+        {
+          "key": "tar_1.35-p-dfsg-3.1_amd64",
+          "name": "tar",
+          "version": "1.35+dfsg-3.1"
+        },
+        {
+          "key": "python3-packaging_25.0-1_amd64",
+          "name": "python3-packaging",
+          "version": "25.0-1"
+        },
+        {
+          "key": "girepository-tools_2.84.4-3_deb13u5_amd64",
+          "name": "girepository-tools",
+          "version": "2.84.4-3~deb13u5"
+        },
+        {
+          "key": "libgirepository-2.0-0_2.84.4-3_deb13u5_amd64",
+          "name": "libgirepository-2.0-0",
+          "version": "2.84.4-3~deb13u5"
+        },
+        {
+          "key": "native-architecture_0.2.6_amd64",
+          "name": "native-architecture",
+          "version": "0.2.6"
+        },
+        {
+          "key": "libglib2.0-bin_2.84.4-3_deb13u5_amd64",
+          "name": "libglib2.0-bin",
+          "version": "2.84.4-3~deb13u5"
+        },
+        {
+          "key": "libelf1t64_0.192-4_amd64",
+          "name": "libelf1t64",
+          "version": "0.192-4"
+        },
+        {
+          "key": "libglib2.0-data_2.84.4-3_deb13u5_amd64",
+          "name": "libglib2.0-data",
+          "version": "2.84.4-3~deb13u5"
+        },
+        {
+          "key": "libgio-2.0-dev_2.84.4-3_deb13u5_amd64",
+          "name": "libgio-2.0-dev",
+          "version": "2.84.4-3~deb13u5"
+        },
+        {
+          "key": "zlib1g-dev_1-1.3.dfsg-p-really1.3.1-1-p-deb13u1_amd64",
+          "name": "zlib1g-dev",
+          "version": "1:1.3.dfsg+really1.3.1-1+deb13u1"
+        },
+        {
+          "key": "libc6-dev_2.41-12-p-deb13u4_amd64",
+          "name": "libc6-dev",
+          "version": "2.41-12+deb13u4"
+        },
+        {
+          "key": "rpcsvc-proto_1.4.3-1_amd64",
+          "name": "rpcsvc-proto",
+          "version": "1.4.3-1"
+        },
+        {
+          "key": "libcrypt-dev_1-4.4.38-1_amd64",
+          "name": "libcrypt-dev",
+          "version": "1:4.4.38-1"
+        },
+        {
+          "key": "linux-libc-dev_6.12.116-1_amd64",
+          "name": "linux-libc-dev",
+          "version": "6.12.116-1"
+        },
+        {
+          "key": "libc-dev-bin_2.41-12-p-deb13u4_amd64",
+          "name": "libc-dev-bin",
+          "version": "2.41-12+deb13u4"
+        },
+        {
+          "key": "pkgconf_1.8.1-4_amd64",
+          "name": "pkgconf",
+          "version": "1.8.1-4"
+        },
+        {
+          "key": "pkgconf-bin_1.8.1-4_amd64",
+          "name": "pkgconf-bin",
+          "version": "1.8.1-4"
+        },
+        {
+          "key": "libpkgconf3_1.8.1-4_amd64",
+          "name": "libpkgconf3",
+          "version": "1.8.1-4"
+        },
+        {
+          "key": "libsysprof-capture-4-dev_48.0-2_amd64",
+          "name": "libsysprof-capture-4-dev",
+          "version": "48.0-2"
+        },
+        {
+          "key": "libselinux1-dev_3.8.1-1_amd64",
+          "name": "libselinux1-dev",
+          "version": "3.8.1-1"
+        },
+        {
+          "key": "libpcre2-dev_10.46-1_deb13u3_amd64",
+          "name": "libpcre2-dev",
+          "version": "10.46-1~deb13u3"
+        },
+        {
+          "key": "libpcre2-posix3_10.46-1_deb13u3_amd64",
+          "name": "libpcre2-posix3",
+          "version": "10.46-1~deb13u3"
+        },
+        {
+          "key": "libpcre2-32-0_10.46-1_deb13u3_amd64",
+          "name": "libpcre2-32-0",
+          "version": "10.46-1~deb13u3"
+        },
+        {
+          "key": "libpcre2-16-0_10.46-1_deb13u3_amd64",
+          "name": "libpcre2-16-0",
+          "version": "10.46-1~deb13u3"
+        },
+        {
+          "key": "libsepol-dev_3.8.1-1_amd64",
+          "name": "libsepol-dev",
+          "version": "3.8.1-1"
+        },
+        {
+          "key": "libmount-dev_2.41.5-0-p-deb13u1_amd64",
+          "name": "libmount-dev",
+          "version": "2.41.5-0+deb13u1"
+        },
+        {
+          "key": "libblkid-dev_2.41.5-0-p-deb13u1_amd64",
+          "name": "libblkid-dev",
+          "version": "2.41.5-0+deb13u1"
+        },
+        {
+          "key": "uuid-dev_2.41.5-0-p-deb13u1_amd64",
+          "name": "uuid-dev",
+          "version": "2.41.5-0+deb13u1"
+        },
+        {
+          "key": "libffi-dev_3.4.8-2_amd64",
+          "name": "libffi-dev",
+          "version": "3.4.8-2"
+        },
+        {
+          "key": "libcairo2-dev_1.18.4-1-p-b1_amd64",
+          "name": "libcairo2-dev",
+          "version": "1.18.4-1+b1"
+        },
+        {
+          "key": "libxrender-dev_1-0.9.12-1_amd64",
+          "name": "libxrender-dev",
+          "version": "1:0.9.12-1"
+        },
+        {
+          "key": "x11proto-dev_2024.1-1_amd64",
+          "name": "x11proto-dev",
+          "version": "2024.1-1"
+        },
+        {
+          "key": "xorg-sgml-doctools_1-1.11-1.1_amd64",
+          "name": "xorg-sgml-doctools",
+          "version": "1:1.11-1.1"
+        },
+        {
+          "key": "libx11-dev_2-1.8.12-1_amd64",
+          "name": "libx11-dev",
+          "version": "2:1.8.12-1"
+        },
+        {
+          "key": "libxcb1-dev_1.17.0-2-p-b1_amd64",
+          "name": "libxcb1-dev",
+          "version": "1.17.0-2+b1"
+        },
+        {
+          "key": "libxdmcp-dev_1-1.1.5-1_amd64",
+          "name": "libxdmcp-dev",
+          "version": "1:1.1.5-1"
+        },
+        {
+          "key": "libxau-dev_1-1.0.11-1_amd64",
+          "name": "libxau-dev",
+          "version": "1:1.0.11-1"
+        },
+        {
+          "key": "xtrans-dev_1.4.0-1_amd64",
+          "name": "xtrans-dev",
+          "version": "1.4.0-1"
+        },
+        {
+          "key": "libxext-dev_2-1.3.4-1-p-b3_amd64",
+          "name": "libxext-dev",
+          "version": "2:1.3.4-1+b3"
+        },
+        {
+          "key": "libxcb-shm0-dev_1.17.0-2-p-b1_amd64",
+          "name": "libxcb-shm0-dev",
+          "version": "1.17.0-2+b1"
+        },
+        {
+          "key": "libxcb-render0-dev_1.17.0-2-p-b1_amd64",
+          "name": "libxcb-render0-dev",
+          "version": "1.17.0-2+b1"
+        },
+        {
+          "key": "libsm-dev_2-1.2.6-1_amd64",
+          "name": "libsm-dev",
+          "version": "2:1.2.6-1"
+        },
+        {
+          "key": "libice-dev_2-1.1.1-1_amd64",
+          "name": "libice-dev",
+          "version": "2:1.1.1-1"
+        },
+        {
+          "key": "libice6_2-1.1.1-1_amd64",
+          "name": "libice6",
+          "version": "2:1.1.1-1"
+        },
+        {
+          "key": "x11-common_1-7.7-p-24-p-deb13u1_amd64",
+          "name": "x11-common",
+          "version": "1:7.7+24+deb13u1"
+        },
+        {
+          "key": "sysvinit-utils_3.14-4_amd64",
+          "name": "sysvinit-utils",
+          "version": "3.14-4"
+        },
+        {
+          "key": "libsm6_2-1.2.6-1_amd64",
+          "name": "libsm6",
+          "version": "2:1.2.6-1"
+        },
+        {
+          "key": "libpng-dev_1.6.48-1-p-deb13u6_amd64",
+          "name": "libpng-dev",
+          "version": "1.6.48-1+deb13u6"
+        },
+        {
+          "key": "libpixman-1-dev_0.44.0-3_amd64",
+          "name": "libpixman-1-dev",
+          "version": "0.44.0-3"
+        },
+        {
+          "key": "libfreetype-dev_2.13.3-p-dfsg-1-p-deb13u1_amd64",
+          "name": "libfreetype-dev",
+          "version": "2.13.3+dfsg-1+deb13u1"
+        },
+        {
+          "key": "libbz2-dev_1.0.8-6_amd64",
+          "name": "libbz2-dev",
+          "version": "1.0.8-6"
+        },
+        {
+          "key": "libbrotli-dev_1.1.0-2-p-deb13u1_amd64",
+          "name": "libbrotli-dev",
+          "version": "1.1.0-2+deb13u1"
+        },
+        {
+          "key": "libfontconfig-dev_2.15.0-2.3_amd64",
+          "name": "libfontconfig-dev",
+          "version": "2.15.0-2.3"
+        },
+        {
+          "key": "libexpat1-dev_2.9.0-1_deb13u1_amd64",
+          "name": "libexpat1-dev",
+          "version": "2.9.0-1~deb13u1"
+        },
+        {
+          "key": "libcairo-script-interpreter2_1.18.4-1-p-b1_amd64",
+          "name": "libcairo-script-interpreter2",
+          "version": "1.18.4-1+b1"
+        },
+        {
+          "key": "liblzo2-2_2.10-3-p-b1_amd64",
+          "name": "liblzo2-2",
+          "version": "2.10-3+b1"
+        }
+      ],
+      "key": "libpoppler-glib-dev_25.03.0-5-p-deb13u4_amd64",
+      "name": "libpoppler-glib-dev",
+      "sha256": "23c4cf21ac7efde955aca48dce98df72b3f65f60d7021f2c112a497600144528",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/p/poppler/libpoppler-glib-dev_25.03.0-5+deb13u4_amd64.deb"
+      ],
+      "version": "25.03.0-5+deb13u4"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "gir1.2-poppler-0.18_25.03.0-5-p-deb13u4_amd64",
+      "name": "gir1.2-poppler-0.18",
+      "sha256": "5edb0ddc1ff78fe2a1531dff40ada8720593add528987bf19fc7aa8e1b5b228e",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/p/poppler/gir1.2-poppler-0.18_25.03.0-5+deb13u4_amd64.deb"
+      ],
+      "version": "25.03.0-5+deb13u4"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [
+        {
+          "key": "libstdc-p--p-6_14.2.0-19_amd64",
+          "name": "libstdc++6",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "libgcc-s1_14.2.0-19_amd64",
+          "name": "libgcc-s1",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "libc6_2.41-12-p-deb13u4_amd64",
+          "name": "libc6",
+          "version": "2.41-12+deb13u4"
+        },
+        {
+          "key": "gcc-14-base_14.2.0-19_amd64",
+          "name": "gcc-14-base",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "libglib2.0-0t64_2.84.4-3_deb13u5_amd64",
+          "name": "libglib2.0-0t64",
+          "version": "2.84.4-3~deb13u5"
+        },
+        {
+          "key": "zlib1g_1-1.3.dfsg-p-really1.3.1-1-p-deb13u1_amd64",
+          "name": "zlib1g",
+          "version": "1:1.3.dfsg+really1.3.1-1+deb13u1"
+        },
+        {
+          "key": "libselinux1_3.8.1-1_amd64",
+          "name": "libselinux1",
+          "version": "3.8.1-1"
+        },
+        {
+          "key": "libpcre2-8-0_10.46-1_deb13u3_amd64",
+          "name": "libpcre2-8-0",
+          "version": "10.46-1~deb13u3"
+        },
+        {
+          "key": "libmount1_2.41.5-0-p-deb13u1_amd64",
+          "name": "libmount1",
+          "version": "2.41.5-0+deb13u1"
+        },
+        {
+          "key": "libblkid1_2.41.5-0-p-deb13u1_amd64",
+          "name": "libblkid1",
+          "version": "2.41.5-0+deb13u1"
+        },
+        {
+          "key": "libffi8_3.4.8-2_amd64",
+          "name": "libffi8",
+          "version": "3.4.8-2"
+        },
+        {
+          "key": "libatomic1_14.2.0-19_amd64",
+          "name": "libatomic1",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "libfreetype6_2.13.3-p-dfsg-1-p-deb13u1_amd64",
+          "name": "libfreetype6",
+          "version": "2.13.3+dfsg-1+deb13u1"
+        },
+        {
+          "key": "libpng16-16t64_1.6.48-1-p-deb13u6_amd64",
+          "name": "libpng16-16t64",
+          "version": "1.6.48-1+deb13u6"
+        },
+        {
+          "key": "libbz2-1.0_1.0.8-6_amd64",
+          "name": "libbz2-1.0",
+          "version": "1.0.8-6"
+        },
+        {
+          "key": "libbrotli1_1.1.0-2-p-deb13u1_amd64",
+          "name": "libbrotli1",
+          "version": "1.1.0-2+deb13u1"
+        },
+        {
+          "key": "libcairo2_1.18.4-1-p-b1_amd64",
+          "name": "libcairo2",
+          "version": "1.18.4-1+b1"
+        },
+        {
+          "key": "libxrender1_1-0.9.12-1_amd64",
+          "name": "libxrender1",
+          "version": "1:0.9.12-1"
+        },
+        {
+          "key": "libx11-6_2-1.8.12-1_amd64",
+          "name": "libx11-6",
+          "version": "2:1.8.12-1"
+        },
+        {
+          "key": "libx11-data_2-1.8.12-1_amd64",
+          "name": "libx11-data",
+          "version": "2:1.8.12-1"
+        },
+        {
+          "key": "libxcb1_1.17.0-2-p-b1_amd64",
+          "name": "libxcb1",
+          "version": "1.17.0-2+b1"
+        },
+        {
+          "key": "libxdmcp6_1-1.1.5-1_amd64",
+          "name": "libxdmcp6",
+          "version": "1:1.1.5-1"
+        },
+        {
+          "key": "libxau6_1-1.0.11-1_amd64",
+          "name": "libxau6",
+          "version": "1:1.0.11-1"
+        },
+        {
+          "key": "libxext6_2-1.3.4-1-p-b3_amd64",
+          "name": "libxext6",
+          "version": "2:1.3.4-1+b3"
+        },
+        {
+          "key": "libxcb-shm0_1.17.0-2-p-b1_amd64",
+          "name": "libxcb-shm0",
+          "version": "1.17.0-2+b1"
+        },
+        {
+          "key": "libxcb-render0_1.17.0-2-p-b1_amd64",
+          "name": "libxcb-render0",
+          "version": "1.17.0-2+b1"
+        },
+        {
+          "key": "libpixman-1-0_0.44.0-3_amd64",
+          "name": "libpixman-1-0",
+          "version": "0.44.0-3"
+        },
+        {
+          "key": "libfontconfig1_2.15.0-2.3_amd64",
+          "name": "libfontconfig1",
+          "version": "2.15.0-2.3"
+        },
+        {
+          "key": "fontconfig-config_2.15.0-2.3_amd64",
+          "name": "fontconfig-config",
+          "version": "2.15.0-2.3"
+        },
+        {
+          "key": "fonts-dejavu-core_2.37-8_amd64",
+          "name": "fonts-dejavu-core",
+          "version": "2.37-8"
+        },
+        {
+          "key": "fonts-dejavu-mono_2.37-8_amd64",
+          "name": "fonts-dejavu-mono",
+          "version": "2.37-8"
+        },
+        {
+          "key": "debconf_1.5.91_amd64",
+          "name": "debconf",
+          "version": "1.5.91"
+        },
+        {
+          "key": "libexpat1_2.9.0-1_deb13u1_amd64",
+          "name": "libexpat1",
+          "version": "2.9.0-1~deb13u1"
+        },
+        {
+          "key": "libpoppler147_25.03.0-5-p-deb13u4_amd64",
+          "name": "libpoppler147",
+          "version": "25.03.0-5+deb13u4"
+        },
+        {
+          "key": "libtiff6_4.7.0-3-p-deb13u3_amd64",
+          "name": "libtiff6",
+          "version": "4.7.0-3+deb13u3"
+        },
+        {
+          "key": "libzstd1_1.5.7-p-dfsg-1_amd64",
+          "name": "libzstd1",
+          "version": "1.5.7+dfsg-1"
+        },
+        {
+          "key": "libwebp7_1.5.0-0.1_amd64",
+          "name": "libwebp7",
+          "version": "1.5.0-0.1"
+        },
+        {
+          "key": "libsharpyuv0_1.5.0-0.1_amd64",
+          "name": "libsharpyuv0",
+          "version": "1.5.0-0.1"
+        },
+        {
+          "key": "liblzma5_5.8.1-1-p-deb13u2_amd64",
+          "name": "liblzma5",
+          "version": "5.8.1-1+deb13u2"
+        },
+        {
+          "key": "liblerc4_4.0.0-p-ds-5_amd64",
+          "name": "liblerc4",
+          "version": "4.0.0+ds-5"
+        },
+        {
+          "key": "libjpeg62-turbo_1-2.1.5-4_amd64",
+          "name": "libjpeg62-turbo",
+          "version": "1:2.1.5-4"
+        },
+        {
+          "key": "libjbig0_2.1-6.1-p-b2_amd64",
+          "name": "libjbig0",
+          "version": "2.1-6.1+b2"
+        },
+        {
+          "key": "libdeflate0_1.23-2_amd64",
+          "name": "libdeflate0",
+          "version": "1.23-2"
+        },
+        {
+          "key": "libopenjp2-7_2.5.3-2.1_deb13u2_amd64",
+          "name": "libopenjp2-7",
+          "version": "2.5.3-2.1~deb13u2"
+        },
+        {
+          "key": "libnss3_2-3.110-1-p-deb13u5_amd64",
+          "name": "libnss3",
+          "version": "2:3.110-1+deb13u5"
+        },
+        {
+          "key": "libsqlite3-0_3.46.1-7-p-deb13u2_amd64",
+          "name": "libsqlite3-0",
+          "version": "3.46.1-7+deb13u2"
+        },
+        {
+          "key": "libnspr4_2-4.36-1_amd64",
+          "name": "libnspr4",
+          "version": "2:4.36-1"
+        },
+        {
+          "key": "liblcms2-2_2.16-2-p-deb13u2_amd64",
+          "name": "liblcms2-2",
+          "version": "2.16-2+deb13u2"
+        },
+        {
+          "key": "libgpgmepp6t64_1.24.2-3_amd64",
+          "name": "libgpgmepp6t64",
+          "version": "1.24.2-3"
+        },
+        {
+          "key": "libgpgme11t64_1.24.2-3_amd64",
+          "name": "libgpgme11t64",
+          "version": "1.24.2-3"
+        },
+        {
+          "key": "libgpg-error0_1.51-4_amd64",
+          "name": "libgpg-error0",
+          "version": "1.51-4"
+        },
+        {
+          "key": "libassuan9_3.0.2-2_amd64",
+          "name": "libassuan9",
+          "version": "3.0.2-2"
+        },
+        {
+          "key": "gnupg_2.4.7-21-p-deb13u1_amd64",
+          "name": "gnupg",
+          "version": "2.4.7-21+deb13u1"
+        },
+        {
+          "key": "gpgsm_2.4.7-21-p-deb13u1-p-b5_amd64",
+          "name": "gpgsm",
+          "version": "2.4.7-21+deb13u1+b5"
+        },
+        {
+          "key": "libreadline8t64_8.2-6_amd64",
+          "name": "libreadline8t64",
+          "version": "8.2-6"
+        },
+        {
+          "key": "libtinfo6_6.5-p-20250216-2_amd64",
+          "name": "libtinfo6",
+          "version": "6.5+20250216-2"
+        },
+        {
+          "key": "readline-common_8.2-6_amd64",
+          "name": "readline-common",
+          "version": "8.2-6"
+        },
+        {
+          "key": "libnpth0t64_1.8-3_amd64",
+          "name": "libnpth0t64",
+          "version": "1.8-3"
+        },
+        {
+          "key": "libksba8_1.6.7-2-p-b1_amd64",
+          "name": "libksba8",
+          "version": "1.6.7-2+b1"
+        },
+        {
+          "key": "libgcrypt20_1.11.0-7-p-deb13u1_amd64",
+          "name": "libgcrypt20",
+          "version": "1.11.0-7+deb13u1"
+        },
+        {
+          "key": "gpgconf_2.4.7-21-p-deb13u1-p-b5_amd64",
+          "name": "gpgconf",
+          "version": "2.4.7-21+deb13u1+b5"
+        },
+        {
+          "key": "gpg-agent_2.4.7-21-p-deb13u1-p-b5_amd64",
+          "name": "gpg-agent",
+          "version": "2.4.7-21+deb13u1+b5"
+        },
+        {
+          "key": "init-system-helpers_1.69_deb13u1_amd64",
+          "name": "init-system-helpers",
+          "version": "1.69~deb13u1"
+        },
+        {
+          "key": "pinentry-curses_1.3.1-2_amd64",
+          "name": "pinentry-curses",
+          "version": "1.3.1-2"
+        },
+        {
+          "key": "libncursesw6_6.5-p-20250216-2_amd64",
+          "name": "libncursesw6",
+          "version": "6.5+20250216-2"
+        },
+        {
+          "key": "gpg_2.4.7-21-p-deb13u1-p-b5_amd64",
+          "name": "gpg",
+          "version": "2.4.7-21+deb13u1+b5"
+        },
+        {
+          "key": "gpg-from-sq_0.13.1-3_amd64",
+          "name": "gpg-from-sq",
+          "version": "0.13.1-3"
+        },
+        {
+          "key": "gpg-sq_0.13.1-3-p-b2_amd64",
+          "name": "gpg-sq",
+          "version": "0.13.1-3+b2"
+        },
+        {
+          "key": "libssl3t64_3.5.7-1_deb13u3_amd64",
+          "name": "libssl3t64",
+          "version": "3.5.7-1~deb13u3"
+        },
+        {
+          "key": "openssl-provider-legacy_3.5.7-1_deb13u3_amd64",
+          "name": "openssl-provider-legacy",
+          "version": "3.5.7-1~deb13u3"
+        },
+        {
+          "key": "libnettle8t64_3.10.1-1_amd64",
+          "name": "libnettle8t64",
+          "version": "3.10.1-1"
+        },
+        {
+          "key": "libhogweed6t64_3.10.1-1_amd64",
+          "name": "libhogweed6t64",
+          "version": "3.10.1-1"
+        },
+        {
+          "key": "libgmp10_2-6.3.0-p-dfsg-3_amd64",
+          "name": "libgmp10",
+          "version": "2:6.3.0+dfsg-3"
+        },
+        {
+          "key": "gnupg-l10n_2.4.7-21-p-deb13u1_amd64",
+          "name": "gnupg-l10n",
+          "version": "2.4.7-21+deb13u1"
+        },
+        {
+          "key": "dirmngr_2.4.7-21-p-deb13u1-p-b5_amd64",
+          "name": "dirmngr",
+          "version": "2.4.7-21+deb13u1+b5"
+        },
+        {
+          "key": "libldap2_2.6.10-p-dfsg-1_amd64",
+          "name": "libldap2",
+          "version": "2.6.10+dfsg-1"
+        },
+        {
+          "key": "libsasl2-2_2.1.28-p-dfsg1-9_amd64",
+          "name": "libsasl2-2",
+          "version": "2.1.28+dfsg1-9"
+        },
+        {
+          "key": "libsasl2-modules-db_2.1.28-p-dfsg1-9_amd64",
+          "name": "libsasl2-modules-db",
+          "version": "2.1.28+dfsg1-9"
+        },
+        {
+          "key": "libdb5.3t64_5.3.28-p-dfsg2-9_amd64",
+          "name": "libdb5.3t64",
+          "version": "5.3.28+dfsg2-9"
+        },
+        {
+          "key": "libgnutls30t64_3.8.9-3-p-deb13u4_amd64",
+          "name": "libgnutls30t64",
+          "version": "3.8.9-3+deb13u4"
+        },
+        {
+          "key": "libunistring5_1.3-2_amd64",
+          "name": "libunistring5",
+          "version": "1.3-2"
+        },
+        {
+          "key": "libtasn1-6_4.20.0-2-p-deb13u1_amd64",
+          "name": "libtasn1-6",
+          "version": "4.20.0-2+deb13u1"
+        },
+        {
+          "key": "libp11-kit0_0.25.5-3_amd64",
+          "name": "libp11-kit0",
+          "version": "0.25.5-3"
+        },
+        {
+          "key": "libidn2-0_2.3.8-2_amd64",
+          "name": "libidn2-0",
+          "version": "2.3.8-2"
+        },
+        {
+          "key": "adduser_3.152_amd64",
+          "name": "adduser",
+          "version": "3.152"
+        },
+        {
+          "key": "passwd_1-4.17.4-2_amd64",
+          "name": "passwd",
+          "version": "1:4.17.4-2"
+        },
+        {
+          "key": "libsemanage2_3.8.1-1_amd64",
+          "name": "libsemanage2",
+          "version": "3.8.1-1"
+        },
+        {
+          "key": "libsepol2_3.8.1-1_amd64",
+          "name": "libsepol2",
+          "version": "3.8.1-1"
+        },
+        {
+          "key": "libaudit1_1-4.0.2-2-p-deb13u1_amd64",
+          "name": "libaudit1",
+          "version": "1:4.0.2-2+deb13u1"
+        },
+        {
+          "key": "libcap-ng0_0.8.5-4-p-b1_amd64",
+          "name": "libcap-ng0",
+          "version": "0.8.5-4+b1"
+        },
+        {
+          "key": "libaudit-common_1-4.0.2-2-p-deb13u1_amd64",
+          "name": "libaudit-common",
+          "version": "1:4.0.2-2+deb13u1"
+        },
+        {
+          "key": "libsemanage-common_3.8.1-1_amd64",
+          "name": "libsemanage-common",
+          "version": "3.8.1-1"
+        },
+        {
+          "key": "libpam0g_1.7.0-5_amd64",
+          "name": "libpam0g",
+          "version": "1.7.0-5"
+        },
+        {
+          "key": "libcrypt1_1-4.4.38-1_amd64",
+          "name": "libcrypt1",
+          "version": "1:4.4.38-1"
+        },
+        {
+          "key": "libbsd0_0.12.2-2_amd64",
+          "name": "libbsd0",
+          "version": "0.12.2-2"
+        },
+        {
+          "key": "libmd0_1.1.0-2-p-b1_amd64",
+          "name": "libmd0",
+          "version": "1.1.0-2+b1"
+        },
+        {
+          "key": "libattr1_1-2.5.2-3_amd64",
+          "name": "libattr1",
+          "version": "1:2.5.2-3"
+        },
+        {
+          "key": "libacl1_2.3.2-2-p-b1_amd64",
+          "name": "libacl1",
+          "version": "2.3.2-2+b1"
+        },
+        {
+          "key": "login.defs_1-4.17.4-2_amd64",
+          "name": "login.defs",
+          "version": "1:4.17.4-2"
+        },
+        {
+          "key": "libpam-modules_1.7.0-5_amd64",
+          "name": "libpam-modules",
+          "version": "1.7.0-5"
+        },
+        {
+          "key": "libpam-modules-bin_1.7.0-5_amd64",
+          "name": "libpam-modules-bin",
+          "version": "1.7.0-5"
+        },
+        {
+          "key": "libsystemd0_257.13-1_deb13u1_amd64",
+          "name": "libsystemd0",
+          "version": "257.13-1~deb13u1"
+        },
+        {
+          "key": "libcap2_1-2.75-10-p-deb13u1-p-b3_amd64",
+          "name": "libcap2",
+          "version": "1:2.75-10+deb13u1+b3"
+        },
+        {
+          "key": "base-passwd_3.6.7_amd64",
+          "name": "base-passwd",
+          "version": "3.6.7"
+        },
+        {
+          "key": "libdebconfclient0_0.280_amd64",
+          "name": "libdebconfclient0",
+          "version": "0.280"
+        },
+        {
+          "key": "libcurl3t64-gnutls_8.14.1-2-p-deb13u7_amd64",
+          "name": "libcurl3t64-gnutls",
+          "version": "8.14.1-2+deb13u7"
+        },
+        {
+          "key": "libssh2-1t64_1.11.1-1-p-deb13u2_amd64",
+          "name": "libssh2-1t64",
+          "version": "1.11.1-1+deb13u2"
+        },
+        {
+          "key": "librtmp1_2.4-p-20151223.gitfa8646d.1-2-p-b5_amd64",
+          "name": "librtmp1",
+          "version": "2.4+20151223.gitfa8646d.1-2+b5"
+        },
+        {
+          "key": "libpsl5t64_0.21.2-1.1-p-b1_amd64",
+          "name": "libpsl5t64",
+          "version": "0.21.2-1.1+b1"
+        },
+        {
+          "key": "libngtcp2-crypto-gnutls8_1.11.0-1-p-deb13u1_amd64",
+          "name": "libngtcp2-crypto-gnutls8",
+          "version": "1.11.0-1+deb13u1"
+        },
+        {
+          "key": "libngtcp2-16_1.11.0-1-p-deb13u1_amd64",
+          "name": "libngtcp2-16",
+          "version": "1.11.0-1+deb13u1"
+        },
+        {
+          "key": "libnghttp3-9_1.8.0-1_amd64",
+          "name": "libnghttp3-9",
+          "version": "1.8.0-1"
+        },
+        {
+          "key": "libnghttp2-14_1.64.0-1.1-p-deb13u1_amd64",
+          "name": "libnghttp2-14",
+          "version": "1.64.0-1.1+deb13u1"
+        },
+        {
+          "key": "libgssapi-krb5-2_1.21.3-5-p-deb13u1_amd64",
+          "name": "libgssapi-krb5-2",
+          "version": "1.21.3-5+deb13u1"
+        },
+        {
+          "key": "libkrb5support0_1.21.3-5-p-deb13u1_amd64",
+          "name": "libkrb5support0",
+          "version": "1.21.3-5+deb13u1"
+        },
+        {
+          "key": "libk5crypto3_1.21.3-5-p-deb13u1_amd64",
+          "name": "libk5crypto3",
+          "version": "1.21.3-5+deb13u1"
+        },
+        {
+          "key": "libcom-err2_1.47.2-3-p-b12_amd64",
+          "name": "libcom-err2",
+          "version": "1.47.2-3+b12"
+        },
+        {
+          "key": "libkrb5-3_1.21.3-5-p-deb13u1_amd64",
+          "name": "libkrb5-3",
+          "version": "1.21.3-5+deb13u1"
+        },
+        {
+          "key": "libkeyutils1_1.6.3-6_amd64",
+          "name": "libkeyutils1",
+          "version": "1.6.3-6"
+        }
+      ],
+      "key": "libpoppler-glib8t64_25.03.0-5-p-deb13u4_amd64",
+      "name": "libpoppler-glib8t64",
+      "sha256": "bbd83b923c33a51d3c21233e05d8eecdc1d6df8df96811470363beb3ccbb8ee0",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/p/poppler/libpoppler-glib8t64_25.03.0-5+deb13u4_amd64.deb"
+      ],
+      "version": "25.03.0-5+deb13u4"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "libglib2.0-0t64_2.84.4-3_deb13u5_amd64",
+      "name": "libglib2.0-0t64",
+      "sha256": "e2baf92c57d1db1753e5781a61450d9a01e7833c7bd2dfe87776a6811c11ecc2",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/g/glib2.0/libglib2.0-0t64_2.84.4-3~deb13u5_amd64.deb"
+      ],
+      "version": "2.84.4-3~deb13u5"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "libmount1_2.41.5-0-p-deb13u1_amd64",
+      "name": "libmount1",
+      "sha256": "6d00f45f2e80e078e906e3eedecd3ba6913e39fef49bff361ee583f17f00ec05",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian-security/20261112T000000Z/pool/updates/main/u/util-linux/libmount1_2.41.5-0+deb13u1_amd64.deb"
+      ],
+      "version": "2.41.5-0+deb13u1"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "libblkid1_2.41.5-0-p-deb13u1_amd64",
+      "name": "libblkid1",
+      "sha256": "81535f3c2c0efc732965907c8749103a0a26377c761622c9ce39b4c92dcde52f",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian-security/20261112T000000Z/pool/updates/main/u/util-linux/libblkid1_2.41.5-0+deb13u1_amd64.deb"
+      ],
+      "version": "2.41.5-0+deb13u1"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "libcairo2_1.18.4-1-p-b1_amd64",
+      "name": "libcairo2",
+      "sha256": "01390b049661e4cc8bd39cef78b41c2587d4035619d3b00d6c7846f43d80bbba",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/c/cairo/libcairo2_1.18.4-1+b1_amd64.deb"
+      ],
+      "version": "1.18.4-1+b1"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "libxrender1_1-0.9.12-1_amd64",
+      "name": "libxrender1",
+      "sha256": "9d042dfd5e613be1e02e6ddd0c5c4adef19c5eb08f6db838c2eba672c496dca4",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libx/libxrender/libxrender1_0.9.12-1_amd64.deb"
+      ],
+      "version": "1:0.9.12-1"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "libx11-6_2-1.8.12-1_amd64",
+      "name": "libx11-6",
+      "sha256": "b5a3fd3bf8c8fd0364bfb9bea00dcba7fc301229bd02dded084632d31f5b0fb3",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libx/libx11/libx11-6_1.8.12-1_amd64.deb"
+      ],
+      "version": "2:1.8.12-1"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "libx11-data_2-1.8.12-1_amd64",
+      "name": "libx11-data",
+      "sha256": "c54f87069888f80ba4da586da6147d74c7598ccdd8b90906dbc4271fa414c738",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libx/libx11/libx11-data_1.8.12-1_all.deb"
+      ],
+      "version": "2:1.8.12-1"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "libxcb1_1.17.0-2-p-b1_amd64",
+      "name": "libxcb1",
+      "sha256": "5c222a72d11b866447da31693254f738430726e3e065a384e82687b2fd2f978b",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libx/libxcb/libxcb1_1.17.0-2+b1_amd64.deb"
+      ],
+      "version": "1.17.0-2+b1"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "libxdmcp6_1-1.1.5-1_amd64",
+      "name": "libxdmcp6",
+      "sha256": "0740dc760916b2008b45417a42a8fd7dd5de370fb57d31373f15034cda8acf0b",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libx/libxdmcp/libxdmcp6_1.1.5-1_amd64.deb"
+      ],
+      "version": "1:1.1.5-1"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "libxau6_1-1.0.11-1_amd64",
+      "name": "libxau6",
+      "sha256": "689a9f0e0ba3e2c65431f864871e303ee904de69dd28abfc462663fae030227f",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libx/libxau/libxau6_1.0.11-1_amd64.deb"
+      ],
+      "version": "1:1.0.11-1"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "libxext6_2-1.3.4-1-p-b3_amd64",
+      "name": "libxext6",
+      "sha256": "fc618ec40465e5ce48622606299cb47833efc3fb235ba15543b81f850722f443",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libx/libxext/libxext6_1.3.4-1+b3_amd64.deb"
+      ],
+      "version": "2:1.3.4-1+b3"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "libxcb-shm0_1.17.0-2-p-b1_amd64",
+      "name": "libxcb-shm0",
+      "sha256": "d1777a813f484e89f3dcaadd1d5f2b1a13e9313b6bf70eded16d8ce743208fef",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libx/libxcb/libxcb-shm0_1.17.0-2+b1_amd64.deb"
+      ],
+      "version": "1.17.0-2+b1"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "libxcb-render0_1.17.0-2-p-b1_amd64",
+      "name": "libxcb-render0",
+      "sha256": "7f6e36978e0f70a590fbad4042a692c70b50ca7cbcdc53fa7e9d9ab87933acc6",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libx/libxcb/libxcb-render0_1.17.0-2+b1_amd64.deb"
+      ],
+      "version": "1.17.0-2+b1"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "libpixman-1-0_0.44.0-3_amd64",
+      "name": "libpixman-1-0",
+      "sha256": "3862c87596f6b4b60fc916395fd69aa10af28a875a8e5c081a8cf30ddd120bd6",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/p/pixman/libpixman-1-0_0.44.0-3_amd64.deb"
+      ],
+      "version": "0.44.0-3"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "gir1.2-glib-2.0_2.84.4-3_deb13u5_amd64",
+      "name": "gir1.2-glib-2.0",
+      "sha256": "90f674a980f28f0062cf7bf74a77a8dce728aa57d0915eb12c9cf6ea85ed774e",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/g/glib2.0/gir1.2-glib-2.0_2.84.4-3~deb13u5_amd64.deb"
+      ],
+      "version": "2.84.4-3~deb13u5"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "gir1.2-freedesktop_1.84.0-1_amd64",
+      "name": "gir1.2-freedesktop",
+      "sha256": "e7f7756ebd3485065a61e1c6bbc756d8f0b4fa16a43730e076145b0f4d3e38a0",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/g/gobject-introspection/gir1.2-freedesktop_1.84.0-1_amd64.deb"
+      ],
+      "version": "1.84.0-1"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "libcairo-gobject2_1.18.4-1-p-b1_amd64",
+      "name": "libcairo-gobject2",
+      "sha256": "4fcd432ebe8f93599bd05426f304e2f70409aad271fc6b4b3a2c6243c99c377c",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/c/cairo/libcairo-gobject2_1.18.4-1+b1_amd64.deb"
+      ],
+      "version": "1.18.4-1+b1"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "gir1.2-glib-2.0-dev_2.84.4-3_deb13u5_amd64",
+      "name": "gir1.2-glib-2.0-dev",
+      "sha256": "3b49adb163111011070d713324c595d854d7b8b367b310ea92d80a5ab71cd663",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/g/glib2.0/gir1.2-glib-2.0-dev_2.84.4-3~deb13u5_amd64.deb"
+      ],
+      "version": "2.84.4-3~deb13u5"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "gir1.2-freedesktop-dev_1.84.0-1_amd64",
+      "name": "gir1.2-freedesktop-dev",
+      "sha256": "268a900e9ac36b0967024e29148c500f276446660696445466fe7176206f2bd8",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/g/gobject-introspection/gir1.2-freedesktop-dev_1.84.0-1_amd64.deb"
+      ],
+      "version": "1.84.0-1"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "libglib2.0-dev_2.84.4-3_deb13u5_amd64",
+      "name": "libglib2.0-dev",
+      "sha256": "ad98b1a769da55a8007ea9953306b0deb6092205d4fac8d915e2bd83d4ecc8a5",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/g/glib2.0/libglib2.0-dev_2.84.4-3~deb13u5_amd64.deb"
+      ],
+      "version": "2.84.4-3~deb13u5"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "libglib2.0-dev-bin_2.84.4-3_deb13u5_amd64",
+      "name": "libglib2.0-dev-bin",
+      "sha256": "d35ef75a4b04ea10081d484e025b0a4fecd0232ffc0e76403bcd249b3b47e643",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/g/glib2.0/libglib2.0-dev-bin_2.84.4-3~deb13u5_amd64.deb"
+      ],
+      "version": "2.84.4-3~deb13u5"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "libgio-2.0-dev-bin_2.84.4-3_deb13u5_amd64",
+      "name": "libgio-2.0-dev-bin",
+      "sha256": "d43dddb9b306cb8427bd383e100b8510da8cfa03b5968624f3787bc66a5a95b8",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/g/glib2.0/libgio-2.0-dev-bin_2.84.4-3~deb13u5_amd64.deb"
+      ],
+      "version": "2.84.4-3~deb13u5"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "python3_3.13.5-1_amd64",
+      "name": "python3",
+      "sha256": "c1388174dc7140e6c19a6dd39f8a0dcb38a835cd66c65644e0dded43d5223cb0",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/p/python3-defaults/python3_3.13.5-1_amd64.deb"
+      ],
+      "version": "3.13.5-1"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "libpython3-stdlib_3.13.5-1_amd64",
+      "name": "libpython3-stdlib",
+      "sha256": "7e142ed64a81ccdd39714f213467bd365736ef341adb2be11be981f638b9175f",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/p/python3-defaults/libpython3-stdlib_3.13.5-1_amd64.deb"
+      ],
+      "version": "3.13.5-1"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "libpython3.13-stdlib_3.13.5-2-p-deb13u5_amd64",
+      "name": "libpython3.13-stdlib",
+      "sha256": "db161322a3481d2c0c3b9a3b9a03c3ab0e2b1718f54b88755fb4a3f939165b84",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/p/python3.13/libpython3.13-stdlib_3.13.5-2+deb13u5_amd64.deb"
+      ],
+      "version": "3.13.5-2+deb13u5"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [
+        {
+          "key": "libc6_2.41-12-p-deb13u4_amd64",
+          "name": "libc6",
+          "version": "2.41-12+deb13u4"
+        },
+        {
+          "key": "libgcc-s1_14.2.0-19_amd64",
+          "name": "libgcc-s1",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "gcc-14-base_14.2.0-19_amd64",
+          "name": "gcc-14-base",
+          "version": "14.2.0-19"
+        }
+      ],
+      "key": "libuuid1_2.41.5-0-p-deb13u1_amd64",
+      "name": "libuuid1",
+      "sha256": "c1bf4c4c3ff48c57fabf93307dfb56996b60cfa33927afc4158b5db36fb2721e",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian-security/20261112T000000Z/pool/updates/main/u/util-linux/libuuid1_2.41.5-0+deb13u1_amd64.deb"
+      ],
+      "version": "2.41.5-0+deb13u1"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "tzdata_2026f-0-p-deb13u1_amd64",
+      "name": "tzdata",
+      "sha256": "2c1c561091402883430d0d47c57a3c0aa00b44afc8a6239265065a87211a5c11",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/t/tzdata/tzdata_2026f-0+deb13u1_all.deb"
+      ],
+      "version": "2026f-0+deb13u1"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "netbase_6.5_amd64",
+      "name": "netbase",
+      "sha256": "76bafa92947ebd37b0a6f9ec6570412041f56edebc1c66d323731216d318471e",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/n/netbase/netbase_6.5_all.deb"
+      ],
+      "version": "6.5"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "media-types_13.0.0_amd64",
+      "name": "media-types",
+      "sha256": "0788e4b0b72db1bcf74a19cb24c3511e7770ad0b341f0f30e361701c3072f53e",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/m/media-types/media-types_13.0.0_all.deb"
+      ],
+      "version": "13.0.0"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "libpython3.13-minimal_3.13.5-2-p-deb13u5_amd64",
+      "name": "libpython3.13-minimal",
+      "sha256": "a4aa6a9a8c77f87bfe545e1d14ec42c001d189ace90e3aa75deec882b39dee49",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/p/python3.13/libpython3.13-minimal_3.13.5-2+deb13u5_amd64.deb"
+      ],
+      "version": "3.13.5-2+deb13u5"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "python3.13_3.13.5-2-p-deb13u5_amd64",
+      "name": "python3.13",
+      "sha256": "460c1fd72845516ac3ce9d1686916f3ab2e4c86f8a9746e14d26243a47e2b98d",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/p/python3.13/python3.13_3.13.5-2+deb13u5_amd64.deb"
+      ],
+      "version": "3.13.5-2+deb13u5"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "python3.13-minimal_3.13.5-2-p-deb13u5_amd64",
+      "name": "python3.13-minimal",
+      "sha256": "c1fda9e7b1bf15b2fa75a238d8a8710e142fe14c722fc650c5fc614f078c9073",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/p/python3.13/python3.13-minimal_3.13.5-2+deb13u5_amd64.deb"
+      ],
+      "version": "3.13.5-2+deb13u5"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "python3-minimal_3.13.5-1_amd64",
+      "name": "python3-minimal",
+      "sha256": "a5d2371bebf3689f676e3f3bae800371bcc4392a8a51269e23d528249b399615",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/p/python3-defaults/python3-minimal_3.13.5-1_amd64.deb"
+      ],
+      "version": "3.13.5-1"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "dpkg_1.22.22_amd64",
+      "name": "dpkg",
+      "sha256": "3e800c6d75e8e709007ed1c356e5fa8509a75c1694fb0a1183709abc9cfdc1f3",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/d/dpkg/dpkg_1.22.22_amd64.deb"
+      ],
+      "version": "1.22.22"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "tar_1.35-p-dfsg-3.1_amd64",
+      "name": "tar",
+      "sha256": "214c02e1aa291076a3147b8a4c4cae02fadf4c67df629186e3e313726faef1de",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/t/tar/tar_1.35+dfsg-3.1_amd64.deb"
+      ],
+      "version": "1.35+dfsg-3.1"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "python3-packaging_25.0-1_amd64",
+      "name": "python3-packaging",
+      "sha256": "d70c8469f6e9c6105e1ebcd3ebdc963f11dadbeddd89d2d1a2a3cb1c97d2ecbc",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/p/python-packaging/python3-packaging_25.0-1_all.deb"
+      ],
+      "version": "25.0-1"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "girepository-tools_2.84.4-3_deb13u5_amd64",
+      "name": "girepository-tools",
+      "sha256": "2498e412b01d5d77049829d525b7ff559fd4be269a59cc4a50479337a50d8619",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/g/glib2.0/girepository-tools_2.84.4-3~deb13u5_amd64.deb"
+      ],
+      "version": "2.84.4-3~deb13u5"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "libgirepository-2.0-0_2.84.4-3_deb13u5_amd64",
+      "name": "libgirepository-2.0-0",
+      "sha256": "c87a2d4dac81be719fb3dc2e3a1d78376151d8c5c34071e08c10304b8d1fd3c3",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/g/glib2.0/libgirepository-2.0-0_2.84.4-3~deb13u5_amd64.deb"
+      ],
+      "version": "2.84.4-3~deb13u5"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "native-architecture_0.2.6_amd64",
+      "name": "native-architecture",
+      "sha256": "cb065efb2dd0ad8de45ace298bdb959e4d66478ca8599312bde4fa543d8b7532",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/a/architecture-properties/native-architecture_0.2.6_all.deb"
+      ],
+      "version": "0.2.6"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "libglib2.0-bin_2.84.4-3_deb13u5_amd64",
+      "name": "libglib2.0-bin",
+      "sha256": "733e0bbb4aaa7846a23a02cc3f6af71b41cdfcc833538aae0c35eb2c1160c15a",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/g/glib2.0/libglib2.0-bin_2.84.4-3~deb13u5_amd64.deb"
+      ],
+      "version": "2.84.4-3~deb13u5"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "libelf1t64_0.192-4_amd64",
+      "name": "libelf1t64",
+      "sha256": "94497b7e17b6f574a0605b380d454e20d3f01a9c63b70c2a2263f679d30053e1",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/e/elfutils/libelf1t64_0.192-4_amd64.deb"
+      ],
+      "version": "0.192-4"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "libglib2.0-data_2.84.4-3_deb13u5_amd64",
+      "name": "libglib2.0-data",
+      "sha256": "11c671d0a21dd99215bc62fc0219a1fcbb1482f36329ab6b85732e09ddff9e1c",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/g/glib2.0/libglib2.0-data_2.84.4-3~deb13u5_all.deb"
+      ],
+      "version": "2.84.4-3~deb13u5"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "libgio-2.0-dev_2.84.4-3_deb13u5_amd64",
+      "name": "libgio-2.0-dev",
+      "sha256": "a9bbd748ddd40a08b336e8d6b1755e698957ac640d081ddc4c330b716c6b89c3",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/g/glib2.0/libgio-2.0-dev_2.84.4-3~deb13u5_amd64.deb"
+      ],
+      "version": "2.84.4-3~deb13u5"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "libsysprof-capture-4-dev_48.0-2_amd64",
+      "name": "libsysprof-capture-4-dev",
+      "sha256": "3cb76e124187700f5977a0acb914b3f82b2bd28105fce6f1cf2a34497b234af2",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/s/sysprof/libsysprof-capture-4-dev_48.0-2_amd64.deb"
+      ],
+      "version": "48.0-2"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [
+        {
+          "key": "libpcre2-dev_10.46-1_deb13u3_amd64",
+          "name": "libpcre2-dev",
+          "version": "10.46-1~deb13u3"
+        },
+        {
+          "key": "libpcre2-posix3_10.46-1_deb13u3_amd64",
+          "name": "libpcre2-posix3",
+          "version": "10.46-1~deb13u3"
+        },
+        {
+          "key": "libpcre2-8-0_10.46-1_deb13u3_amd64",
+          "name": "libpcre2-8-0",
+          "version": "10.46-1~deb13u3"
+        },
+        {
+          "key": "libc6_2.41-12-p-deb13u4_amd64",
+          "name": "libc6",
+          "version": "2.41-12+deb13u4"
+        },
+        {
+          "key": "libgcc-s1_14.2.0-19_amd64",
+          "name": "libgcc-s1",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "gcc-14-base_14.2.0-19_amd64",
+          "name": "gcc-14-base",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "libpcre2-32-0_10.46-1_deb13u3_amd64",
+          "name": "libpcre2-32-0",
+          "version": "10.46-1~deb13u3"
+        },
+        {
+          "key": "libpcre2-16-0_10.46-1_deb13u3_amd64",
+          "name": "libpcre2-16-0",
+          "version": "10.46-1~deb13u3"
+        },
+        {
+          "key": "libc6-dev_2.41-12-p-deb13u4_amd64",
+          "name": "libc6-dev",
+          "version": "2.41-12+deb13u4"
+        },
+        {
+          "key": "rpcsvc-proto_1.4.3-1_amd64",
+          "name": "rpcsvc-proto",
+          "version": "1.4.3-1"
+        },
+        {
+          "key": "libcrypt-dev_1-4.4.38-1_amd64",
+          "name": "libcrypt-dev",
+          "version": "1:4.4.38-1"
+        },
+        {
+          "key": "libcrypt1_1-4.4.38-1_amd64",
+          "name": "libcrypt1",
+          "version": "1:4.4.38-1"
+        },
+        {
+          "key": "linux-libc-dev_6.12.116-1_amd64",
+          "name": "linux-libc-dev",
+          "version": "6.12.116-1"
+        },
+        {
+          "key": "libc-dev-bin_2.41-12-p-deb13u4_amd64",
+          "name": "libc-dev-bin",
+          "version": "2.41-12+deb13u4"
+        },
+        {
+          "key": "libsepol-dev_3.8.1-1_amd64",
+          "name": "libsepol-dev",
+          "version": "3.8.1-1"
+        },
+        {
+          "key": "libsepol2_3.8.1-1_amd64",
+          "name": "libsepol2",
+          "version": "3.8.1-1"
+        },
+        {
+          "key": "libselinux1_3.8.1-1_amd64",
+          "name": "libselinux1",
+          "version": "3.8.1-1"
+        }
+      ],
+      "key": "libselinux1-dev_3.8.1-1_amd64",
+      "name": "libselinux1-dev",
+      "sha256": "0107595c65dd5cfe7ce3643d400e7b2be2c2528bcd110ad5af8605711a858921",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libs/libselinux/libselinux1-dev_3.8.1-1_amd64.deb"
+      ],
+      "version": "3.8.1-1"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "libsepol-dev_3.8.1-1_amd64",
+      "name": "libsepol-dev",
+      "sha256": "c085881d0546f6d539909f5710d7a3243aeb24338f6dc455b0ef6199f45bd753",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libs/libsepol/libsepol-dev_3.8.1-1_amd64.deb"
+      ],
+      "version": "3.8.1-1"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "libmount-dev_2.41.5-0-p-deb13u1_amd64",
+      "name": "libmount-dev",
+      "sha256": "2bef03b918e927648c6552143e17e82aa7ed2a4ce180fabd07a7d1cac7ff8686",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian-security/20261112T000000Z/pool/updates/main/u/util-linux/libmount-dev_2.41.5-0+deb13u1_amd64.deb"
+      ],
+      "version": "2.41.5-0+deb13u1"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "libblkid-dev_2.41.5-0-p-deb13u1_amd64",
+      "name": "libblkid-dev",
+      "sha256": "775bc91f7a265d21cdfc6b710813017b2366e5c5bb665cd2e6979af5dd8a03a8",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian-security/20261112T000000Z/pool/updates/main/u/util-linux/libblkid-dev_2.41.5-0+deb13u1_amd64.deb"
+      ],
+      "version": "2.41.5-0+deb13u1"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [
+        {
+          "key": "libuuid1_2.41.5-0-p-deb13u1_amd64",
+          "name": "libuuid1",
+          "version": "2.41.5-0+deb13u1"
+        },
+        {
+          "key": "libc6_2.41-12-p-deb13u4_amd64",
+          "name": "libc6",
+          "version": "2.41-12+deb13u4"
+        },
+        {
+          "key": "libgcc-s1_14.2.0-19_amd64",
+          "name": "libgcc-s1",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "gcc-14-base_14.2.0-19_amd64",
+          "name": "gcc-14-base",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "libc6-dev_2.41-12-p-deb13u4_amd64",
+          "name": "libc6-dev",
+          "version": "2.41-12+deb13u4"
+        },
+        {
+          "key": "rpcsvc-proto_1.4.3-1_amd64",
+          "name": "rpcsvc-proto",
+          "version": "1.4.3-1"
+        },
+        {
+          "key": "libcrypt-dev_1-4.4.38-1_amd64",
+          "name": "libcrypt-dev",
+          "version": "1:4.4.38-1"
+        },
+        {
+          "key": "libcrypt1_1-4.4.38-1_amd64",
+          "name": "libcrypt1",
+          "version": "1:4.4.38-1"
+        },
+        {
+          "key": "linux-libc-dev_6.12.116-1_amd64",
+          "name": "linux-libc-dev",
+          "version": "6.12.116-1"
+        },
+        {
+          "key": "libc-dev-bin_2.41-12-p-deb13u4_amd64",
+          "name": "libc-dev-bin",
+          "version": "2.41-12+deb13u4"
+        }
+      ],
+      "key": "uuid-dev_2.41.5-0-p-deb13u1_amd64",
+      "name": "uuid-dev",
+      "sha256": "cb7d7db20e5d91193c2c6629a3f4aa917e3bc558c72b7f2db7203bcfa9a3ba1b",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian-security/20261112T000000Z/pool/updates/main/u/util-linux/uuid-dev_2.41.5-0+deb13u1_amd64.deb"
+      ],
+      "version": "2.41.5-0+deb13u1"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "libffi-dev_3.4.8-2_amd64",
+      "name": "libffi-dev",
+      "sha256": "76b2b80193a656733e1408ebec5371334be5fd48eb5f50ab99d6baf6081d0f1b",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libf/libffi/libffi-dev_3.4.8-2_amd64.deb"
+      ],
+      "version": "3.4.8-2"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "libcairo2-dev_1.18.4-1-p-b1_amd64",
+      "name": "libcairo2-dev",
+      "sha256": "50bb7f5dbe565caf754dc65c5b9de3d63b2458b4388544ea30b328eae5290d8d",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/c/cairo/libcairo2-dev_1.18.4-1+b1_amd64.deb"
+      ],
+      "version": "1.18.4-1+b1"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "libxrender-dev_1-0.9.12-1_amd64",
+      "name": "libxrender-dev",
+      "sha256": "55121741c44e03cbeb03dabb5721ded1341c987f055d7cae991de7431c9edfa6",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libx/libxrender/libxrender-dev_0.9.12-1_amd64.deb"
+      ],
+      "version": "1:0.9.12-1"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "x11proto-dev_2024.1-1_amd64",
+      "name": "x11proto-dev",
+      "sha256": "6a6764500eb8171d3cd6d793c09902974f8ea87bd20c68d9eac5f1eeaf3fc407",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/x/xorgproto/x11proto-dev_2024.1-1_all.deb"
+      ],
+      "version": "2024.1-1"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "xorg-sgml-doctools_1-1.11-1.1_amd64",
+      "name": "xorg-sgml-doctools",
+      "sha256": "168345058319094e475a87ace66f5fb6ae802109650ea8434d672117982b5d0a",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/x/xorg-sgml-doctools/xorg-sgml-doctools_1.11-1.1_all.deb"
+      ],
+      "version": "1:1.11-1.1"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "libx11-dev_2-1.8.12-1_amd64",
+      "name": "libx11-dev",
+      "sha256": "530de60c9c6dadd997ae7d74eca2a41b25e849373a5ad5dcdb619aa05713d6e0",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libx/libx11/libx11-dev_1.8.12-1_amd64.deb"
+      ],
+      "version": "2:1.8.12-1"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "libxcb1-dev_1.17.0-2-p-b1_amd64",
+      "name": "libxcb1-dev",
+      "sha256": "669949f8d5dff76616630d839b9047b76af553c62c376458094bd759f8fdb903",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libx/libxcb/libxcb1-dev_1.17.0-2+b1_amd64.deb"
+      ],
+      "version": "1.17.0-2+b1"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "libxdmcp-dev_1-1.1.5-1_amd64",
+      "name": "libxdmcp-dev",
+      "sha256": "bc845297d20cf63388c6b248d9ee169a3890347cb1c29bcd9f771684bf17b528",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libx/libxdmcp/libxdmcp-dev_1.1.5-1_amd64.deb"
+      ],
+      "version": "1:1.1.5-1"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "libxau-dev_1-1.0.11-1_amd64",
+      "name": "libxau-dev",
+      "sha256": "1e29410af794a3d3790aab9fa0c1b0ec9324697502e982fce4dcdd4610ce3e8a",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libx/libxau/libxau-dev_1.0.11-1_amd64.deb"
+      ],
+      "version": "1:1.0.11-1"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "xtrans-dev_1.4.0-1_amd64",
+      "name": "xtrans-dev",
+      "sha256": "9ce1af9464faee0c679348dd11cdf63934c12e734a64e0903692b0cb5af38e06",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/x/xtrans/xtrans-dev_1.4.0-1_all.deb"
+      ],
+      "version": "1.4.0-1"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "libxext-dev_2-1.3.4-1-p-b3_amd64",
+      "name": "libxext-dev",
+      "sha256": "e6bd898976d762a6955ec465870e7f12a3b149f4c5b231b0687e293ed5726532",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libx/libxext/libxext-dev_1.3.4-1+b3_amd64.deb"
+      ],
+      "version": "2:1.3.4-1+b3"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "libxcb-shm0-dev_1.17.0-2-p-b1_amd64",
+      "name": "libxcb-shm0-dev",
+      "sha256": "f8f9d2817695fdc74e3a2582c0c2d7d571e44f379ac30926438fae6b9760736d",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libx/libxcb/libxcb-shm0-dev_1.17.0-2+b1_amd64.deb"
+      ],
+      "version": "1.17.0-2+b1"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "libxcb-render0-dev_1.17.0-2-p-b1_amd64",
+      "name": "libxcb-render0-dev",
+      "sha256": "cf76ecebf0dc0adc5f24bcd024e6eda69afe0c89fd38953c5ad363416fe03add",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libx/libxcb/libxcb-render0-dev_1.17.0-2+b1_amd64.deb"
+      ],
+      "version": "1.17.0-2+b1"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "libsm-dev_2-1.2.6-1_amd64",
+      "name": "libsm-dev",
+      "sha256": "22c83f0579dac10ff4583c31d0997097cfb4bc3ea8682eb75dafe35ae8251aea",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libs/libsm/libsm-dev_1.2.6-1_amd64.deb"
+      ],
+      "version": "2:1.2.6-1"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "libice-dev_2-1.1.1-1_amd64",
+      "name": "libice-dev",
+      "sha256": "cd4dceeb1afbb75c00df04be44ff117da8861a4c8e6ab45126baf3a78ebf1a24",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libi/libice/libice-dev_1.1.1-1_amd64.deb"
+      ],
+      "version": "2:1.1.1-1"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "libice6_2-1.1.1-1_amd64",
+      "name": "libice6",
+      "sha256": "38185997162793b5dfb768644badc57852879784a2f9d83c6c4e47efa5e36698",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libi/libice/libice6_1.1.1-1_amd64.deb"
+      ],
+      "version": "2:1.1.1-1"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "x11-common_1-7.7-p-24-p-deb13u1_amd64",
+      "name": "x11-common",
+      "sha256": "57a981938506b26dc552f19cafeaa8c04e9b59dc7508509151f8507a9d4e5f24",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/x/xorg/x11-common_7.7+24+deb13u1_all.deb"
+      ],
+      "version": "1:7.7+24+deb13u1"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "sysvinit-utils_3.14-4_amd64",
+      "name": "sysvinit-utils",
+      "sha256": "c7e957360dff89675b491e501b00047cf750695178cabab167c92fc260d358ec",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/s/sysvinit/sysvinit-utils_3.14-4_amd64.deb"
+      ],
+      "version": "3.14-4"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "libsm6_2-1.2.6-1_amd64",
+      "name": "libsm6",
+      "sha256": "03038b3002e6f44322554e335d60d8ff87acfcf2e21c904b6866610a9913ee00",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libs/libsm/libsm6_1.2.6-1_amd64.deb"
+      ],
+      "version": "2:1.2.6-1"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "libpixman-1-dev_0.44.0-3_amd64",
+      "name": "libpixman-1-dev",
+      "sha256": "091478a78864d25257788473a36b9545ae2e0bc3f621bad3c229090b54b67e1e",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/p/pixman/libpixman-1-dev_0.44.0-3_amd64.deb"
+      ],
+      "version": "0.44.0-3"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "libfreetype-dev_2.13.3-p-dfsg-1-p-deb13u1_amd64",
+      "name": "libfreetype-dev",
+      "sha256": "f58107859d9fa44206e64cf35bdbd4febdec66a33e456ce2e5e3712f01b6c895",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian-security/20261112T000000Z/pool/updates/main/f/freetype/libfreetype-dev_2.13.3+dfsg-1+deb13u1_amd64.deb"
+      ],
+      "version": "2.13.3+dfsg-1+deb13u1"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "libbz2-dev_1.0.8-6_amd64",
+      "name": "libbz2-dev",
+      "sha256": "b395471bf69087a18a6baa04d68a9d50497b20f8a2602d9729c7069f820bbe6b",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/b/bzip2/libbz2-dev_1.0.8-6_amd64.deb"
+      ],
+      "version": "1.0.8-6"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "libfontconfig-dev_2.15.0-2.3_amd64",
+      "name": "libfontconfig-dev",
+      "sha256": "e7c533d87da316da3b127d136c0d1f0238a936c4b0797cb5ab67ebac3cf7151e",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/f/fontconfig/libfontconfig-dev_2.15.0-2.3_amd64.deb"
+      ],
+      "version": "2.15.0-2.3"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "libcairo-script-interpreter2_1.18.4-1-p-b1_amd64",
+      "name": "libcairo-script-interpreter2",
+      "sha256": "52b45eb6e49c53c0a35ef45555a9457b094482eafef27d27cd777b916a2f06de",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/c/cairo/libcairo-script-interpreter2_1.18.4-1+b1_amd64.deb"
+      ],
+      "version": "1.18.4-1+b1"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "liblzo2-2_2.10-3-p-b1_amd64",
+      "name": "liblzo2-2",
+      "sha256": "f3032201fe2928a87e13f05ce256ff3ac2a7860c7e594dc51ae6d7348a4466ce",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/l/lzo2/liblzo2-2_2.10-3+b1_amd64.deb"
+      ],
+      "version": "2.10-3+b1"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [
+        {
           "key": "libprotobuf-c1_1.5.1-1_amd64",
           "name": "libprotobuf-c1",
           "version": "1.5.1-1"
@@ -11512,196 +14099,6 @@
         "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/p/python3.13/libpython3.13_3.13.5-2+deb13u5_amd64.deb"
       ],
       "version": "3.13.5-2+deb13u5"
-    },
-    {
-      "arch": "amd64",
-      "dependencies": [],
-      "key": "libpython3.13-stdlib_3.13.5-2-p-deb13u5_amd64",
-      "name": "libpython3.13-stdlib",
-      "sha256": "db161322a3481d2c0c3b9a3b9a03c3ab0e2b1718f54b88755fb4a3f939165b84",
-      "urls": [
-        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/p/python3.13/libpython3.13-stdlib_3.13.5-2+deb13u5_amd64.deb"
-      ],
-      "version": "3.13.5-2+deb13u5"
-    },
-    {
-      "arch": "amd64",
-      "dependencies": [
-        {
-          "key": "libc6_2.41-12-p-deb13u4_amd64",
-          "name": "libc6",
-          "version": "2.41-12+deb13u4"
-        },
-        {
-          "key": "libgcc-s1_14.2.0-19_amd64",
-          "name": "libgcc-s1",
-          "version": "14.2.0-19"
-        },
-        {
-          "key": "gcc-14-base_14.2.0-19_amd64",
-          "name": "gcc-14-base",
-          "version": "14.2.0-19"
-        }
-      ],
-      "key": "libuuid1_2.41.5-0-p-deb13u1_amd64",
-      "name": "libuuid1",
-      "sha256": "c1bf4c4c3ff48c57fabf93307dfb56996b60cfa33927afc4158b5db36fb2721e",
-      "urls": [
-        "https://snapshot-cloudflare.debian.org/archive/debian-security/20261112T000000Z/pool/updates/main/u/util-linux/libuuid1_2.41.5-0+deb13u1_amd64.deb"
-      ],
-      "version": "2.41.5-0+deb13u1"
-    },
-    {
-      "arch": "amd64",
-      "dependencies": [],
-      "key": "tzdata_2026f-0-p-deb13u1_amd64",
-      "name": "tzdata",
-      "sha256": "2c1c561091402883430d0d47c57a3c0aa00b44afc8a6239265065a87211a5c11",
-      "urls": [
-        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/t/tzdata/tzdata_2026f-0+deb13u1_all.deb"
-      ],
-      "version": "2026f-0+deb13u1"
-    },
-    {
-      "arch": "amd64",
-      "dependencies": [],
-      "key": "netbase_6.5_amd64",
-      "name": "netbase",
-      "sha256": "76bafa92947ebd37b0a6f9ec6570412041f56edebc1c66d323731216d318471e",
-      "urls": [
-        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/n/netbase/netbase_6.5_all.deb"
-      ],
-      "version": "6.5"
-    },
-    {
-      "arch": "amd64",
-      "dependencies": [],
-      "key": "media-types_13.0.0_amd64",
-      "name": "media-types",
-      "sha256": "0788e4b0b72db1bcf74a19cb24c3511e7770ad0b341f0f30e361701c3072f53e",
-      "urls": [
-        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/m/media-types/media-types_13.0.0_all.deb"
-      ],
-      "version": "13.0.0"
-    },
-    {
-      "arch": "amd64",
-      "dependencies": [],
-      "key": "libpython3.13-minimal_3.13.5-2-p-deb13u5_amd64",
-      "name": "libpython3.13-minimal",
-      "sha256": "a4aa6a9a8c77f87bfe545e1d14ec42c001d189ace90e3aa75deec882b39dee49",
-      "urls": [
-        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/p/python3.13/libpython3.13-minimal_3.13.5-2+deb13u5_amd64.deb"
-      ],
-      "version": "3.13.5-2+deb13u5"
-    },
-    {
-      "arch": "amd64",
-      "dependencies": [
-        {
-          "key": "libpcre2-dev_10.46-1_deb13u3_amd64",
-          "name": "libpcre2-dev",
-          "version": "10.46-1~deb13u3"
-        },
-        {
-          "key": "libpcre2-posix3_10.46-1_deb13u3_amd64",
-          "name": "libpcre2-posix3",
-          "version": "10.46-1~deb13u3"
-        },
-        {
-          "key": "libpcre2-8-0_10.46-1_deb13u3_amd64",
-          "name": "libpcre2-8-0",
-          "version": "10.46-1~deb13u3"
-        },
-        {
-          "key": "libc6_2.41-12-p-deb13u4_amd64",
-          "name": "libc6",
-          "version": "2.41-12+deb13u4"
-        },
-        {
-          "key": "libgcc-s1_14.2.0-19_amd64",
-          "name": "libgcc-s1",
-          "version": "14.2.0-19"
-        },
-        {
-          "key": "gcc-14-base_14.2.0-19_amd64",
-          "name": "gcc-14-base",
-          "version": "14.2.0-19"
-        },
-        {
-          "key": "libpcre2-32-0_10.46-1_deb13u3_amd64",
-          "name": "libpcre2-32-0",
-          "version": "10.46-1~deb13u3"
-        },
-        {
-          "key": "libpcre2-16-0_10.46-1_deb13u3_amd64",
-          "name": "libpcre2-16-0",
-          "version": "10.46-1~deb13u3"
-        },
-        {
-          "key": "libc6-dev_2.41-12-p-deb13u4_amd64",
-          "name": "libc6-dev",
-          "version": "2.41-12+deb13u4"
-        },
-        {
-          "key": "rpcsvc-proto_1.4.3-1_amd64",
-          "name": "rpcsvc-proto",
-          "version": "1.4.3-1"
-        },
-        {
-          "key": "libcrypt-dev_1-4.4.38-1_amd64",
-          "name": "libcrypt-dev",
-          "version": "1:4.4.38-1"
-        },
-        {
-          "key": "libcrypt1_1-4.4.38-1_amd64",
-          "name": "libcrypt1",
-          "version": "1:4.4.38-1"
-        },
-        {
-          "key": "linux-libc-dev_6.12.116-1_amd64",
-          "name": "linux-libc-dev",
-          "version": "6.12.116-1"
-        },
-        {
-          "key": "libc-dev-bin_2.41-12-p-deb13u4_amd64",
-          "name": "libc-dev-bin",
-          "version": "2.41-12+deb13u4"
-        },
-        {
-          "key": "libsepol-dev_3.8.1-1_amd64",
-          "name": "libsepol-dev",
-          "version": "3.8.1-1"
-        },
-        {
-          "key": "libsepol2_3.8.1-1_amd64",
-          "name": "libsepol2",
-          "version": "3.8.1-1"
-        },
-        {
-          "key": "libselinux1_3.8.1-1_amd64",
-          "name": "libselinux1",
-          "version": "3.8.1-1"
-        }
-      ],
-      "key": "libselinux1-dev_3.8.1-1_amd64",
-      "name": "libselinux1-dev",
-      "sha256": "0107595c65dd5cfe7ce3643d400e7b2be2c2528bcd110ad5af8605711a858921",
-      "urls": [
-        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libs/libselinux/libselinux1-dev_3.8.1-1_amd64.deb"
-      ],
-      "version": "3.8.1-1"
-    },
-    {
-      "arch": "amd64",
-      "dependencies": [],
-      "key": "libsepol-dev_3.8.1-1_amd64",
-      "name": "libsepol-dev",
-      "sha256": "c085881d0546f6d539909f5710d7a3243aeb24338f6dc455b0ef6199f45bd753",
-      "urls": [
-        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libs/libsepol/libsepol-dev_3.8.1-1_amd64.deb"
-      ],
-      "version": "3.8.1-1"
     },
     {
       "arch": "amd64",
@@ -12482,83 +14879,6 @@
     {
       "arch": "amd64",
       "dependencies": [],
-      "key": "python3_3.13.5-1_amd64",
-      "name": "python3",
-      "sha256": "c1388174dc7140e6c19a6dd39f8a0dcb38a835cd66c65644e0dded43d5223cb0",
-      "urls": [
-        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/p/python3-defaults/python3_3.13.5-1_amd64.deb"
-      ],
-      "version": "3.13.5-1"
-    },
-    {
-      "arch": "amd64",
-      "dependencies": [],
-      "key": "libpython3-stdlib_3.13.5-1_amd64",
-      "name": "libpython3-stdlib",
-      "sha256": "7e142ed64a81ccdd39714f213467bd365736ef341adb2be11be981f638b9175f",
-      "urls": [
-        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/p/python3-defaults/libpython3-stdlib_3.13.5-1_amd64.deb"
-      ],
-      "version": "3.13.5-1"
-    },
-    {
-      "arch": "amd64",
-      "dependencies": [],
-      "key": "python3.13_3.13.5-2-p-deb13u5_amd64",
-      "name": "python3.13",
-      "sha256": "460c1fd72845516ac3ce9d1686916f3ab2e4c86f8a9746e14d26243a47e2b98d",
-      "urls": [
-        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/p/python3.13/python3.13_3.13.5-2+deb13u5_amd64.deb"
-      ],
-      "version": "3.13.5-2+deb13u5"
-    },
-    {
-      "arch": "amd64",
-      "dependencies": [],
-      "key": "python3.13-minimal_3.13.5-2-p-deb13u5_amd64",
-      "name": "python3.13-minimal",
-      "sha256": "c1fda9e7b1bf15b2fa75a238d8a8710e142fe14c722fc650c5fc614f078c9073",
-      "urls": [
-        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/p/python3.13/python3.13-minimal_3.13.5-2+deb13u5_amd64.deb"
-      ],
-      "version": "3.13.5-2+deb13u5"
-    },
-    {
-      "arch": "amd64",
-      "dependencies": [],
-      "key": "python3-minimal_3.13.5-1_amd64",
-      "name": "python3-minimal",
-      "sha256": "a5d2371bebf3689f676e3f3bae800371bcc4392a8a51269e23d528249b399615",
-      "urls": [
-        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/p/python3-defaults/python3-minimal_3.13.5-1_amd64.deb"
-      ],
-      "version": "3.13.5-1"
-    },
-    {
-      "arch": "amd64",
-      "dependencies": [],
-      "key": "dpkg_1.22.22_amd64",
-      "name": "dpkg",
-      "sha256": "3e800c6d75e8e709007ed1c356e5fa8509a75c1694fb0a1183709abc9cfdc1f3",
-      "urls": [
-        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/d/dpkg/dpkg_1.22.22_amd64.deb"
-      ],
-      "version": "1.22.22"
-    },
-    {
-      "arch": "amd64",
-      "dependencies": [],
-      "key": "tar_1.35-p-dfsg-3.1_amd64",
-      "name": "tar",
-      "sha256": "214c02e1aa291076a3147b8a4c4cae02fadf4c67df629186e3e313726faef1de",
-      "urls": [
-        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/t/tar/tar_1.35+dfsg-3.1_amd64.deb"
-      ],
-      "version": "1.35+dfsg-3.1"
-    },
-    {
-      "arch": "amd64",
-      "dependencies": [],
       "key": "python3-pygments_2.18.0-p-dfsg-2_amd64",
       "name": "python3-pygments",
       "sha256": "9cadaec984d0d923f81e20a2dd68974db643f67ad6adc8a593a7bbdaad8f8554",
@@ -12686,17 +15006,6 @@
         "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/l/llvm-toolchain-19/llvm-19-runtime_19.1.7-3+b1_amd64.deb"
       ],
       "version": "1:19.1.7-3+b1"
-    },
-    {
-      "arch": "amd64",
-      "dependencies": [],
-      "key": "libffi-dev_3.4.8-2_amd64",
-      "name": "libffi-dev",
-      "sha256": "76b2b80193a656733e1408ebec5371334be5fd48eb5f50ab99d6baf6081d0f1b",
-      "urls": [
-        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libf/libffi/libffi-dev_3.4.8-2_amd64.deb"
-      ],
-      "version": "3.4.8-2"
     },
     {
       "arch": "amd64",
@@ -13300,68 +15609,6 @@
         "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/d/dpkg/libdpkg-perl_1.22.22_all.deb"
       ],
       "version": "1.22.22"
-    },
-    {
-      "arch": "amd64",
-      "dependencies": [
-        {
-          "key": "libuuid1_2.41.5-0-p-deb13u1_amd64",
-          "name": "libuuid1",
-          "version": "2.41.5-0+deb13u1"
-        },
-        {
-          "key": "libc6_2.41-12-p-deb13u4_amd64",
-          "name": "libc6",
-          "version": "2.41-12+deb13u4"
-        },
-        {
-          "key": "libgcc-s1_14.2.0-19_amd64",
-          "name": "libgcc-s1",
-          "version": "14.2.0-19"
-        },
-        {
-          "key": "gcc-14-base_14.2.0-19_amd64",
-          "name": "gcc-14-base",
-          "version": "14.2.0-19"
-        },
-        {
-          "key": "libc6-dev_2.41-12-p-deb13u4_amd64",
-          "name": "libc6-dev",
-          "version": "2.41-12+deb13u4"
-        },
-        {
-          "key": "rpcsvc-proto_1.4.3-1_amd64",
-          "name": "rpcsvc-proto",
-          "version": "1.4.3-1"
-        },
-        {
-          "key": "libcrypt-dev_1-4.4.38-1_amd64",
-          "name": "libcrypt-dev",
-          "version": "1:4.4.38-1"
-        },
-        {
-          "key": "libcrypt1_1-4.4.38-1_amd64",
-          "name": "libcrypt1",
-          "version": "1:4.4.38-1"
-        },
-        {
-          "key": "linux-libc-dev_6.12.116-1_amd64",
-          "name": "linux-libc-dev",
-          "version": "6.12.116-1"
-        },
-        {
-          "key": "libc-dev-bin_2.41-12-p-deb13u4_amd64",
-          "name": "libc-dev-bin",
-          "version": "2.41-12+deb13u4"
-        }
-      ],
-      "key": "uuid-dev_2.41.5-0-p-deb13u1_amd64",
-      "name": "uuid-dev",
-      "sha256": "cb7d7db20e5d91193c2c6629a3f4aa917e3bc558c72b7f2db7203bcfa9a3ba1b",
-      "urls": [
-        "https://snapshot-cloudflare.debian.org/archive/debian-security/20261112T000000Z/pool/updates/main/u/util-linux/uuid-dev_2.41.5-0+deb13u1_amd64.deb"
-      ],
-      "version": "2.41.5-0+deb13u1"
     },
     {
       "arch": "arm64",
@@ -24432,6 +26679,2593 @@
       "arch": "arm64",
       "dependencies": [
         {
+          "key": "gir1.2-poppler-0.18_25.03.0-5-p-deb13u4_arm64",
+          "name": "gir1.2-poppler-0.18",
+          "version": "25.03.0-5+deb13u4"
+        },
+        {
+          "key": "libpoppler-glib8t64_25.03.0-5-p-deb13u4_arm64",
+          "name": "libpoppler-glib8t64",
+          "version": "25.03.0-5+deb13u4"
+        },
+        {
+          "key": "libstdc-p--p-6_14.2.0-19_arm64",
+          "name": "libstdc++6",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "libgcc-s1_14.2.0-19_arm64",
+          "name": "libgcc-s1",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "libc6_2.41-12-p-deb13u4_arm64",
+          "name": "libc6",
+          "version": "2.41-12+deb13u4"
+        },
+        {
+          "key": "gcc-14-base_14.2.0-19_arm64",
+          "name": "gcc-14-base",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "libglib2.0-0t64_2.84.4-3_deb13u5_arm64",
+          "name": "libglib2.0-0t64",
+          "version": "2.84.4-3~deb13u5"
+        },
+        {
+          "key": "zlib1g_1-1.3.dfsg-p-really1.3.1-1-p-deb13u1_arm64",
+          "name": "zlib1g",
+          "version": "1:1.3.dfsg+really1.3.1-1+deb13u1"
+        },
+        {
+          "key": "libselinux1_3.8.1-1_arm64",
+          "name": "libselinux1",
+          "version": "3.8.1-1"
+        },
+        {
+          "key": "libpcre2-8-0_10.46-1_deb13u3_arm64",
+          "name": "libpcre2-8-0",
+          "version": "10.46-1~deb13u3"
+        },
+        {
+          "key": "libmount1_2.41.5-0-p-deb13u1_arm64",
+          "name": "libmount1",
+          "version": "2.41.5-0+deb13u1"
+        },
+        {
+          "key": "libblkid1_2.41.5-0-p-deb13u1_arm64",
+          "name": "libblkid1",
+          "version": "2.41.5-0+deb13u1"
+        },
+        {
+          "key": "libffi8_3.4.8-2_arm64",
+          "name": "libffi8",
+          "version": "3.4.8-2"
+        },
+        {
+          "key": "libatomic1_14.2.0-19_arm64",
+          "name": "libatomic1",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "libfreetype6_2.13.3-p-dfsg-1-p-deb13u1_arm64",
+          "name": "libfreetype6",
+          "version": "2.13.3+dfsg-1+deb13u1"
+        },
+        {
+          "key": "libpng16-16t64_1.6.48-1-p-deb13u6_arm64",
+          "name": "libpng16-16t64",
+          "version": "1.6.48-1+deb13u6"
+        },
+        {
+          "key": "libbz2-1.0_1.0.8-6_arm64",
+          "name": "libbz2-1.0",
+          "version": "1.0.8-6"
+        },
+        {
+          "key": "libbrotli1_1.1.0-2-p-deb13u1_arm64",
+          "name": "libbrotli1",
+          "version": "1.1.0-2+deb13u1"
+        },
+        {
+          "key": "libcairo2_1.18.4-1-p-b1_arm64",
+          "name": "libcairo2",
+          "version": "1.18.4-1+b1"
+        },
+        {
+          "key": "libxrender1_1-0.9.12-1_arm64",
+          "name": "libxrender1",
+          "version": "1:0.9.12-1"
+        },
+        {
+          "key": "libx11-6_2-1.8.12-1_arm64",
+          "name": "libx11-6",
+          "version": "2:1.8.12-1"
+        },
+        {
+          "key": "libx11-data_2-1.8.12-1_arm64",
+          "name": "libx11-data",
+          "version": "2:1.8.12-1"
+        },
+        {
+          "key": "libxcb1_1.17.0-2-p-b1_arm64",
+          "name": "libxcb1",
+          "version": "1.17.0-2+b1"
+        },
+        {
+          "key": "libxdmcp6_1-1.1.5-1_arm64",
+          "name": "libxdmcp6",
+          "version": "1:1.1.5-1"
+        },
+        {
+          "key": "libxau6_1-1.0.11-1_arm64",
+          "name": "libxau6",
+          "version": "1:1.0.11-1"
+        },
+        {
+          "key": "libxext6_2-1.3.4-1-p-b3_arm64",
+          "name": "libxext6",
+          "version": "2:1.3.4-1+b3"
+        },
+        {
+          "key": "libxcb-shm0_1.17.0-2-p-b1_arm64",
+          "name": "libxcb-shm0",
+          "version": "1.17.0-2+b1"
+        },
+        {
+          "key": "libxcb-render0_1.17.0-2-p-b1_arm64",
+          "name": "libxcb-render0",
+          "version": "1.17.0-2+b1"
+        },
+        {
+          "key": "libpixman-1-0_0.44.0-3_arm64",
+          "name": "libpixman-1-0",
+          "version": "0.44.0-3"
+        },
+        {
+          "key": "libfontconfig1_2.15.0-2.3_arm64",
+          "name": "libfontconfig1",
+          "version": "2.15.0-2.3"
+        },
+        {
+          "key": "fontconfig-config_2.15.0-2.3_arm64",
+          "name": "fontconfig-config",
+          "version": "2.15.0-2.3"
+        },
+        {
+          "key": "fonts-dejavu-core_2.37-8_arm64",
+          "name": "fonts-dejavu-core",
+          "version": "2.37-8"
+        },
+        {
+          "key": "fonts-dejavu-mono_2.37-8_arm64",
+          "name": "fonts-dejavu-mono",
+          "version": "2.37-8"
+        },
+        {
+          "key": "debconf_1.5.91_arm64",
+          "name": "debconf",
+          "version": "1.5.91"
+        },
+        {
+          "key": "libexpat1_2.9.0-1_deb13u1_arm64",
+          "name": "libexpat1",
+          "version": "2.9.0-1~deb13u1"
+        },
+        {
+          "key": "libpoppler147_25.03.0-5-p-deb13u4_arm64",
+          "name": "libpoppler147",
+          "version": "25.03.0-5+deb13u4"
+        },
+        {
+          "key": "libtiff6_4.7.0-3-p-deb13u3_arm64",
+          "name": "libtiff6",
+          "version": "4.7.0-3+deb13u3"
+        },
+        {
+          "key": "libzstd1_1.5.7-p-dfsg-1_arm64",
+          "name": "libzstd1",
+          "version": "1.5.7+dfsg-1"
+        },
+        {
+          "key": "libwebp7_1.5.0-0.1_arm64",
+          "name": "libwebp7",
+          "version": "1.5.0-0.1"
+        },
+        {
+          "key": "libsharpyuv0_1.5.0-0.1_arm64",
+          "name": "libsharpyuv0",
+          "version": "1.5.0-0.1"
+        },
+        {
+          "key": "liblzma5_5.8.1-1-p-deb13u2_arm64",
+          "name": "liblzma5",
+          "version": "5.8.1-1+deb13u2"
+        },
+        {
+          "key": "liblerc4_4.0.0-p-ds-5_arm64",
+          "name": "liblerc4",
+          "version": "4.0.0+ds-5"
+        },
+        {
+          "key": "libjpeg62-turbo_1-2.1.5-4_arm64",
+          "name": "libjpeg62-turbo",
+          "version": "1:2.1.5-4"
+        },
+        {
+          "key": "libjbig0_2.1-6.1-p-b2_arm64",
+          "name": "libjbig0",
+          "version": "2.1-6.1+b2"
+        },
+        {
+          "key": "libdeflate0_1.23-2_arm64",
+          "name": "libdeflate0",
+          "version": "1.23-2"
+        },
+        {
+          "key": "libopenjp2-7_2.5.3-2.1_deb13u2_arm64",
+          "name": "libopenjp2-7",
+          "version": "2.5.3-2.1~deb13u2"
+        },
+        {
+          "key": "libnss3_2-3.110-1-p-deb13u5_arm64",
+          "name": "libnss3",
+          "version": "2:3.110-1+deb13u5"
+        },
+        {
+          "key": "libsqlite3-0_3.46.1-7-p-deb13u2_arm64",
+          "name": "libsqlite3-0",
+          "version": "3.46.1-7+deb13u2"
+        },
+        {
+          "key": "libnspr4_2-4.36-1_arm64",
+          "name": "libnspr4",
+          "version": "2:4.36-1"
+        },
+        {
+          "key": "liblcms2-2_2.16-2-p-deb13u2_arm64",
+          "name": "liblcms2-2",
+          "version": "2.16-2+deb13u2"
+        },
+        {
+          "key": "libgpgmepp6t64_1.24.2-3_arm64",
+          "name": "libgpgmepp6t64",
+          "version": "1.24.2-3"
+        },
+        {
+          "key": "libgpgme11t64_1.24.2-3_arm64",
+          "name": "libgpgme11t64",
+          "version": "1.24.2-3"
+        },
+        {
+          "key": "libgpg-error0_1.51-4_arm64",
+          "name": "libgpg-error0",
+          "version": "1.51-4"
+        },
+        {
+          "key": "libassuan9_3.0.2-2_arm64",
+          "name": "libassuan9",
+          "version": "3.0.2-2"
+        },
+        {
+          "key": "gnupg_2.4.7-21-p-deb13u1_arm64",
+          "name": "gnupg",
+          "version": "2.4.7-21+deb13u1"
+        },
+        {
+          "key": "gpgsm_2.4.7-21-p-deb13u1-p-b5_arm64",
+          "name": "gpgsm",
+          "version": "2.4.7-21+deb13u1+b5"
+        },
+        {
+          "key": "libreadline8t64_8.2-6_arm64",
+          "name": "libreadline8t64",
+          "version": "8.2-6"
+        },
+        {
+          "key": "libtinfo6_6.5-p-20250216-2_arm64",
+          "name": "libtinfo6",
+          "version": "6.5+20250216-2"
+        },
+        {
+          "key": "readline-common_8.2-6_arm64",
+          "name": "readline-common",
+          "version": "8.2-6"
+        },
+        {
+          "key": "libnpth0t64_1.8-3_arm64",
+          "name": "libnpth0t64",
+          "version": "1.8-3"
+        },
+        {
+          "key": "libksba8_1.6.7-2-p-b1_arm64",
+          "name": "libksba8",
+          "version": "1.6.7-2+b1"
+        },
+        {
+          "key": "libgcrypt20_1.11.0-7-p-deb13u1_arm64",
+          "name": "libgcrypt20",
+          "version": "1.11.0-7+deb13u1"
+        },
+        {
+          "key": "gpgconf_2.4.7-21-p-deb13u1-p-b5_arm64",
+          "name": "gpgconf",
+          "version": "2.4.7-21+deb13u1+b5"
+        },
+        {
+          "key": "gpg-agent_2.4.7-21-p-deb13u1-p-b5_arm64",
+          "name": "gpg-agent",
+          "version": "2.4.7-21+deb13u1+b5"
+        },
+        {
+          "key": "init-system-helpers_1.69_deb13u1_arm64",
+          "name": "init-system-helpers",
+          "version": "1.69~deb13u1"
+        },
+        {
+          "key": "pinentry-curses_1.3.1-2_arm64",
+          "name": "pinentry-curses",
+          "version": "1.3.1-2"
+        },
+        {
+          "key": "libncursesw6_6.5-p-20250216-2_arm64",
+          "name": "libncursesw6",
+          "version": "6.5+20250216-2"
+        },
+        {
+          "key": "gpg_2.4.7-21-p-deb13u1-p-b5_arm64",
+          "name": "gpg",
+          "version": "2.4.7-21+deb13u1+b5"
+        },
+        {
+          "key": "gpg-from-sq_0.13.1-3_arm64",
+          "name": "gpg-from-sq",
+          "version": "0.13.1-3"
+        },
+        {
+          "key": "gpg-sq_0.13.1-3-p-b2_arm64",
+          "name": "gpg-sq",
+          "version": "0.13.1-3+b2"
+        },
+        {
+          "key": "libssl3t64_3.5.7-1_deb13u3_arm64",
+          "name": "libssl3t64",
+          "version": "3.5.7-1~deb13u3"
+        },
+        {
+          "key": "openssl-provider-legacy_3.5.7-1_deb13u3_arm64",
+          "name": "openssl-provider-legacy",
+          "version": "3.5.7-1~deb13u3"
+        },
+        {
+          "key": "libnettle8t64_3.10.1-1_arm64",
+          "name": "libnettle8t64",
+          "version": "3.10.1-1"
+        },
+        {
+          "key": "libhogweed6t64_3.10.1-1_arm64",
+          "name": "libhogweed6t64",
+          "version": "3.10.1-1"
+        },
+        {
+          "key": "libgmp10_2-6.3.0-p-dfsg-3_arm64",
+          "name": "libgmp10",
+          "version": "2:6.3.0+dfsg-3"
+        },
+        {
+          "key": "gnupg-l10n_2.4.7-21-p-deb13u1_arm64",
+          "name": "gnupg-l10n",
+          "version": "2.4.7-21+deb13u1"
+        },
+        {
+          "key": "dirmngr_2.4.7-21-p-deb13u1-p-b5_arm64",
+          "name": "dirmngr",
+          "version": "2.4.7-21+deb13u1+b5"
+        },
+        {
+          "key": "libldap2_2.6.10-p-dfsg-1_arm64",
+          "name": "libldap2",
+          "version": "2.6.10+dfsg-1"
+        },
+        {
+          "key": "libsasl2-2_2.1.28-p-dfsg1-9_arm64",
+          "name": "libsasl2-2",
+          "version": "2.1.28+dfsg1-9"
+        },
+        {
+          "key": "libsasl2-modules-db_2.1.28-p-dfsg1-9_arm64",
+          "name": "libsasl2-modules-db",
+          "version": "2.1.28+dfsg1-9"
+        },
+        {
+          "key": "libdb5.3t64_5.3.28-p-dfsg2-9_arm64",
+          "name": "libdb5.3t64",
+          "version": "5.3.28+dfsg2-9"
+        },
+        {
+          "key": "libgnutls30t64_3.8.9-3-p-deb13u4_arm64",
+          "name": "libgnutls30t64",
+          "version": "3.8.9-3+deb13u4"
+        },
+        {
+          "key": "libunistring5_1.3-2_arm64",
+          "name": "libunistring5",
+          "version": "1.3-2"
+        },
+        {
+          "key": "libtasn1-6_4.20.0-2-p-deb13u1_arm64",
+          "name": "libtasn1-6",
+          "version": "4.20.0-2+deb13u1"
+        },
+        {
+          "key": "libp11-kit0_0.25.5-3_arm64",
+          "name": "libp11-kit0",
+          "version": "0.25.5-3"
+        },
+        {
+          "key": "libidn2-0_2.3.8-2_arm64",
+          "name": "libidn2-0",
+          "version": "2.3.8-2"
+        },
+        {
+          "key": "adduser_3.152_arm64",
+          "name": "adduser",
+          "version": "3.152"
+        },
+        {
+          "key": "passwd_1-4.17.4-2_arm64",
+          "name": "passwd",
+          "version": "1:4.17.4-2"
+        },
+        {
+          "key": "libsemanage2_3.8.1-1_arm64",
+          "name": "libsemanage2",
+          "version": "3.8.1-1"
+        },
+        {
+          "key": "libsepol2_3.8.1-1_arm64",
+          "name": "libsepol2",
+          "version": "3.8.1-1"
+        },
+        {
+          "key": "libaudit1_1-4.0.2-2-p-deb13u1_arm64",
+          "name": "libaudit1",
+          "version": "1:4.0.2-2+deb13u1"
+        },
+        {
+          "key": "libcap-ng0_0.8.5-4-p-b1_arm64",
+          "name": "libcap-ng0",
+          "version": "0.8.5-4+b1"
+        },
+        {
+          "key": "libaudit-common_1-4.0.2-2-p-deb13u1_arm64",
+          "name": "libaudit-common",
+          "version": "1:4.0.2-2+deb13u1"
+        },
+        {
+          "key": "libsemanage-common_3.8.1-1_arm64",
+          "name": "libsemanage-common",
+          "version": "3.8.1-1"
+        },
+        {
+          "key": "libpam0g_1.7.0-5_arm64",
+          "name": "libpam0g",
+          "version": "1.7.0-5"
+        },
+        {
+          "key": "libcrypt1_1-4.4.38-1_arm64",
+          "name": "libcrypt1",
+          "version": "1:4.4.38-1"
+        },
+        {
+          "key": "libbsd0_0.12.2-2_arm64",
+          "name": "libbsd0",
+          "version": "0.12.2-2"
+        },
+        {
+          "key": "libmd0_1.1.0-2-p-b1_arm64",
+          "name": "libmd0",
+          "version": "1.1.0-2+b1"
+        },
+        {
+          "key": "libattr1_1-2.5.2-3_arm64",
+          "name": "libattr1",
+          "version": "1:2.5.2-3"
+        },
+        {
+          "key": "libacl1_2.3.2-2-p-b1_arm64",
+          "name": "libacl1",
+          "version": "2.3.2-2+b1"
+        },
+        {
+          "key": "login.defs_1-4.17.4-2_arm64",
+          "name": "login.defs",
+          "version": "1:4.17.4-2"
+        },
+        {
+          "key": "libpam-modules_1.7.0-5_arm64",
+          "name": "libpam-modules",
+          "version": "1.7.0-5"
+        },
+        {
+          "key": "libpam-modules-bin_1.7.0-5_arm64",
+          "name": "libpam-modules-bin",
+          "version": "1.7.0-5"
+        },
+        {
+          "key": "libsystemd0_257.13-1_deb13u1_arm64",
+          "name": "libsystemd0",
+          "version": "257.13-1~deb13u1"
+        },
+        {
+          "key": "libcap2_1-2.75-10-p-deb13u1-p-b3_arm64",
+          "name": "libcap2",
+          "version": "1:2.75-10+deb13u1+b3"
+        },
+        {
+          "key": "base-passwd_3.6.7_arm64",
+          "name": "base-passwd",
+          "version": "3.6.7"
+        },
+        {
+          "key": "libdebconfclient0_0.280_arm64",
+          "name": "libdebconfclient0",
+          "version": "0.280"
+        },
+        {
+          "key": "libcurl3t64-gnutls_8.14.1-2-p-deb13u7_arm64",
+          "name": "libcurl3t64-gnutls",
+          "version": "8.14.1-2+deb13u7"
+        },
+        {
+          "key": "libssh2-1t64_1.11.1-1-p-deb13u2_arm64",
+          "name": "libssh2-1t64",
+          "version": "1.11.1-1+deb13u2"
+        },
+        {
+          "key": "librtmp1_2.4-p-20151223.gitfa8646d.1-2-p-b5_arm64",
+          "name": "librtmp1",
+          "version": "2.4+20151223.gitfa8646d.1-2+b5"
+        },
+        {
+          "key": "libpsl5t64_0.21.2-1.1-p-b1_arm64",
+          "name": "libpsl5t64",
+          "version": "0.21.2-1.1+b1"
+        },
+        {
+          "key": "libngtcp2-crypto-gnutls8_1.11.0-1-p-deb13u1_arm64",
+          "name": "libngtcp2-crypto-gnutls8",
+          "version": "1.11.0-1+deb13u1"
+        },
+        {
+          "key": "libngtcp2-16_1.11.0-1-p-deb13u1_arm64",
+          "name": "libngtcp2-16",
+          "version": "1.11.0-1+deb13u1"
+        },
+        {
+          "key": "libnghttp3-9_1.8.0-1_arm64",
+          "name": "libnghttp3-9",
+          "version": "1.8.0-1"
+        },
+        {
+          "key": "libnghttp2-14_1.64.0-1.1-p-deb13u1_arm64",
+          "name": "libnghttp2-14",
+          "version": "1.64.0-1.1+deb13u1"
+        },
+        {
+          "key": "libgssapi-krb5-2_1.21.3-5-p-deb13u1_arm64",
+          "name": "libgssapi-krb5-2",
+          "version": "1.21.3-5+deb13u1"
+        },
+        {
+          "key": "libkrb5support0_1.21.3-5-p-deb13u1_arm64",
+          "name": "libkrb5support0",
+          "version": "1.21.3-5+deb13u1"
+        },
+        {
+          "key": "libk5crypto3_1.21.3-5-p-deb13u1_arm64",
+          "name": "libk5crypto3",
+          "version": "1.21.3-5+deb13u1"
+        },
+        {
+          "key": "libcom-err2_1.47.2-3-p-b12_arm64",
+          "name": "libcom-err2",
+          "version": "1.47.2-3+b12"
+        },
+        {
+          "key": "libkrb5-3_1.21.3-5-p-deb13u1_arm64",
+          "name": "libkrb5-3",
+          "version": "1.21.3-5+deb13u1"
+        },
+        {
+          "key": "libkeyutils1_1.6.3-6_arm64",
+          "name": "libkeyutils1",
+          "version": "1.6.3-6"
+        },
+        {
+          "key": "gir1.2-glib-2.0_2.84.4-3_deb13u5_arm64",
+          "name": "gir1.2-glib-2.0",
+          "version": "2.84.4-3~deb13u5"
+        },
+        {
+          "key": "gir1.2-freedesktop_1.84.0-1_arm64",
+          "name": "gir1.2-freedesktop",
+          "version": "1.84.0-1"
+        },
+        {
+          "key": "libcairo-gobject2_1.18.4-1-p-b1_arm64",
+          "name": "libcairo-gobject2",
+          "version": "1.18.4-1+b1"
+        },
+        {
+          "key": "gir1.2-glib-2.0-dev_2.84.4-3_deb13u5_arm64",
+          "name": "gir1.2-glib-2.0-dev",
+          "version": "2.84.4-3~deb13u5"
+        },
+        {
+          "key": "gir1.2-freedesktop-dev_1.84.0-1_arm64",
+          "name": "gir1.2-freedesktop-dev",
+          "version": "1.84.0-1"
+        },
+        {
+          "key": "libpoppler-dev_25.03.0-5-p-deb13u4_arm64",
+          "name": "libpoppler-dev",
+          "version": "25.03.0-5+deb13u4"
+        },
+        {
+          "key": "libglib2.0-dev_2.84.4-3_deb13u5_arm64",
+          "name": "libglib2.0-dev",
+          "version": "2.84.4-3~deb13u5"
+        },
+        {
+          "key": "libglib2.0-dev-bin_2.84.4-3_deb13u5_arm64",
+          "name": "libglib2.0-dev-bin",
+          "version": "2.84.4-3~deb13u5"
+        },
+        {
+          "key": "libgio-2.0-dev-bin_2.84.4-3_deb13u5_arm64",
+          "name": "libgio-2.0-dev-bin",
+          "version": "2.84.4-3~deb13u5"
+        },
+        {
+          "key": "python3_3.13.5-1_arm64",
+          "name": "python3",
+          "version": "3.13.5-1"
+        },
+        {
+          "key": "libpython3-stdlib_3.13.5-1_arm64",
+          "name": "libpython3-stdlib",
+          "version": "3.13.5-1"
+        },
+        {
+          "key": "libpython3.13-stdlib_3.13.5-2-p-deb13u5_arm64",
+          "name": "libpython3.13-stdlib",
+          "version": "3.13.5-2+deb13u5"
+        },
+        {
+          "key": "libuuid1_2.41.5-0-p-deb13u1_arm64",
+          "name": "libuuid1",
+          "version": "2.41.5-0+deb13u1"
+        },
+        {
+          "key": "tzdata_2026f-0-p-deb13u1_arm64",
+          "name": "tzdata",
+          "version": "2026f-0+deb13u1"
+        },
+        {
+          "key": "netbase_6.5_arm64",
+          "name": "netbase",
+          "version": "6.5"
+        },
+        {
+          "key": "media-types_13.0.0_arm64",
+          "name": "media-types",
+          "version": "13.0.0"
+        },
+        {
+          "key": "libpython3.13-minimal_3.13.5-2-p-deb13u5_arm64",
+          "name": "libpython3.13-minimal",
+          "version": "3.13.5-2+deb13u5"
+        },
+        {
+          "key": "python3.13_3.13.5-2-p-deb13u5_arm64",
+          "name": "python3.13",
+          "version": "3.13.5-2+deb13u5"
+        },
+        {
+          "key": "python3.13-minimal_3.13.5-2-p-deb13u5_arm64",
+          "name": "python3.13-minimal",
+          "version": "3.13.5-2+deb13u5"
+        },
+        {
+          "key": "python3-minimal_3.13.5-1_arm64",
+          "name": "python3-minimal",
+          "version": "3.13.5-1"
+        },
+        {
+          "key": "dpkg_1.22.22_arm64",
+          "name": "dpkg",
+          "version": "1.22.22"
+        },
+        {
+          "key": "tar_1.35-p-dfsg-3.1_arm64",
+          "name": "tar",
+          "version": "1.35+dfsg-3.1"
+        },
+        {
+          "key": "python3-packaging_25.0-1_arm64",
+          "name": "python3-packaging",
+          "version": "25.0-1"
+        },
+        {
+          "key": "girepository-tools_2.84.4-3_deb13u5_arm64",
+          "name": "girepository-tools",
+          "version": "2.84.4-3~deb13u5"
+        },
+        {
+          "key": "libgirepository-2.0-0_2.84.4-3_deb13u5_arm64",
+          "name": "libgirepository-2.0-0",
+          "version": "2.84.4-3~deb13u5"
+        },
+        {
+          "key": "native-architecture_0.2.6_arm64",
+          "name": "native-architecture",
+          "version": "0.2.6"
+        },
+        {
+          "key": "libglib2.0-bin_2.84.4-3_deb13u5_arm64",
+          "name": "libglib2.0-bin",
+          "version": "2.84.4-3~deb13u5"
+        },
+        {
+          "key": "libelf1t64_0.192-4_arm64",
+          "name": "libelf1t64",
+          "version": "0.192-4"
+        },
+        {
+          "key": "libglib2.0-data_2.84.4-3_deb13u5_arm64",
+          "name": "libglib2.0-data",
+          "version": "2.84.4-3~deb13u5"
+        },
+        {
+          "key": "libgio-2.0-dev_2.84.4-3_deb13u5_arm64",
+          "name": "libgio-2.0-dev",
+          "version": "2.84.4-3~deb13u5"
+        },
+        {
+          "key": "zlib1g-dev_1-1.3.dfsg-p-really1.3.1-1-p-deb13u1_arm64",
+          "name": "zlib1g-dev",
+          "version": "1:1.3.dfsg+really1.3.1-1+deb13u1"
+        },
+        {
+          "key": "libc6-dev_2.41-12-p-deb13u4_arm64",
+          "name": "libc6-dev",
+          "version": "2.41-12+deb13u4"
+        },
+        {
+          "key": "rpcsvc-proto_1.4.3-1-p-b1_arm64",
+          "name": "rpcsvc-proto",
+          "version": "1.4.3-1+b1"
+        },
+        {
+          "key": "libcrypt-dev_1-4.4.38-1_arm64",
+          "name": "libcrypt-dev",
+          "version": "1:4.4.38-1"
+        },
+        {
+          "key": "linux-libc-dev_6.12.116-1_arm64",
+          "name": "linux-libc-dev",
+          "version": "6.12.116-1"
+        },
+        {
+          "key": "libc-dev-bin_2.41-12-p-deb13u4_arm64",
+          "name": "libc-dev-bin",
+          "version": "2.41-12+deb13u4"
+        },
+        {
+          "key": "pkgconf_1.8.1-4_arm64",
+          "name": "pkgconf",
+          "version": "1.8.1-4"
+        },
+        {
+          "key": "pkgconf-bin_1.8.1-4_arm64",
+          "name": "pkgconf-bin",
+          "version": "1.8.1-4"
+        },
+        {
+          "key": "libpkgconf3_1.8.1-4_arm64",
+          "name": "libpkgconf3",
+          "version": "1.8.1-4"
+        },
+        {
+          "key": "libsysprof-capture-4-dev_48.0-2_arm64",
+          "name": "libsysprof-capture-4-dev",
+          "version": "48.0-2"
+        },
+        {
+          "key": "libselinux1-dev_3.8.1-1_arm64",
+          "name": "libselinux1-dev",
+          "version": "3.8.1-1"
+        },
+        {
+          "key": "libpcre2-dev_10.46-1_deb13u3_arm64",
+          "name": "libpcre2-dev",
+          "version": "10.46-1~deb13u3"
+        },
+        {
+          "key": "libpcre2-posix3_10.46-1_deb13u3_arm64",
+          "name": "libpcre2-posix3",
+          "version": "10.46-1~deb13u3"
+        },
+        {
+          "key": "libpcre2-32-0_10.46-1_deb13u3_arm64",
+          "name": "libpcre2-32-0",
+          "version": "10.46-1~deb13u3"
+        },
+        {
+          "key": "libpcre2-16-0_10.46-1_deb13u3_arm64",
+          "name": "libpcre2-16-0",
+          "version": "10.46-1~deb13u3"
+        },
+        {
+          "key": "libsepol-dev_3.8.1-1_arm64",
+          "name": "libsepol-dev",
+          "version": "3.8.1-1"
+        },
+        {
+          "key": "libmount-dev_2.41.5-0-p-deb13u1_arm64",
+          "name": "libmount-dev",
+          "version": "2.41.5-0+deb13u1"
+        },
+        {
+          "key": "libblkid-dev_2.41.5-0-p-deb13u1_arm64",
+          "name": "libblkid-dev",
+          "version": "2.41.5-0+deb13u1"
+        },
+        {
+          "key": "uuid-dev_2.41.5-0-p-deb13u1_arm64",
+          "name": "uuid-dev",
+          "version": "2.41.5-0+deb13u1"
+        },
+        {
+          "key": "libffi-dev_3.4.8-2_arm64",
+          "name": "libffi-dev",
+          "version": "3.4.8-2"
+        },
+        {
+          "key": "libcairo2-dev_1.18.4-1-p-b1_arm64",
+          "name": "libcairo2-dev",
+          "version": "1.18.4-1+b1"
+        },
+        {
+          "key": "libxrender-dev_1-0.9.12-1_arm64",
+          "name": "libxrender-dev",
+          "version": "1:0.9.12-1"
+        },
+        {
+          "key": "x11proto-dev_2024.1-1_arm64",
+          "name": "x11proto-dev",
+          "version": "2024.1-1"
+        },
+        {
+          "key": "xorg-sgml-doctools_1-1.11-1.1_arm64",
+          "name": "xorg-sgml-doctools",
+          "version": "1:1.11-1.1"
+        },
+        {
+          "key": "libx11-dev_2-1.8.12-1_arm64",
+          "name": "libx11-dev",
+          "version": "2:1.8.12-1"
+        },
+        {
+          "key": "libxcb1-dev_1.17.0-2-p-b1_arm64",
+          "name": "libxcb1-dev",
+          "version": "1.17.0-2+b1"
+        },
+        {
+          "key": "libxdmcp-dev_1-1.1.5-1_arm64",
+          "name": "libxdmcp-dev",
+          "version": "1:1.1.5-1"
+        },
+        {
+          "key": "libxau-dev_1-1.0.11-1_arm64",
+          "name": "libxau-dev",
+          "version": "1:1.0.11-1"
+        },
+        {
+          "key": "xtrans-dev_1.4.0-1_arm64",
+          "name": "xtrans-dev",
+          "version": "1.4.0-1"
+        },
+        {
+          "key": "libxext-dev_2-1.3.4-1-p-b3_arm64",
+          "name": "libxext-dev",
+          "version": "2:1.3.4-1+b3"
+        },
+        {
+          "key": "libxcb-shm0-dev_1.17.0-2-p-b1_arm64",
+          "name": "libxcb-shm0-dev",
+          "version": "1.17.0-2+b1"
+        },
+        {
+          "key": "libxcb-render0-dev_1.17.0-2-p-b1_arm64",
+          "name": "libxcb-render0-dev",
+          "version": "1.17.0-2+b1"
+        },
+        {
+          "key": "libsm-dev_2-1.2.6-1_arm64",
+          "name": "libsm-dev",
+          "version": "2:1.2.6-1"
+        },
+        {
+          "key": "libice-dev_2-1.1.1-1_arm64",
+          "name": "libice-dev",
+          "version": "2:1.1.1-1"
+        },
+        {
+          "key": "libice6_2-1.1.1-1_arm64",
+          "name": "libice6",
+          "version": "2:1.1.1-1"
+        },
+        {
+          "key": "x11-common_1-7.7-p-24-p-deb13u1_arm64",
+          "name": "x11-common",
+          "version": "1:7.7+24+deb13u1"
+        },
+        {
+          "key": "sysvinit-utils_3.14-4_arm64",
+          "name": "sysvinit-utils",
+          "version": "3.14-4"
+        },
+        {
+          "key": "libsm6_2-1.2.6-1_arm64",
+          "name": "libsm6",
+          "version": "2:1.2.6-1"
+        },
+        {
+          "key": "libpng-dev_1.6.48-1-p-deb13u6_arm64",
+          "name": "libpng-dev",
+          "version": "1.6.48-1+deb13u6"
+        },
+        {
+          "key": "libpixman-1-dev_0.44.0-3_arm64",
+          "name": "libpixman-1-dev",
+          "version": "0.44.0-3"
+        },
+        {
+          "key": "libfreetype-dev_2.13.3-p-dfsg-1-p-deb13u1_arm64",
+          "name": "libfreetype-dev",
+          "version": "2.13.3+dfsg-1+deb13u1"
+        },
+        {
+          "key": "libbz2-dev_1.0.8-6_arm64",
+          "name": "libbz2-dev",
+          "version": "1.0.8-6"
+        },
+        {
+          "key": "libbrotli-dev_1.1.0-2-p-deb13u1_arm64",
+          "name": "libbrotli-dev",
+          "version": "1.1.0-2+deb13u1"
+        },
+        {
+          "key": "libfontconfig-dev_2.15.0-2.3_arm64",
+          "name": "libfontconfig-dev",
+          "version": "2.15.0-2.3"
+        },
+        {
+          "key": "libexpat1-dev_2.9.0-1_deb13u1_arm64",
+          "name": "libexpat1-dev",
+          "version": "2.9.0-1~deb13u1"
+        },
+        {
+          "key": "libcairo-script-interpreter2_1.18.4-1-p-b1_arm64",
+          "name": "libcairo-script-interpreter2",
+          "version": "1.18.4-1+b1"
+        },
+        {
+          "key": "liblzo2-2_2.10-3-p-b1_arm64",
+          "name": "liblzo2-2",
+          "version": "2.10-3+b1"
+        }
+      ],
+      "key": "libpoppler-glib-dev_25.03.0-5-p-deb13u4_arm64",
+      "name": "libpoppler-glib-dev",
+      "sha256": "a61d8851672f9a1b7f7365a278f85ad66866ad1f8276cd62b4a51f180711ba1c",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/p/poppler/libpoppler-glib-dev_25.03.0-5+deb13u4_arm64.deb"
+      ],
+      "version": "25.03.0-5+deb13u4"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "gir1.2-poppler-0.18_25.03.0-5-p-deb13u4_arm64",
+      "name": "gir1.2-poppler-0.18",
+      "sha256": "dd79f4313fbd613cc1dc78ca084ed4288f00304395c4903aa188399abccbcc1c",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/p/poppler/gir1.2-poppler-0.18_25.03.0-5+deb13u4_arm64.deb"
+      ],
+      "version": "25.03.0-5+deb13u4"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [
+        {
+          "key": "libstdc-p--p-6_14.2.0-19_arm64",
+          "name": "libstdc++6",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "libgcc-s1_14.2.0-19_arm64",
+          "name": "libgcc-s1",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "libc6_2.41-12-p-deb13u4_arm64",
+          "name": "libc6",
+          "version": "2.41-12+deb13u4"
+        },
+        {
+          "key": "gcc-14-base_14.2.0-19_arm64",
+          "name": "gcc-14-base",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "libglib2.0-0t64_2.84.4-3_deb13u5_arm64",
+          "name": "libglib2.0-0t64",
+          "version": "2.84.4-3~deb13u5"
+        },
+        {
+          "key": "zlib1g_1-1.3.dfsg-p-really1.3.1-1-p-deb13u1_arm64",
+          "name": "zlib1g",
+          "version": "1:1.3.dfsg+really1.3.1-1+deb13u1"
+        },
+        {
+          "key": "libselinux1_3.8.1-1_arm64",
+          "name": "libselinux1",
+          "version": "3.8.1-1"
+        },
+        {
+          "key": "libpcre2-8-0_10.46-1_deb13u3_arm64",
+          "name": "libpcre2-8-0",
+          "version": "10.46-1~deb13u3"
+        },
+        {
+          "key": "libmount1_2.41.5-0-p-deb13u1_arm64",
+          "name": "libmount1",
+          "version": "2.41.5-0+deb13u1"
+        },
+        {
+          "key": "libblkid1_2.41.5-0-p-deb13u1_arm64",
+          "name": "libblkid1",
+          "version": "2.41.5-0+deb13u1"
+        },
+        {
+          "key": "libffi8_3.4.8-2_arm64",
+          "name": "libffi8",
+          "version": "3.4.8-2"
+        },
+        {
+          "key": "libatomic1_14.2.0-19_arm64",
+          "name": "libatomic1",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "libfreetype6_2.13.3-p-dfsg-1-p-deb13u1_arm64",
+          "name": "libfreetype6",
+          "version": "2.13.3+dfsg-1+deb13u1"
+        },
+        {
+          "key": "libpng16-16t64_1.6.48-1-p-deb13u6_arm64",
+          "name": "libpng16-16t64",
+          "version": "1.6.48-1+deb13u6"
+        },
+        {
+          "key": "libbz2-1.0_1.0.8-6_arm64",
+          "name": "libbz2-1.0",
+          "version": "1.0.8-6"
+        },
+        {
+          "key": "libbrotli1_1.1.0-2-p-deb13u1_arm64",
+          "name": "libbrotli1",
+          "version": "1.1.0-2+deb13u1"
+        },
+        {
+          "key": "libcairo2_1.18.4-1-p-b1_arm64",
+          "name": "libcairo2",
+          "version": "1.18.4-1+b1"
+        },
+        {
+          "key": "libxrender1_1-0.9.12-1_arm64",
+          "name": "libxrender1",
+          "version": "1:0.9.12-1"
+        },
+        {
+          "key": "libx11-6_2-1.8.12-1_arm64",
+          "name": "libx11-6",
+          "version": "2:1.8.12-1"
+        },
+        {
+          "key": "libx11-data_2-1.8.12-1_arm64",
+          "name": "libx11-data",
+          "version": "2:1.8.12-1"
+        },
+        {
+          "key": "libxcb1_1.17.0-2-p-b1_arm64",
+          "name": "libxcb1",
+          "version": "1.17.0-2+b1"
+        },
+        {
+          "key": "libxdmcp6_1-1.1.5-1_arm64",
+          "name": "libxdmcp6",
+          "version": "1:1.1.5-1"
+        },
+        {
+          "key": "libxau6_1-1.0.11-1_arm64",
+          "name": "libxau6",
+          "version": "1:1.0.11-1"
+        },
+        {
+          "key": "libxext6_2-1.3.4-1-p-b3_arm64",
+          "name": "libxext6",
+          "version": "2:1.3.4-1+b3"
+        },
+        {
+          "key": "libxcb-shm0_1.17.0-2-p-b1_arm64",
+          "name": "libxcb-shm0",
+          "version": "1.17.0-2+b1"
+        },
+        {
+          "key": "libxcb-render0_1.17.0-2-p-b1_arm64",
+          "name": "libxcb-render0",
+          "version": "1.17.0-2+b1"
+        },
+        {
+          "key": "libpixman-1-0_0.44.0-3_arm64",
+          "name": "libpixman-1-0",
+          "version": "0.44.0-3"
+        },
+        {
+          "key": "libfontconfig1_2.15.0-2.3_arm64",
+          "name": "libfontconfig1",
+          "version": "2.15.0-2.3"
+        },
+        {
+          "key": "fontconfig-config_2.15.0-2.3_arm64",
+          "name": "fontconfig-config",
+          "version": "2.15.0-2.3"
+        },
+        {
+          "key": "fonts-dejavu-core_2.37-8_arm64",
+          "name": "fonts-dejavu-core",
+          "version": "2.37-8"
+        },
+        {
+          "key": "fonts-dejavu-mono_2.37-8_arm64",
+          "name": "fonts-dejavu-mono",
+          "version": "2.37-8"
+        },
+        {
+          "key": "debconf_1.5.91_arm64",
+          "name": "debconf",
+          "version": "1.5.91"
+        },
+        {
+          "key": "libexpat1_2.9.0-1_deb13u1_arm64",
+          "name": "libexpat1",
+          "version": "2.9.0-1~deb13u1"
+        },
+        {
+          "key": "libpoppler147_25.03.0-5-p-deb13u4_arm64",
+          "name": "libpoppler147",
+          "version": "25.03.0-5+deb13u4"
+        },
+        {
+          "key": "libtiff6_4.7.0-3-p-deb13u3_arm64",
+          "name": "libtiff6",
+          "version": "4.7.0-3+deb13u3"
+        },
+        {
+          "key": "libzstd1_1.5.7-p-dfsg-1_arm64",
+          "name": "libzstd1",
+          "version": "1.5.7+dfsg-1"
+        },
+        {
+          "key": "libwebp7_1.5.0-0.1_arm64",
+          "name": "libwebp7",
+          "version": "1.5.0-0.1"
+        },
+        {
+          "key": "libsharpyuv0_1.5.0-0.1_arm64",
+          "name": "libsharpyuv0",
+          "version": "1.5.0-0.1"
+        },
+        {
+          "key": "liblzma5_5.8.1-1-p-deb13u2_arm64",
+          "name": "liblzma5",
+          "version": "5.8.1-1+deb13u2"
+        },
+        {
+          "key": "liblerc4_4.0.0-p-ds-5_arm64",
+          "name": "liblerc4",
+          "version": "4.0.0+ds-5"
+        },
+        {
+          "key": "libjpeg62-turbo_1-2.1.5-4_arm64",
+          "name": "libjpeg62-turbo",
+          "version": "1:2.1.5-4"
+        },
+        {
+          "key": "libjbig0_2.1-6.1-p-b2_arm64",
+          "name": "libjbig0",
+          "version": "2.1-6.1+b2"
+        },
+        {
+          "key": "libdeflate0_1.23-2_arm64",
+          "name": "libdeflate0",
+          "version": "1.23-2"
+        },
+        {
+          "key": "libopenjp2-7_2.5.3-2.1_deb13u2_arm64",
+          "name": "libopenjp2-7",
+          "version": "2.5.3-2.1~deb13u2"
+        },
+        {
+          "key": "libnss3_2-3.110-1-p-deb13u5_arm64",
+          "name": "libnss3",
+          "version": "2:3.110-1+deb13u5"
+        },
+        {
+          "key": "libsqlite3-0_3.46.1-7-p-deb13u2_arm64",
+          "name": "libsqlite3-0",
+          "version": "3.46.1-7+deb13u2"
+        },
+        {
+          "key": "libnspr4_2-4.36-1_arm64",
+          "name": "libnspr4",
+          "version": "2:4.36-1"
+        },
+        {
+          "key": "liblcms2-2_2.16-2-p-deb13u2_arm64",
+          "name": "liblcms2-2",
+          "version": "2.16-2+deb13u2"
+        },
+        {
+          "key": "libgpgmepp6t64_1.24.2-3_arm64",
+          "name": "libgpgmepp6t64",
+          "version": "1.24.2-3"
+        },
+        {
+          "key": "libgpgme11t64_1.24.2-3_arm64",
+          "name": "libgpgme11t64",
+          "version": "1.24.2-3"
+        },
+        {
+          "key": "libgpg-error0_1.51-4_arm64",
+          "name": "libgpg-error0",
+          "version": "1.51-4"
+        },
+        {
+          "key": "libassuan9_3.0.2-2_arm64",
+          "name": "libassuan9",
+          "version": "3.0.2-2"
+        },
+        {
+          "key": "gnupg_2.4.7-21-p-deb13u1_arm64",
+          "name": "gnupg",
+          "version": "2.4.7-21+deb13u1"
+        },
+        {
+          "key": "gpgsm_2.4.7-21-p-deb13u1-p-b5_arm64",
+          "name": "gpgsm",
+          "version": "2.4.7-21+deb13u1+b5"
+        },
+        {
+          "key": "libreadline8t64_8.2-6_arm64",
+          "name": "libreadline8t64",
+          "version": "8.2-6"
+        },
+        {
+          "key": "libtinfo6_6.5-p-20250216-2_arm64",
+          "name": "libtinfo6",
+          "version": "6.5+20250216-2"
+        },
+        {
+          "key": "readline-common_8.2-6_arm64",
+          "name": "readline-common",
+          "version": "8.2-6"
+        },
+        {
+          "key": "libnpth0t64_1.8-3_arm64",
+          "name": "libnpth0t64",
+          "version": "1.8-3"
+        },
+        {
+          "key": "libksba8_1.6.7-2-p-b1_arm64",
+          "name": "libksba8",
+          "version": "1.6.7-2+b1"
+        },
+        {
+          "key": "libgcrypt20_1.11.0-7-p-deb13u1_arm64",
+          "name": "libgcrypt20",
+          "version": "1.11.0-7+deb13u1"
+        },
+        {
+          "key": "gpgconf_2.4.7-21-p-deb13u1-p-b5_arm64",
+          "name": "gpgconf",
+          "version": "2.4.7-21+deb13u1+b5"
+        },
+        {
+          "key": "gpg-agent_2.4.7-21-p-deb13u1-p-b5_arm64",
+          "name": "gpg-agent",
+          "version": "2.4.7-21+deb13u1+b5"
+        },
+        {
+          "key": "init-system-helpers_1.69_deb13u1_arm64",
+          "name": "init-system-helpers",
+          "version": "1.69~deb13u1"
+        },
+        {
+          "key": "pinentry-curses_1.3.1-2_arm64",
+          "name": "pinentry-curses",
+          "version": "1.3.1-2"
+        },
+        {
+          "key": "libncursesw6_6.5-p-20250216-2_arm64",
+          "name": "libncursesw6",
+          "version": "6.5+20250216-2"
+        },
+        {
+          "key": "gpg_2.4.7-21-p-deb13u1-p-b5_arm64",
+          "name": "gpg",
+          "version": "2.4.7-21+deb13u1+b5"
+        },
+        {
+          "key": "gpg-from-sq_0.13.1-3_arm64",
+          "name": "gpg-from-sq",
+          "version": "0.13.1-3"
+        },
+        {
+          "key": "gpg-sq_0.13.1-3-p-b2_arm64",
+          "name": "gpg-sq",
+          "version": "0.13.1-3+b2"
+        },
+        {
+          "key": "libssl3t64_3.5.7-1_deb13u3_arm64",
+          "name": "libssl3t64",
+          "version": "3.5.7-1~deb13u3"
+        },
+        {
+          "key": "openssl-provider-legacy_3.5.7-1_deb13u3_arm64",
+          "name": "openssl-provider-legacy",
+          "version": "3.5.7-1~deb13u3"
+        },
+        {
+          "key": "libnettle8t64_3.10.1-1_arm64",
+          "name": "libnettle8t64",
+          "version": "3.10.1-1"
+        },
+        {
+          "key": "libhogweed6t64_3.10.1-1_arm64",
+          "name": "libhogweed6t64",
+          "version": "3.10.1-1"
+        },
+        {
+          "key": "libgmp10_2-6.3.0-p-dfsg-3_arm64",
+          "name": "libgmp10",
+          "version": "2:6.3.0+dfsg-3"
+        },
+        {
+          "key": "gnupg-l10n_2.4.7-21-p-deb13u1_arm64",
+          "name": "gnupg-l10n",
+          "version": "2.4.7-21+deb13u1"
+        },
+        {
+          "key": "dirmngr_2.4.7-21-p-deb13u1-p-b5_arm64",
+          "name": "dirmngr",
+          "version": "2.4.7-21+deb13u1+b5"
+        },
+        {
+          "key": "libldap2_2.6.10-p-dfsg-1_arm64",
+          "name": "libldap2",
+          "version": "2.6.10+dfsg-1"
+        },
+        {
+          "key": "libsasl2-2_2.1.28-p-dfsg1-9_arm64",
+          "name": "libsasl2-2",
+          "version": "2.1.28+dfsg1-9"
+        },
+        {
+          "key": "libsasl2-modules-db_2.1.28-p-dfsg1-9_arm64",
+          "name": "libsasl2-modules-db",
+          "version": "2.1.28+dfsg1-9"
+        },
+        {
+          "key": "libdb5.3t64_5.3.28-p-dfsg2-9_arm64",
+          "name": "libdb5.3t64",
+          "version": "5.3.28+dfsg2-9"
+        },
+        {
+          "key": "libgnutls30t64_3.8.9-3-p-deb13u4_arm64",
+          "name": "libgnutls30t64",
+          "version": "3.8.9-3+deb13u4"
+        },
+        {
+          "key": "libunistring5_1.3-2_arm64",
+          "name": "libunistring5",
+          "version": "1.3-2"
+        },
+        {
+          "key": "libtasn1-6_4.20.0-2-p-deb13u1_arm64",
+          "name": "libtasn1-6",
+          "version": "4.20.0-2+deb13u1"
+        },
+        {
+          "key": "libp11-kit0_0.25.5-3_arm64",
+          "name": "libp11-kit0",
+          "version": "0.25.5-3"
+        },
+        {
+          "key": "libidn2-0_2.3.8-2_arm64",
+          "name": "libidn2-0",
+          "version": "2.3.8-2"
+        },
+        {
+          "key": "adduser_3.152_arm64",
+          "name": "adduser",
+          "version": "3.152"
+        },
+        {
+          "key": "passwd_1-4.17.4-2_arm64",
+          "name": "passwd",
+          "version": "1:4.17.4-2"
+        },
+        {
+          "key": "libsemanage2_3.8.1-1_arm64",
+          "name": "libsemanage2",
+          "version": "3.8.1-1"
+        },
+        {
+          "key": "libsepol2_3.8.1-1_arm64",
+          "name": "libsepol2",
+          "version": "3.8.1-1"
+        },
+        {
+          "key": "libaudit1_1-4.0.2-2-p-deb13u1_arm64",
+          "name": "libaudit1",
+          "version": "1:4.0.2-2+deb13u1"
+        },
+        {
+          "key": "libcap-ng0_0.8.5-4-p-b1_arm64",
+          "name": "libcap-ng0",
+          "version": "0.8.5-4+b1"
+        },
+        {
+          "key": "libaudit-common_1-4.0.2-2-p-deb13u1_arm64",
+          "name": "libaudit-common",
+          "version": "1:4.0.2-2+deb13u1"
+        },
+        {
+          "key": "libsemanage-common_3.8.1-1_arm64",
+          "name": "libsemanage-common",
+          "version": "3.8.1-1"
+        },
+        {
+          "key": "libpam0g_1.7.0-5_arm64",
+          "name": "libpam0g",
+          "version": "1.7.0-5"
+        },
+        {
+          "key": "libcrypt1_1-4.4.38-1_arm64",
+          "name": "libcrypt1",
+          "version": "1:4.4.38-1"
+        },
+        {
+          "key": "libbsd0_0.12.2-2_arm64",
+          "name": "libbsd0",
+          "version": "0.12.2-2"
+        },
+        {
+          "key": "libmd0_1.1.0-2-p-b1_arm64",
+          "name": "libmd0",
+          "version": "1.1.0-2+b1"
+        },
+        {
+          "key": "libattr1_1-2.5.2-3_arm64",
+          "name": "libattr1",
+          "version": "1:2.5.2-3"
+        },
+        {
+          "key": "libacl1_2.3.2-2-p-b1_arm64",
+          "name": "libacl1",
+          "version": "2.3.2-2+b1"
+        },
+        {
+          "key": "login.defs_1-4.17.4-2_arm64",
+          "name": "login.defs",
+          "version": "1:4.17.4-2"
+        },
+        {
+          "key": "libpam-modules_1.7.0-5_arm64",
+          "name": "libpam-modules",
+          "version": "1.7.0-5"
+        },
+        {
+          "key": "libpam-modules-bin_1.7.0-5_arm64",
+          "name": "libpam-modules-bin",
+          "version": "1.7.0-5"
+        },
+        {
+          "key": "libsystemd0_257.13-1_deb13u1_arm64",
+          "name": "libsystemd0",
+          "version": "257.13-1~deb13u1"
+        },
+        {
+          "key": "libcap2_1-2.75-10-p-deb13u1-p-b3_arm64",
+          "name": "libcap2",
+          "version": "1:2.75-10+deb13u1+b3"
+        },
+        {
+          "key": "base-passwd_3.6.7_arm64",
+          "name": "base-passwd",
+          "version": "3.6.7"
+        },
+        {
+          "key": "libdebconfclient0_0.280_arm64",
+          "name": "libdebconfclient0",
+          "version": "0.280"
+        },
+        {
+          "key": "libcurl3t64-gnutls_8.14.1-2-p-deb13u7_arm64",
+          "name": "libcurl3t64-gnutls",
+          "version": "8.14.1-2+deb13u7"
+        },
+        {
+          "key": "libssh2-1t64_1.11.1-1-p-deb13u2_arm64",
+          "name": "libssh2-1t64",
+          "version": "1.11.1-1+deb13u2"
+        },
+        {
+          "key": "librtmp1_2.4-p-20151223.gitfa8646d.1-2-p-b5_arm64",
+          "name": "librtmp1",
+          "version": "2.4+20151223.gitfa8646d.1-2+b5"
+        },
+        {
+          "key": "libpsl5t64_0.21.2-1.1-p-b1_arm64",
+          "name": "libpsl5t64",
+          "version": "0.21.2-1.1+b1"
+        },
+        {
+          "key": "libngtcp2-crypto-gnutls8_1.11.0-1-p-deb13u1_arm64",
+          "name": "libngtcp2-crypto-gnutls8",
+          "version": "1.11.0-1+deb13u1"
+        },
+        {
+          "key": "libngtcp2-16_1.11.0-1-p-deb13u1_arm64",
+          "name": "libngtcp2-16",
+          "version": "1.11.0-1+deb13u1"
+        },
+        {
+          "key": "libnghttp3-9_1.8.0-1_arm64",
+          "name": "libnghttp3-9",
+          "version": "1.8.0-1"
+        },
+        {
+          "key": "libnghttp2-14_1.64.0-1.1-p-deb13u1_arm64",
+          "name": "libnghttp2-14",
+          "version": "1.64.0-1.1+deb13u1"
+        },
+        {
+          "key": "libgssapi-krb5-2_1.21.3-5-p-deb13u1_arm64",
+          "name": "libgssapi-krb5-2",
+          "version": "1.21.3-5+deb13u1"
+        },
+        {
+          "key": "libkrb5support0_1.21.3-5-p-deb13u1_arm64",
+          "name": "libkrb5support0",
+          "version": "1.21.3-5+deb13u1"
+        },
+        {
+          "key": "libk5crypto3_1.21.3-5-p-deb13u1_arm64",
+          "name": "libk5crypto3",
+          "version": "1.21.3-5+deb13u1"
+        },
+        {
+          "key": "libcom-err2_1.47.2-3-p-b12_arm64",
+          "name": "libcom-err2",
+          "version": "1.47.2-3+b12"
+        },
+        {
+          "key": "libkrb5-3_1.21.3-5-p-deb13u1_arm64",
+          "name": "libkrb5-3",
+          "version": "1.21.3-5+deb13u1"
+        },
+        {
+          "key": "libkeyutils1_1.6.3-6_arm64",
+          "name": "libkeyutils1",
+          "version": "1.6.3-6"
+        }
+      ],
+      "key": "libpoppler-glib8t64_25.03.0-5-p-deb13u4_arm64",
+      "name": "libpoppler-glib8t64",
+      "sha256": "153d1c63c1135ee1868963e2074bbfe6ebdb77235bd9b24f0a75793b49515343",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/p/poppler/libpoppler-glib8t64_25.03.0-5+deb13u4_arm64.deb"
+      ],
+      "version": "25.03.0-5+deb13u4"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "libglib2.0-0t64_2.84.4-3_deb13u5_arm64",
+      "name": "libglib2.0-0t64",
+      "sha256": "d446f0ea85fb9dc411219ce861e59e5eabe1981c796918771a7d2aa97cc72481",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/g/glib2.0/libglib2.0-0t64_2.84.4-3~deb13u5_arm64.deb"
+      ],
+      "version": "2.84.4-3~deb13u5"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "libmount1_2.41.5-0-p-deb13u1_arm64",
+      "name": "libmount1",
+      "sha256": "14e2d555459f3c0b1442bb49dd2d266ea202a003198c86f65508a1dbfaa18732",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian-security/20261112T000000Z/pool/updates/main/u/util-linux/libmount1_2.41.5-0+deb13u1_arm64.deb"
+      ],
+      "version": "2.41.5-0+deb13u1"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "libblkid1_2.41.5-0-p-deb13u1_arm64",
+      "name": "libblkid1",
+      "sha256": "d7d122b4c7a0a8ae6135a1687c9c4ce80a88f9e498c01998f634dd32caab9016",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian-security/20261112T000000Z/pool/updates/main/u/util-linux/libblkid1_2.41.5-0+deb13u1_arm64.deb"
+      ],
+      "version": "2.41.5-0+deb13u1"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "libcairo2_1.18.4-1-p-b1_arm64",
+      "name": "libcairo2",
+      "sha256": "de0e190f4566b51942387fb84fe85f064d23da896b8e2080930d53879a11630d",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/c/cairo/libcairo2_1.18.4-1+b1_arm64.deb"
+      ],
+      "version": "1.18.4-1+b1"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "libxrender1_1-0.9.12-1_arm64",
+      "name": "libxrender1",
+      "sha256": "28396c96e460288d5851913121b053609f7ff34f996d78d7a38c1d2b6ab9f006",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libx/libxrender/libxrender1_0.9.12-1_arm64.deb"
+      ],
+      "version": "1:0.9.12-1"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "libx11-6_2-1.8.12-1_arm64",
+      "name": "libx11-6",
+      "sha256": "646f2d3f2165c8eebceb7f4aaca31e97a818bb11a045964833a9f764b738bac2",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libx/libx11/libx11-6_1.8.12-1_arm64.deb"
+      ],
+      "version": "2:1.8.12-1"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "libx11-data_2-1.8.12-1_arm64",
+      "name": "libx11-data",
+      "sha256": "c54f87069888f80ba4da586da6147d74c7598ccdd8b90906dbc4271fa414c738",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libx/libx11/libx11-data_1.8.12-1_all.deb"
+      ],
+      "version": "2:1.8.12-1"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "libxcb1_1.17.0-2-p-b1_arm64",
+      "name": "libxcb1",
+      "sha256": "d0178198e80ed4cacdececabe2c112ec88c7a9258cc11a55b8e267ab14a90d82",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libx/libxcb/libxcb1_1.17.0-2+b1_arm64.deb"
+      ],
+      "version": "1.17.0-2+b1"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "libxdmcp6_1-1.1.5-1_arm64",
+      "name": "libxdmcp6",
+      "sha256": "e10bbb0802181992ecf091e9425171850eee16068729c109214ba4924f81fb52",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libx/libxdmcp/libxdmcp6_1.1.5-1_arm64.deb"
+      ],
+      "version": "1:1.1.5-1"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "libxau6_1-1.0.11-1_arm64",
+      "name": "libxau6",
+      "sha256": "ac1061728670f4626adaa1288953a0e6fb801c9cae72ee1c3231e63e2609d23a",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libx/libxau/libxau6_1.0.11-1_arm64.deb"
+      ],
+      "version": "1:1.0.11-1"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "libxext6_2-1.3.4-1-p-b3_arm64",
+      "name": "libxext6",
+      "sha256": "27cf208c6d2924b22ed3b9ceff304b992e1f07ef7b0ef00239585595581dac99",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libx/libxext/libxext6_1.3.4-1+b3_arm64.deb"
+      ],
+      "version": "2:1.3.4-1+b3"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "libxcb-shm0_1.17.0-2-p-b1_arm64",
+      "name": "libxcb-shm0",
+      "sha256": "e9e871dc5d2f9265eb5d3028f0d0545cb6f8b748a68997b4c43f5a9416c7ead7",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libx/libxcb/libxcb-shm0_1.17.0-2+b1_arm64.deb"
+      ],
+      "version": "1.17.0-2+b1"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "libxcb-render0_1.17.0-2-p-b1_arm64",
+      "name": "libxcb-render0",
+      "sha256": "7d6faf0afad0b27a047bbf320bf80999e94b7e6a0f73e42069e8b08958910466",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libx/libxcb/libxcb-render0_1.17.0-2+b1_arm64.deb"
+      ],
+      "version": "1.17.0-2+b1"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "libpixman-1-0_0.44.0-3_arm64",
+      "name": "libpixman-1-0",
+      "sha256": "b502cd8b1ece222f42b44c42c33a300d84152c20089660167b9422ad2ebb6132",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/p/pixman/libpixman-1-0_0.44.0-3_arm64.deb"
+      ],
+      "version": "0.44.0-3"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "gir1.2-glib-2.0_2.84.4-3_deb13u5_arm64",
+      "name": "gir1.2-glib-2.0",
+      "sha256": "9bbd3ba44f29883c7583ee92615ee1a84d43a84fb52bbddd6cf23016c51fffda",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/g/glib2.0/gir1.2-glib-2.0_2.84.4-3~deb13u5_arm64.deb"
+      ],
+      "version": "2.84.4-3~deb13u5"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "gir1.2-freedesktop_1.84.0-1_arm64",
+      "name": "gir1.2-freedesktop",
+      "sha256": "ce62f215747c79e018a4e3a21ad2d1d08351423a48b7b4b6a5070794da5c1e78",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/g/gobject-introspection/gir1.2-freedesktop_1.84.0-1_arm64.deb"
+      ],
+      "version": "1.84.0-1"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "libcairo-gobject2_1.18.4-1-p-b1_arm64",
+      "name": "libcairo-gobject2",
+      "sha256": "470185fcc3aa8e3fea4e0108bc842ce9179918da44d4d0cf7d67598d3470fd1a",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/c/cairo/libcairo-gobject2_1.18.4-1+b1_arm64.deb"
+      ],
+      "version": "1.18.4-1+b1"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "gir1.2-glib-2.0-dev_2.84.4-3_deb13u5_arm64",
+      "name": "gir1.2-glib-2.0-dev",
+      "sha256": "2f3ea68b2fdf7ba7282a601dde894f34af0c9ab46445e94aaaae57de3aec788a",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/g/glib2.0/gir1.2-glib-2.0-dev_2.84.4-3~deb13u5_arm64.deb"
+      ],
+      "version": "2.84.4-3~deb13u5"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "gir1.2-freedesktop-dev_1.84.0-1_arm64",
+      "name": "gir1.2-freedesktop-dev",
+      "sha256": "16f6ab90302d927b78bd113ac2f6bb4cd6fe2272d197384ba1e2f2c046bdedc3",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/g/gobject-introspection/gir1.2-freedesktop-dev_1.84.0-1_arm64.deb"
+      ],
+      "version": "1.84.0-1"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "libglib2.0-dev_2.84.4-3_deb13u5_arm64",
+      "name": "libglib2.0-dev",
+      "sha256": "0fcf8c9e3aaa007ee36e121908d028eb92206b55a5157847e04308b6d61de954",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/g/glib2.0/libglib2.0-dev_2.84.4-3~deb13u5_arm64.deb"
+      ],
+      "version": "2.84.4-3~deb13u5"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "libglib2.0-dev-bin_2.84.4-3_deb13u5_arm64",
+      "name": "libglib2.0-dev-bin",
+      "sha256": "5fd1e0a0c594fcd0df456887bc433507bcd73f2aeda550bd400504d3c104f1df",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/g/glib2.0/libglib2.0-dev-bin_2.84.4-3~deb13u5_arm64.deb"
+      ],
+      "version": "2.84.4-3~deb13u5"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "libgio-2.0-dev-bin_2.84.4-3_deb13u5_arm64",
+      "name": "libgio-2.0-dev-bin",
+      "sha256": "d7f0a564b04d5439ff6336786c052a57a96df5b461e31a9a5cb6cf79883b98c1",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/g/glib2.0/libgio-2.0-dev-bin_2.84.4-3~deb13u5_arm64.deb"
+      ],
+      "version": "2.84.4-3~deb13u5"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "python3_3.13.5-1_arm64",
+      "name": "python3",
+      "sha256": "8d5be256bf3bb4f07afce1aa86f0595c6939e1a6c2ea939bdcb7b36351cbe021",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/p/python3-defaults/python3_3.13.5-1_arm64.deb"
+      ],
+      "version": "3.13.5-1"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "libpython3-stdlib_3.13.5-1_arm64",
+      "name": "libpython3-stdlib",
+      "sha256": "0e5b09b3c90f34399a357c32e1be08a3f31b39d3c615464f00354b309f82e732",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/p/python3-defaults/libpython3-stdlib_3.13.5-1_arm64.deb"
+      ],
+      "version": "3.13.5-1"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "libpython3.13-stdlib_3.13.5-2-p-deb13u5_arm64",
+      "name": "libpython3.13-stdlib",
+      "sha256": "d1178d24e4d143cc6c577d9dc0f26dd982efccc2e600d25ce86361f168a22be0",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/p/python3.13/libpython3.13-stdlib_3.13.5-2+deb13u5_arm64.deb"
+      ],
+      "version": "3.13.5-2+deb13u5"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [
+        {
+          "key": "libc6_2.41-12-p-deb13u4_arm64",
+          "name": "libc6",
+          "version": "2.41-12+deb13u4"
+        },
+        {
+          "key": "libgcc-s1_14.2.0-19_arm64",
+          "name": "libgcc-s1",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "gcc-14-base_14.2.0-19_arm64",
+          "name": "gcc-14-base",
+          "version": "14.2.0-19"
+        }
+      ],
+      "key": "libuuid1_2.41.5-0-p-deb13u1_arm64",
+      "name": "libuuid1",
+      "sha256": "448ad6b190184dbff24508ef2eda88bd737a5ffc0f9750eb779fcf9885292bea",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian-security/20261112T000000Z/pool/updates/main/u/util-linux/libuuid1_2.41.5-0+deb13u1_arm64.deb"
+      ],
+      "version": "2.41.5-0+deb13u1"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "tzdata_2026f-0-p-deb13u1_arm64",
+      "name": "tzdata",
+      "sha256": "2c1c561091402883430d0d47c57a3c0aa00b44afc8a6239265065a87211a5c11",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/t/tzdata/tzdata_2026f-0+deb13u1_all.deb"
+      ],
+      "version": "2026f-0+deb13u1"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "netbase_6.5_arm64",
+      "name": "netbase",
+      "sha256": "76bafa92947ebd37b0a6f9ec6570412041f56edebc1c66d323731216d318471e",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/n/netbase/netbase_6.5_all.deb"
+      ],
+      "version": "6.5"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "media-types_13.0.0_arm64",
+      "name": "media-types",
+      "sha256": "0788e4b0b72db1bcf74a19cb24c3511e7770ad0b341f0f30e361701c3072f53e",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/m/media-types/media-types_13.0.0_all.deb"
+      ],
+      "version": "13.0.0"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "libpython3.13-minimal_3.13.5-2-p-deb13u5_arm64",
+      "name": "libpython3.13-minimal",
+      "sha256": "3655ef258b19142cf6fe38ef89731d5c630b2cf3309632494a720b28c1cfcd85",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/p/python3.13/libpython3.13-minimal_3.13.5-2+deb13u5_arm64.deb"
+      ],
+      "version": "3.13.5-2+deb13u5"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "python3.13_3.13.5-2-p-deb13u5_arm64",
+      "name": "python3.13",
+      "sha256": "3d027394c6afd08a2663c3da588824aa9ee0c54e3c2b4382bb9f644584bc99a1",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/p/python3.13/python3.13_3.13.5-2+deb13u5_arm64.deb"
+      ],
+      "version": "3.13.5-2+deb13u5"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "python3.13-minimal_3.13.5-2-p-deb13u5_arm64",
+      "name": "python3.13-minimal",
+      "sha256": "95237a3ad99bf9366308e16f7c79449c9371c4cff9c883772fb7c254652467eb",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/p/python3.13/python3.13-minimal_3.13.5-2+deb13u5_arm64.deb"
+      ],
+      "version": "3.13.5-2+deb13u5"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "python3-minimal_3.13.5-1_arm64",
+      "name": "python3-minimal",
+      "sha256": "b1dff61d3e68c83c747b03399356ba707d491bcaf6e495b575d46be3143cdec8",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/p/python3-defaults/python3-minimal_3.13.5-1_arm64.deb"
+      ],
+      "version": "3.13.5-1"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "dpkg_1.22.22_arm64",
+      "name": "dpkg",
+      "sha256": "1142468e57f69e13d174f517dff739508c61ee97d81c182c120cd6b281d8cdfa",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/d/dpkg/dpkg_1.22.22_arm64.deb"
+      ],
+      "version": "1.22.22"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "tar_1.35-p-dfsg-3.1_arm64",
+      "name": "tar",
+      "sha256": "c460a8294202ca3802b7c703b0bd70dd8bda1f2fc8785839595cf9d5e060d71b",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/t/tar/tar_1.35+dfsg-3.1_arm64.deb"
+      ],
+      "version": "1.35+dfsg-3.1"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "python3-packaging_25.0-1_arm64",
+      "name": "python3-packaging",
+      "sha256": "d70c8469f6e9c6105e1ebcd3ebdc963f11dadbeddd89d2d1a2a3cb1c97d2ecbc",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/p/python-packaging/python3-packaging_25.0-1_all.deb"
+      ],
+      "version": "25.0-1"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "girepository-tools_2.84.4-3_deb13u5_arm64",
+      "name": "girepository-tools",
+      "sha256": "1a4aded9e0ea5cc968458580741025df3a3b68bd2fb2a46c0ff16ea4b9881f9b",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/g/glib2.0/girepository-tools_2.84.4-3~deb13u5_arm64.deb"
+      ],
+      "version": "2.84.4-3~deb13u5"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "libgirepository-2.0-0_2.84.4-3_deb13u5_arm64",
+      "name": "libgirepository-2.0-0",
+      "sha256": "8997c194a647565474632f0c40fed38760c373935b4db7571647c4daba528d92",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/g/glib2.0/libgirepository-2.0-0_2.84.4-3~deb13u5_arm64.deb"
+      ],
+      "version": "2.84.4-3~deb13u5"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "native-architecture_0.2.6_arm64",
+      "name": "native-architecture",
+      "sha256": "cb065efb2dd0ad8de45ace298bdb959e4d66478ca8599312bde4fa543d8b7532",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/a/architecture-properties/native-architecture_0.2.6_all.deb"
+      ],
+      "version": "0.2.6"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "libglib2.0-bin_2.84.4-3_deb13u5_arm64",
+      "name": "libglib2.0-bin",
+      "sha256": "abc9841d2f924604510ca255fb069add0417023b593bfc9552b0d4ab1fa5fffb",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/g/glib2.0/libglib2.0-bin_2.84.4-3~deb13u5_arm64.deb"
+      ],
+      "version": "2.84.4-3~deb13u5"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "libelf1t64_0.192-4_arm64",
+      "name": "libelf1t64",
+      "sha256": "815b4265c7d6c89c5bbad456bdeed7af893da6912c9d16cf4c581001927c0e37",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/e/elfutils/libelf1t64_0.192-4_arm64.deb"
+      ],
+      "version": "0.192-4"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "libglib2.0-data_2.84.4-3_deb13u5_arm64",
+      "name": "libglib2.0-data",
+      "sha256": "11c671d0a21dd99215bc62fc0219a1fcbb1482f36329ab6b85732e09ddff9e1c",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/g/glib2.0/libglib2.0-data_2.84.4-3~deb13u5_all.deb"
+      ],
+      "version": "2.84.4-3~deb13u5"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "libgio-2.0-dev_2.84.4-3_deb13u5_arm64",
+      "name": "libgio-2.0-dev",
+      "sha256": "1fe9975a28332e4606eab301902e8ab445365ee0ad7c3ddeba56cd0f658fadad",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/g/glib2.0/libgio-2.0-dev_2.84.4-3~deb13u5_arm64.deb"
+      ],
+      "version": "2.84.4-3~deb13u5"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "libsysprof-capture-4-dev_48.0-2_arm64",
+      "name": "libsysprof-capture-4-dev",
+      "sha256": "73f30f2a5ff7b378f8d47f1a3e1fcfac74043a4612bf0661c3ea4b96e6e27f98",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/s/sysprof/libsysprof-capture-4-dev_48.0-2_arm64.deb"
+      ],
+      "version": "48.0-2"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [
+        {
+          "key": "libpcre2-dev_10.46-1_deb13u3_arm64",
+          "name": "libpcre2-dev",
+          "version": "10.46-1~deb13u3"
+        },
+        {
+          "key": "libpcre2-posix3_10.46-1_deb13u3_arm64",
+          "name": "libpcre2-posix3",
+          "version": "10.46-1~deb13u3"
+        },
+        {
+          "key": "libpcre2-8-0_10.46-1_deb13u3_arm64",
+          "name": "libpcre2-8-0",
+          "version": "10.46-1~deb13u3"
+        },
+        {
+          "key": "libc6_2.41-12-p-deb13u4_arm64",
+          "name": "libc6",
+          "version": "2.41-12+deb13u4"
+        },
+        {
+          "key": "libgcc-s1_14.2.0-19_arm64",
+          "name": "libgcc-s1",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "gcc-14-base_14.2.0-19_arm64",
+          "name": "gcc-14-base",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "libpcre2-32-0_10.46-1_deb13u3_arm64",
+          "name": "libpcre2-32-0",
+          "version": "10.46-1~deb13u3"
+        },
+        {
+          "key": "libpcre2-16-0_10.46-1_deb13u3_arm64",
+          "name": "libpcre2-16-0",
+          "version": "10.46-1~deb13u3"
+        },
+        {
+          "key": "libc6-dev_2.41-12-p-deb13u4_arm64",
+          "name": "libc6-dev",
+          "version": "2.41-12+deb13u4"
+        },
+        {
+          "key": "rpcsvc-proto_1.4.3-1-p-b1_arm64",
+          "name": "rpcsvc-proto",
+          "version": "1.4.3-1+b1"
+        },
+        {
+          "key": "libcrypt-dev_1-4.4.38-1_arm64",
+          "name": "libcrypt-dev",
+          "version": "1:4.4.38-1"
+        },
+        {
+          "key": "libcrypt1_1-4.4.38-1_arm64",
+          "name": "libcrypt1",
+          "version": "1:4.4.38-1"
+        },
+        {
+          "key": "linux-libc-dev_6.12.116-1_arm64",
+          "name": "linux-libc-dev",
+          "version": "6.12.116-1"
+        },
+        {
+          "key": "libc-dev-bin_2.41-12-p-deb13u4_arm64",
+          "name": "libc-dev-bin",
+          "version": "2.41-12+deb13u4"
+        },
+        {
+          "key": "libsepol-dev_3.8.1-1_arm64",
+          "name": "libsepol-dev",
+          "version": "3.8.1-1"
+        },
+        {
+          "key": "libsepol2_3.8.1-1_arm64",
+          "name": "libsepol2",
+          "version": "3.8.1-1"
+        },
+        {
+          "key": "libselinux1_3.8.1-1_arm64",
+          "name": "libselinux1",
+          "version": "3.8.1-1"
+        }
+      ],
+      "key": "libselinux1-dev_3.8.1-1_arm64",
+      "name": "libselinux1-dev",
+      "sha256": "32b994441e6a445365fd99711e9c2c25aaa492a3ff9729ba3b881fe4e8901ef4",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libs/libselinux/libselinux1-dev_3.8.1-1_arm64.deb"
+      ],
+      "version": "3.8.1-1"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "libsepol-dev_3.8.1-1_arm64",
+      "name": "libsepol-dev",
+      "sha256": "83c6a0333dd9eb04db23a98817a8df09e4c5d2a88c012f900dc809f63c8ad6b8",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libs/libsepol/libsepol-dev_3.8.1-1_arm64.deb"
+      ],
+      "version": "3.8.1-1"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "libmount-dev_2.41.5-0-p-deb13u1_arm64",
+      "name": "libmount-dev",
+      "sha256": "3407555e8f12a76904df25829d8d83d7681823370b48cd3bb6f1c40448d4dc31",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian-security/20261112T000000Z/pool/updates/main/u/util-linux/libmount-dev_2.41.5-0+deb13u1_arm64.deb"
+      ],
+      "version": "2.41.5-0+deb13u1"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "libblkid-dev_2.41.5-0-p-deb13u1_arm64",
+      "name": "libblkid-dev",
+      "sha256": "18fc2da74bbbe194cabb96e8870512627434c5d5b2f25f082cc5ede36f502913",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian-security/20261112T000000Z/pool/updates/main/u/util-linux/libblkid-dev_2.41.5-0+deb13u1_arm64.deb"
+      ],
+      "version": "2.41.5-0+deb13u1"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [
+        {
+          "key": "libuuid1_2.41.5-0-p-deb13u1_arm64",
+          "name": "libuuid1",
+          "version": "2.41.5-0+deb13u1"
+        },
+        {
+          "key": "libc6_2.41-12-p-deb13u4_arm64",
+          "name": "libc6",
+          "version": "2.41-12+deb13u4"
+        },
+        {
+          "key": "libgcc-s1_14.2.0-19_arm64",
+          "name": "libgcc-s1",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "gcc-14-base_14.2.0-19_arm64",
+          "name": "gcc-14-base",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "libc6-dev_2.41-12-p-deb13u4_arm64",
+          "name": "libc6-dev",
+          "version": "2.41-12+deb13u4"
+        },
+        {
+          "key": "rpcsvc-proto_1.4.3-1-p-b1_arm64",
+          "name": "rpcsvc-proto",
+          "version": "1.4.3-1+b1"
+        },
+        {
+          "key": "libcrypt-dev_1-4.4.38-1_arm64",
+          "name": "libcrypt-dev",
+          "version": "1:4.4.38-1"
+        },
+        {
+          "key": "libcrypt1_1-4.4.38-1_arm64",
+          "name": "libcrypt1",
+          "version": "1:4.4.38-1"
+        },
+        {
+          "key": "linux-libc-dev_6.12.116-1_arm64",
+          "name": "linux-libc-dev",
+          "version": "6.12.116-1"
+        },
+        {
+          "key": "libc-dev-bin_2.41-12-p-deb13u4_arm64",
+          "name": "libc-dev-bin",
+          "version": "2.41-12+deb13u4"
+        }
+      ],
+      "key": "uuid-dev_2.41.5-0-p-deb13u1_arm64",
+      "name": "uuid-dev",
+      "sha256": "eca5896d42fcc5daaf3f875a11a8766ef6673191d236d233b92d33f6b5fc0341",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian-security/20261112T000000Z/pool/updates/main/u/util-linux/uuid-dev_2.41.5-0+deb13u1_arm64.deb"
+      ],
+      "version": "2.41.5-0+deb13u1"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "libffi-dev_3.4.8-2_arm64",
+      "name": "libffi-dev",
+      "sha256": "55f6d389cc954407cdba6e4ba5e7039dd2042d2ca8929d6f5eb49d6b97ba92de",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libf/libffi/libffi-dev_3.4.8-2_arm64.deb"
+      ],
+      "version": "3.4.8-2"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "libcairo2-dev_1.18.4-1-p-b1_arm64",
+      "name": "libcairo2-dev",
+      "sha256": "d20b8c6a96d9c8df192c6c44218466951c5d95f9587af845c699582c94fd79a2",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/c/cairo/libcairo2-dev_1.18.4-1+b1_arm64.deb"
+      ],
+      "version": "1.18.4-1+b1"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "libxrender-dev_1-0.9.12-1_arm64",
+      "name": "libxrender-dev",
+      "sha256": "dc1434f847bb727248d6ef219acd814c0b3fe0f846bf7db08320c18e34d09adb",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libx/libxrender/libxrender-dev_0.9.12-1_arm64.deb"
+      ],
+      "version": "1:0.9.12-1"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "x11proto-dev_2024.1-1_arm64",
+      "name": "x11proto-dev",
+      "sha256": "6a6764500eb8171d3cd6d793c09902974f8ea87bd20c68d9eac5f1eeaf3fc407",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/x/xorgproto/x11proto-dev_2024.1-1_all.deb"
+      ],
+      "version": "2024.1-1"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "xorg-sgml-doctools_1-1.11-1.1_arm64",
+      "name": "xorg-sgml-doctools",
+      "sha256": "168345058319094e475a87ace66f5fb6ae802109650ea8434d672117982b5d0a",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/x/xorg-sgml-doctools/xorg-sgml-doctools_1.11-1.1_all.deb"
+      ],
+      "version": "1:1.11-1.1"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "libx11-dev_2-1.8.12-1_arm64",
+      "name": "libx11-dev",
+      "sha256": "147ce590c806ed92d26fa8eaf74f2021043afcb2a828bfc72c4bca2d15df4131",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libx/libx11/libx11-dev_1.8.12-1_arm64.deb"
+      ],
+      "version": "2:1.8.12-1"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "libxcb1-dev_1.17.0-2-p-b1_arm64",
+      "name": "libxcb1-dev",
+      "sha256": "0a9a765046310884153ccf124c9dde25766274d6ce3edb1cb908a156d9613488",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libx/libxcb/libxcb1-dev_1.17.0-2+b1_arm64.deb"
+      ],
+      "version": "1.17.0-2+b1"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "libxdmcp-dev_1-1.1.5-1_arm64",
+      "name": "libxdmcp-dev",
+      "sha256": "77962fd08ba0f4aca39060b9e19a4cfb726f678a45c9ba6cf33079a006bcad1e",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libx/libxdmcp/libxdmcp-dev_1.1.5-1_arm64.deb"
+      ],
+      "version": "1:1.1.5-1"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "libxau-dev_1-1.0.11-1_arm64",
+      "name": "libxau-dev",
+      "sha256": "23888468fec6be4391ea25e2029dfa977582e3923c3d7c9e4296ca622a78995e",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libx/libxau/libxau-dev_1.0.11-1_arm64.deb"
+      ],
+      "version": "1:1.0.11-1"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "xtrans-dev_1.4.0-1_arm64",
+      "name": "xtrans-dev",
+      "sha256": "9ce1af9464faee0c679348dd11cdf63934c12e734a64e0903692b0cb5af38e06",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/x/xtrans/xtrans-dev_1.4.0-1_all.deb"
+      ],
+      "version": "1.4.0-1"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "libxext-dev_2-1.3.4-1-p-b3_arm64",
+      "name": "libxext-dev",
+      "sha256": "8e4334abc63d18cb9074aa4571c8fa4aa43fced729fa9c2137179864bb4dd0f9",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libx/libxext/libxext-dev_1.3.4-1+b3_arm64.deb"
+      ],
+      "version": "2:1.3.4-1+b3"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "libxcb-shm0-dev_1.17.0-2-p-b1_arm64",
+      "name": "libxcb-shm0-dev",
+      "sha256": "dd6a8c531714063b0f9ec5c231d3dd9d4f7444f9e4ad6124abc56291ee4493d8",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libx/libxcb/libxcb-shm0-dev_1.17.0-2+b1_arm64.deb"
+      ],
+      "version": "1.17.0-2+b1"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "libxcb-render0-dev_1.17.0-2-p-b1_arm64",
+      "name": "libxcb-render0-dev",
+      "sha256": "6b6851e5ab3faea76e00aadba44735b3130c2aeed832048561f504e3f0742255",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libx/libxcb/libxcb-render0-dev_1.17.0-2+b1_arm64.deb"
+      ],
+      "version": "1.17.0-2+b1"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "libsm-dev_2-1.2.6-1_arm64",
+      "name": "libsm-dev",
+      "sha256": "c0e18f50e25e158a949a66651a85912c74513dc534b2aa6d7c34fdd7e0667ca4",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libs/libsm/libsm-dev_1.2.6-1_arm64.deb"
+      ],
+      "version": "2:1.2.6-1"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "libice-dev_2-1.1.1-1_arm64",
+      "name": "libice-dev",
+      "sha256": "7d57fcbf177949500ded4ff95e0ebe5610503438eafc7124c9f9a40d04578e7f",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libi/libice/libice-dev_1.1.1-1_arm64.deb"
+      ],
+      "version": "2:1.1.1-1"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "libice6_2-1.1.1-1_arm64",
+      "name": "libice6",
+      "sha256": "048874f2296660a5e925844635f4d050cb054e7d3459cb15b4c30afb113fbecb",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libi/libice/libice6_1.1.1-1_arm64.deb"
+      ],
+      "version": "2:1.1.1-1"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "x11-common_1-7.7-p-24-p-deb13u1_arm64",
+      "name": "x11-common",
+      "sha256": "57a981938506b26dc552f19cafeaa8c04e9b59dc7508509151f8507a9d4e5f24",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/x/xorg/x11-common_7.7+24+deb13u1_all.deb"
+      ],
+      "version": "1:7.7+24+deb13u1"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "sysvinit-utils_3.14-4_arm64",
+      "name": "sysvinit-utils",
+      "sha256": "1366e87a382a6b95a0a7c507b8f1be9b193f772f3428f9f7e0271a217915cfae",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/s/sysvinit/sysvinit-utils_3.14-4_arm64.deb"
+      ],
+      "version": "3.14-4"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "libsm6_2-1.2.6-1_arm64",
+      "name": "libsm6",
+      "sha256": "4906619bbec923da6808cb7e4e817a7667d13cd43bc7d98c77702a03bb103f42",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libs/libsm/libsm6_1.2.6-1_arm64.deb"
+      ],
+      "version": "2:1.2.6-1"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "libpixman-1-dev_0.44.0-3_arm64",
+      "name": "libpixman-1-dev",
+      "sha256": "a67bac90c818ed9865178dca7261a5c907c660ef8cf3106137965e9c3b69c6b4",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/p/pixman/libpixman-1-dev_0.44.0-3_arm64.deb"
+      ],
+      "version": "0.44.0-3"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "libfreetype-dev_2.13.3-p-dfsg-1-p-deb13u1_arm64",
+      "name": "libfreetype-dev",
+      "sha256": "967117e243f1ac18cb822db246ff6c4f482fd272e89ea8b3b7760871ca74b3fe",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian-security/20261112T000000Z/pool/updates/main/f/freetype/libfreetype-dev_2.13.3+dfsg-1+deb13u1_arm64.deb"
+      ],
+      "version": "2.13.3+dfsg-1+deb13u1"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "libbz2-dev_1.0.8-6_arm64",
+      "name": "libbz2-dev",
+      "sha256": "580ca6907c86073e275241fc25448bd7867938d0c326cc3975a9ea84f8a7ba0f",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/b/bzip2/libbz2-dev_1.0.8-6_arm64.deb"
+      ],
+      "version": "1.0.8-6"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "libfontconfig-dev_2.15.0-2.3_arm64",
+      "name": "libfontconfig-dev",
+      "sha256": "900c6ec77004811e24ca5e014f663e910802ee505c3c29dbd93a8c8325085af8",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/f/fontconfig/libfontconfig-dev_2.15.0-2.3_arm64.deb"
+      ],
+      "version": "2.15.0-2.3"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "libcairo-script-interpreter2_1.18.4-1-p-b1_arm64",
+      "name": "libcairo-script-interpreter2",
+      "sha256": "fc18434e2f046c14a08e86175e23976c5046edb27f82fb1b66be50457bad54b0",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/c/cairo/libcairo-script-interpreter2_1.18.4-1+b1_arm64.deb"
+      ],
+      "version": "1.18.4-1+b1"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "liblzo2-2_2.10-3-p-b1_arm64",
+      "name": "liblzo2-2",
+      "sha256": "ee0f990bef6693c8249d7a3de4b17f65d549beae84b6d1413421618ac6427914",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/l/lzo2/liblzo2-2_2.10-3+b1_arm64.deb"
+      ],
+      "version": "2.10-3+b1"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [
+        {
           "key": "libprotobuf-c1_1.5.1-1_arm64",
           "name": "libprotobuf-c1",
           "version": "1.5.1-1"
@@ -24811,196 +29645,6 @@
         "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/p/python3.13/libpython3.13_3.13.5-2+deb13u5_arm64.deb"
       ],
       "version": "3.13.5-2+deb13u5"
-    },
-    {
-      "arch": "arm64",
-      "dependencies": [],
-      "key": "libpython3.13-stdlib_3.13.5-2-p-deb13u5_arm64",
-      "name": "libpython3.13-stdlib",
-      "sha256": "d1178d24e4d143cc6c577d9dc0f26dd982efccc2e600d25ce86361f168a22be0",
-      "urls": [
-        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/p/python3.13/libpython3.13-stdlib_3.13.5-2+deb13u5_arm64.deb"
-      ],
-      "version": "3.13.5-2+deb13u5"
-    },
-    {
-      "arch": "arm64",
-      "dependencies": [
-        {
-          "key": "libc6_2.41-12-p-deb13u4_arm64",
-          "name": "libc6",
-          "version": "2.41-12+deb13u4"
-        },
-        {
-          "key": "libgcc-s1_14.2.0-19_arm64",
-          "name": "libgcc-s1",
-          "version": "14.2.0-19"
-        },
-        {
-          "key": "gcc-14-base_14.2.0-19_arm64",
-          "name": "gcc-14-base",
-          "version": "14.2.0-19"
-        }
-      ],
-      "key": "libuuid1_2.41.5-0-p-deb13u1_arm64",
-      "name": "libuuid1",
-      "sha256": "448ad6b190184dbff24508ef2eda88bd737a5ffc0f9750eb779fcf9885292bea",
-      "urls": [
-        "https://snapshot-cloudflare.debian.org/archive/debian-security/20261112T000000Z/pool/updates/main/u/util-linux/libuuid1_2.41.5-0+deb13u1_arm64.deb"
-      ],
-      "version": "2.41.5-0+deb13u1"
-    },
-    {
-      "arch": "arm64",
-      "dependencies": [],
-      "key": "tzdata_2026f-0-p-deb13u1_arm64",
-      "name": "tzdata",
-      "sha256": "2c1c561091402883430d0d47c57a3c0aa00b44afc8a6239265065a87211a5c11",
-      "urls": [
-        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/t/tzdata/tzdata_2026f-0+deb13u1_all.deb"
-      ],
-      "version": "2026f-0+deb13u1"
-    },
-    {
-      "arch": "arm64",
-      "dependencies": [],
-      "key": "netbase_6.5_arm64",
-      "name": "netbase",
-      "sha256": "76bafa92947ebd37b0a6f9ec6570412041f56edebc1c66d323731216d318471e",
-      "urls": [
-        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/n/netbase/netbase_6.5_all.deb"
-      ],
-      "version": "6.5"
-    },
-    {
-      "arch": "arm64",
-      "dependencies": [],
-      "key": "media-types_13.0.0_arm64",
-      "name": "media-types",
-      "sha256": "0788e4b0b72db1bcf74a19cb24c3511e7770ad0b341f0f30e361701c3072f53e",
-      "urls": [
-        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/m/media-types/media-types_13.0.0_all.deb"
-      ],
-      "version": "13.0.0"
-    },
-    {
-      "arch": "arm64",
-      "dependencies": [],
-      "key": "libpython3.13-minimal_3.13.5-2-p-deb13u5_arm64",
-      "name": "libpython3.13-minimal",
-      "sha256": "3655ef258b19142cf6fe38ef89731d5c630b2cf3309632494a720b28c1cfcd85",
-      "urls": [
-        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/p/python3.13/libpython3.13-minimal_3.13.5-2+deb13u5_arm64.deb"
-      ],
-      "version": "3.13.5-2+deb13u5"
-    },
-    {
-      "arch": "arm64",
-      "dependencies": [
-        {
-          "key": "libpcre2-dev_10.46-1_deb13u3_arm64",
-          "name": "libpcre2-dev",
-          "version": "10.46-1~deb13u3"
-        },
-        {
-          "key": "libpcre2-posix3_10.46-1_deb13u3_arm64",
-          "name": "libpcre2-posix3",
-          "version": "10.46-1~deb13u3"
-        },
-        {
-          "key": "libpcre2-8-0_10.46-1_deb13u3_arm64",
-          "name": "libpcre2-8-0",
-          "version": "10.46-1~deb13u3"
-        },
-        {
-          "key": "libc6_2.41-12-p-deb13u4_arm64",
-          "name": "libc6",
-          "version": "2.41-12+deb13u4"
-        },
-        {
-          "key": "libgcc-s1_14.2.0-19_arm64",
-          "name": "libgcc-s1",
-          "version": "14.2.0-19"
-        },
-        {
-          "key": "gcc-14-base_14.2.0-19_arm64",
-          "name": "gcc-14-base",
-          "version": "14.2.0-19"
-        },
-        {
-          "key": "libpcre2-32-0_10.46-1_deb13u3_arm64",
-          "name": "libpcre2-32-0",
-          "version": "10.46-1~deb13u3"
-        },
-        {
-          "key": "libpcre2-16-0_10.46-1_deb13u3_arm64",
-          "name": "libpcre2-16-0",
-          "version": "10.46-1~deb13u3"
-        },
-        {
-          "key": "libc6-dev_2.41-12-p-deb13u4_arm64",
-          "name": "libc6-dev",
-          "version": "2.41-12+deb13u4"
-        },
-        {
-          "key": "rpcsvc-proto_1.4.3-1-p-b1_arm64",
-          "name": "rpcsvc-proto",
-          "version": "1.4.3-1+b1"
-        },
-        {
-          "key": "libcrypt-dev_1-4.4.38-1_arm64",
-          "name": "libcrypt-dev",
-          "version": "1:4.4.38-1"
-        },
-        {
-          "key": "libcrypt1_1-4.4.38-1_arm64",
-          "name": "libcrypt1",
-          "version": "1:4.4.38-1"
-        },
-        {
-          "key": "linux-libc-dev_6.12.116-1_arm64",
-          "name": "linux-libc-dev",
-          "version": "6.12.116-1"
-        },
-        {
-          "key": "libc-dev-bin_2.41-12-p-deb13u4_arm64",
-          "name": "libc-dev-bin",
-          "version": "2.41-12+deb13u4"
-        },
-        {
-          "key": "libsepol-dev_3.8.1-1_arm64",
-          "name": "libsepol-dev",
-          "version": "3.8.1-1"
-        },
-        {
-          "key": "libsepol2_3.8.1-1_arm64",
-          "name": "libsepol2",
-          "version": "3.8.1-1"
-        },
-        {
-          "key": "libselinux1_3.8.1-1_arm64",
-          "name": "libselinux1",
-          "version": "3.8.1-1"
-        }
-      ],
-      "key": "libselinux1-dev_3.8.1-1_arm64",
-      "name": "libselinux1-dev",
-      "sha256": "32b994441e6a445365fd99711e9c2c25aaa492a3ff9729ba3b881fe4e8901ef4",
-      "urls": [
-        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libs/libselinux/libselinux1-dev_3.8.1-1_arm64.deb"
-      ],
-      "version": "3.8.1-1"
-    },
-    {
-      "arch": "arm64",
-      "dependencies": [],
-      "key": "libsepol-dev_3.8.1-1_arm64",
-      "name": "libsepol-dev",
-      "sha256": "83c6a0333dd9eb04db23a98817a8df09e4c5d2a88c012f900dc809f63c8ad6b8",
-      "urls": [
-        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libs/libsepol/libsepol-dev_3.8.1-1_arm64.deb"
-      ],
-      "version": "3.8.1-1"
     },
     {
       "arch": "arm64",
@@ -25781,83 +30425,6 @@
     {
       "arch": "arm64",
       "dependencies": [],
-      "key": "python3_3.13.5-1_arm64",
-      "name": "python3",
-      "sha256": "8d5be256bf3bb4f07afce1aa86f0595c6939e1a6c2ea939bdcb7b36351cbe021",
-      "urls": [
-        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/p/python3-defaults/python3_3.13.5-1_arm64.deb"
-      ],
-      "version": "3.13.5-1"
-    },
-    {
-      "arch": "arm64",
-      "dependencies": [],
-      "key": "libpython3-stdlib_3.13.5-1_arm64",
-      "name": "libpython3-stdlib",
-      "sha256": "0e5b09b3c90f34399a357c32e1be08a3f31b39d3c615464f00354b309f82e732",
-      "urls": [
-        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/p/python3-defaults/libpython3-stdlib_3.13.5-1_arm64.deb"
-      ],
-      "version": "3.13.5-1"
-    },
-    {
-      "arch": "arm64",
-      "dependencies": [],
-      "key": "python3.13_3.13.5-2-p-deb13u5_arm64",
-      "name": "python3.13",
-      "sha256": "3d027394c6afd08a2663c3da588824aa9ee0c54e3c2b4382bb9f644584bc99a1",
-      "urls": [
-        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/p/python3.13/python3.13_3.13.5-2+deb13u5_arm64.deb"
-      ],
-      "version": "3.13.5-2+deb13u5"
-    },
-    {
-      "arch": "arm64",
-      "dependencies": [],
-      "key": "python3.13-minimal_3.13.5-2-p-deb13u5_arm64",
-      "name": "python3.13-minimal",
-      "sha256": "95237a3ad99bf9366308e16f7c79449c9371c4cff9c883772fb7c254652467eb",
-      "urls": [
-        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/p/python3.13/python3.13-minimal_3.13.5-2+deb13u5_arm64.deb"
-      ],
-      "version": "3.13.5-2+deb13u5"
-    },
-    {
-      "arch": "arm64",
-      "dependencies": [],
-      "key": "python3-minimal_3.13.5-1_arm64",
-      "name": "python3-minimal",
-      "sha256": "b1dff61d3e68c83c747b03399356ba707d491bcaf6e495b575d46be3143cdec8",
-      "urls": [
-        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/p/python3-defaults/python3-minimal_3.13.5-1_arm64.deb"
-      ],
-      "version": "3.13.5-1"
-    },
-    {
-      "arch": "arm64",
-      "dependencies": [],
-      "key": "dpkg_1.22.22_arm64",
-      "name": "dpkg",
-      "sha256": "1142468e57f69e13d174f517dff739508c61ee97d81c182c120cd6b281d8cdfa",
-      "urls": [
-        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/d/dpkg/dpkg_1.22.22_arm64.deb"
-      ],
-      "version": "1.22.22"
-    },
-    {
-      "arch": "arm64",
-      "dependencies": [],
-      "key": "tar_1.35-p-dfsg-3.1_arm64",
-      "name": "tar",
-      "sha256": "c460a8294202ca3802b7c703b0bd70dd8bda1f2fc8785839595cf9d5e060d71b",
-      "urls": [
-        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/t/tar/tar_1.35+dfsg-3.1_arm64.deb"
-      ],
-      "version": "1.35+dfsg-3.1"
-    },
-    {
-      "arch": "arm64",
-      "dependencies": [],
       "key": "python3-pygments_2.18.0-p-dfsg-2_arm64",
       "name": "python3-pygments",
       "sha256": "9cadaec984d0d923f81e20a2dd68974db643f67ad6adc8a593a7bbdaad8f8554",
@@ -25985,17 +30552,6 @@
         "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/l/llvm-toolchain-19/llvm-19-runtime_19.1.7-3+b1_arm64.deb"
       ],
       "version": "1:19.1.7-3+b1"
-    },
-    {
-      "arch": "arm64",
-      "dependencies": [],
-      "key": "libffi-dev_3.4.8-2_arm64",
-      "name": "libffi-dev",
-      "sha256": "55f6d389cc954407cdba6e4ba5e7039dd2042d2ca8929d6f5eb49d6b97ba92de",
-      "urls": [
-        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libf/libffi/libffi-dev_3.4.8-2_arm64.deb"
-      ],
-      "version": "3.4.8-2"
     },
     {
       "arch": "arm64",
@@ -26599,68 +31155,6 @@
         "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/d/dpkg/libdpkg-perl_1.22.22_all.deb"
       ],
       "version": "1.22.22"
-    },
-    {
-      "arch": "arm64",
-      "dependencies": [
-        {
-          "key": "libuuid1_2.41.5-0-p-deb13u1_arm64",
-          "name": "libuuid1",
-          "version": "2.41.5-0+deb13u1"
-        },
-        {
-          "key": "libc6_2.41-12-p-deb13u4_arm64",
-          "name": "libc6",
-          "version": "2.41-12+deb13u4"
-        },
-        {
-          "key": "libgcc-s1_14.2.0-19_arm64",
-          "name": "libgcc-s1",
-          "version": "14.2.0-19"
-        },
-        {
-          "key": "gcc-14-base_14.2.0-19_arm64",
-          "name": "gcc-14-base",
-          "version": "14.2.0-19"
-        },
-        {
-          "key": "libc6-dev_2.41-12-p-deb13u4_arm64",
-          "name": "libc6-dev",
-          "version": "2.41-12+deb13u4"
-        },
-        {
-          "key": "rpcsvc-proto_1.4.3-1-p-b1_arm64",
-          "name": "rpcsvc-proto",
-          "version": "1.4.3-1+b1"
-        },
-        {
-          "key": "libcrypt-dev_1-4.4.38-1_arm64",
-          "name": "libcrypt-dev",
-          "version": "1:4.4.38-1"
-        },
-        {
-          "key": "libcrypt1_1-4.4.38-1_arm64",
-          "name": "libcrypt1",
-          "version": "1:4.4.38-1"
-        },
-        {
-          "key": "linux-libc-dev_6.12.116-1_arm64",
-          "name": "linux-libc-dev",
-          "version": "6.12.116-1"
-        },
-        {
-          "key": "libc-dev-bin_2.41-12-p-deb13u4_arm64",
-          "name": "libc-dev-bin",
-          "version": "2.41-12+deb13u4"
-        }
-      ],
-      "key": "uuid-dev_2.41.5-0-p-deb13u1_arm64",
-      "name": "uuid-dev",
-      "sha256": "eca5896d42fcc5daaf3f875a11a8766ef6673191d236d233b92d33f6b5fc0341",
-      "urls": [
-        "https://snapshot-cloudflare.debian.org/archive/debian-security/20261112T000000Z/pool/updates/main/u/util-linux/uuid-dev_2.41.5-0+deb13u1_arm64.deb"
-      ],
-      "version": "2.41.5-0+deb13u1"
     }
   ],
   "requested": [
@@ -26711,6 +31205,8 @@
     "libpam0g-dev",
     "libperl-dev",
     "libperl5.40",
+    "libpoppler-glib-dev",
+    "libpoppler-glib8t64",
     "libpq-dev",
     "libproj-dev",
     "libproj25",

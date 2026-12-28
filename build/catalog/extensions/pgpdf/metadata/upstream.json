@@ -1,0 +1,14 @@
+{
+  "latest": {
+    "version": "0.1.0",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/Florents-Tselai/pgpdf",
+      "description": "pdf type for Postgres",
+      "homepage": "https://tselai.com/pgpdf-pdf-type-postgres",
+      "license": "GPL-2.0",
+      "topics": ["documents", "pdf", "postgresql"],
+      "readme": "README.md"
+    }
+  }
+}
