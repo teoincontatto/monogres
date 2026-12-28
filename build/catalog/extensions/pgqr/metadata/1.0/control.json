@@ -1,0 +1,10 @@
+{
+  "pgqr": {
+    "default_version": "1.0",
+    "comment": "qr code generator",
+    "module_pathname": "$libdir/pgqr",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}
