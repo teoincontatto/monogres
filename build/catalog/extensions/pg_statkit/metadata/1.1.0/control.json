@@ -1,0 +1,10 @@
+{
+  "pg_statkit": {
+    "default_version": "@CARGO_VERSION@",
+    "comment": "pg_statkit:  Created by pgrx",
+    "module_pathname": "pg_statkit",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false
+  }
+}
