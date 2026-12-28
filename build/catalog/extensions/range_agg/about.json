@@ -1,0 +1,23 @@
+{
+  "latest": {
+    "version": "1.2.1",
+    "description": "Merge adjacent/overlapping ranges",
+    "long_description": "Postgres extension to merge adjacent/overlapping ranges",
+    "homepage": "https://github.com/pjungwir/range_agg",
+    "license": "MIT",
+    "maintainers": ["Paul A. Jungwirth <pj@illuminatedcomputing.com>"],
+    "keywords": ["arrays", "ranges", "aggregates", "temporal"],
+    "repository": {
+      "url": "https://github.com/pjungwir/range_agg"
+    },
+    "control": {
+      "range_agg": {
+        "default_version": "1.2.1",
+        "module_pathname": "$libdir/range_agg",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}
