@@ -1,0 +1,33 @@
+{
+  "latest": {
+    "version": "1.2.15",
+    "description": "foreign-data wrapper for Treasure Data",
+    "long_description": "PostgreSQL Foreign Data Wrapper for Treasure Data",
+    "homepage": "https://github.com/treasure-data/treasuredata_fdw",
+    "license": "Apache-2.0",
+    "maintainers": [
+      "Mitsunori Komatsu <komamitsu@gmail.com>",
+      "Keisuke Suzuki <ksuzuki@treasure-data.com>"
+    ],
+    "keywords": [
+      "treasure data",
+      "fdw",
+      "rust",
+      "foreign data wrapper",
+      "postgresql",
+      "treasuredata"
+    ],
+    "repository": {
+      "url": "https://github.com/treasure-data/treasuredata_fdw"
+    },
+    "control": {
+      "treasuredata_fdw": {
+        "default_version": "1.2",
+        "module_pathname": "$libdir/treasuredata_fdw",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}

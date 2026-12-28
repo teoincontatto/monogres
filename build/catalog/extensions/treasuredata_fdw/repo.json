@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "sources": {
+    "pgxn": {
+      "name": "treasuredata_fdw",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "1.2.15": {
+      "sha256": "d2b9fc9ff9f86374e7eef001289bee4b47a9babd0bcb6a01f2e431a9ad815a8d"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.2.15": ">=16, <19"
+      }
+    },
+    "deps": {
+      "buildtime": {
+        "debian": {
+          "12": {
+            "*": ["zlib1g-dev"]
+          },
+          "13": {
+            "*": ["zlib1g-dev"]
+          }
+        }
+      },
+      "runtime": {
+        "debian": {
+          "12": {
+            "*": ["zlib1g"]
+          },
+          "13": {
+            "*": ["zlib1g"]
+          }
+        }
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["treasuredata_fdw"]
+      }
+    }
+  }
+}
