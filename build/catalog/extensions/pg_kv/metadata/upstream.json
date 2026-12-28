@@ -1,0 +1,22 @@
+{
+  "latest": {
+    "version": "0.1.0",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/Murat7Ay/pg_kv",
+      "description": "Redis-style cache, rate limiter and sorted sets inside PostgreSQL shared memory (Rust/pgrx extension)",
+      "license": "PostgreSQL",
+      "topics": [
+        "cache",
+        "leaderboard",
+        "pgrx",
+        "postgres-extension",
+        "postgresql",
+        "rate-limiting",
+        "redis",
+        "rust"
+      ],
+      "readme": "README.md"
+    }
+  }
+}

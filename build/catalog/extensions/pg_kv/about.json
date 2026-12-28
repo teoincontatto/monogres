@@ -1,0 +1,33 @@
+{
+  "latest": {
+    "version": "0.1.0",
+    "description": "Redis-style key/value cache in shared memory (no WAL, no MVCC bloat, enforced TTL)",
+    "long_description": "Redis-style cache, rate limiter and sorted sets inside PostgreSQL shared memory (Rust/pgrx extension)",
+    "homepage": "https://github.com/Murat7Ay/pg_kv",
+    "license": "PostgreSQL",
+    "keywords": [
+      "cache",
+      "leaderboard",
+      "pgrx",
+      "postgres-extension",
+      "postgresql",
+      "rate-limiting",
+      "redis",
+      "rust"
+    ],
+    "repository": {
+      "url": "https://github.com/Murat7Ay/pg_kv"
+    },
+    "ref": "v0.1.0",
+    "readme": "https://raw.githubusercontent.com/Murat7Ay/pg_kv/v0.1.0/README.md",
+    "control": {
+      "pg_kv": {
+        "default_version": "0.1.0",
+        "module_pathname": "pg_kv",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false
+      }
+    }
+  }
+}
