@@ -1,0 +1,11 @@
+{
+  "pljs": {
+    "default_version": "1.0.7",
+    "comment": "PL/JS trusted procedural language",
+    "module_pathname": "$libdir/pljs",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false,
+    "schema": "pg_catalog"
+  }
+}

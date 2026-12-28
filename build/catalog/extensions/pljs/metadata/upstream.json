@@ -1,0 +1,12 @@
+{
+  "latest": {
+    "version": "1.0.7",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/plv8/pljs",
+      "description": "PLJS - Javascript Language Plugin for PostgreSQL",
+      "license": "NOASSERTION",
+      "topics": []
+    }
+  }
+}

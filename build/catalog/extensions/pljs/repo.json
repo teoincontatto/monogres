@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "sources": {
+    "pgxn": {
+      "name": "pljs",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "1.0.7": {
+      "sha256": "a25f5558c67727253e1c3d7eef2b5227f8d0e00c8b8184e13d6ed6f60337b457"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.0.7": ">=16"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pljs"]
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "name": "pljs",
+  "url": "https://github.com/plv8/pljs",
+  "sources": {
+    "pgxn": {
+      "name": "pljs",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "pin": ["1.0.7"]
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.0.7": ">=16"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pljs"]
+      }
+    }
+  }
+}
