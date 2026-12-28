@@ -1,0 +1,10 @@
+{
+  "range_agg": {
+    "default_version": "1.2.1",
+    "comment": "Merge adjacent/overlapping ranges",
+    "module_pathname": "$libdir/range_agg",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}

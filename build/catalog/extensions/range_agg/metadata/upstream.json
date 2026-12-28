@@ -1,0 +1,12 @@
+{
+  "latest": {
+    "version": "1.2.1",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/pjungwir/range_agg",
+      "description": "Postgres extension to merge adjacent/overlapping ranges",
+      "license": "MIT",
+      "topics": []
+    }
+  }
+}
