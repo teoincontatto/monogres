@@ -1,0 +1,9 @@
+{
+  "pg_sampletolog": {
+    "default_version": "1.0.0",
+    "comment": "Log sample of statements or transactions",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false
+  }
+}

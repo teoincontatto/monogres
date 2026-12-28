@@ -1,0 +1,39 @@
+{
+  "name": "pg_sampletolog",
+  "abstract": "An extension to sample statements or transactions to logs",
+  "version": "2.0.0",
+  "maintainer": "Adrien Nayrat <adrien.nayrat@anayrat.info>",
+  "license": "postgresql",
+  "release_status": "stable",
+  "provides": {
+    "pg_sampletolog": {
+      "abstract": "An extension to sample statements or transactions to logs",
+      "file": "pg_sampletolog.c",
+      "docfile": "README.md",
+      "version": "2.0.0"
+    }
+  },
+  "resources": {
+    "bugtracker": {
+      "web": "https://github.com/anayrat/pg_sampletolog/issues"
+    },
+    "repository": {
+      "url": "https://github.com/anayrat/pg_sampletolog.git",
+      "web": "https://github.com/anayrat/pg_sampletolog",
+      "type": "git"
+    }
+  },
+  "prereqs": {
+    "runtime": {
+      "requires": {
+        "PostgreSQL": "9.4.0"
+      }
+    }
+  },
+  "generated_by": "Adrien Nayrat",
+  "meta-spec": {
+    "version": "1.0.0",
+    "url": "http://pgxn.org/meta/spec.txt"
+  },
+  "tags": ["logging", "log", "sampling"]
+}

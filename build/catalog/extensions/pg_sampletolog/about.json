@@ -1,0 +1,30 @@
+{
+  "latest": {
+    "version": "2.0.0",
+    "description": "Log sample of statements or transactions",
+    "long_description": "Postgres extension to sample statements or transactions to logs",
+    "homepage": "https://github.com/anayrat/pg_sampletolog",
+    "license": "PostgreSQL",
+    "maintainers": ["Adrien Nayrat <adrien.nayrat@anayrat.info>"],
+    "keywords": [
+      "logging",
+      "log",
+      "sampling",
+      "extension",
+      "logs",
+      "postgresql",
+      "sample"
+    ],
+    "repository": {
+      "url": "https://github.com/anayrat/pg_sampletolog"
+    },
+    "control": {
+      "pg_sampletolog": {
+        "default_version": "1.0.0",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false
+      }
+    }
+  }
+}
