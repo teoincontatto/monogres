@@ -177,6 +177,7 @@
     "pg_financial",
     "pg_fkpart",
     "pg_freeimagetovideo",
+    "pg_fsql",
     "pg_fts",
     "pg_gaps",
     "pg_graphql",

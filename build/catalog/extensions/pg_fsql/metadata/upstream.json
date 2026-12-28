@@ -1,0 +1,23 @@
+{
+  "latest": {
+    "version": "1.1.0",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/yurc/pg_fsql",
+      "description": "pg_fsql — Recursive SQL template engine for PostgreSQL. Hierarchical template composition with safe parameterized execution. C + PL/pgSQL, no superuser required.",
+      "license": "NOASSERTION",
+      "topics": [
+        "database",
+        "dynamic-sql",
+        "etl",
+        "pgxn",
+        "plpgsql",
+        "postgres",
+        "postgresql",
+        "postgresql-extension",
+        "sql-template-engine",
+        "sql-templates"
+      ]
+    }
+  }
+}

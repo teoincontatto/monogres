@@ -1,0 +1,12 @@
+{
+  "pg_fsql": {
+    "default_version": "1.0",
+    "comment": "Recursive SQL template engine",
+    "module_pathname": "$libdir/pg_fsql",
+    "requires": ["plpgsql"],
+    "superuser": false,
+    "trusted": false,
+    "relocatable": false,
+    "schema": "fsql"
+  }
+}
