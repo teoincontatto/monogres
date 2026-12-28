@@ -1,0 +1,23 @@
+{
+  "latest": {
+    "version": "1.1.0",
+    "description": "pg_statkit:  Created by pgrx",
+    "long_description": "A PostgreSQL statistical toolkit for clinical, health, and biomedical data analysis, written in Rust.",
+    "homepage": "https://github.com/kirdmi/pg_statkit",
+    "license": "MIT",
+    "repository": {
+      "url": "https://github.com/kirdmi/pg_statkit"
+    },
+    "ref": "v1.1.0",
+    "readme": "https://raw.githubusercontent.com/kirdmi/pg_statkit/v1.1.0/README.md",
+    "control": {
+      "pg_statkit": {
+        "default_version": "1.1.0",
+        "module_pathname": "pg_statkit",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false
+      }
+    }
+  }
+}
