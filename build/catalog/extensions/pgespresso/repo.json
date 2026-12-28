@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "sources": {
+    "pgxn": {
+      "name": "pgespresso",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "1.2.0": {
+      "sha256": "643a72209041d61db5dba5ec519635e3014c3c81aa65ac8f34b4a20484dd9a99"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.2.0": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pgespresso"]
+      }
+    }
+  }
+}

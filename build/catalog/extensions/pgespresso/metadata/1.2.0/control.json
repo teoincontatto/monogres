@@ -1,0 +1,10 @@
+{
+  "pgespresso": {
+    "default_version": "1.2",
+    "comment": "pgespresso extension for Barman backups",
+    "module_pathname": "$libdir/pgespresso",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false
+  }
+}
