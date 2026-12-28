@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "HighgoSoftware",
+      "name": "wal2mongo",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "1.0.7": {
+      "sha256": "5e27e05bc354e2afd7bed79104ee93f4c45c5c21af0433408bbe94e2409564da"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.0.7": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["wal2mongo"]
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "latest": {
+    "version": "1.0.7",
+    "description": "PostgreSQL logical decoding output plugin for MongoDB",
+    "long_description": "PostgreSQL logical decoding output plugin for MongoDB",
+    "homepage": "https://github.com/HighgoSoftware/wal2mongo",
+    "license": "Apache-2.0",
+    "repository": {
+      "url": "https://github.com/HighgoSoftware/wal2mongo"
+    },
+    "ref": "v1.0.7",
+    "readme": "https://raw.githubusercontent.com/HighgoSoftware/wal2mongo/v1.0.7/README.md"
+  }
+}

@@ -327,6 +327,7 @@
     "vectors",
     "vectorscale",
     "wal2json",
+    "wal2mongo",
     "xxhash"
   ],
   "version": 1
