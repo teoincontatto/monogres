@@ -1,0 +1,56 @@
+{
+  "X_WARNING": "Generated from META.in.json by pgxntool/build_meta.sh",
+  "X_comment": "Here for good formatting in vi.",
+  "name": "pgerror",
+  "version": "0.2.1",
+  "abstract": "Tools for better error handling",
+  "description": "Includes error_data, a type for passing error details around, and a try function that will return error details to the caller",
+  "maintainer": ["Jim Nasby <Jim.Nasby@BlueTreble.com>"],
+  "release_status": "stable",
+  "license": "mit",
+  "provides": {
+    "pgerror": {
+      "X_comment": "Optional: \"docfile\": filesystem path to document file for extension.",
+      "file": "sql/pgerror.sql",
+      "version": "0.2.1",
+      "abstract": "Tools for better error handling",
+      "X_end": ""
+    }
+  },
+  "tags": ["error", "exception", "try", "catch"],
+  "resources": {
+    "homepage": "http://github.com/decibel/pgerror/",
+    "bugtracker": {
+      "web": "http://github.com/decibel/pgerror/issues"
+    },
+    "repository": {
+      "url": "git://github.com/decibel/pgerror.git",
+      "web": "http://github.com/decibel/pgerror/",
+      "type": "git"
+    }
+  },
+  "prereqs": {
+    "build": {
+      "requires": {
+        "PostgreSQL": "9.3.0"
+      }
+    },
+    "runtime": {
+      "requires": {
+        "plpgsql": 0
+      }
+    },
+    "test": {
+      "requires": {
+        "pgtap": 0
+      }
+    }
+  },
+  "generated_by": "pgxntool https://github.com/decibel/pgxntool",
+  "meta-spec": {
+    "version": "1.0.0",
+    "url": "http://pgxn.org/meta/spec.txt"
+  },
+  "X_vi": "vi: expandtab ts=4 sw=4",
+  "X_end": ""
+}

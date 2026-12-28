@@ -1,0 +1,22 @@
+{
+  "latest": {
+    "version": "0.2.1",
+    "description": "Tools for improved error handling",
+    "long_description": "Improved error handling for Postgres",
+    "homepage": "http://github.com/decibel/pgerror/",
+    "license": "MIT",
+    "maintainers": ["Jim Nasby <Jim.Nasby@BlueTreble.com>"],
+    "keywords": ["error", "exception", "try", "catch"],
+    "repository": {
+      "url": "https://github.com/decibel/pgerror"
+    },
+    "control": {
+      "pgerror": {
+        "default_version": "0.2.1",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false
+      }
+    }
+  }
+}
