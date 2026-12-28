@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "benodiwal",
+      "name": "pg_ai_query",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "0.1.1": {
+      "sha256": "4e65ae3135ba9fd4faa53cabe759ca22d261b641f49456a41442a25ead973775"
+    }
+  },
+  "metadata": {
+    "build_system": "cmake",
+    "compatible_with": {
+      "postgres": {
+        "0.1.1": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pg_ai_query"]
+      }
+    }
+  }
+}

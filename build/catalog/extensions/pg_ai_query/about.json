@@ -1,0 +1,24 @@
+{
+  "latest": {
+    "version": "0.1.1",
+    "description": "AI-powered SQL query generation for PostgreSQL",
+    "long_description": "postgresql extension that converts natural language to sql",
+    "homepage": "https://benodiwal.github.io/pg_ai_query/",
+    "license": "Apache-2.0",
+    "keywords": ["ai", "postgresql", "postgresql-extension"],
+    "repository": {
+      "url": "https://github.com/benodiwal/pg_ai_query"
+    },
+    "ref": "v0.1.1",
+    "readme": "https://raw.githubusercontent.com/benodiwal/pg_ai_query/v0.1.1/README.md",
+    "control": {
+      "pg_ai_query": {
+        "default_version": "1.0",
+        "module_pathname": "$libdir/pg_ai_query",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}

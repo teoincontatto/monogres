@@ -1,0 +1,14 @@
+{
+  "latest": {
+    "version": "0.1.1",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/benodiwal/pg_ai_query",
+      "description": "postgresql extension that converts natural language to sql",
+      "homepage": "https://benodiwal.github.io/pg_ai_query/",
+      "license": "Apache-2.0",
+      "topics": ["ai", "postgresql", "postgresql-extension"],
+      "readme": "README.md"
+    }
+  }
+}
