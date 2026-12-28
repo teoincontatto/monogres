@@ -126,6 +126,7 @@
     "jsonschema",
     "jsquery",
     "jx_io",
+    "l10n_table_dependent_extension",
     "libx509pq",
     "log_fdw",
     "logerrors",
