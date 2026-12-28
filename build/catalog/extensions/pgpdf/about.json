@@ -1,0 +1,25 @@
+{
+  "latest": {
+    "version": "0.1.0",
+    "description": "pdf type",
+    "long_description": "pdf type for Postgres",
+    "homepage": "https://tselai.com/pgpdf-pdf-type-postgres",
+    "license": "GPL-2.0",
+    "maintainers": ["Florents Tselai <florents.tselai@gmail.com>"],
+    "keywords": ["pdf", "documents", "postgresql"],
+    "repository": {
+      "url": "https://github.com/Florents-Tselai/pgpdf"
+    },
+    "ref": "v0.1.0",
+    "readme": "https://raw.githubusercontent.com/Florents-Tselai/pgpdf/v0.1.0/README.md",
+    "control": {
+      "pgpdf": {
+        "default_version": "0.1.0",
+        "module_pathname": "$libdir/pgpdf",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "pgpdf": {
+    "default_version": "0.1.0",
+    "comment": "pdf type",
+    "module_pathname": "$libdir/pgpdf",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}
