@@ -1,6 +1,6 @@
 {
   "latest": {
-    "version": "1.2.1",
+    "version": "1.3",
     "description": "pg_hashids",
     "long_description": "Short unique id generator for PostgreSQL, using hashids",
     "homepage": "https://github.com/iCyberon/pg_hashids",
@@ -16,11 +16,12 @@
     "repository": {
       "url": "https://github.com/iCyberon/pg_hashids"
     },
-    "ref": "v1.2.1",
-    "readme": "https://raw.githubusercontent.com/iCyberon/pg_hashids/v1.2.1/README.md",
+    "ref": "8c404dd86408f3a987a3ff6825ac7e42bd618b98",
+    "readme": "https://raw.githubusercontent.com/iCyberon/pg_hashids/8c404dd86408f3a987a3ff6825ac7e42bd618b98/README.md",
     "control": {
       "pg_hashids": {
-        "default_version": "1.2.1",
+        "default_version": "1.3",
+        "module_pathname": "$libdir/pg_hashids",
         "superuser": true,
         "trusted": false,
         "relocatable": true
