@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "name": "clerk_fdw",
+  "url": "https://github.com/tembo-io/clerk_fdw",
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "Jayko001",
+      "name": "clerk_fdw",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": [
+      "0.3.3"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "build_system": "pgrx",
+    "compatible_with": {
+      "postgres": {
+        "0.3.3": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "clerk_fdw"
+        ]
+      }
+    }
+  },
+  "control": {
+    "0.3.3": {
+      "clerk_fdw": {
+        "default_version": "0.3.3"
+      }
+    }
+  }
+}
