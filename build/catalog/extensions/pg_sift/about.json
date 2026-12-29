@@ -1,0 +1,35 @@
+{
+  "latest": {
+    "version": "4.3.2",
+    "description": "Fast analytics for PostgreSQL: keep your queries, just add an index. Plus BM25 full-text search",
+    "long_description": "Fast analytics for PostgreSQL: keep your queries, just add an index. Plus BM25 full-text search",
+    "homepage": "https://github.com/brauliobo/pg_sift",
+    "license": "PostgreSQL",
+    "maintainers": ["Braulio Oliveira <brauliobo@gmail.com>"],
+    "keywords": [
+      "full text search",
+      "bm25",
+      "ranking",
+      "analytics",
+      "column store",
+      "aggregates",
+      "index",
+      "columnar",
+      "postgres-extension",
+      "postgresql"
+    ],
+    "repository": {
+      "url": "https://github.com/brauliobo/pg_sift"
+    },
+    "control": {
+      "pg_sift": {
+        "default_version": "4.3.2",
+        "module_pathname": "$libdir/pg_sift",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false,
+        "schema": "sift"
+      }
+    }
+  }
+}

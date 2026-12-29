@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "name": "pg_sift",
+  "url": "https://github.com/brauliobo/pg_sift",
+  "sources": {
+    "pgxn": {
+      "name": "pg_sift",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "pin": [
+      "4.3.2"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "4.3.2": ">=16, <19"
+      }
+    },
+    "deps": {
+      "buildtime": {
+        "debian": {
+          "12": {
+            "*": [
+              ""
+            ]
+          },
+          "13": {
+            "*": [
+              ""
+            ]
+          }
+        }
+      },
+      "runtime": {
+        "debian": {
+          "12": {
+            "*": []
+          },
+          "13": {
+            "*": []
+          }
+        }
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "pg_sift"
+        ]
+      }
+    }
+  },
+  "control": {
+    "4.3.2": {
+      "pg_sift": {
+        "default_version": "4.3.2"
+      },
+      "pg_sift_helpers": null,
+      "pg_sift_test": null
+    }
+  }
+}

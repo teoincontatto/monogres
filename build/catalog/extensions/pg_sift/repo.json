@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "sources": {
+    "pgxn": {
+      "name": "pg_sift",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "4.3.2": {
+      "sha256": "25f062741710c390ff884cbf7b701bd3e3cf1ee74df3806087ebd3e18000dc4c"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "4.3.2": ">=16, <19"
+      }
+    },
+    "deps": {
+      "buildtime": {
+        "debian": {
+          "12": {
+            "*": [""]
+          },
+          "13": {
+            "*": [""]
+          }
+        }
+      },
+      "runtime": {
+        "debian": {
+          "12": {
+            "*": []
+          },
+          "13": {
+            "*": []
+          }
+        }
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pg_sift"]
+      }
+    }
+  }
+}
