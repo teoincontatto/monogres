@@ -1,0 +1,11 @@
+{
+  "pg_jis": {
+    "default_version": "1.0",
+    "comment": "Fast Unicode repertoire validation for JIS X 0208, JIS X 0213:2004, and CP932",
+    "module_pathname": "$libdir/pg_jis",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false,
+    "schema": "jis_ext"
+  }
+}

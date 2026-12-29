@@ -1,0 +1,32 @@
+{
+  "latest": {
+    "version": "1.0.1",
+    "description": "Full-text search support for Karakalpak language",
+    "long_description": "Karakalpak full-text search extension for PostgreSQL",
+    "homepage": "https://pgxn.org/dist/pg_kaasearch",
+    "license": "MIT",
+    "maintainers": ["Turdıbek Jumabaev"],
+    "keywords": [
+      "full text search",
+      "tsearch",
+      "stemmer",
+      "dictionary",
+      "karakalpak",
+      "turkic",
+      "postgresql",
+      "turkic-languages"
+    ],
+    "repository": {
+      "url": "https://github.com/erinshek/pg-kaasearch"
+    },
+    "control": {
+      "pg_kaasearch": {
+        "default_version": "1.0",
+        "module_pathname": "$libdir/pg_kaasearch",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}

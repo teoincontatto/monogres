@@ -1,0 +1,10 @@
+{
+  "pg_kaasearch": {
+    "default_version": "1.0",
+    "comment": "Full-text search support for Karakalpak language",
+    "module_pathname": "$libdir/pg_kaasearch",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}
