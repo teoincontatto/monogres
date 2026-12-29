@@ -1,0 +1,10 @@
+{
+  "duckdb_fdw": {
+    "default_version": "2.0.2",
+    "comment": "DuckDB Foreign Data Wrapper (Native C API)",
+    "module_pathname": "$libdir/duckdb_fdw",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}

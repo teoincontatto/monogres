@@ -1,0 +1,19 @@
+{
+  "latest": {
+    "version": "2.0.2",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/alitrack/duckdb_fdw",
+      "description": "DuckDB Foreign Data Wrapper for PostgreSQL",
+      "license": "MIT",
+      "topics": [
+        "duckdb",
+        "duckdb-fdw",
+        "fdw",
+        "foreign-data-wrapper",
+        "postgresql"
+      ],
+      "readme": "README.md"
+    }
+  }
+}

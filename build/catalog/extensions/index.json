@@ -102,6 +102,7 @@
     "ddsketch",
     "decoderbufs",
     "dsef",
+    "duckdb_fdw",
     "envvar",
     "extra_window_functions",
     "fio",
