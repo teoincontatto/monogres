@@ -36,24 +36,24 @@ compile-time options) tailored for different use cases:
 
 |                 | `barebones` | `minimal` | `regular` | `full` |
 |----------------:|:-----------:|:---------:|:---------:|:------:|
-| `bonjour`       |             |           |           | X      |
-| `gssapi`        |             |           |           | X      |
+| `bonjour`       |             |           | X         | X      |
+| `gssapi`        |             |           | X         | X      |
 | `icu`           |             |           | X         | X      |
-| `ldap`          |             |           |           | X      |
-| `libcurl`       |             |           |           | X      |
-| `libnuma`       |             |           |           | X      |
-| `liburing`      |             |           |           | X      |
-| `libxml`        |             |           |           | X      |
-| `libxslt`       |             |           |           | X      |
+| `ldap`          |             |           | X         | X      |
+| `libcurl`       |             |           | X         | X      |
+| `libnuma`       |             |           | X         | X      |
+| `liburing`      |             |           | X         | X      |
+| `libxml`        |             |           | X         | X      |
+| `libxslt`       |             |           | X         | X      |
 | `llvm`          |             |           | X         | X      |
 | `lz4`           |             |           | X         | X      |
 | `nls`           |             | X         | X         | X      |
-| `pam`           |             |           |           | X      |
-| `plperl`        |             |           |           | X      |
+| `pam`           |             |           | X         | X      |
+| `plperl`        |             |           | X         | X      |
 | `plpython`      |             |           | X         | X      |
-| `pltcl`         |             |           |           | X      |
+| `pltcl`         |             |           | X         | X      |
 | `readline`      |             | X         | X         | X      |
-| `selinux`       |             |           |           | X      |
+| `selinux`       |             |           | X         | X      |
 | `ssl=openssl`   |             | X         | X         | X      |
 | `systemd`       |             |           | X         | X      |
 | `uuid=e2fs`     |             | X         | X         | X      |

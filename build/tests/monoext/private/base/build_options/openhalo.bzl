@@ -3,8 +3,8 @@ Unit tests for monoext/private/base/build_options/openhalo.bzl.
 
 Covers:
 - each of the four predefined option sets produces the expected key options
-- `auto_features = "enabled"` only for "full" (the set that includes "all")
-- `auto_features = "disabled"` for the other three
+- `auto_features = "enabled"` for "regular" and "full" (the sets that include "all")
+- `auto_features = "disabled"` for the other two
 - `_DEFAULT_OPTIONS` (libdir, rpath, system_tzdata) land in every set
 - `prefix_distro` is injected as `/openhalo/<version>` in every set
 - `uuid = "ossp"` override applies wherever `uuid` is in the resolved options
@@ -79,7 +79,7 @@ def _minimal_set_test_impl(ctx):
 minimal_set_test = unittest.make(_minimal_set_test_impl)
 
 def _regular_set_test_impl(ctx):
-    """`regular` extends `minimal` with icu/llvm/lz4/plpython/systemd + contrib=true.
+    """`regular` extends `minimal` with every feature, contrib=true.
 
     Notably *no* `zstd` (PG 14 has no `--with-zstd`; OpenHalo drops it).
     """
@@ -87,7 +87,7 @@ def _regular_set_test_impl(ctx):
 
     options, auto_features = build_options("1beta1", "regular", _EMPTY_METADATA)
 
-    asserts.equals(env, "disabled", auto_features)
+    asserts.equals(env, "enabled", auto_features)
     asserts.equals(env, "true", options["contrib"])
     asserts.equals(env, "enabled", options["icu"])
     asserts.equals(env, "enabled", options["llvm"])
@@ -101,6 +101,13 @@ def _regular_set_test_impl(ctx):
 
     # uuid override carries through inheritance
     asserts.equals(env, "ossp", options["uuid"])
+
+    # the server of `full`: an extension built against that one loads in this
+    asserts.equals(
+        env,
+        build_options("1beta1", "full", _EMPTY_METADATA),
+        (options, auto_features),
+    )
 
     return unittest.end(env)
 

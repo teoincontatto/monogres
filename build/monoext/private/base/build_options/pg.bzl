@@ -71,7 +71,15 @@ _OPTION_SETS_MINIMAL = [
     "zlib",
 ]
 
-_OPTION_SETS_REGULAR = _OPTION_SETS_MINIMAL + [
+# Every feature the server can be built with. Extensions are built against `full`,
+# and a library of theirs may use a symbol only a feature brings (GSSAPI for
+# postgres_fdw, libxml for xml2): a set that runs any extension has to have them
+# all. So `full` is no other server; what sets it apart is what is packaged with it.
+_OPTION_SETS_REGULAR = [
+    "all",
+    "bonjour",
+    "selinux",  # in 16.0 it's not 'auto' so it has to be enabled explicitly
+] + _OPTION_SETS_MINIMAL + [
     ("contrib", "true"),
     "icu",
     "llvm",
@@ -88,11 +96,7 @@ _OPTION_SETS = dict(
     ],
     minimal = _OPTION_SETS_MINIMAL,
     regular = _OPTION_SETS_REGULAR,
-    full = [
-        "all",
-        "bonjour",
-        "selinux",  # in 16.0 it's not 'auto' so it has to be enabled explicitly
-    ] + _OPTION_SETS_REGULAR,
+    full = _OPTION_SETS_REGULAR,
 )
 
 # we only want the sizes to be used publicly, the mapping remains private

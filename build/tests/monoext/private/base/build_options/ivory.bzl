@@ -3,14 +3,14 @@ Unit tests for monoext/private/base/build_options/ivory.bzl.
 
 Covers:
 - each of the four predefined option sets produces the expected key options
-- `auto_features = "enabled"` only for "full" (the set that includes "all")
-- `auto_features = "disabled"` for the other three
+- `auto_features = "enabled"` for "regular" and "full" (the sets that include "all")
+- `auto_features = "disabled"` for the other two
 - `_DEFAULT_OPTIONS` (libdir, rpath, system_tzdata) land in every set
 - `prefix_distro` is injected as `/ivorysql/<version>` in every set
 - `_DISABLED_UNLESS_EXPLICITLY_ENABLED` options get applied when `all` is
-  present (i.e. "full")
+  present (i.e. "regular" and "full")
 - `_ENABLED_UNLESS_EXPLICITLY_DISABLED` options (spinlocks, atomics) get
-  applied when `all` is absent (i.e. not "full")
+  applied when `all` is absent (i.e. "barebones" and "minimal")
 - `build_options_metadata` version-gates can disable an option (e.g.
   `injection_points` skipped on 3.0)
 """
@@ -73,12 +73,12 @@ def _minimal_set_test_impl(ctx):
 minimal_set_test = unittest.make(_minimal_set_test_impl)
 
 def _regular_set_test_impl(ctx):
-    """`regular` extends `minimal` with icu/llvm/lz4/plpython/systemd/zstd + contrib=true."""
+    """`regular` extends `minimal` with every feature, contrib=true."""
     env = unittest.begin(ctx)
 
     options, auto_features = build_options("5.0", "regular", _EMPTY_METADATA)
 
-    asserts.equals(env, "disabled", auto_features)
+    asserts.equals(env, "enabled", auto_features)
     asserts.equals(env, "true", options["contrib"])
     asserts.equals(env, "enabled", options["icu"])
     asserts.equals(env, "enabled", options["llvm"])
@@ -86,6 +86,13 @@ def _regular_set_test_impl(ctx):
     asserts.equals(env, "enabled", options["plpython"])
     asserts.equals(env, "enabled", options["systemd"])
     asserts.equals(env, "enabled", options["zstd"])
+
+    # the server of `full`: an extension built against that one loads in this
+    asserts.equals(
+        env,
+        build_options("5.0", "full", _EMPTY_METADATA),
+        (options, auto_features),
+    )
 
     return unittest.end(env)
 
@@ -205,9 +212,9 @@ def _version_incompatible_option_is_dropped_test_impl(ctx):
         "bonjour": {"compatible": "<2"},
     }
 
-    options, _ = build_options("5.0", "regular", metadata)
+    options, _ = build_options("5.0", "minimal", metadata)
 
-    # not in the regular set explicitly, so since `all` is absent and bonjour is
+    # not in the minimal set explicitly, so since `all` is absent and bonjour is
     # in DISABLED_UNLESS_EXPLICITLY_ENABLED but disabled by metadata on 5.0, the
     # default-disabled pass does not add it.
     asserts.true(env, "bonjour" not in options)
