@@ -1,0 +1,34 @@
+{
+  "latest": {
+    "version": "0.1.0",
+    "description": "FbSQL: closure-preserving formula-based statistical modeling in SQL",
+    "long_description": "A Closure-Preserving Formula-based Extension for Statistical Modeling in SQL",
+    "homepage": "https://github.com/dsc-chiba-u/FbSQL",
+    "license": "MIT",
+    "maintainers": ["Koki Tsuyuzaki <k.t.the-answer@hotmail.co.jp>"],
+    "keywords": [
+      "statistics",
+      "glm",
+      "regression",
+      "logistic regression",
+      "formula",
+      "machine learning",
+      "plr",
+      "r"
+    ],
+    "repository": {
+      "url": "https://github.com/dsc-chiba-u/FbSQL"
+    },
+    "ref": "v0.1.0",
+    "readme": "https://raw.githubusercontent.com/dsc-chiba-u/FbSQL/v0.1.0/README.md",
+    "control": {
+      "fbsql": {
+        "default_version": "0.1.0",
+        "requires": ["plr"],
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false
+      }
+    }
+  }
+}
