@@ -1,0 +1,30 @@
+{
+  "pg_sift": {
+    "default_version": "4.3.2",
+    "comment": "Fast analytics for PostgreSQL: keep your queries, just add an index. Plus BM25 full-text search",
+    "module_pathname": "$libdir/pg_sift",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false,
+    "schema": "sift"
+  },
+  "pg_sift_helpers": {
+    "default_version": "1.0",
+    "comment": "sift test helpers (sift_helpers.*), for tests only",
+    "requires": ["pg_sift"],
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false,
+    "schema": "sift_helpers"
+  },
+  "pg_sift_test": {
+    "default_version": "1.0",
+    "comment": "sift test functions (sift._test_*), for tests only",
+    "module_pathname": "$libdir/pg_sift",
+    "requires": ["pg_sift"],
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false,
+    "schema": "sift"
+  }
+}

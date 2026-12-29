@@ -213,6 +213,7 @@
     "pg_savior",
     "pg_search",
     "pg_show_plans",
+    "pg_sift",
     "pg_similarity",
     "pg_slug_gen",
     "pg_sorted_heap",
