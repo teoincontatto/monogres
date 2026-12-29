@@ -18,7 +18,7 @@
   "metadata": {
     "compatible_with": {
       "postgres": {
-        "0.2.1": ">=16"
+        "0.2.1": ">=16, <19"
       }
     },
     "test_ext": {
@@ -26,6 +26,28 @@
       "smoke": {
         "extensions": ["jev"],
         "cascade": true
+      }
+    },
+    "deps": {
+      "buildtime": {
+        "debian": {
+          "12": {
+            "*": []
+          },
+          "13": {
+            "*": []
+          }
+        }
+      },
+      "runtime": {
+        "debian": {
+          "12": {
+            "*": []
+          },
+          "13": {
+            "*": ["libpython3.13"]
+          }
+        }
       }
     }
   }
