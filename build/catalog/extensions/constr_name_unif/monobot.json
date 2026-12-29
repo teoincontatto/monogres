@@ -31,6 +31,9 @@
           "constr_name_unif"
         ]
       }
-    }
+    },
+    "build_args": [
+      "AR=true"
+    ]
   }
 }
