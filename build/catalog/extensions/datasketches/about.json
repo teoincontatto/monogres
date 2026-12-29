@@ -1,0 +1,28 @@
+{
+  "latest": {
+    "version": "1.7.0",
+    "description": "Aggregation functions and data types for approximate algorithms",
+    "long_description": "PostgreSQL extension providing approximate algorithms based on apache/datasketches-cpp",
+    "homepage": "https://datasketches.apache.org",
+    "license": "Apache-2.0",
+    "maintainers": [
+      "Apache DataSketches Dev List <dev@datasketches.apache.org>",
+      "Apache DataSketches Users List <users@datasketches.apache.org>"
+    ],
+    "keywords": ["datasketches"],
+    "repository": {
+      "url": "https://github.com/apache/datasketches-postgresql"
+    },
+    "ref": "1.7.0",
+    "readme": "https://raw.githubusercontent.com/apache/datasketches-postgresql/1.7.0/README.md",
+    "control": {
+      "datasketches": {
+        "default_version": "1.7.0",
+        "module_pathname": "$libdir/datasketches",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}

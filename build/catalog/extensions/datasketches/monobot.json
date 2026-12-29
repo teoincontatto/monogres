@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "name": "datasketches",
+  "url": "https://github.com/apache/datasketches-postgresql",
+  "sources": {
+    "gh": {
+      "tag": "{version}",
+      "gh_org": "apache",
+      "name": "datasketches-postgresql",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": [
+      "1.7.0"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "Apache-2.0"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.7.0": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "datasketches"
+        ]
+      }
+    }
+  }
+}
