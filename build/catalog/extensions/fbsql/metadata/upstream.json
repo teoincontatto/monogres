@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "0.1.0",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/dsc-chiba-u/FbSQL",
+      "description": "A Closure-Preserving Formula-based Extension for Statistical Modeling in SQL",
+      "license": "MIT",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}

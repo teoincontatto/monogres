@@ -104,6 +104,7 @@
     "dsef",
     "envvar",
     "extra_window_functions",
+    "fbsql",
     "fio",
     "first_last",
     "first_last_agg",

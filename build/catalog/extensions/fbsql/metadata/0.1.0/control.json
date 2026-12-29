@@ -1,0 +1,10 @@
+{
+  "fbsql": {
+    "default_version": "0.1.0",
+    "comment": "FbSQL: closure-preserving formula-based statistical modeling in SQL",
+    "requires": ["plr"],
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false
+  }
+}
