@@ -1,0 +1,10 @@
+{
+  "pg_rrule": {
+    "default_version": "0.2.0",
+    "comment": "RRULE field type for PostgreSQL",
+    "module_pathname": "$libdir/pg_rrule",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "latest": {
+    "version": "0.2.0",
+    "description": "RRULE field type for PostgreSQL",
+    "long_description": "RRULE data type for PostgreSQL",
+    "homepage": "https://github.com/petropavel13/pg_rrule",
+    "license": "MIT",
+    "maintainers": ["petropavel"],
+    "repository": {
+      "url": "https://github.com/petropavel13/pg_rrule"
+    },
+    "ref": "0.2.0",
+    "readme": "https://raw.githubusercontent.com/petropavel13/pg_rrule/0.2.0/README.md",
+    "control": {
+      "pg_rrule": {
+        "default_version": "0.2.0",
+        "module_pathname": "$libdir/pg_rrule",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}
