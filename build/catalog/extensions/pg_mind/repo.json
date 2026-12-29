@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "sources": {
+    "pgxn": {
+      "name": "pg_mind",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "1.1.1": {
+      "sha256": "c2b54687b03c22e08363772f3c4e8651465851eb62ff2f19271229f942e6b163"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.1.1": ">=16, <19"
+      }
+    },
+    "deps": {
+      "buildtime": {
+        "debian": {
+          "12": {
+            "*": [""]
+          },
+          "13": {
+            "*": [""]
+          }
+        }
+      },
+      "runtime": {
+        "debian": {
+          "12": {
+            "*": []
+          },
+          "13": {
+            "*": []
+          }
+        }
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pg_mind"]
+      }
+    }
+  }
+}

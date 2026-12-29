@@ -195,6 +195,7 @@
     "pg_luhn",
     "pg_maxsim",
     "pg_metricus",
+    "pg_mind",
     "pg_mockable",
     "pg_net",
     "pg_orphaned",
