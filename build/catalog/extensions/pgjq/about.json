@@ -1,0 +1,24 @@
+{
+  "latest": {
+    "version": "0.1.0",
+    "description": "Use jq in Postgres",
+    "long_description": "jq extension for Postgres",
+    "homepage": "https://tselai.com/pgjq-dsl-database.html",
+    "license": "MIT",
+    "keywords": ["dsl", "jq", "json", "postgres"],
+    "repository": {
+      "url": "https://github.com/Florents-Tselai/pgJQ"
+    },
+    "ref": "57a326b591117adfc2d2709bfdc545c1be905cc0",
+    "readme": "https://raw.githubusercontent.com/Florents-Tselai/pgJQ/57a326b591117adfc2d2709bfdc545c1be905cc0/README.md",
+    "control": {
+      "pgjq": {
+        "default_version": "0.1.0",
+        "module_pathname": "$libdir/pgjq",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}
