@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "sources": {
+    "pgxn": {
+      "name": "pg_achievements",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "1.2.2": {
+      "sha256": "f175a7602c4027dfff53186e49a2713228a5bb51cb296142f8469b71614c94d8"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.2.2": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pg_achievements"],
+        "preload": ["pg_achievements"]
+      }
+    }
+  }
+}

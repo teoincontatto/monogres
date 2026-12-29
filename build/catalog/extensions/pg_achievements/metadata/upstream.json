@@ -1,0 +1,22 @@
+{
+  "latest": {
+    "version": "1.2.2",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/VictorNagibator/pg_achievements",
+      "description": "Game achievements for PostgreSQL users: medals for EXPLAIN ANALYZE, recursive CTEs, partitioning… and for UPDATE without WHERE. Instant notices in psql, leaderboard, 68 achievements",
+      "homepage": "https://pgxn.org/dist/pg_achievements/",
+      "license": "PostgreSQL",
+      "topics": [
+        "achievements",
+        "developer-tools",
+        "education",
+        "gamification",
+        "pgxn",
+        "postgres",
+        "postgresql",
+        "postgresql-extension"
+      ]
+    }
+  }
+}

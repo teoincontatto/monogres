@@ -1,0 +1,11 @@
+{
+  "pg_achievements": {
+    "default_version": "1.2.2",
+    "comment": "Game achievements for PostgreSQL users",
+    "module_pathname": "$libdir/pg_achievements",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false,
+    "schema": "achievements"
+  }
+}

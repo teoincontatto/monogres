@@ -1,0 +1,37 @@
+{
+  "latest": {
+    "version": "1.2.2",
+    "description": "Game achievements for PostgreSQL users",
+    "long_description": "Game achievements for PostgreSQL users: medals for EXPLAIN ANALYZE, recursive CTEs, partitioning… and for UPDATE without WHERE. Instant notices in psql, leaderboard, 68 achievements",
+    "homepage": "https://pgxn.org/dist/pg_achievements/",
+    "license": "PostgreSQL",
+    "maintainers": ["Viktor Donskoi <vityadonskoy2004@gmail.com>"],
+    "keywords": [
+      "achievements",
+      "gamification",
+      "education",
+      "monitoring",
+      "hooks",
+      "background worker",
+      "fun",
+      "developer-tools",
+      "pgxn",
+      "postgres",
+      "postgresql",
+      "postgresql-extension"
+    ],
+    "repository": {
+      "url": "https://github.com/VictorNagibator/pg_achievements"
+    },
+    "control": {
+      "pg_achievements": {
+        "default_version": "1.2.2",
+        "module_pathname": "$libdir/pg_achievements",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false,
+        "schema": "achievements"
+      }
+    }
+  }
+}

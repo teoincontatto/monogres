@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "name": "pg_achievements",
+  "url": "https://github.com/VictorNagibator/pg_achievements",
+  "sources": {
+    "pgxn": {
+      "name": "pg_achievements",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "pin": [
+      "1.2.2"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.2.2": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "pg_achievements"
+        ],
+        "preload": [
+          "pg_achievements"
+        ]
+      }
+    }
+  }
+}
