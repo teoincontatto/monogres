@@ -1,0 +1,23 @@
+{
+  "latest": {
+    "version": "0.0.1",
+    "description": "disable CREATE/ALTER USER ... PASSWORD for non encrypted password",
+    "long_description": "Disable using clear text passwords in PostgreSQL",
+    "homepage": "https://github.com/pierreforstmann/pg_dctp",
+    "license": "PostgreSQL",
+    "maintainers": ["Pierre Forstmann"],
+    "keywords": [
+      "CREATE USER",
+      "ALTER USER",
+      "PASSWORD",
+      "encryption",
+      "c",
+      "extensions",
+      "postgres",
+      "security-tools"
+    ],
+    "repository": {
+      "url": "https://github.com/pierreforstmann/pg_dctp"
+    }
+  }
+}

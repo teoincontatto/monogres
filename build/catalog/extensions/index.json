@@ -101,6 +101,7 @@
     "ddlx",
     "ddsketch",
     "decoderbufs",
+    "disable_set_password",
     "dsef",
     "envvar",
     "extra_window_functions",

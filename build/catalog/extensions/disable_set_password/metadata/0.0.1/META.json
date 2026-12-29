@@ -1,0 +1,33 @@
+{
+  "name": "disable_set_password",
+  "abstract": "disable CREATE/ALTER USER ... PASSWORD for non encrypted password",
+  "version": "0.0.1",
+  "maintainer": ["Pierre Forstmann"],
+  "license": {
+    "PostgreSQL": "http://www.postgresql.org/about/licence"
+  },
+  "provides": {
+    "disable_set_password": {
+      "abstract": "disable CREATE/ALTER USER ... PASSWORD for non encrypted password",
+      "file": "disable_set_password.c",
+      "docfile": "README.md",
+      "version": "0.0.1"
+    }
+  },
+  "resources": {
+    "bugtracker": {
+      "web": "http://github.com/pierreforstmann/disable_set_password/issues"
+    },
+    "repository": {
+      "url": "https://github.com/pierreforstmann/disable_set_password.git",
+      "web": "https://github.com/pierreforstmann/disable_set_password",
+      "type": "git"
+    }
+  },
+  "generated_by": "Pierre Forstmann",
+  "meta-spec": {
+    "version": "1.0.0",
+    "url": "http://pgxn.org/meta/spec.txt"
+  },
+  "tags": ["CREATE USER", "ALTER USER", "PASSWORD", "encryption"]
+}

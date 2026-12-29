@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "name": "disable_set_password",
+  "url": "https://github.com/pierreforstmann/disable_set_password",
+  "sources": {
+    "pgxn": {
+      "name": "disable_set_password",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "pin": [
+      "0.0.1"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.0.1": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "disable_set_password"
+        ],
+        "preload": [
+          "disable_set_password"
+        ]
+      }
+    }
+  }
+}
