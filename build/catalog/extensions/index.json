@@ -201,6 +201,7 @@
     "pg_partman",
     "pg_permissions",
     "pg_profile",
+    "pg_pure",
     "pg_qualstats",
     "pg_query_rewrite",
     "pg_readme",

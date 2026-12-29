@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "sources": {
+    "pgxn": {
+      "name": "pg_pure",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "0.12.1": {
+      "sha256": "2fd48ca07af7aa333cae004eaa67d16f222ffeb0520d205b327c02f8cfdf0f7a"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.12.1": ">=16, <19"
+      }
+    },
+    "deps": {
+      "buildtime": {
+        "debian": {
+          "12": {
+            "*": [""]
+          },
+          "13": {
+            "*": [""]
+          }
+        }
+      },
+      "runtime": {
+        "debian": {
+          "12": {
+            "*": []
+          },
+          "13": {
+            "*": []
+          }
+        }
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pg_pure"],
+        "preload": ["pg_pure"]
+      }
+    }
+  }
+}

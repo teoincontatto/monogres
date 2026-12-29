@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "name": "pg_pure",
+  "url": "https://github.com/gburd/pg_pure",
+  "sources": {
+    "pgxn": {
+      "name": "pg_pure",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "pin": [
+      "0.12.1"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.12.1": ">=16, <19"
+      }
+    },
+    "deps": {
+      "buildtime": {
+        "debian": {
+          "12": {
+            "*": [
+              ""
+            ]
+          },
+          "13": {
+            "*": [
+              ""
+            ]
+          }
+        }
+      },
+      "runtime": {
+        "debian": {
+          "12": {
+            "*": []
+          },
+          "13": {
+            "*": []
+          }
+        }
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "pg_pure"
+        ],
+        "preload": [
+          "pg_pure"
+        ]
+      }
+    }
+  },
+  "control": {
+    "0.12.1": {
+      "pg_pure": {
+        "default_version": "0.12.1"
+      },
+      "pg_pureu": null
+    }
+  }
+}
