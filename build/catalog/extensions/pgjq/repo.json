@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "sources": {
+    "gh": {
+      "tag": "{commit}",
+      "gh_org": "Florents-Tselai",
+      "name": "pgJQ",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{commit}",
+      "url": "https://github.com/{gh_org}/{name}/archive/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "0.1.0": {
+      "commit": "57a326b591117adfc2d2709bfdc545c1be905cc0",
+      "sha256": "dcbb87b29a1d9876350257ab0155fa17d123a90bb3ab1e685be2d84703845616"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.1.0": ">=16, <19"
+      }
+    },
+    "deps": {
+      "buildtime": {
+        "debian": {
+          "12": {
+            "*": ["libjq-dev"]
+          },
+          "13": {
+            "*": ["libjq-dev"]
+          }
+        }
+      },
+      "runtime": {
+        "debian": {
+          "12": {
+            "*": ["libjq1"]
+          },
+          "13": {
+            "*": ["libjq1"]
+          }
+        }
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pgjq"]
+      }
+    }
+  }
+}

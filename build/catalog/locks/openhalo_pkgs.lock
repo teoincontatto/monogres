@@ -11350,6 +11350,86 @@
       "arch": "amd64",
       "dependencies": [
         {
+          "key": "libjq1_1.7.1-6-p-deb13u4_amd64",
+          "name": "libjq1",
+          "version": "1.7.1-6+deb13u4"
+        },
+        {
+          "key": "libonig5_6.9.9-1-p-b1_amd64",
+          "name": "libonig5",
+          "version": "6.9.9-1+b1"
+        },
+        {
+          "key": "libc6_2.41-12-p-deb13u4_amd64",
+          "name": "libc6",
+          "version": "2.41-12+deb13u4"
+        },
+        {
+          "key": "libgcc-s1_14.2.0-19_amd64",
+          "name": "libgcc-s1",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "gcc-14-base_14.2.0-19_amd64",
+          "name": "gcc-14-base",
+          "version": "14.2.0-19"
+        }
+      ],
+      "key": "libjq-dev_1.7.1-6-p-deb13u4_amd64",
+      "name": "libjq-dev",
+      "sha256": "e4ee436e07e128e51b8758abcca75e6008751f4050d05cf945c9c00f30bf4eb5",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian-security/20261112T000000Z/pool/updates/main/j/jq/libjq-dev_1.7.1-6+deb13u4_amd64.deb"
+      ],
+      "version": "1.7.1-6+deb13u4"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [
+        {
+          "key": "libonig5_6.9.9-1-p-b1_amd64",
+          "name": "libonig5",
+          "version": "6.9.9-1+b1"
+        },
+        {
+          "key": "libc6_2.41-12-p-deb13u4_amd64",
+          "name": "libc6",
+          "version": "2.41-12+deb13u4"
+        },
+        {
+          "key": "libgcc-s1_14.2.0-19_amd64",
+          "name": "libgcc-s1",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "gcc-14-base_14.2.0-19_amd64",
+          "name": "gcc-14-base",
+          "version": "14.2.0-19"
+        }
+      ],
+      "key": "libjq1_1.7.1-6-p-deb13u4_amd64",
+      "name": "libjq1",
+      "sha256": "70bb2cbd66d5ada4349067ae9f61d0560b3b359d4203f2c051ca5773153ae0ba",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian-security/20261112T000000Z/pool/updates/main/j/jq/libjq1_1.7.1-6+deb13u4_amd64.deb"
+      ],
+      "version": "1.7.1-6+deb13u4"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [],
+      "key": "libonig5_6.9.9-1-p-b1_amd64",
+      "name": "libonig5",
+      "sha256": "3abee130696244050500bcc7870e3b4cb82ddd87149ece3fd55010c3d4e1d18c",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libo/libonig/libonig5_6.9.9-1+b1_amd64.deb"
+      ],
+      "version": "6.9.9-1+b1"
+    },
+    {
+      "arch": "amd64",
+      "dependencies": [
+        {
           "key": "libossp-uuid16_1.6.4-1_amd64",
           "name": "libossp-uuid16",
           "version": "1.6.4-1"
@@ -25051,6 +25131,86 @@
       "arch": "arm64",
       "dependencies": [
         {
+          "key": "libjq1_1.7.1-6-p-deb13u4_arm64",
+          "name": "libjq1",
+          "version": "1.7.1-6+deb13u4"
+        },
+        {
+          "key": "libonig5_6.9.9-1-p-b1_arm64",
+          "name": "libonig5",
+          "version": "6.9.9-1+b1"
+        },
+        {
+          "key": "libc6_2.41-12-p-deb13u4_arm64",
+          "name": "libc6",
+          "version": "2.41-12+deb13u4"
+        },
+        {
+          "key": "libgcc-s1_14.2.0-19_arm64",
+          "name": "libgcc-s1",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "gcc-14-base_14.2.0-19_arm64",
+          "name": "gcc-14-base",
+          "version": "14.2.0-19"
+        }
+      ],
+      "key": "libjq-dev_1.7.1-6-p-deb13u4_arm64",
+      "name": "libjq-dev",
+      "sha256": "969f9669316f431fbe55c1694c1b43a8bff85fd2e4b03133653bf05108721845",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian-security/20261112T000000Z/pool/updates/main/j/jq/libjq-dev_1.7.1-6+deb13u4_arm64.deb"
+      ],
+      "version": "1.7.1-6+deb13u4"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [
+        {
+          "key": "libonig5_6.9.9-1-p-b1_arm64",
+          "name": "libonig5",
+          "version": "6.9.9-1+b1"
+        },
+        {
+          "key": "libc6_2.41-12-p-deb13u4_arm64",
+          "name": "libc6",
+          "version": "2.41-12+deb13u4"
+        },
+        {
+          "key": "libgcc-s1_14.2.0-19_arm64",
+          "name": "libgcc-s1",
+          "version": "14.2.0-19"
+        },
+        {
+          "key": "gcc-14-base_14.2.0-19_arm64",
+          "name": "gcc-14-base",
+          "version": "14.2.0-19"
+        }
+      ],
+      "key": "libjq1_1.7.1-6-p-deb13u4_arm64",
+      "name": "libjq1",
+      "sha256": "400a7367f8acf48d48776a877a8d08b237804546ab598affd0fe15e6e7ab84e5",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian-security/20261112T000000Z/pool/updates/main/j/jq/libjq1_1.7.1-6+deb13u4_arm64.deb"
+      ],
+      "version": "1.7.1-6+deb13u4"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [],
+      "key": "libonig5_6.9.9-1-p-b1_arm64",
+      "name": "libonig5",
+      "sha256": "137e708575c0622d347815d19cb471a107546b16e9602805ee27afad7bba107f",
+      "urls": [
+        "https://snapshot-cloudflare.debian.org/archive/debian/20261112T000000Z/pool/main/libo/libonig/libonig5_6.9.9-1+b1_arm64.deb"
+      ],
+      "version": "6.9.9-1+b1"
+    },
+    {
+      "arch": "arm64",
+      "dependencies": [
+        {
           "key": "libossp-uuid16_1.6.4-1_arm64",
           "name": "libossp-uuid16",
           "version": "1.6.4-1"
@@ -27508,6 +27668,8 @@
     "libicu-dev",
     "libicu76",
     "libipc-run-perl",
+    "libjq-dev",
+    "libjq1",
     "libjson-c-dev",
     "libjson-c5",
     "libkrb5-3",

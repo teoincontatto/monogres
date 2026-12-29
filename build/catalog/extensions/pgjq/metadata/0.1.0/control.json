@@ -1,0 +1,10 @@
+{
+  "pgjq": {
+    "default_version": "0.1.0",
+    "comment": "Use jq in Postgres",
+    "module_pathname": "$libdir/pgjq",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}
