@@ -27,9 +27,7 @@
     },
     "test_ext": {
       "smoke": {
-        "extensions": [
-          "disable_set_password"
-        ],
+        "extensions": [],
         "preload": [
           "disable_set_password"
         ]
