@@ -1,0 +1,10 @@
+{
+  "bloompg": {
+    "default_version": "0.1.2",
+    "comment": "Bloom filter transfer for PostgreSQL",
+    "module_pathname": "$libdir/bloompg",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}
