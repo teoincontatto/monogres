@@ -34,6 +34,40 @@
           "rdf_fdw"
         ]
       }
+    },
+    "deps": {
+      "buildtime": {
+        "debian": {
+          "12": {
+            "*": [
+              "libcurl4-openssl-dev",
+              "libxml2-dev"
+            ]
+          },
+          "13": {
+            "*": [
+              "libcurl4-openssl-dev",
+              "libxml2-dev"
+            ]
+          }
+        }
+      },
+      "runtime": {
+        "debian": {
+          "12": {
+            "*": [
+              "libcurl4",
+              "libxml2"
+            ]
+          },
+          "13": {
+            "*": [
+              "libcurl4t64",
+              "libxml2"
+            ]
+          }
+        }
+      }
     }
   }
 }
