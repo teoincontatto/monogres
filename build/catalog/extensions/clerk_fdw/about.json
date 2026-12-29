@@ -1,0 +1,23 @@
+{
+  "latest": {
+    "version": "0.3.3",
+    "description": "clerk_fdw:  A foreign data wrapper for the clerk.com API",
+    "long_description": "Postgres Foreign Data Wrapper for Clerk.com Backend API",
+    "homepage": "https://github.com/Jayko001/clerk_fdw",
+    "license": "PostgreSQL",
+    "repository": {
+      "url": "https://github.com/Jayko001/clerk_fdw"
+    },
+    "ref": "v0.3.3",
+    "readme": "https://raw.githubusercontent.com/Jayko001/clerk_fdw/v0.3.3/README.md",
+    "control": {
+      "clerk_fdw": {
+        "default_version": "0.3.3",
+        "module_pathname": "$libdir/clerk_fdw",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false
+      }
+    }
+  }
+}
