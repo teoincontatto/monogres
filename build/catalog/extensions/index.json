@@ -268,6 +268,7 @@
     "pgsentinel",
     "pgsodium",
     "pgsql_http",
+    "pgsql_tweaks",
     "pgsqlmock",
     "pgtap",
     "pgtelemetry",
