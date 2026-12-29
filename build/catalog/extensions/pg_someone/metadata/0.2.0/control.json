@@ -1,0 +1,11 @@
+{
+  "pg_someone": {
+    "default_version": "0.2.0",
+    "comment": "there is someone else in your database",
+    "module_pathname": "pg_someone",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false,
+    "schema": "someone"
+  }
+}
