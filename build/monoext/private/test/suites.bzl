@@ -1485,6 +1485,8 @@ def _smoke_test(base_version, flavor, default_option_set, rlocs, ext_name, smoke
         args += ["--preload", lib]
     if cascade:
         args.append("--cascade")
+    if smoke.get("encoding"):
+        args += ["--smoke-encoding", smoke["encoding"]]
 
     return Star.igen(Star.fn("sh_test", **dict(
         name = "smoke",
