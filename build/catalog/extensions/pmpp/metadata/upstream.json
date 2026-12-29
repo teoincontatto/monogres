@@ -1,0 +1,12 @@
+{
+  "latest": {
+    "version": "1.2.3",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/coreyhuinker/pmpp",
+      "description": "PMPP for PostgreSQL",
+      "license": "PostgreSQL",
+      "topics": []
+    }
+  }
+}

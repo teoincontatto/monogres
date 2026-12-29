@@ -1,0 +1,24 @@
+{
+  "latest": {
+    "version": "1.2.3",
+    "description": "Extension for parallel metaquerying",
+    "long_description": "PMPP for PostgreSQL",
+    "homepage": "https://github.com/coreyhuinker/pmpp",
+    "license": "PostgreSQL",
+    "maintainers": ["Corey Huinker <corey.huinker@gmail.com>"],
+    "keywords": ["parallel", "meta"],
+    "repository": {
+      "url": "https://github.com/coreyhuinker/pmpp"
+    },
+    "control": {
+      "pmpp": {
+        "default_version": "1.2.3",
+        "module_pathname": "$libdir/pmpp",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false,
+        "schema": "pmpp"
+      }
+    }
+  }
+}

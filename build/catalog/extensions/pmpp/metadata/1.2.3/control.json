@@ -1,0 +1,11 @@
+{
+  "pmpp": {
+    "default_version": "1.2.3",
+    "comment": "Extension for parallel metaquerying",
+    "module_pathname": "$libdir/pmpp",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false,
+    "schema": "pmpp"
+  }
+}
