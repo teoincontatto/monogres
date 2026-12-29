@@ -22,6 +22,28 @@
       "smoke": {
         "extensions": ["iif"]
       }
+    },
+    "deps": {
+      "buildtime": {
+        "debian": {
+          "12": {
+            "*": ["libedit2"]
+          },
+          "13": {
+            "*": ["libedit2"]
+          }
+        }
+      },
+      "runtime": {
+        "debian": {
+          "12": {
+            "*": []
+          },
+          "13": {
+            "*": []
+          }
+        }
+      }
     }
   }
 }
