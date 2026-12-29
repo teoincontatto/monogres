@@ -1,0 +1,18 @@
+{
+  "pg_pure": {
+    "default_version": "0.1",
+    "comment": "PL/Pure trusted procedural language (functions written in Pure)",
+    "module_pathname": "$libdir/pg_pure",
+    "superuser": false,
+    "trusted": true,
+    "relocatable": false
+  },
+  "pg_pureu": {
+    "default_version": "0.1",
+    "comment": "PL/PureU untrusted procedural language (functions written in Pure)",
+    "module_pathname": "$libdir/pg_pure",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "latest": {
+    "version": "0.12.1",
+    "description": "PL/Pure trusted procedural language (functions written in Pure)",
+    "long_description": "A PostgreSQL extension to enable the use of the Pure Programming language inside the database.",
+    "homepage": "https://github.com/gburd/pg_pure",
+    "license": "PostgreSQL",
+    "maintainers": ["Gregory Burd <greg@burd.me>"],
+    "keywords": [
+      "pure",
+      "procedural language",
+      "plpure",
+      "term rewriting",
+      "symbolic computation",
+      "functional",
+      "libpure",
+      "functional-programming",
+      "postgresql",
+      "postgresql-extension",
+      "pure-lang"
+    ],
+    "repository": {
+      "url": "https://github.com/gburd/pg_pure"
+    },
+    "control": {
+      "pg_pure": {
+        "default_version": "0.12.1",
+        "module_pathname": "$libdir/pg_pure",
+        "superuser": false,
+        "trusted": true,
+        "relocatable": false
+      }
+    }
+  }
+}

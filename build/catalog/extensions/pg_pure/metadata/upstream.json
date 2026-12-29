@@ -1,0 +1,20 @@
+{
+  "latest": {
+    "version": "0.12.1",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/gburd/pg_pure",
+      "description": "A PostgreSQL extension to enable the use of the Pure Programming language inside the database.",
+      "license": "NOASSERTION",
+      "topics": [
+        "functional-programming",
+        "postgresql",
+        "postgresql-extension",
+        "procedural-language",
+        "pure-lang",
+        "symbolic-computation",
+        "term-rewriting"
+      ]
+    }
+  }
+}
