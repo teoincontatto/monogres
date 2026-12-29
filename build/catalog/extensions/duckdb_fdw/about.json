@@ -1,0 +1,31 @@
+{
+  "latest": {
+    "version": "2.0.2",
+    "description": "DuckDB Foreign Data Wrapper (Native C API)",
+    "long_description": "DuckDB Foreign Data Wrapper for PostgreSQL",
+    "homepage": "https://github.com/alitrack/duckdb_fdw",
+    "license": "MIT",
+    "maintainers": ["alitrack"],
+    "keywords": [
+      "duckdb",
+      "fdw",
+      "foreign data wrapper",
+      "duckdb_fdw",
+      "postgresql"
+    ],
+    "repository": {
+      "url": "https://github.com/alitrack/duckdb_fdw"
+    },
+    "ref": "v2.0.2",
+    "readme": "https://raw.githubusercontent.com/alitrack/duckdb_fdw/v2.0.2/README.md",
+    "control": {
+      "duckdb_fdw": {
+        "default_version": "2.0.2",
+        "module_pathname": "$libdir/duckdb_fdw",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}

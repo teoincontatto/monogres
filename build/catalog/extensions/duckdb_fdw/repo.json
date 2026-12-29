@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "sources": {
+    "gh": {
+      "tag": "v{version}",
+      "gh_org": "alitrack",
+      "name": "duckdb_fdw",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "2.0.2": {
+      "sha256": "1ed7935b009211915434fd65083b0562389e3faf1722865f81633d70a0c0fc8b"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "2.0.2": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["duckdb_fdw"]
+      }
+    }
+  }
+}
