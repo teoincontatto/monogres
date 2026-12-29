@@ -1,0 +1,12 @@
+{
+  "latest": {
+    "version": "0.0.1",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/pierreforstmann/pg_dctp",
+      "description": "Disable using clear text passwords in PostgreSQL",
+      "license": "NOASSERTION",
+      "topics": ["c", "extensions", "postgres", "security-tools"]
+    }
+  }
+}

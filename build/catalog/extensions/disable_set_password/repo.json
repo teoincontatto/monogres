@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "sources": {
+    "pgxn": {
+      "name": "disable_set_password",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "0.0.1": {
+      "sha256": "a194ab51bb9edf450df00e07a68c56372f9dab14f62310f1051c3e225fd3b73d"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.0.1": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["disable_set_password"],
+        "preload": ["disable_set_password"]
+      }
+    }
+  }
+}
