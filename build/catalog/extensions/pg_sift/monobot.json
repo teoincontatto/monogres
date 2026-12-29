@@ -31,7 +31,10 @@
           "pg_sift"
         ]
       }
-    }
+    },
+    "build_args": [
+      "PG_LDFLAGS=--rtlib=compiler-rt"
+    ]
   },
   "control": {
     "4.3.2": {

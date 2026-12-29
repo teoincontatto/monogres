@@ -22,6 +22,7 @@
       "smoke": {
         "extensions": ["pg_sift"]
       }
-    }
+    },
+    "build_args": ["PG_LDFLAGS=--rtlib=compiler-rt"]
   }
 }
