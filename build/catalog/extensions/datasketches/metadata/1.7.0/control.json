@@ -1,0 +1,10 @@
+{
+  "datasketches": {
+    "default_version": "1.7.0",
+    "comment": "Aggregation functions and data types for approximate algorithms",
+    "module_pathname": "$libdir/datasketches",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}
