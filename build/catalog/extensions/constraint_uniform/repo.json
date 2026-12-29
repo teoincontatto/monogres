@@ -23,27 +23,6 @@
         "extensions": ["constraint_uniform"]
       }
     },
-    "deps": {
-      "buildtime": {
-        "debian": {
-          "12": {
-            "*": ["binutils"]
-          },
-          "13": {
-            "*": ["binutils"]
-          }
-        }
-      },
-      "runtime": {
-        "debian": {
-          "12": {
-            "*": []
-          },
-          "13": {
-            "*": []
-          }
-        }
-      }
-    }
+    "build_args": ["AR=true"]
   }
 }
