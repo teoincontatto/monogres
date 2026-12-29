@@ -13,6 +13,9 @@
   "versions": {
     "2.32.0": {
       "sha256": "881b07882719b53b1fe08753a514c5717baaf9644698fd12d58f63a6a86f4ba0"
+    },
+    "2.32.3": {
+      "sha256": "9d76587f2968165ba5971dca5d622bb318dbea98daf765afb18787f82cbea1f5"
     }
   },
   "metadata": {
@@ -20,7 +23,8 @@
     "build_args": ["-DPG_CONFIG={pg_config}", "-DREGRESS_CHECKS=OFF"],
     "compatible_with": {
       "postgres": {
-        "2.32.0": ">=16, <19"
+        "2.32.0": ">=16, <19",
+        "2.32.3": ">=16, <19"
       }
     },
     "test_ext": {
