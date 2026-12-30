@@ -28,6 +28,7 @@
       },
       "test_overrides": {
         "regress": {
+          "encoding": "UTF8",
           "temp_config": "pg_stat_monitor.conf"
         },
         "tap": {
