@@ -37,6 +37,13 @@
         "preload": [
           "pg_accumulator"
         ]
+      },
+      "test_overrides": {
+        "regress": {
+          "load_extensions": [
+            "pg_accumulator"
+          ]
+        }
       }
     }
   }

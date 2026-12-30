@@ -26,6 +26,11 @@
         "extensions": ["pg_accumulator"],
         "cascade": true,
         "preload": ["pg_accumulator"]
+      },
+      "test_overrides": {
+        "regress": {
+          "load_extensions": ["pg_accumulator"]
+        }
       }
     }
   }
