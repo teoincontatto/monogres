@@ -1,0 +1,18 @@
+{
+    "controls": [
+        "paymos"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "kind": "regress",
+            "slug": "regress",
+            "tests": {
+                "*": [
+                    "paymos"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
