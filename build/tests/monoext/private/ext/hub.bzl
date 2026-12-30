@@ -183,6 +183,8 @@ def _root_all_bzl_empty_test_impl(ctx):
         "CFGS_CONTRIB = ",
         "REPOS_CONTRIB = ",
         "CONTRIB_EXTENSIONS = sorted(CFGS_CONTRIB.keys())",
+        "TEST_COUNTS = {}",
+        "TEST_COUNTS_CONTRIB = {}",
     ):
         asserts.true(env, name in out, "missing: %s" % name)
 

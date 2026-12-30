@@ -1224,6 +1224,10 @@ def write_ext_test_version(
             the closure (see `_rlocs`). This is the lane the six PL-dependent
             contribs run in -- `hstore_plperl` LOADs `plperl.so`, which is in
             the tree under test whether or not the base image ships it.
+
+    Returns:
+        `{name: {"passed": N, "skipped": N}}`, the test counts of each contrib
+        extension whose tests are known.
     """
     if introspect.get("tests"):
         groups = _TestSchema.suites_from_tests(introspect["tests"])
@@ -1232,7 +1236,7 @@ def write_ext_test_version(
     else:
         groups = _TestSchema.suites_from_metadata_test(test_meta, version)
     if not groups:
-        return
+        return {}
 
     contrib_groups = _TestSchema.split_by_category(
         groups,
@@ -1246,8 +1250,13 @@ def write_ext_test_version(
         layered_tars = layered_tars,
     )
 
+    counts = {}
     for name in sorted(contrib_groups):
-        if overrides.get(name, {}).get("exclude"):
+        excluded = bool(overrides.get(name, {}).get("exclude"))
+        count = _TestSchema.counts_from_suites(contrib_groups[name], excluded)
+        if count:
+            counts[name] = count
+        if excluded:
             continue
         slug_override = overrides.get(name, {})
         targets, names = [], []
@@ -1280,6 +1289,8 @@ def write_ext_test_version(
                 default_option_set,
             ),
         )
+
+    return counts
 
 # ---------------------------------------------------------------------------
 # External (non-contrib) extension test introspect.

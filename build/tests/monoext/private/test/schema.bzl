@@ -433,10 +433,122 @@ def _metadata_test_exclusive_impl(ctx):
 
 metadata_test_exclusive_test = unittest.make(_metadata_test_exclusive_impl)
 
+def _counts_from_metadata_test_impl(ctx):
+    env = unittest.begin(ctx)
+
+    counts = _TestSchema.counts_from_metadata_test
+    eq = lambda passed, skipped, got: asserts.equals(
+        env,
+        {"passed": passed, "skipped": skipped},
+        got,
+    )
+
+    # `exclude_tests` skips a test only on the versions it names (the
+    # pg_store_plans shape); what is not skipped is what is rendered.
+    byver = {"*": {"regress": {
+        "exclude_tests": {"<18": ["convert", "store"]},
+        "kind": "regress",
+        "tests": {"*": ["convert", "store"]},
+    }}}
+    eq(0, 2, counts(byver, "17.0"))
+    eq(2, 0, counts(byver, "18.0"))
+
+    # An excluded suite skips every test it names; a TAP `.pl` counts as one,
+    # and so does a test driven by a schedule that names its tests.
+    eq(3, 2, counts({"*": {
+        "regress": {
+            "kind": "regress",
+            "schedule": "parallel_schedule",
+            "tests": ["a", "b"],
+        },
+        "slow": {"exclude": True, "kind": "regress", "tests": ["c", "d"]},
+        "tap": {"kind": "tap", "tests": ["001_basic"]},
+    }}, "18.0"))
+
+    # An integration or a manual suite counts as one. The manual one never runs,
+    # and neither does an integration one that names no tests: it is not
+    # rendered, so it cannot count as passed.
+    eq(1, 1, counts({"*": {
+        "full": {"kind": "manual"},
+        "integration": {"kind": "integration", "tests": ["integration"]},
+    }}, "18.0"))
+    eq(0, 1, counts({"*": {"integration": {"kind": "integration"}}}, "18.0"))
+
+    # Declaring no tests is not the same as not declaring them.
+    eq(0, 0, counts({"*": {}}, "18.0"))
+    asserts.equals(env, None, counts({}, "18.0"))
+    asserts.equals(env, None, counts({">=18": {}}, "17.0"))
+
+    # A schedule whose tests are not listed leaves their number unknown.
+    asserts.equals(env, None, counts({"*": {"regress": {
+        "exclude": True,
+        "kind": "regress",
+        "schedule": "run.sch",
+        "tests": {"*": []},
+    }}}, "18.0"))
+
+    return unittest.end(env)
+
+counts_from_metadata_test_test = unittest.make(_counts_from_metadata_test_impl)
+
+def _metadata_test_exclude_impl(ctx):
+    env = unittest.begin(ctx)
+
+    # a suite flagged `exclude` is not rendered; its siblings are.
+    groups = _TestSchema.suites_from_metadata_test({"*": {
+        "dropped": {"exclude": True, "kind": "regress", "tests": ["a"]},
+        "kept": {"kind": "regress", "tests": ["b"]},
+    }}, "18.0")
+    asserts.equals(env, ["kept"], sorted(groups.keys()))
+
+    return unittest.end(env)
+
+metadata_test_exclude_test = unittest.make(_metadata_test_exclude_impl)
+
+def _counts_from_suites_impl(ctx):
+    env = unittest.begin(ctx)
+
+    counts = _TestSchema.counts_from_suites
+    groups = _TestSchema.suites_from_test_suites([
+        {"kind": "regress", "slug": "bloom", "tests": ["bloom"]},
+        {"kind": "tap", "slug": "bloom", "tests": ["001_wal", "002_x"]},
+        {"kind": "regress", "slug": "bloom-running", "tests": ["bloom"]},
+        {
+            "kind": "regress",
+            "schedule": "parallel_schedule",
+            "slug": "sched",
+            "tests": [],
+        },
+    ])
+
+    asserts.equals(
+        env,
+        {"passed": 3, "skipped": 0},
+        counts(groups["bloom"], False),
+    )
+    asserts.equals(
+        env,
+        {"passed": 0, "skipped": 3},
+        counts(groups["bloom"], True),
+    )
+
+    # Unknown, not zero: no suite of its own, only a `-running` one, which is
+    # the same tests again, or a schedule.
+    asserts.equals(env, None, counts([], False))
+    asserts.equals(env, None, counts(groups["bloom-running"], False))
+    asserts.equals(env, None, counts(groups["sched"], False))
+
+    return unittest.end(env)
+
+counts_from_suites_test = unittest.make(_counts_from_suites_impl)
+
 TEST_SUITE_NAME = "schema"
 
 TEST_SUITE_TESTS = dict(
+    counts_from_metadata_test = counts_from_metadata_test_test,
+    counts_from_suites = counts_from_suites_test,
     metadata_test_empty = metadata_test_empty_test,
+    metadata_test_exclude = metadata_test_exclude_test,
     metadata_test_exclude_tests = metadata_test_exclude_tests_test,
     metadata_test_exclusive = metadata_test_exclusive_test,
     metadata_test_running_and_pure_isolation = metadata_test_running_and_pure_isolation_test,

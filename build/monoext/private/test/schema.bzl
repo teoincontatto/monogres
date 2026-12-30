@@ -648,6 +648,50 @@ def _resolve_tests(tests, version):
                 out.append(name)
     return out
 
+def _decls_for_version(test_meta, version):
+    """The `{slug: decl|[decl]}` of a `metadata.test` block for one version.
+
+    Every spec matching `version` contributes, a later one winning on a slug
+    clash. `None` when no spec matches: nothing is declared for the version,
+    unlike a matching spec that declares no suite (`{}`).
+    """
+    merged = None
+    for spec, slug_map in test_meta.items():
+        if is_compatible_with(version, spec):
+            merged = (merged or {}) | slug_map
+    return merged
+
+def _runnable_decl(decl, version):
+    """Resolve one SuiteDecl for `version`, or `None` when it has nothing to run.
+
+    The spec-keyed `tests` map becomes the flat list for this base version, less
+    `exclude_tests`, so `_suite_decl_to_info` (shared with the make path) always
+    sees a plain list.
+    """
+    if decl.get("exclude"):
+        return None
+
+    resolved = dict(decl)
+    names = _resolve_tests(decl.get("tests", []), version)
+
+    # `exclude_tests` resolves the same way (flat list drops on every version;
+    # spec-keyed map drops only on matching versions), then subtracts from the
+    # resolved test list. This is how a suite keeps a test whose committed
+    # golden matches only some PG majors.
+    excluded = _resolve_tests(decl.get("exclude_tests", []), version)
+    if excluded:
+        names = [t for t in names if t not in excluded]
+
+    resolved["tests"] = names
+    resolved.pop("exclude_tests", None)
+
+    # A suite that resolves to no tests and no schedule has nothing to run on
+    # this base version (e.g. exclude_tests dropped every test on this major).
+    if not names and not resolved.get("schedule"):
+        return None
+
+    return resolved
+
 def _suites_from_metadata_test(test_meta, version):
     """Decode a catalog `metadata.test` block into `{slug: [SuiteInfo]}`.
 
@@ -674,43 +718,17 @@ def _suites_from_metadata_test(test_meta, version):
         `{slug: [SuiteInfo]}`, each slug's list ordered primary-kind-first
         (regress before isolation), identical to `_suites_from_tests`.
     """
-    merged = {}
-    for spec, slug_map in test_meta.items():
-        if is_compatible_with(version, spec):
-            for slug, decl in slug_map.items():
-                merged[slug] = decl
-
     out = {}
-    for slug, value in merged.items():
+    for slug, value in (_decls_for_version(test_meta, version) or {}).items():
         decls = value if type(value) == "list" else [value]
 
-        # Resolve each decl's spec-keyed `tests` map to the flat list for this
-        # base version before classifying, so `_suite_decl_to_info` (shared with
-        # the make path) always sees a plain list.
+        # A decl with nothing to run is dropped rather than emitted as an
+        # unrunnable suite; a slug left with no kinds is dropped below.
         by_kind = {}
         for decl in decls:
-            resolved = dict(decl)
-            names = _resolve_tests(decl.get("tests", []), version)
-
-            # `exclude_tests` resolves the same way (flat list drops on every
-            # version; spec-keyed map drops only on matching versions), then
-            # subtracts from the resolved test list. This is how a suite keeps a
-            # test whose committed golden matches only some PG majors.
-            excluded = _resolve_tests(decl.get("exclude_tests", []), version)
-            if excluded:
-                names = [t for t in names if t not in excluded]
-
-            resolved["tests"] = names
-            resolved.pop("exclude_tests", None)
-
-            # A suite that resolves to no tests and no schedule has nothing to
-            # run on this base version (e.g. exclude_tests dropped every test on
-            # this major), so drop the decl rather than emit an unrunnable
-            # suite; a slug left with no kinds is dropped below.
-            if not names and not resolved.get("schedule"):
-                continue
-
-            by_kind[decl["kind"]] = resolved
+            resolved = _runnable_decl(decl, version)
+            if resolved:
+                by_kind[decl["kind"]] = resolved
 
         infos = [
             _suite_decl_to_info(slug, by_kind[kind])
@@ -720,6 +738,70 @@ def _suites_from_metadata_test(test_meta, version):
         if infos:
             out[slug] = infos
     return out
+
+def _test_counts(passed, skipped):
+    """How many declared tests run, and so pass in a released build, or do not."""
+    return {"passed": passed, "skipped": skipped}
+
+def _counts_from_metadata_test(test_meta, version):
+    """Count the tests an extension's `metadata.test_ext.test` block declares.
+
+    A pg_regress or isolation test and a TAP `.pl` count as one each; so does an
+    integration or a manual suite, whatever tests it names. What
+    `_suites_from_metadata_test` renders for `version` counts as passed, since an
+    image whose tests fail is not released, and the rest as skipped.
+
+    Args:
+        test_meta: the `{version_spec: {slug: decl|[decl]}}` map.
+        version: the PG `major.minor` (e.g. `"18.0"`).
+
+    Returns:
+        `{"passed": N, "skipped": N}`, or `None` when the number of tests is not
+        known: no spec matches `version`, or a suite names a schedule but not
+        the tests in it.
+    """
+    slug_map = _decls_for_version(test_meta, version)
+    if slug_map == None:
+        return None
+
+    passed, declared = 0, 0
+    for value in slug_map.values():
+        for decl in value if type(value) == "list" else [value]:
+            runnable = _runnable_decl(decl, version)
+            if decl["kind"] in (KIND_INTEGRATION, KIND_MANUAL):
+                declared += 1
+                if runnable and decl["kind"] == KIND_INTEGRATION:
+                    passed += 1
+                continue
+
+            names = _resolve_tests(decl.get("tests", []), version)
+            if not names and decl.get("schedule"):
+                return None
+            declared += len(names)
+            passed += len(runnable["tests"]) if runnable else 0
+
+    return _test_counts(passed, declared - passed)
+
+def _counts_from_suites(infos, excluded):
+    """Count the tests of one contrib extension's `SuiteInfo`s.
+
+    Args:
+        infos: the extension's `SuiteInfo`s, one per kind.
+        excluded: whether its `test_overrides` exclude it.
+
+    Returns:
+        `{"passed": N, "skipped": N}`, or `None` when the number of tests is not
+        known: it has no suite, or one driven by a schedule file.
+    """
+    infos = [info for info in infos if not info.is_running]
+    if not infos or any([info.schedule for info in infos]):
+        return None
+
+    total = 0
+    for info in infos:
+        total += len(info.pl_names if info.kind == KIND_TAP else info.test_names)
+
+    return _test_counts(0, total) if excluded else _test_counts(total, 0)
 
 def _suites_from_test_suites(test_suites):
     """Decode the make introspect's `test_suites` introspect into `{slug: [SuiteInfo]}`.
@@ -789,6 +871,8 @@ schema = struct(
     suites_from_test_suites = _suites_from_test_suites,
     suites_from_metadata_test = _suites_from_metadata_test,
     split_by_category = _split_by_category,
+    counts_from_metadata_test = _counts_from_metadata_test,
+    counts_from_suites = _counts_from_suites,
     # exposed for unit tests
     srcdir_subtree = _srcdir_subtree,
     package_subtree = _package_subtree,

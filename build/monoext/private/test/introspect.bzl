@@ -26,6 +26,7 @@ reused whole.
 
 load("//monoext/private:repo_names.bzl", "bind")
 load("//monoext/private/base/build_options:flavors.bzl", "FLAVORS")
+load("//monoext/private/test:schema.bzl", _TestSchema = "schema")
 load(
     "//monoext/private/test:suites.bzl",
     "write_ext_test_version",
@@ -275,10 +276,15 @@ def render_contrib_tests(rctx, flavor, build_repo):
             writes the generated `contrib/<name>/<v>/tests` BUILD files).
         flavor: the flavor slug (e.g. `"postgres"`).
         build_repo: repo holding the harness scripts + bsdtar toolchain.
+
+    Returns:
+        The test counts, `{name: {version: {"passed": N, "skipped": N}}}`,
+        without the versions whose tests are not known.
     """
     c = _decode(rctx)
+    counts = {}
     if not c.option_sets:
-        return
+        return counts
     default_option_set = c.option_sets[-1]
     for version in sorted(c.introspect):
         cols = {
@@ -292,7 +298,7 @@ def render_contrib_tests(rctx, flavor, build_repo):
             label = present[0] if present else None
         if not label:
             continue
-        write_ext_test_version(
+        version_counts = write_ext_test_version(
             rctx,
             version = version,
             flavor = flavor,
@@ -310,6 +316,10 @@ def render_contrib_tests(rctx, flavor, build_repo):
                 {},
             ).get(default_option_set),
         )
+        for name, count in version_counts.items():
+            counts.setdefault(name, {})[version] = count
+
+    return counts
 
 def render_external_ext_tests(rctx, flavor, build_repo, external_entries, ext_test_meta):
     """Render the external-extension test introspect (the `@{name}_ext` slice).
@@ -331,10 +341,16 @@ def render_external_ext_tests(rctx, flavor, build_repo, external_entries, ext_te
             source / deps labels).
         ext_test_meta: `{ext_name: metadata.test_ext}` threaded from the catalog
             via the `external_test_meta` repo-rule attr.
+
+    Returns:
+        The test counts,
+        `{name: {ext_version: {base_version: {"passed": N, "skipped": N}}}}`,
+        without the versions whose tests are not known.
     """
     c = _decode(rctx)
+    counts = {}
     if not c.option_sets:
-        return
+        return counts
     default_option_set = c.option_sets[-1]
 
     # Cross-extension lookup for `test_ext.requires`: the artifact +
@@ -363,6 +379,16 @@ def render_external_ext_tests(rctx, flavor, build_repo, external_entries, ext_te
             # version.
             if not pg_tar or not runtime_tar:
                 continue
+
+            count = _TestSchema.counts_from_metadata_test(
+                test_ext.get("test", {}),
+                base_v,
+            )
+            if count:
+                counts.setdefault(entry.name, {}).setdefault(
+                    target.version,
+                    {},
+                )[base_v] = count
 
             # Resolve each prerequisite extension's artifact + runtime-deps tars
             # for THIS base version, to overlay alongside the extension's own.
@@ -402,3 +428,5 @@ def render_external_ext_tests(rctx, flavor, build_repo, external_entries, ext_te
                 extra_overlay_tars = extra_overlay_tars,
                 extra_runtime_tars = extra_runtime_tars,
             )
+
+    return counts

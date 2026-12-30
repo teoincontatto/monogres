@@ -67,7 +67,7 @@ def _synth_ext_test_meta(
       the installed `*.control` names, and may be overridden here).
     - `test_overrides`: `{slug: {locale, exclusive, temp_config, temp_instance,
       encoding, dbname, load_extensions, exclude, exclude_tests}}`, folded onto
-      the discovered decl for that slug (`exclude` drops the suite;
+      the discovered decl for that slug (`exclude` skips the suite;
       `exclude_tests` drops individual test / `.pl` names, either as a flat list
       or a version-spec-keyed map resolved per base version).
     - `test`: `{version_spec: {slug: decl}}` custom suites (integration or
@@ -116,12 +116,11 @@ def _synth_ext_test_meta(
             slug = decl["slug"]
             over = slug_over.get(slug, {})
 
-            if over.get("exclude"):
-                continue
-
+            # An `exclude`d suite stays, flagged: the renderer drops it, and the
+            # test counts report its tests as skipped.
             merged = {k: v for k, v in decl.items() if k != "slug"}
             for k, v in over.items():
-                if k not in ("exclude", "exclude_tests"):
+                if k != "exclude_tests":
                     merged[k] = v
 
             excluded = over.get("exclude_tests")
@@ -139,7 +138,9 @@ def _synth_ext_test_meta(
         for slug, decl in extra_test.get(spec, {}).items():
             slug_map[slug] = decl
 
-        if slug_map:
+        # An introspect that found no suite is still a declaration, of no tests,
+        # which the test counts tell from an extension with no introspect.
+        if slug_map or spec not in test:
             test[spec] = slug_map
 
         for control in introspect.get("controls", []):
@@ -856,4 +857,5 @@ testing = struct(
     _build_contrib = _build_contrib,
     _declare_build_data = _declare_build_data,
     _read_contrib_deps = _read_contrib_deps,
+    _synth_ext_test_meta = _synth_ext_test_meta,
 )

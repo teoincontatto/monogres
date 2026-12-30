@@ -3,7 +3,8 @@ Repository rule for the extensions hub repo (e.g. `@pg_ext`).
 
 Delegates per-extension file tree generation to the external and contrib writers
 (`external.bzl`, `contrib.bzl`), and emits the top-level `all.bzl` with CFGS,
-REPOS, EXTENSIONS, CFGS_CONTRIB, REPOS_CONTRIB, and CONTRIB_EXTENSIONS.
+REPOS, EXTENSIONS, CFGS_CONTRIB, REPOS_CONTRIB, CONTRIB_EXTENSIONS, the ABOUT*
+maps, and the TEST_COUNTS* ones.
 """
 
 load("@starlark_utils//starlark:starlark.bzl", Star = "starlark")
@@ -138,7 +139,13 @@ def _pgrx_build_bzl(build_repo, crates):
 
     return Star.file(header = _HEADER, *parts)
 
-def _root_all_bzl(entries, archs, contrib_entries = None, about = None):
+def _root_all_bzl(
+        entries,
+        archs,
+        contrib_entries = None,
+        about = None,
+        test_counts = {},
+        test_counts_contrib = {}):
     """Render all.bzl: loads + the base and contrib CFGS/REPOS/EXTENSIONS maps.
 
     Each `ExtExternalEntry` already carries pre-expanded `targets` and `sources`
@@ -233,6 +240,13 @@ def _root_all_bzl(entries, archs, contrib_entries = None, about = None):
         "ABOUT_FLAVOR = %s" % Star.igen((about or {}).get("flavor", {})),
         "ABOUT = %s" % Star.igen((about or {}).get("extensions", {})),
         "ABOUT_CONTRIB = %s" % Star.igen((about or {}).get("contrib", {})),
+        # How many upstream tests each extension passes and skips, as the
+        # catalog declares them, not as a run reports them: `{name:
+        # {ext_version: {base_version: {"passed": N, "skipped": N}}}}`, and
+        # `{name: {base_version: ...}}` for contrib. An extension that declares
+        # no tests is absent, unlike one that declares it has none (0 and 0).
+        "TEST_COUNTS = %s" % Star.igen(test_counts),
+        "TEST_COUNTS_CONTRIB = %s" % Star.igen(test_counts_contrib),
     ]
 
     return Star.file(header = _HEADER, *(loads + defs))
@@ -283,12 +297,35 @@ def _impl(rctx):
             pgrx_crates,
         ))
 
+    # The contrib test introspect: one `sh_test` per contrib suite under
+    # `contrib/<name>/<v>/tests`, run against the base hub's install tree. A
+    # no-op when the introspect is empty.
+    test_counts_contrib = render_contrib_tests(
+        rctx,
+        rctx.attr.base_flavor,
+        rctx.attr.build_repo,
+    )
+
+    # The external-extension test introspect: a smoke CREATE EXTENSION
+    # exit-check plus the extension's own upstream regress suites, under
+    # `<ext>/<ext_v>/<base_v>/tests`. A no-op when no external declares
+    # `metadata.test_ext`.
+    test_counts = render_external_ext_tests(
+        rctx,
+        rctx.attr.base_flavor,
+        rctx.attr.build_repo,
+        external_entries,
+        json.decode(rctx.attr.external_test_meta),
+    )
+
     rctx.file("BUILD.bazel", _root_build_bzl())
     rctx.file("all.bzl", _root_all_bzl(
         external_entries,
         contrib_entries = contrib_entries,
         archs = archs,
         about = json.decode(rctx.attr.about),
+        test_counts = test_counts,
+        test_counts_contrib = test_counts_contrib,
     ))
 
     # The committed test introspections, as a catalog-derived
@@ -302,23 +339,6 @@ def _impl(rctx):
         ),
         header = _HEADER,
     ))
-
-    # The contrib test introspect: one `sh_test` per contrib suite under
-    # `contrib/<name>/<v>/tests`, run against the base hub's install tree. A
-    # no-op when the introspect is empty.
-    render_contrib_tests(rctx, rctx.attr.base_flavor, rctx.attr.build_repo)
-
-    # The external-extension test introspect: a smoke CREATE EXTENSION
-    # exit-check plus the extension's own upstream regress suites, under
-    # `<ext>/<ext_v>/<base_v>/tests`. A no-op when no external declares
-    # `metadata.test_ext`.
-    render_external_ext_tests(
-        rctx,
-        rctx.attr.base_flavor,
-        rctx.attr.build_repo,
-        external_entries,
-        json.decode(rctx.attr.external_test_meta),
-    )
 
 _ATTRS = dict(
     archs = attr.string_list(mandatory = True),

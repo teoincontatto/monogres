@@ -532,6 +532,56 @@ declare_build_data_shared_test = unittest.make(
     _declare_build_data_shared_test_impl,
 )
 
+# --- _synth_ext_test_meta --------------------------------------------------
+
+def _synth_ext_test_meta_skips_test_impl(ctx):
+    """What an introspect declares and we skip stays, for the test counts."""
+    env = unittest.begin(ctx)
+
+    introspects = {
+        "none/introspect/none~1.0.json": {"test_suites": []},
+        "some/introspect/some~1.0.json": {"test_suites": [
+            {"kind": "regress", "slug": "regress", "tests": {"*": ["a"]}},
+            {"kind": "tap", "slug": "tap", "tests": {"*": ["001_b"]}},
+        ]},
+    }
+    ext_ctx = struct(
+        path = lambda label: struct(exists = label in introspects),
+        read = lambda label: json.encode(introspects[label]),
+        watch = lambda _label: None,
+    )
+    catalog = struct(relative = lambda path: path.lstrip(":"))
+    synth = lambda name, metadata: _Ext._synth_ext_test_meta(
+        ext_ctx,
+        catalog,
+        name,
+        ["1.0"],
+        metadata,
+        "postgres",
+    )[0]
+
+    # an `exclude`d suite is flagged, not dropped
+    asserts.equals(
+        env,
+        {"test": {"*": {
+            "regress": {"exclude": True, "kind": "regress", "tests": {"*": ["a"]}},
+            "tap": {"kind": "tap", "tests": {"*": ["001_b"]}},
+        }}},
+        synth("some", {"test_ext": {
+            "test_overrides": {"regress": {"exclude": True}},
+        }}),
+    )
+
+    # an introspect with no suites declares none; no introspect says nothing
+    asserts.equals(env, {"test": {"*": {}}}, synth("none", {}))
+    asserts.equals(env, {}, synth("absent", {}))
+
+    return unittest.end(env)
+
+synth_ext_test_meta_skips_test = unittest.make(
+    _synth_ext_test_meta_skips_test_impl,
+)
+
 TEST_SUITE_NAME = "ext_top"
 
 TEST_SUITE_TESTS = dict(
@@ -547,6 +597,7 @@ TEST_SUITE_TESTS = dict(
     build_external_compatible_with_filters = build_external_compatible_with_filters_test,
     build_external_exec_properties = build_external_exec_properties_test,
     build_external_no_deps_gives_empty_deps = build_external_no_deps_gives_empty_deps_test,
+    synth_ext_test_meta_skips = synth_ext_test_meta_skips_test,
 )
 
 test_suite = lambda: _test_suite(TEST_SUITE_NAME, TEST_SUITE_TESTS)
