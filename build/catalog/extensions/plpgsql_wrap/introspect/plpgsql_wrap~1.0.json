@@ -1,0 +1,22 @@
+{
+    "controls": [
+        "plpgsql_wrap"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "inputdir": "test",
+            "kind": "regress",
+            "slug": "regress",
+            "tests": {
+                "*": [
+                    "01_basic",
+                    "02_unwrap",
+                    "03_replace",
+                    "04_dump_restore"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
