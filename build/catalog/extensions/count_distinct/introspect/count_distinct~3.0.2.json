@@ -1,0 +1,21 @@
+{
+    "controls": [
+        "count_distinct"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "inputdir": "test",
+            "kind": "regress",
+            "slug": "regress",
+            "tests": {
+                "*": [
+                    "array_agg",
+                    "base",
+                    "window"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
