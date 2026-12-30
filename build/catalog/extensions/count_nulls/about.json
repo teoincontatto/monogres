@@ -1,0 +1,24 @@
+{
+  "latest": {
+    "version": "1.1.0",
+    "description": "Count the number of null arguments",
+    "long_description": "PostgreSQL function to count how many arguments were NULL.",
+    "homepage": "http://github.com/decibel/pg_count_nulls/",
+    "license": "BSD-2-Clause",
+    "maintainers": ["Jim C. Nasby <Jim.Nasby@BlueTreble.com>"],
+    "keywords": ["NULLs", "Count NULLs", "NULL count"],
+    "repository": {
+      "url": "https://github.com/Postgres-Extensions/pg_count_nulls"
+    },
+    "ref": "1.1.0",
+    "readme": "https://raw.githubusercontent.com/Postgres-Extensions/pg_count_nulls/1.1.0/README.md",
+    "control": {
+      "count_nulls": {
+        "default_version": "1.0.0",
+        "superuser": false,
+        "trusted": false,
+        "relocatable": false
+      }
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "name": "count_nulls",
+  "url": "https://github.com/decibel/pg_count_nulls",
+  "sources": {
+    "gh": {
+      "tag": "{version}",
+      "gh_org": "decibel",
+      "name": "pg_count_nulls",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": [
+      "1.1.0"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "BSD-2-Clause"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.1.0": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "count_nulls"
+        ]
+      },
+      "test_overrides": {
+        "regress": {
+          "exclude": true
+        }
+      }
+    }
+  }
+}

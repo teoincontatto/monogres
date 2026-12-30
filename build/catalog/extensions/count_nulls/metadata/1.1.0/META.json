@@ -1,0 +1,59 @@
+{
+  "X_WARNING": "Generated from META.in.json by pgxntool/build_meta.sh",
+  "X_comment": "Here for good formatting in vi.",
+  "name": "count_nulls",
+  "version": "1.1.0",
+  "abstract": "Count the number of null arguments",
+  "description": "Provides a function that counts the number of null arguments passed to it.",
+  "maintainer": ["Jim C. Nasby <Jim.Nasby@BlueTreble.com>"],
+  "release_status": "stable",
+  "license": {
+    "BSD 2 Clause": "http://opensource.org/licenses/bsd-license.php"
+  },
+  "provides": {
+    "count_nulls": {
+      "X_comment": "Optional: \"docfile\": filesystem path to document file for extension.",
+      "file": "sql/count_nulls.sql",
+      "version": "1.0.0",
+      "abstract": "Count the number of null arguments",
+      "docfile": "doc/count_nulls.md",
+      "X_end": ""
+    }
+  },
+  "tags": ["NULLs", "Count NULLs", "NULL count"],
+  "resources": {
+    "homepage": "http://github.com/decibel/pg_count_nulls/",
+    "bugtracker": {
+      "web": "http://github.com/decibel/pg_count_nulls/issues"
+    },
+    "repository": {
+      "url": "git://github.com/decibel/pg_count_nulls.git",
+      "web": "http://github.com/decibel/pg_count_nulls/",
+      "type": "git"
+    }
+  },
+  "prereqs": {
+    "build": {
+      "requires": {
+        "PostgreSQL": "9.4.0"
+      }
+    },
+    "runtime": {
+      "requires": {
+        "plpgsql": 0
+      }
+    },
+    "test": {
+      "requires": {
+        "pgtap": 0
+      }
+    }
+  },
+  "generated_by": "pgxntool https://github.com/decibel/pgxntool",
+  "meta-spec": {
+    "version": "1.0.0",
+    "url": "http://pgxn.org/meta/spec.txt"
+  },
+  "X_vi": "vi: expandtab ts=4 sw=4",
+  "X_end": ""
+}

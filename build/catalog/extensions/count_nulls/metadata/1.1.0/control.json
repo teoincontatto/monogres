@@ -1,0 +1,9 @@
+{
+  "count_nulls": {
+    "default_version": "1.0.0",
+    "comment": "Count the number of null arguments",
+    "superuser": false,
+    "trusted": false,
+    "relocatable": false
+  }
+}

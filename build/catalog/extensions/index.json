@@ -90,6 +90,7 @@
     "colnames",
     "column_encrypt",
     "count_distinct",
+    "count_nulls",
     "country",
     "credcheck",
     "cron_utils",
