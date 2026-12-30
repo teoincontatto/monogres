@@ -109,6 +109,7 @@ ext_temp_instance=""
 ext_names=""
 preload_libs=""
 cascade=""
+smoke_encoding=""
 ext_runtime_tars=""
 assertion_script=""
 num_clusters=""
@@ -220,6 +221,8 @@ while [ "$#" -gt 0 ]; do
     --ext-name) ext_names="$ext_names $2"; shift 2 ;;
     --preload) preload_libs="$preload_libs $2"; shift 2 ;;
     --cascade) cascade="1"; shift ;;
+    # test_ext.smoke.encoding: the smoke cluster's encoding (default SQL_ASCII).
+    --smoke-encoding) smoke_encoding="$2"; shift 2 ;;
     --ext-runtime-from)
       t="$(rlocation "$2" 2>/dev/null || true)"
       if [ -n "$t" ]; then ext_runtime_tars="$ext_runtime_tars $t"; fi
@@ -441,7 +444,8 @@ if [ "$kind" = "smoke" ]; then
   # Stop the postmaster cleanly before the sandbox tears down the datadir (an
   # unwaited stop lets the WAL writer PANIC on the vanishing pg_wal).
   trap '"$PGROOT/bin/pg_ctl" -D "$SMOKE_DATA" -m fast -w stop >/dev/null 2>&1 || true' EXIT INT TERM
-  "$PGROOT/bin/initdb" -D "$SMOKE_DATA" --no-locale -U postgres >&2
+  "$PGROOT/bin/initdb" -D "$SMOKE_DATA" --no-locale \
+    ${smoke_encoding:+--encoding="$smoke_encoding"} -U postgres >&2
   pg_opts="-k '$SOCK' -p 5432 -c listen_addresses=''"
   if [ -n "$preload_libs" ]; then
     # space-separated lib names -> a single shared_preload_libraries CSV.
