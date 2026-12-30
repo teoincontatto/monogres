@@ -1,0 +1,18 @@
+{
+    "controls": [
+        "pg_brin_bins"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "kind": "regress",
+            "slug": "regress",
+            "tests": {
+                "*": [
+                    "pg_brin_bins"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
