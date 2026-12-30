@@ -37,6 +37,9 @@
           "opencc"
         ]
       }
-    }
+    },
+    "build_tools": [
+      "cmake"
+    ]
   }
 }

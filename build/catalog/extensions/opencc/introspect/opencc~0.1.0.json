@@ -1,0 +1,23 @@
+{
+    "controls": [
+        "opencc"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "inputdir": "test",
+            "kind": "regress",
+            "slug": "regress",
+            "tests": {
+                "*": [
+                    "opencc_convert",
+                    "opencc_localize",
+                    "opencc_inspect",
+                    "opencc_ops",
+                    "opencc_upstream"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}

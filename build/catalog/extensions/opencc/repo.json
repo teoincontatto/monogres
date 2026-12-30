@@ -26,6 +26,7 @@
         "extensions": ["opencc"],
         "preload": ["opencc"]
       }
-    }
+    },
+    "build_tools": ["cmake"]
   }
 }
