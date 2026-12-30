@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "0.1.0",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/pgsty/pg_opencc",
+      "description": "OpenCC Chinese conversion for PostgreSQL: Simplified, Traditional, Taiwan, Hong Kong and Japanese Kanji, with OpenCC embedded",
+      "license": "Apache-2.0",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}

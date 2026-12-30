@@ -1,0 +1,24 @@
+{
+  "latest": {
+    "version": "0.1.0",
+    "description": "OpenCC conversion among Simplified, Traditional, Taiwan, Hong Kong Chinese and Japanese Kanji",
+    "long_description": "OpenCC Chinese conversion for PostgreSQL: Simplified, Traditional, Taiwan, Hong Kong and Japanese Kanji, with OpenCC embedded",
+    "homepage": "https://github.com/pgsty/pg_opencc",
+    "license": "Apache-2.0",
+    "repository": {
+      "url": "https://github.com/pgsty/pg_opencc"
+    },
+    "ref": "v0.1.0",
+    "readme": "https://raw.githubusercontent.com/pgsty/pg_opencc/v0.1.0/README.md",
+    "control": {
+      "opencc": {
+        "default_version": "0.1.0",
+        "module_pathname": "$libdir/opencc",
+        "superuser": true,
+        "trusted": true,
+        "relocatable": false,
+        "schema": "opencc"
+      }
+    }
+  }
+}
