@@ -1,0 +1,18 @@
+{
+    "controls": [
+        "pg_feedback"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "kind": "regress",
+            "slug": "regress",
+            "tests": {
+                "*": [
+                    "pg_feedback"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
