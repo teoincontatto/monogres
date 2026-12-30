@@ -1,0 +1,31 @@
+{
+    "controls": [
+        "pg_gaps"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "kind": "regress",
+            "slug": "regress",
+            "tests": {
+                "*": [
+                    "pg_gaps",
+                    "catalog",
+                    "infer",
+                    "learn",
+                    "em",
+                    "validate",
+                    "rows",
+                    "subset",
+                    "views",
+                    "bins",
+                    "param",
+                    "composite",
+                    "extreme",
+                    "lifecycle"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
