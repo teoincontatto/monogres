@@ -1,0 +1,30 @@
+{
+    "controls": [
+        "index_advisor"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "inputdir": "test",
+            "kind": "regress",
+            "slug": "regress",
+            "tests": {
+                "*": [
+                    "create_extension_default_version",
+                    "disallow_semicolon",
+                    "hypopg_reset_qualified",
+                    "integration",
+                    "issue_1",
+                    "multi_index",
+                    "multiple_block_comments",
+                    "postgrest_query",
+                    "preserves_unrelated_prepared_statements",
+                    "semicolon_in_comment_query",
+                    "unknown_parameter_type",
+                    "upgrade_from_oldest_version"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
