@@ -1,0 +1,26 @@
+{
+    "controls": [
+        "currency"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "inputdir": "test",
+            "kind": "regress",
+            "slug": "regress",
+            "tests": {
+                "*": [
+                    "setup",
+                    "binary_copy",
+                    "currency_in",
+                    "currency_out",
+                    "internal",
+                    "operator",
+                    "sorting",
+                    "utilities"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
