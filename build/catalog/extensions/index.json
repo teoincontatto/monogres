@@ -95,6 +95,7 @@
     "cron_utils",
     "cryptint",
     "currency",
+    "data_historization",
     "db2fce",
     "db_info",
     "ddl_historization",

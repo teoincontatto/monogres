@@ -1,0 +1,25 @@
+{
+  "latest": {
+    "version": "1.1.0",
+    "description": "Data historization for PostgreSQL",
+    "long_description": "PLPGSQL Script to historize data in partitionned table",
+    "homepage": "https://github.com/rodo/postgresql-data-historization",
+    "license": "PostgreSQL",
+    "maintainers": ["Rodolphe Quiédeville <rodolphe@quiedeville.org>"],
+    "keywords": ["historization", "log", "audit", "postgresql"],
+    "repository": {
+      "url": "https://github.com/rodo/postgresql-data-historization"
+    },
+    "ref": "v1.1.0",
+    "readme": "https://raw.githubusercontent.com/rodo/postgresql-data-historization/v1.1.0/README.md",
+    "control": {
+      "data_historization": {
+        "default_version": "1.1.0",
+        "requires": ["plpgsql"],
+        "superuser": false,
+        "trusted": false,
+        "relocatable": false
+      }
+    }
+  }
+}

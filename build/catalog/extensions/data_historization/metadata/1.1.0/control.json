@@ -1,0 +1,10 @@
+{
+  "data_historization": {
+    "default_version": "EXTVERSION",
+    "comment": "Data historization for PostgreSQL",
+    "requires": ["plpgsql"],
+    "superuser": false,
+    "trusted": false,
+    "relocatable": false
+  }
+}
