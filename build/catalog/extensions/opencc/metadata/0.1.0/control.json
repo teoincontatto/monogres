@@ -1,0 +1,11 @@
+{
+  "opencc": {
+    "default_version": "0.1.0",
+    "comment": "OpenCC conversion among Simplified, Traditional, Taiwan, Hong Kong Chinese and Japanese Kanji",
+    "module_pathname": "$libdir/opencc",
+    "superuser": true,
+    "trusted": true,
+    "relocatable": false,
+    "schema": "opencc"
+  }
+}
