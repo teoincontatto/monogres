@@ -1,0 +1,20 @@
+{
+    "controls": [
+        "pg_sorted_heap"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "kind": "regress",
+            "slug": "regress",
+            "tests": {
+                "*": [
+                    "pg_sorted_heap",
+                    "sorted_hnsw",
+                    "graph_rag"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
