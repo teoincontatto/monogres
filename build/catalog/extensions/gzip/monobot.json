@@ -57,6 +57,18 @@
           }
         }
       }
+    },
+    "test_ext": {
+      "test": {
+        ">=16": {
+          "regress": {
+            "kind": "regress",
+            "tests": [
+              "gzip"
+            ]
+          }
+        }
+      }
     }
   }
 }
