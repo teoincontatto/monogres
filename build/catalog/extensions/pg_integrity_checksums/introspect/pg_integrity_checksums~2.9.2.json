@@ -1,0 +1,74 @@
+{
+    "controls": [
+        "pg_integrity_checksums"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "kind": "regress",
+            "load_extensions": [
+                "pg_integrity_checksums"
+            ],
+            "slug": "regress",
+            "tests": {
+                "*": [
+                    "checksum_basic",
+                    "checksum_database",
+                    "checksum_index",
+                    "checksum_table",
+                    "checksum_stability",
+                    "checksum_parallel",
+                    "checksum_partition",
+                    "checksum_safety",
+                    "checksum_logical",
+                    "checksum_types",
+                    "checksum_crossversion",
+                    "checksum_catalog",
+                    "checksum_ddl",
+                    "checksum_access",
+                    "checksum_toast",
+                    "checksum_errors",
+                    "checksum_fnv64",
+                    "checksum_fnv64_extra",
+                    "checksum_algorithms",
+                    "checksum_page_status",
+                    "checksum_portability",
+                    "checksum_strict",
+                    "checksum_physical_hints",
+                    "checksum_buffer_locks",
+                    "checksum_upgrade",
+                    "checksum_fastpath",
+                    "checksum_dbgroup",
+                    "checksum_security",
+                    "checksum_robustness",
+                    "checksum_visibility",
+                    "checksum_relations",
+                    "checksum_diff",
+                    "checksum_sequence"
+                ]
+            }
+        },
+        {
+            "kind": "tap",
+            "slug": "tap",
+            "tests": {
+                "*": [
+                    "001_base",
+                    "002_advanced",
+                    "003_crossdb",
+                    "004_property",
+                    "005_endian",
+                    "006_page_checksum",
+                    "007_standby",
+                    "008_strict",
+                    "009_physical_restart",
+                    "010_index_metapage",
+                    "011_serializable",
+                    "012_lock_order",
+                    "013_xml_encoding"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
