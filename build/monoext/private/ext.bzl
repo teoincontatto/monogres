@@ -643,6 +643,7 @@ def _build_external(
             exec_properties = exec_properties.get(name, {}),
             crate_dir = metadata.get("crate_dir", ""),
             sql_source = metadata.get("sql_source", ""),
+            build_tools = metadata.get("build_tools", []),
             build_data = ext.build_data,
             cargo = ext.cargo,
         )

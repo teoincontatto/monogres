@@ -159,7 +159,8 @@ def _pg_build(
         ext_name = None,
         cargo = None,
         build_data = {},
-        sql_source = ""):
+        sql_source = "",
+        build_tools = []):
     """Render {name}/{version}/{base_version}/BUILD.bazel for the extension build.
 
     Dispatches on `build_system`: `"cmake"` renders a `cmake_build` (via
@@ -220,6 +221,13 @@ def _pg_build(
     )
     if exec_properties:
         build_system_args["exec_properties"] = exec_properties
+    if build_tools:
+        # Only the pgxs rule takes extra tools: the other build systems bring
+        # their own. Rendered only when declared, so that every other
+        # extension's BUILD file stays as it was.
+        if build_system != "pgxs":
+            fail("build_tools is only supported by build_system pgxs, not %s" % build_system)
+        build_system_args["build_tools"] = build_tools
 
     if build_system == "pgxs":
         build_call = _pgxs_build(**build_system_args)
@@ -376,6 +384,7 @@ def write_extension_package(rctx, entry, name, archs):
                     cargo = cargo,
                     build_data = entry.build_data,
                     sql_source = entry.sql_source,
+                    build_tools = entry.build_tools,
                 ),
             )
 

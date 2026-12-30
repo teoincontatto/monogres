@@ -263,7 +263,8 @@ def _ext_external_entry_init(
         crate_dir = "",
         build_data = {},
         sql_source = "",
-        cargo = {}):
+        cargo = {},
+        build_tools = []):
     """Raw initializer for external entries; sets `is_contrib = False`.
 
     `cargo` is `{ext_version: {"lock": label, "crates": {package: dir},
@@ -305,6 +306,7 @@ def _ext_external_entry_init(
         crate_dir = crate_dir,
         build_data = build_data,
         sql_source = sql_source,
+        build_tools = build_tools,
         cargo = cargo,
     )
 
@@ -324,7 +326,8 @@ def _ext_external_entry_new(
         crate_dir = "",
         build_data = {},
         sql_source = "",
-        cargo = {}):
+        cargo = {},
+        build_tools = []):
     """Constructs an `ExtExternalEntry`.
 
     Derives deps, sources, and targets from primitive inputs. The
@@ -416,6 +419,7 @@ def _ext_external_entry_new(
         crate_dir = crate_dir,
         build_data = build_data,
         sql_source = sql_source,
+        build_tools = build_tools,
         cargo = cargo,
     )
 
@@ -450,6 +454,7 @@ def _ext_external_entry_from_dict(d):
         crate_dir = d.get("crate_dir", ""),
         build_data = d.get("build_data", {}),
         sql_source = d.get("sql_source", ""),
+        build_tools = d.get("build_tools", []),
         cargo = d.get("cargo", {}),
     )
 

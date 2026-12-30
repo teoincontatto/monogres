@@ -559,6 +559,33 @@ _PROLOGUE_EXTRA = """
         CPP_WRAPPER="$$EXT_BUILD_ROOT/$(execpath {cpp_wrapper})"
 """
 
+# Extra build tools an extension may ask for (`metadata.build_tools`), for a
+# PGXS Makefile that calls another build tool by name. `cmake` (e.g. to build a
+# bundled C++ library) is the same prebuilt rules_foreign_cc toolchain the
+# `cmake` build system uses, so nothing new is downloaded or locked.
+_CMAKE_TOOLCHAIN = "@rules_foreign_cc//toolchains:current_cmake_toolchain"
+
+# Puts `cmake`, and the `make` its Makefile generator looks for, on PATH.
+# `cmake` is a wrapper: a Makefile calls it without the sysroot flags, so a
+# configure run gets them from the environment `compile_extension` exports
+# (CPPFLAGS, PG_LDFLAGS), as the `cmake` build system passes them itself.
+# `--build` and `-E` runs pass through unchanged. C++ targets link via the
+# clang wrapper's C driver, so static libstdc++ (as cmake.bzl) and libm are added.
+_PROLOGUE_CMAKE = """
+        mkdir -p "$$EXT_BUILD_ROOT/build_tools_bin"
+        export REAL_CMAKE="$$EXT_BUILD_ROOT/$(CMAKE)"
+        printf '%s\\n' \\
+          '#!/bin/sh' \\
+          'case "$$1" in --build|-E|--install) ;; *)' \\
+          '  export CFLAGS="$$CPPFLAGS" CXXFLAGS="$$CPPFLAGS" LDFLAGS="$$PG_LDFLAGS"' \\
+          '  set -- "$$@" "-DCMAKE_CXX_STANDARD_LIBRARIES=-l:libstdc++.a -lm" ;;' \\
+          'esac' \\
+          'exec "$$REAL_CMAKE" "$$@"' \\
+          > "$$EXT_BUILD_ROOT/build_tools_bin/cmake"
+        chmod +x "$$EXT_BUILD_ROOT/build_tools_bin/cmake"
+        export PATH="$$EXT_BUILD_ROOT/build_tools_bin:$$PATH:$$(dirname "$$EXT_BUILD_ROOT/$(MAKE)")"
+"""
+
 def pgxs_build(
         name,
         src,
@@ -570,6 +597,7 @@ def pgxs_build(
         build_args = [],
         remap_paths = {},
         exec_properties = {},
+        build_tools = [],
         debug = False):
     """Builds a PGXS extension with the [PGXS build system].
 
@@ -619,9 +647,16 @@ def pgxs_build(
             extensions that declare none.
         exec_properties (dict[str, str]): The build action's `exec_properties`,
             from `monoext.exec_properties` (see `ext_build`).
+        build_tools (list[str]): Extra tools on the build PATH, from the
+            extension's `metadata.build_tools`. Only `"cmake"` is known.
         debug (bool): If `True`, prints a debug message for each command
             executed.
     """
+    unknown = [t for t in build_tools if t != "cmake"]
+    if unknown:
+        fail("unknown build_tools: %s" % ", ".join(unknown))
+    cmake = [_CMAKE_TOOLCHAIN] if "cmake" in build_tools else []
+
     ext_build(
         name = name,
         src = src,
@@ -631,15 +666,15 @@ def pgxs_build(
         base_sysroot_tar = base_sysroot_tar,
         prefix_distro = prefix_distro,
         compile_extension = _COMPILE_EXTENSION,
-        prologue_extra = _PROLOGUE_EXTRA,
+        prologue_extra = _PROLOGUE_EXTRA + (_PROLOGUE_CMAKE if cmake else ""),
         extra_srcs = [_SYSROOT_CPP_WRAPPER, _PERL_SYSROOT],
-        extra_tools = [_M4, _FLEX, _BISON, _PERL_BIN],
+        extra_tools = [_M4, _FLEX, _BISON, _PERL_BIN] + cmake,
         extra_toolchains = [
             "@rules_m4//m4:current_m4_toolchain",
             "@rules_flex//flex:current_flex_toolchain",
             "@rules_bison//bison:current_bison_toolchain",
             _PERL_TOOLCHAIN,
-        ],
+        ] + cmake,
         extra_format_kwargs = {
             "bison": _BISON,
             "cpp_wrapper": _SYSROOT_CPP_WRAPPER,
