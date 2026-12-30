@@ -1,0 +1,20 @@
+{
+    "controls": [
+        "pgfaceting"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "inputdir": "test",
+            "kind": "regress",
+            "slug": "regress",
+            "tests": {
+                "*": [
+                    "base",
+                    "error_checks"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
