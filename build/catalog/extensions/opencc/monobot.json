@@ -36,6 +36,11 @@
         "preload": [
           "opencc"
         ]
+      },
+      "test_overrides": {
+        "regress": {
+          "encoding": "utf8"
+        }
       }
     },
     "build_tools": [

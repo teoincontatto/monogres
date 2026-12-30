@@ -25,6 +25,11 @@
       "smoke": {
         "extensions": ["opencc"],
         "preload": ["opencc"]
+      },
+      "test_overrides": {
+        "regress": {
+          "encoding": "utf8"
+        }
       }
     },
     "build_tools": ["cmake"]
