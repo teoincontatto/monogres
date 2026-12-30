@@ -28,6 +28,10 @@
       {
         "label": "//catalog/extensions/decoderbufs/patches:0002-3.6-hermetic-regress-plugin-load.patch",
         "spec": ">=3.6.0/*"
+      },
+      {
+        "label": "//catalog/extensions/decoderbufs/patches:0003-3.6-hermetic-regress-transcript-and-allowed-plugin.patch",
+        "spec": ">=3.6.0/*"
       }
     ],
     "compatible_with": {
@@ -62,11 +66,46 @@
         "extensions": []
       },
       "test": {
-        ">=16": {
+        ">=16, <16.15": {
           "regress": {
             "kind": "regress",
             "tests": ["decoderbufs_load"],
             "temp_config": "logical.conf"
+          }
+        },
+        ">=16.15, <17": {
+          "regress": {
+            "kind": "regress",
+            "tests": ["decoderbufs_load"],
+            "temp_config": "logical_output_plugin.conf"
+          }
+        },
+        ">=17, <17.11": {
+          "regress": {
+            "kind": "regress",
+            "tests": ["decoderbufs_load"],
+            "temp_config": "logical.conf"
+          }
+        },
+        ">=17.11, <18": {
+          "regress": {
+            "kind": "regress",
+            "tests": ["decoderbufs_load"],
+            "temp_config": "logical_output_plugin.conf"
+          }
+        },
+        ">=18, <18.6": {
+          "regress": {
+            "kind": "regress",
+            "tests": ["decoderbufs_load"],
+            "temp_config": "logical.conf"
+          }
+        },
+        ">=18.6": {
+          "regress": {
+            "kind": "regress",
+            "tests": ["decoderbufs_load"],
+            "temp_config": "logical_output_plugin.conf"
           }
         }
       }
