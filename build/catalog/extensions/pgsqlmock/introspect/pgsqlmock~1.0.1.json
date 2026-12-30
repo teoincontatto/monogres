@@ -1,0 +1,20 @@
+{
+    "controls": [
+        "pgsqlmock"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "kind": "regress",
+            "slug": "regress",
+            "tests": {
+                "*": [
+                    "viewmock",
+                    "funcmock",
+                    "faketable"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
