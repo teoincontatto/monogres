@@ -1,0 +1,18 @@
+{
+    "controls": [
+        "pg_statviz"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "kind": "regress",
+            "slug": "regress",
+            "tests": {
+                "*": [
+                    "pg_statviz_test"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
