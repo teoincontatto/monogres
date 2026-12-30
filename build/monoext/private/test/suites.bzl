@@ -1578,7 +1578,7 @@ def _ext_regress_test(
         # concurrent CPU/IO contention (pgmq asserts a read completes within
         # 100ms), and a regress suite's tests share one target, so the whole
         # suite goes into bazel's exclusive phase.
-        tags.append("exclusive")
+        tags.append("exclusive-if-local")
     return Star.igen(Star.fn("sh_test", **dict(
         name = target_name,
         srcs = [rlocs.runner],
@@ -1636,7 +1636,7 @@ def _ext_tap_test(
         # A timing-sensitive .pl is deterministic only without concurrent CPU
         # contention (pg_stat_monitor's histogram buckets by real response
         # time), so run it in bazel's exclusive phase, alone.
-        tags.append("exclusive")
+        tags.append("exclusive-if-local")
     return Star.igen(Star.fn("sh_test", **dict(
         name = target_name,
         srcs = [rlocs.runner],
@@ -1662,6 +1662,23 @@ def _manual_placeholder_test(target_name, build_repo):
         srcs = [placeholder],
         args = [target_name],
         tags = ["manual", "non-hermetic", "external"],
+    )))
+
+def _missing_introspect_test(ext_name, ext_version, build_repo):
+    """Render the `sh_test` that fails for a version with no introspect.
+
+    The version's upstream suites are unknown, so without it only the smoke test
+    would run and pass. Not `manual`: it is meant to fail whatever tests this
+    version.
+    """
+    f = bind(build = build_repo)
+    script = f("@{build}//monoext/private/test:missing_introspect.sh")
+    return Star.igen(Star.fn("sh_test", **dict(
+        name = "missing_introspect",
+        srcs = [script],
+        args = [ext_name, ext_version],
+        size = "small",
+        tags = ["external"],
     )))
 
 def _integration_test(
@@ -1750,8 +1767,9 @@ def write_external_ext_test_entry(
     Writes `<ext>/<ext_v>/<base_v>/tests/BUILD.bazel` into `@{name}_ext` with a
     `:smoke` target (when `test_ext.smoke` is present) plus a target per suite
     of `test_ext.discovered_test` and `test_ext.test` (regress, TAP `.pl`,
-    manual, or integration), the latter winning on a slug both name. A no-op
-    when `test_ext` declares none of them.
+    manual, or integration), the latter winning on a slug both name, plus a
+    failing `:missing_introspect` for a version `test_ext.missing_introspect`
+    names. A no-op when `test_ext` declares none of them.
 
     Args:
         rctx: the `ext_repo` repo-rule context.
@@ -1769,7 +1787,7 @@ def write_external_ext_test_entry(
         pg_src_dir: the base hub PG source tree label (a TAP suite's
             PostgreSQL::Test lives in `src/test/perl`), or None.
         test_ext: the extension's `metadata.test_ext` dict (`smoke` +
-            `discovered_test` + `test`).
+            `discovered_test` + `test` + `missing_introspect`).
         extra_overlay_tars: prerequisite extensions' artifact tars (resolved by
             the caller from `test_ext.requires` for this base version), overlaid
             into every test instance alongside `overlay_tar`.
@@ -1799,6 +1817,13 @@ def write_external_ext_test_entry(
         )
         if smoke_target:
             targets.append(smoke_target)
+
+    if ext_version in test_ext.get("missing_introspect", []):
+        targets.append(_missing_introspect_test(
+            ext_name = ext_name,
+            ext_version = ext_version,
+            build_repo = build_repo,
+        ))
 
     # The upstream pg_regress suites (version-spec-keyed, reusing the make-path
     # introspect decoder); each runs against the extension's own source tree.
@@ -1889,6 +1914,7 @@ def write_external_ext_test_entry(
 
 # Exposed for unit tests (mirrors the `testing = struct(...)` in base/ext).
 testing = struct(
+    _missing_introspect_test = _missing_introspect_test,
     _repeated_flag = _repeated_flag,
     _bazel_size = _bazel_size,
     _bazel_tags = _bazel_tags,

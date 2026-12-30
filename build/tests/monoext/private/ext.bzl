@@ -15,6 +15,7 @@ Unit tests for monoext/private/ext.bzl pure helpers:
 - `_synth_ext_test_meta(...)`: the discovered suites kept apart from the ones
   the catalog declares
 - `_check_test_specs(...)`: a `test_ext.test` spec that matches no base version
+- `_introspect_manifest(...)`: every version of an extension with introspects
 """
 
 load("@bazel_skylib//lib:unittest.bzl", "asserts", "unittest")
@@ -537,7 +538,7 @@ declare_build_data_shared_test = unittest.make(
 
 # --- _synth_ext_test_meta --------------------------------------------------
 
-def _synth_ext_test_meta(metadata, introspects):
+def _synth_ext_test_meta(metadata, introspects, ext_versions = ["3.7.1"]):
     """Run the helper over in-memory `{"<ext>~<ver>": introspect}` files."""
     files = {
         ":decoderbufs/introspect/%s.json" % name: json.encode(introspect)
@@ -551,7 +552,7 @@ def _synth_ext_test_meta(metadata, introspects):
         ),
         struct(relative = lambda path: path),
         "decoderbufs",
-        ["3.7.1"],
+        ext_versions,
         metadata,
         "postgres",
     )
@@ -597,6 +598,60 @@ synth_ext_test_meta_custom_test = unittest.make(
     _synth_ext_test_meta_custom_test_impl,
 )
 
+def _synth_ext_test_meta_missing_test_impl(ctx):
+    """One version's introspect asks for every other version's."""
+    env = unittest.begin(ctx)
+
+    def missing(having):
+        test_ext, _ = _synth_ext_test_meta(
+            {},
+            {"decoderbufs~%s" % v: {"controls": ["decoderbufs"]} for v in having},
+            ext_versions = ["3.6.0", "3.7.1"],
+        )
+        return test_ext.get("missing_introspect")
+
+    asserts.equals(env, None, missing(["3.6.0", "3.7.1"]))
+    asserts.equals(env, ["3.7.1"], missing(["3.6.0"]))
+    asserts.equals(env, None, missing([]))
+
+    return unittest.end(env)
+
+synth_ext_test_meta_missing_test = unittest.make(
+    _synth_ext_test_meta_missing_test_impl,
+)
+
+# --- _introspect_manifest --------------------------------------------------
+
+def _introspect_manifest_test_impl(ctx):
+    """A version with no file is regenerated too, unless none has one."""
+    env = unittest.begin(ctx)
+
+    def manifest(introspect_versions):
+        return _Ext._introspect_manifest(
+            {"tds_fdw": _ExtSchema.ExtensionEntry.new(
+                ext_versions = ["2.0.5", "2.0.6"],
+                is_contrib = False,
+                metadata = {"compatible_with": {"postgres": {
+                    "2.0.5": ">=16, <19",
+                    "2.0.6": ">=19",
+                }}},
+                introspect_versions = introspect_versions,
+            )},
+            ["16.0", "18.0", "19.0"],
+            "postgres",
+        )
+
+    asserts.equals(
+        env,
+        {"tds_fdw": {"2.0.5": "18.0", "2.0.6": "19.0"}},
+        manifest(["2.0.5"]),
+    )
+    asserts.equals(env, {}, manifest([]))
+
+    return unittest.end(env)
+
+introspect_manifest_test = unittest.make(_introspect_manifest_test_impl)
+
 # --- _check_test_specs -----------------------------------------------------
 
 def _check_test_specs_test_impl(ctx):
@@ -633,6 +688,7 @@ TEST_SUITE_TESTS = dict(
     build_contrib_basic = build_contrib_basic_test,
     build_contrib_deps = build_contrib_deps_test,
     check_test_specs = check_test_specs_test,
+    introspect_manifest = introspect_manifest_test,
     read_contrib_deps = read_contrib_deps_test,
     read_contrib_deps_test_ext = read_contrib_deps_test_ext_test,
     read_contrib_deps_unknown = read_contrib_deps_unknown_test,
@@ -644,6 +700,7 @@ TEST_SUITE_TESTS = dict(
     build_external_exec_properties = build_external_exec_properties_test,
     build_external_no_deps_gives_empty_deps = build_external_no_deps_gives_empty_deps_test,
     synth_ext_test_meta_custom = synth_ext_test_meta_custom_test,
+    synth_ext_test_meta_missing = synth_ext_test_meta_missing_test,
 )
 
 test_suite = lambda: _test_suite(TEST_SUITE_NAME, TEST_SUITE_TESTS)

@@ -83,6 +83,11 @@ def _synth_ext_test_meta(
     and an empty version list when the extension ships no introspects yet, so
     extensions migrate onto discovery one at a time by committing their
     `introspect/` files.
+
+    An extension migrates whole, though: once one version ships an introspect,
+    the versions without one are named in `missing_introspect`, and the renderer
+    gives each a test that fails. It is not a failure here because the file is
+    built from the very hub this would keep from loading.
     """
     overrides = metadata.get("test_ext", {})
     compat = metadata.get("compatible_with", {}).get(base_flavor, {})
@@ -160,6 +165,10 @@ def _synth_ext_test_meta(
 
     if extra_test:
         result["test"] = extra_test
+
+    missing = [v for v in ext_versions if v not in introspect_versions]
+    if missing:
+        result["missing_introspect"] = missing
 
     # Prerequisite catalog extensions (their artifact + runtime-deps trees are
     # overlaid into every test instance for this extension, so its `CREATE
@@ -689,8 +698,9 @@ def _ver_key(version):
 def _introspect_manifest(external, base_versions, base_flavor):
     """Derive the regen + freshness manifest from the catalog, not a hand list.
 
-    For every external ext version that ships a committed introspect, name the
-    representative base build whose discovery is canonical: the newest base
+    For every version of an external ext that ships a committed introspect, for
+    this version or another (which is how the regen creates a missing one), name
+    the representative base build whose discovery is canonical: the newest base
     minor compatible with that ext version. The test universe an extension
     discovers varies by base MAJOR (a new PG major may add or drop a regress
     test), so the newest compatible minor is a faithful, low-churn choice.
@@ -702,8 +712,11 @@ def _introspect_manifest(external, base_versions, base_flavor):
     manifest = {}
     for name in sorted(external):
         ext = external[name]
+        if not ext.introspect_versions:
+            continue
+
         versions = {}
-        for ext_version in ext.introspect_versions:
+        for ext_version in ext.ext_versions:
             compatible = [
                 base_v
                 for base_v in base_versions
@@ -888,6 +901,7 @@ testing = struct(
     _build_external = _build_external,
     _build_contrib = _build_contrib,
     _check_test_specs = _check_test_specs,
+    _introspect_manifest = _introspect_manifest,
     _declare_build_data = _declare_build_data,
     _read_contrib_deps = _read_contrib_deps,
     _synth_ext_test_meta = _synth_ext_test_meta,

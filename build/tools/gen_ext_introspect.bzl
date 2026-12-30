@@ -10,13 +10,16 @@ query`-visible while the hub stays lazy.
 These rules keep the committed copies honest:
 
 - `update_ext_introspect` (`bazel run`): rebuild the representative base for
-  each ext version and copy its emitted introspect back into the source tree.
+  each ext version and copy its emitted introspect back into the source tree,
+  creating the file of a version that has none yet.
+  `update_ext_introspect~<ext>~<ver>` does so for one version alone.
 - `check_ext_introspect` (`bazel test`): fail if any committed introspect drifts
   from what the build now discovers, so a Makefile / version change that alters
   the test universe cannot land without regenerating.
 
 Both are driven by the catalog-derived `{ext: {ext_version: base_version}}`
-manifest (`@pg_ext//:introspect.bzl`'s `TEST_INTROSPECTIONS`), whose base is the
+manifest (`@pg_ext//:introspect.bzl`'s `TEST_INTROSPECTIONS`), which holds every
+version of each extension that commits at least one introspect. Its base is the
 representative build whose discovery is canonical for that ext version (the
 newest minor of the only major that ext version supports).
 """
@@ -132,7 +135,8 @@ def ext_introspect(name, entries, check_name):
     """Wire the regen `bazel run` + per-entry freshness tests from the manifest.
 
     Args:
-        name: name of the `bazel run` regen target.
+        name: name of the `bazel run` regen target; `<name>~<ext>~<ver>` is the
+            same for one entry.
         entries: `{ext: {ext_version: base_version}}` manifest; the base is the
             representative build whose discovery is canonical for that ext
             version (`@pg_ext//:introspect.bzl`'s `TEST_INTROSPECTIONS`).
@@ -146,6 +150,12 @@ def ext_introspect(name, entries, check_name):
             base_version = entries[ext][ext_version]
             srcs.append(_emitted(ext, ext_version, base_version))
             dests.append(_dest(ext, ext_version))
+            _update_ext_introspect(
+                name = "%s~%s~%s" % (name, ext, ext_version),
+                srcs = srcs[-1:],
+                dests = dests[-1:],
+                tags = ["manual"],
+            )
             check = "check_%s~%s" % (ext, ext_version)
             checks.append(check)
             _check_ext_introspect_test(
