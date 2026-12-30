@@ -1,0 +1,35 @@
+{
+    "controls": [
+        "aggs_for_arrays"
+    ],
+    "test_suites": [
+        {
+            "dbname": "aggs_for_arrays_regression",
+            "kind": "regress",
+            "slug": "regress",
+            "tests": {
+                "*": [
+                    "setup",
+                    "array_to_count",
+                    "array_to_hist",
+                    "array_to_hist_2d",
+                    "array_to_kurtosis",
+                    "array_to_max",
+                    "array_to_mean",
+                    "array_to_median",
+                    "array_to_min",
+                    "array_to_min_max",
+                    "array_to_mode",
+                    "array_to_percentile",
+                    "array_to_percentiles",
+                    "array_to_skewness",
+                    "sorted_array_to_median",
+                    "sorted_array_to_mode",
+                    "sorted_array_to_percentile",
+                    "sorted_array_to_percentiles"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
