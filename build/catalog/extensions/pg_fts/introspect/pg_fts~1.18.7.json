@@ -1,0 +1,77 @@
+{
+    "controls": [
+        "pg_fts"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "kind": "regress",
+            "slug": "regress",
+            "tests": {
+                "*": [
+                    "pg_fts",
+                    "unicode_fold",
+                    "idx_scan_stats",
+                    "limit_hint",
+                    "doclen_slots",
+                    "score_reuse",
+                    "wand_last_block",
+                    "dense_score",
+                    "phrase_gate",
+                    "shared_doclen",
+                    "ranked_exact",
+                    "pending_delete",
+                    "pending_reuse",
+                    "dict_dir",
+                    "scan_keys",
+                    "legal_proximity",
+                    "pending_rank",
+                    "pending_flush",
+                    "planner_cost",
+                    "vacuum_parallel",
+                    "vacuum_mem",
+                    "planner_pending",
+                    "planner_indexes",
+                    "bm25_dfs",
+                    "index_df_pending",
+                    "planner_partial",
+                    "ranked_empty_and",
+                    "ranked_driven_and",
+                    "count_partial",
+                    "long_positions",
+                    "bmw_block_end",
+                    "ranked_tombstones",
+                    "corpus_stats",
+                    "wide_filter_mem",
+                    "ranked_plan_order",
+                    "ranked_phrase_mem",
+                    "phrase_pos_budget"
+                ]
+            }
+        },
+        {
+            "kind": "tap",
+            "slug": "tap",
+            "tests": {
+                "*": [
+                    "001_crash_recovery",
+                    "002_replication",
+                    "003_corruption",
+                    "004_encodings",
+                    "005_concurrency",
+                    "006_concurrent_extend",
+                    "007_segment_cap",
+                    "008_vacuum_reclaim",
+                    "009_doclen_sidecar",
+                    "010_vacuum_delete_heavy",
+                    "011_shared_doclen",
+                    "012_concurrent_flush",
+                    "013_ranked_flush_race",
+                    "014_flush_publish_window",
+                    "015_cache_rebuild_error"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}

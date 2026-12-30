@@ -30,7 +30,10 @@
         "extensions": [
           "pg_fts"
         ]
-      }
+      },
+      "requires": [
+        "fuzzystrmatch"
+      ]
     }
   }
 }
