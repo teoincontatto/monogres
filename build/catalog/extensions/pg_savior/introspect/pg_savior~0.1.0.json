@@ -1,0 +1,29 @@
+{
+    "controls": [
+        "pg_savior"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "kind": "regress",
+            "slug": "regress",
+            "tests": {
+                "*": [
+                    "basic",
+                    "delete_block",
+                    "update_block",
+                    "bypass",
+                    "disabled",
+                    "max_rows",
+                    "unsafe_create_index",
+                    "unsafe_add_column",
+                    "unsafe_drop_table",
+                    "unsafe_drop_database",
+                    "unsafe_truncate",
+                    "unsafe_alter_column_type"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
