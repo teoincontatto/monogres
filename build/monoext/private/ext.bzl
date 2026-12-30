@@ -13,6 +13,7 @@ load(
 load("@version_utils//version:version.bzl", Version = "version")
 load("//monoext/private:pkgs.bzl", "pkgs_group")
 load("//monoext/private:repo_names.bzl", "bind", "repo_names")
+load("//monoext/private/base:compat.bzl", "is_compatible_with")
 load("//monoext/private/base/build_options:flavors.bzl", "FLAVORS")
 load("//monoext/private/ext:build_data.bzl", "build_data_repo")
 load("//monoext/private/ext:compat.bzl", "is_compatible")
@@ -55,8 +56,8 @@ def _synth_ext_test_meta(
     suite, its TAP `.pl` files, and its installed `*.control` names. This reads
     those per-version introspects (cheap committed reads, no source fetch, so
     the hub stays lazy) and folds the catalog `repo.json` customizations on top,
-    producing the same `test_ext` shape (`{smoke, test:
-    {version_spec: {slug: decl}}}`) the hub renderer already consumes.
+    producing the `test_ext` shape (`{smoke, discovered_test, test}`, the last
+    two `{version_spec: {slug: decl}}`) the hub renderer consumes.
 
     The discovered suites are keyed by each version's own `compatible_with`
     spec, so the correct suite resolves per base version. The
@@ -71,8 +72,9 @@ def _synth_ext_test_meta(
       `exclude_tests` drops individual test / `.pl` names, either as a flat list
       or a version-spec-keyed map resolved per base version).
     - `test`: `{version_spec: {slug: decl}}` custom suites (integration or
-      manual) that no `installcheck` can produce, merged on top of the
-      discovered ones.
+      manual) that no `installcheck` can produce. Passed through untouched:
+      only the renderer knows the base version a spec is matched against, and it
+      is where a custom suite replaces the discovered one of its slug.
     - `requires`: `[ext_name, ...]` prerequisite catalog extensions whose
       artifact + runtime-deps trees are overlaid into every test instance for
       this extension (e.g. pgrouting requires postgis for `CREATE EXTENSION`).
@@ -136,9 +138,6 @@ def _synth_ext_test_meta(
 
             slug_map[slug] = merged
 
-        for slug, decl in extra_test.get(spec, {}).items():
-            slug_map[slug] = decl
-
         if slug_map:
             test[spec] = slug_map
 
@@ -157,7 +156,10 @@ def _synth_ext_test_meta(
         result["smoke"] = smoke
 
     if test:
-        result["test"] = test
+        result["discovered_test"] = test
+
+    if extra_test:
+        result["test"] = extra_test
 
     # Prerequisite catalog extensions (their artifact + runtime-deps trees are
     # overlaid into every test instance for this extension, so its `CREATE
@@ -588,6 +590,31 @@ def create_ext_src(
         pgrx_crates = pgrx_crates,
     )
 
+def _check_test_specs(ext_name, metadata, base_flavor, built_for, _fail = fail):
+    """Fail on a `test_ext.test` spec no base version of the extension matches.
+
+    Such a spec is a silent no-op otherwise: its suites are never rendered, and
+    the extension looks tested. An extension not built for this flavor at all
+    renders no tests, so there is nothing to check.
+
+    Args:
+        ext_name: Extension name.
+        metadata: The extension's `metadata`.
+        base_flavor: Base flavor identity, for the message.
+        built_for: The base versions any version of the extension is built for.
+        _fail: `fail`, replaceable by unit tests.
+    """
+    if not built_for:
+        return
+
+    for spec in metadata.get("test_ext", {}).get("test", {}):
+        if not any([is_compatible_with(v, spec) for v in built_for]):
+            _fail(
+                ("extension %s: the metadata.test_ext.test key %r matches " +
+                 "none of the %s versions it is built for (%s)") %
+                (ext_name, spec, base_flavor, ", ".join(built_for)),
+            )
+
 def _build_external(
         extensions,
         versions_deps,
@@ -628,6 +655,12 @@ def _build_external(
             ]
             for ext_version in ext.ext_versions
         }
+
+        _check_test_specs(name, metadata, base_flavor, [
+            base_v
+            for base_v in base_versions
+            if any([base_v in vs for vs in compatible_base_versions.values()])
+        ])
 
         entry = _ExtSchema.ExtExternalEntry.new(
             ext_hub_name = hub_name,
@@ -854,6 +887,8 @@ def create_ext(
 testing = struct(
     _build_external = _build_external,
     _build_contrib = _build_contrib,
+    _check_test_specs = _check_test_specs,
     _declare_build_data = _declare_build_data,
     _read_contrib_deps = _read_contrib_deps,
+    _synth_ext_test_meta = _synth_ext_test_meta,
 )
