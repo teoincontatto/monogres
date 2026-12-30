@@ -1,0 +1,22 @@
+{
+    "controls": [
+        "mvtbl"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "inputdir": "test",
+            "kind": "regress",
+            "load_extensions": [
+                "mvtbl"
+            ],
+            "slug": "regress",
+            "tests": {
+                "*": [
+                    "mvtbl_test"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
