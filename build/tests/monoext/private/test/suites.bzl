@@ -183,12 +183,27 @@ def _repeated_flag_test_impl(ctx):
 
 repeated_flag_test = unittest.make(_repeated_flag_test_impl)
 
+def _missing_introspect_test_impl(ctx):
+    env = unittest.begin(ctx)
+
+    target = _suites._missing_introspect_test("tds_fdw", "2.0.6", "monogres")
+    asserts.true(env, "missing_introspect.sh" in target, target)
+    asserts.true(env, '"tds_fdw"' in target and '"2.0.6"' in target, target)
+
+    # The containers workflow leaves `manual` tests out: it would never fail.
+    asserts.false(env, "manual" in target, target)
+
+    return unittest.end(env)
+
+missing_introspect_test = unittest.make(_missing_introspect_test_impl)
+
 TEST_SUITE_NAME = "suites"
 
 TEST_SUITE_TESTS = dict(
     bazel_size = bazel_size_test,
     bazel_tags = bazel_tags_test,
     effective_override = effective_override_test,
+    missing_introspect = missing_introspect_test,
     repeated_flag = repeated_flag_test,
 )
 

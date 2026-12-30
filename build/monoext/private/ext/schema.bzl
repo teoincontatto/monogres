@@ -67,9 +67,9 @@ def _extension_entry_new(
         lock: Label of the external extension's lockfile (a string like
             `"@pg_ext_src--citus//:lock.json"`), or `None` for contrib.
         introspect_versions: Sorted list of the ext versions that ship a
-            committed test introspect (`introspect/<ext>~<ver>.json`); drives
-            the regen + freshness manifest. Empty for contrib and for external
-            extensions not yet migrated onto discovery.
+            committed test introspect (`introspect/<ext>~<ver>.json`); any at
+            all puts every version in the regen + freshness manifest. Empty for
+            contrib and for external extensions not yet migrated onto discovery.
         build_data: `{"files": {path: label}, "env": {var: directory}}`: the
             files this extension's build stages instead of downloading, and the
             variables pointing a fetching build step at them. Empty unless the
