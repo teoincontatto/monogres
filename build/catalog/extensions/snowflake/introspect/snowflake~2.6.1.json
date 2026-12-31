@@ -1,0 +1,20 @@
+{
+    "controls": [
+        "snowflake"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "kind": "regress",
+            "slug": "regress",
+            "tests": {
+                "*": [
+                    "conversion",
+                    "maxvalue",
+                    "repair"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
