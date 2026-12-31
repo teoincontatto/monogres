@@ -1,0 +1,22 @@
+{
+    "controls": [
+        "base62"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "inputdir": "test",
+            "kind": "regress",
+            "slug": "regress",
+            "tests": {
+                "*": [
+                    "001_base62",
+                    "002_bigbase62",
+                    "003_hugebase",
+                    "004_parallel"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
