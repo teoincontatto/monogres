@@ -1,0 +1,19 @@
+{
+    "controls": [
+        "pg_kpart"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "inputdir": "test",
+            "kind": "regress",
+            "slug": "regress",
+            "tests": {
+                "*": [
+                    "pg_kpart_test"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
