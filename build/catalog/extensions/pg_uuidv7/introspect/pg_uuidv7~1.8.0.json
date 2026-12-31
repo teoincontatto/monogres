@@ -1,0 +1,24 @@
+{
+    "controls": [
+        "pg_uuidv7"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "inputdir": "test",
+            "kind": "regress",
+            "slug": "regress",
+            "tests": {
+                "*": [
+                    "001_setup",
+                    "002_uuid_generate_v7",
+                    "003_uuid_v7_to_timestamptz",
+                    "004_uuid_timestamptz_to_v7",
+                    "005_uuid_v7_to_timestamp",
+                    "006_uuid_timestamp_to_v7"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
