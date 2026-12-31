@@ -28,9 +28,7 @@
       },
       "test_overrides": {
         "regress": {
-          "create_roles": [
-            "postgres"
-          ]
+          "create_roles": ["postgres"]
         }
       }
     }
