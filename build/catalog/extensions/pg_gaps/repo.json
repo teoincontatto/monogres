@@ -21,6 +21,11 @@
     "test_ext": {
       "smoke": {
         "extensions": ["pg_gaps"]
+      },
+      "test_overrides": {
+        "regress": {
+          "size": "large"
+        }
       }
     }
   }
