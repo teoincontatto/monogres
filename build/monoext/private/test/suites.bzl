@@ -504,7 +504,8 @@ def _suite_test(
         args = args,
         env = _runner_env(info),
         data = rlocs.data + extra_data,
-        size = _bazel_size(info),
+        # a test_overrides `size` gives a slow suite a longer time limit
+        size = override.get("size") or _bazel_size(info),
         tags = tags,
         env_inherit = _ENV_INHERIT,
         # no `flaky` -- flakiness is surfaced as a failure, never papered over.
