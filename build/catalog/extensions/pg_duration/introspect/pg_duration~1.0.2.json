@@ -1,0 +1,19 @@
+{
+    "controls": [
+        "pg_duration"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "inputdir": "test",
+            "kind": "regress",
+            "slug": "regress",
+            "tests": {
+                "*": [
+                    "duration"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
