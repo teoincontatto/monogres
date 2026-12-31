@@ -1572,6 +1572,10 @@ def _ext_regress_test(
     if info.temp_instance:
         args += ["--ext-temp-instance", info.temp_instance]
 
+    # A pgTAP suite: the harness creates the extensions itself and reads the
+    # ok/not ok lines, so it takes their names instead of pg_regress options.
+    if getattr(info, "pgtap", False):
+        args += ["--pgtap"] + _repeated_flag("--ext-name", info.load_extensions)
     tags = [_TAG_REGRESS, "external"]
     if info.exclusive_suite:
         # A suite carrying a wall-clock assertion is deterministic only without

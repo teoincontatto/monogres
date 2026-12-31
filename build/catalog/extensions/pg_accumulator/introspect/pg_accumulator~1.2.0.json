@@ -1,0 +1,41 @@
+{
+    "controls": [
+        "pg_accumulator"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "inputdir": "test",
+            "kind": "regress",
+            "slug": "regress",
+            "tests": {
+                "*": [
+                    "01_core_registry",
+                    "02_register_create",
+                    "03_register_post",
+                    "04_register_unpost",
+                    "05_register_repost",
+                    "06_register_drop",
+                    "07_register_list_info",
+                    "08_triggers_totals",
+                    "09_balance_cache",
+                    "10_correction_retroactive",
+                    "11_turnover_register",
+                    "12_direct_insert",
+                    "13_multiple_dimensions",
+                    "14_end_to_end_warehouse",
+                    "15_end_to_end_finance",
+                    "16_high_write_mode",
+                    "17_recorder_pattern",
+                    "18_register_alter",
+                    "19_partitioning",
+                    "20_maintenance",
+                    "21_bgworker",
+                    "22_consistency",
+                    "23_ledger_register"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
