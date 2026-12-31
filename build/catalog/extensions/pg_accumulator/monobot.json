@@ -29,6 +29,7 @@
       }
     },
     "test_ext": {
+      "requires": ["pgtap"],
       "smoke": {
         "extensions": [
           "pg_accumulator"
@@ -40,9 +41,8 @@
       },
       "test_overrides": {
         "regress": {
-          "load_extensions": [
-            "pg_accumulator"
-          ]
+          "load_extensions": ["pgtap", "pg_accumulator"],
+          "pgtap": true
         }
       }
     }

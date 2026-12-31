@@ -112,10 +112,12 @@ cascade=""
 ext_runtime_tars=""
 assertion_script=""
 num_clusters=""
+pgtap=""
 
 while [ "$#" -gt 0 ]; do
   case "$1" in
     --kind) kind="$2"; shift 2 ;;
+    --pgtap) pgtap=1; shift ;;
     --suite) suite="$2"; shift 2 ;;
     --schedule) schedule="$2"; shift 2 ;;
     # One test name per flag, accumulated in the order given (pg_regress runs a
@@ -464,6 +466,65 @@ if [ "$kind" = "smoke" ]; then
     fi
   done
   [ "$rc" = 0 ] && echo "OK: smoke ${ext_names} passed" >&2
+  exit "$rc"
+fi
+
+# ---- pgTAP suite of an external extension ----
+# pgTAP files report their own result ("ok" / "not ok") and ship no expected
+# output, so they cannot go through pg_regress. Create the named extensions in one
+# database and run each listed sql/ file with psql. A file fails on a psql error,
+# any "not ok" not marked TODO, or a number of results other than its plan.
+if [ -n "$pgtap" ]; then
+  export LC_ALL=C LANG=C
+  CLOSURE="${TEST_TMPDIR:?TEST_TMPDIR unset}/closure"
+  # shellcheck disable=SC2086  # intentional word-split: space-separated ext runtime rlocs
+  setup_closure "$runtime_tar" $ext_runtime_tars
+  if [ -d "$CLOSURE/usr/lib/locale" ] && [ ! -e /usr/lib/locale ]; then
+    mkdir -p /usr/lib 2>/dev/null || true
+    ln -s "$CLOSURE/usr/lib/locale" /usr/lib/locale 2>/dev/null || true
+  fi
+  if [ "$lib_mode" = chroot ]; then
+    mkdir -p "/usr/lib/$multiarch" 2>/dev/null || true
+    for src in "$PGROOT"/lib/*.so*; do
+      [ -e "$src" ] || continue
+      ln -sf "$src" "/usr/lib/$multiarch/$(basename "$src")" 2>/dev/null || true
+    done
+  fi
+  TAP_DATA="$TEST_TMPDIR/pgtap-data"
+  SOCK="$(mktemp -d /tmp/pgr.XXXXXX 2>/dev/null || mktemp -d)"
+  trap '"$PGROOT/bin/pg_ctl" -D "$TAP_DATA" -m fast -w stop >/dev/null 2>&1 || true' EXIT INT TERM
+  "$PGROOT/bin/initdb" -D "$TAP_DATA" --no-locale -U postgres >&2
+  pg_opts="-k '$SOCK' -p 5432 -c listen_addresses=''"
+  if [ -n "$preload_libs" ]; then
+    csv="$(printf '%s' "$preload_libs" | tr -s ' ' ',' | sed 's/^,//; s/,$//')"
+    pg_opts="$pg_opts -c shared_preload_libraries='$csv'"
+  fi
+  "$PGROOT/bin/pg_ctl" -D "$TAP_DATA" -o "$pg_opts" -w start >&2
+  export PGHOST="$SOCK" PGPORT=5432 PGUSER=postgres
+  "$PGROOT/bin/createdb" contrib_regression
+  for e in $ext_names; do
+    "$PGROOT/bin/psql" -X -q -v ON_ERROR_STOP=1 -d contrib_regression -c "CREATE EXTENSION \"$e\";" || exit 1
+  done
+  cd "$ext_srcdir" || exit 1
+  [ -n "$tests" ] || { echo "ERROR: pgtap suite names no tests" >&2; exit 1; }
+  rc=0
+  for t in $tests; do
+    f="${ext_inputdir:+$ext_inputdir/}sql/$t.sql"
+    out="$TEST_TMPDIR/$t.tap"
+    status=0
+    "$PGROOT/bin/psql" -X -q -A -t -d contrib_regression -f "$f" > "$out" 2>&1 || status=$?
+    plan="$(sed -n 's/^1\.\.\([0-9][0-9]*\).*/\1/p' "$out" | head -1)"
+    ran="$(grep -cE '^(not )?ok [0-9]+' "$out" || true)"
+    bad="$(grep -E '^not ok [0-9]+' "$out" | grep -vc '# TODO' || true)"
+    errors="$(grep -cE '(^|: )(ERROR|FATAL|PANIC):' "$out" || true)"
+    if [ "$status" = 0 ] && [ -n "$plan" ] && [ "$ran" = "$plan" ] && [ "$bad" = 0 ] && [ "$errors" = 0 ]; then
+      echo "ok - $t ($ran checks)"
+    else
+      echo "not ok - $t (planned ${plan:-none}, ran $ran, failed $bad, errors $errors, psql $status)"
+      cat "$out"
+      rc=1
+    fi
+  done
   exit "$rc"
 fi
 

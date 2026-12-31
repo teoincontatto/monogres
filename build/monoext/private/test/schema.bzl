@@ -609,6 +609,8 @@ def _suite_decl_to_info(slug, decl):
         # introspect.
         temp_config = decl.get("temp_config", ""),
         expecteddir = decl.get("expecteddir", ""),
+        # The suite is pgTAP: judged by its own ok/not ok lines, no expected/.
+        pgtap = decl.get("pgtap", False),
         # An external regress suite whose upstream REGRESS_OPTS place the temp
         # instance inside its own source tree (age's `regress/instance`). A test
         # that names the resulting datadir relatively (age_load copies its CSVs
