@@ -1,0 +1,20 @@
+{
+    "controls": [
+        "roaringbitmap"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "kind": "regress",
+            "slug": "regress",
+            "tests": {
+                "*": [
+                    "roaringbitmap",
+                    "roaringbitmap64",
+                    "roaringbitmap_upgrade"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
