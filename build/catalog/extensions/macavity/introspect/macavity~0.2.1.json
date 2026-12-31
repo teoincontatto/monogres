@@ -1,0 +1,22 @@
+{
+    "controls": [
+        "macavity"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "kind": "regress",
+            "slug": "regress",
+            "tests": {
+                "*": [
+                    "macavity_basic",
+                    "macavity_errors",
+                    "macavity_counters",
+                    "macavity_faults",
+                    "macavity_events"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
