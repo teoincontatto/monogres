@@ -1,0 +1,36 @@
+{
+    "controls": [
+        "pgmnemo"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "inputdir": "tests",
+            "kind": "regress",
+            "load_extensions": [
+                "vector",
+                "pgmnemo"
+            ],
+            "slug": "regress",
+            "tests": {
+                "*": [
+                    "test_v071",
+                    "test_v080",
+                    "test_v0110_typed_recall",
+                    "test_remember_fact",
+                    "test_v0120",
+                    "typed_recall_fast",
+                    "test_v0142_curation_honesty",
+                    "test_v0150_episodic",
+                    "test_v0151_guc_situation",
+                    "test_v0160_entity_keys",
+                    "test_v0161_failure_vocab",
+                    "test_v0190_graph_repairs",
+                    "test_v0200_graph_expand",
+                    "test_v0210_dump_restore"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
