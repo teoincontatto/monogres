@@ -1,0 +1,18 @@
+{
+    "controls": [
+        "hdr_histogram"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "kind": "regress",
+            "slug": "regress",
+            "tests": {
+                "*": [
+                    "hdr_histogram"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
