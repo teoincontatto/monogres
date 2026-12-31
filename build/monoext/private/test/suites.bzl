@@ -504,8 +504,7 @@ def _suite_test(
         args = args,
         env = _runner_env(info),
         data = rlocs.data + extra_data,
-        # a declared `size` gives a slow suite a longer time limit
-        size = getattr(info, "size", None) or _bazel_size(info),
+        size = _bazel_size(info),
         tags = tags,
         env_inherit = _ENV_INHERIT,
         # no `flaky` -- flakiness is surfaced as a failure, never papered over.
@@ -1585,7 +1584,8 @@ def _ext_regress_test(
         srcs = [rlocs.runner],
         args = args,
         data = rlocs.data,
-        size = "medium",
+        # a declared `size` gives a slow suite a longer time limit
+        size = getattr(info, "size", None) or "medium",
         tags = tags,
         env_inherit = _ENV_INHERIT,
     )))
