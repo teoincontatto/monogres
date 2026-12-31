@@ -30,6 +30,13 @@
         "extensions": [
           "mvtbl"
         ]
+      },
+      "test_overrides": {
+        "regress": {
+          "mkdirs": [
+            "/tmp/tsttblsp"
+          ]
+        }
       }
     }
   }
