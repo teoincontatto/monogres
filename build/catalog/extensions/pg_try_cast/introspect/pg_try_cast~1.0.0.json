@@ -1,0 +1,21 @@
+{
+    "controls": [
+        "pg_try_cast"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "inputdir": "test",
+            "kind": "regress",
+            "slug": "regress",
+            "tests": {
+                "*": [
+                    "try_cast",
+                    "try_convert",
+                    "types"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
