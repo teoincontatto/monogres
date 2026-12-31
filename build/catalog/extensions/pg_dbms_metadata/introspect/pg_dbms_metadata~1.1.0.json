@@ -1,0 +1,24 @@
+{
+    "controls": [
+        "pg_dbms_metadata"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "inputdir": "test",
+            "kind": "regress",
+            "slug": "regress",
+            "tests": {
+                "*": [
+                    "00_init",
+                    "01_get_ddl",
+                    "02_get_dependent_ddl",
+                    "03_get_granted_ddl",
+                    "04_set_transform_param",
+                    "05_clean_up"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
