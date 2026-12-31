@@ -1,0 +1,28 @@
+{
+    "controls": [
+        "lolor"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "kind": "regress",
+            "slug": "regress",
+            "tests": {
+                "*": [
+                    "lolor"
+                ]
+            }
+        },
+        {
+            "kind": "tap",
+            "slug": "tap",
+            "tests": {
+                "*": [
+                    "001_lolor_basic",
+                    "002_pg_upgrade"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
