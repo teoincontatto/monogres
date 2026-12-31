@@ -34,6 +34,13 @@
           "pg_drop_events"
         ],
         "cascade": true
+      },
+      "test_overrides": {
+        "regress": {
+          "create_roles": [
+            "postgres"
+          ]
+        }
       }
     }
   }
