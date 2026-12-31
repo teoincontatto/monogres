@@ -1,0 +1,18 @@
+{
+    "controls": [
+        "table_log"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "kind": "regress",
+            "slug": "regress",
+            "tests": {
+                "*": [
+                    "table_log"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
