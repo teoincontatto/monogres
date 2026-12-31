@@ -23,6 +23,19 @@
       }
     },
     "test_ext": {
+      "test_overrides": {
+        "regress": {
+          "exclude_tests": {
+            "<18": ["manualanalyze_18", "excludeInternalSchemas_18"],
+            ">=18": [
+              "manualanalyze_before_18",
+              "excludeInternalSchemas_before_18",
+              "manualanalyze_18",
+              "excludeInternalSchemas_18"
+            ]
+          }
+        }
+      },
       "smoke": {
         "extensions": ["pg_datasentinel"],
         "preload": ["pg_datasentinel"]
