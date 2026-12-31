@@ -1,0 +1,21 @@
+{
+    "controls": [
+        "plxslt"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "inputdir": "test",
+            "kind": "regress",
+            "slug": "regress",
+            "tests": {
+                "*": [
+                    "init",
+                    "tohtml",
+                    "striptags"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
