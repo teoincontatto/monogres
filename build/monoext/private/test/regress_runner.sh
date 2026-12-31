@@ -112,11 +112,14 @@ cascade=""
 ext_runtime_tars=""
 assertion_script=""
 num_clusters=""
+mkdirs=""
 
 while [ "$#" -gt 0 ]; do
   case "$1" in
     --kind) kind="$2"; shift 2 ;;
     --suite) suite="$2"; shift 2 ;;
+    # folder a suite expects to exist, under /tmp only (repeatable)
+    --mkdir) mkdirs="$mkdirs $2"; shift 2 ;;
     --schedule) schedule="$2"; shift 2 ;;
     # One test name per flag, accumulated in the order given (pg_regress runs a
     # `--tests` list in order, and a suite's first test is often its setup).
@@ -952,6 +955,15 @@ if [ "$initdb_mode" = "oracle" ]; then
   fi
   export INITDB_TEMPLATE="$ORA_TEMPLATE"
 fi
+
+# ---- folders the suite expects (what an upstream Makefile creates before installcheck) ----
+for d in $mkdirs; do
+  case "$d" in
+    *..*) echo "ERROR: --mkdir $d: '..' is not allowed" >&2; exit 1 ;;
+    /tmp/?*) mkdir -p "$d" ;;
+    *) echo "ERROR: --mkdir $d: only paths under /tmp are allowed" >&2; exit 1 ;;
+  esac
+done
 
 # ---- invocation ----
 OUT="${TEST_UNDECLARED_OUTPUTS_DIR:-$TEST_TMPDIR/out}/${suite:-$kind}"

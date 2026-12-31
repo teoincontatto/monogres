@@ -586,6 +586,7 @@ def _suite_decl_to_info(slug, decl):
         exclusive_suite = decl.get("exclusive") == True,
         load_extensions = decl.get("load_extensions", []),
         create_roles = decl.get("create_roles", []),
+        mkdirs = decl.get("mkdirs", []),
         tap_env = decl.get("tap_env", {}),
         max_timeout = 0,
         test_count = len(tests),
