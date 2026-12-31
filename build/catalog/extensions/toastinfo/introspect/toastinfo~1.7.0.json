@@ -1,0 +1,18 @@
+{
+    "controls": [
+        "toastinfo"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "kind": "regress",
+            "slug": "regress",
+            "tests": {
+                "*": [
+                    "toastinfo"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
