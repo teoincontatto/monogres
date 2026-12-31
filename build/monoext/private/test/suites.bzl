@@ -502,7 +502,9 @@ def _suite_test(
         name = target_name,
         srcs = [runner],
         args = args,
-        env = _runner_env(info),
+        # a declared `env` adds what an upstream Makefile would export; only a
+        # catalog decl carries it
+        env = dict(_runner_env(info), **getattr(info, "env", {})),
         data = rlocs.data + extra_data,
         size = _bazel_size(info),
         tags = tags,
