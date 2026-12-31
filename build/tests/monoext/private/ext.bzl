@@ -12,6 +12,9 @@ Unit tests for monoext/private/ext.bzl pure helpers:
   (`deps`) and beside them in their image (`test_ext`)
 - `_declare_build_data(ext_name, build_data, declared)`: the repo holding the
   files an extension's build stages instead of downloading them itself
+- `_synth_ext_test_meta(...)`: the discovered suites kept apart from the ones
+  the catalog declares
+- `_check_test_specs(...)`: a `test_ext.test` spec that matches no base version
 """
 
 load("@bazel_skylib//lib:unittest.bzl", "asserts", "unittest")
@@ -532,11 +535,104 @@ declare_build_data_shared_test = unittest.make(
     _declare_build_data_shared_test_impl,
 )
 
+# --- _synth_ext_test_meta --------------------------------------------------
+
+def _synth_ext_test_meta(metadata, introspects):
+    """Run the helper over in-memory `{"<ext>~<ver>": introspect}` files."""
+    files = {
+        ":decoderbufs/introspect/%s.json" % name: json.encode(introspect)
+        for name, introspect in introspects.items()
+    }
+    return _Ext._synth_ext_test_meta(
+        struct(
+            path = lambda label: struct(exists = label in files),
+            read = lambda label: files[label],
+            watch = lambda _label: None,
+        ),
+        struct(relative = lambda path: path),
+        "decoderbufs",
+        ["3.7.1"],
+        metadata,
+        "postgres",
+    )
+
+def _synth_ext_test_meta_custom_test_impl(ctx):
+    """Catalog suites pass through under their own spec, not the version's."""
+    env = unittest.begin(ctx)
+
+    custom = {">=16": {"regress": {"kind": "regress", "tests": ["load"]}}}
+    metadata = {
+        "compatible_with": {"postgres": {"3.7.1": ">=16, <19"}},
+        "test_ext": {"smoke": {"extensions": []}, "test": custom},
+    }
+
+    # Nothing discovered, the case that used to lose the custom suite.
+    test_ext, versions = _synth_ext_test_meta(metadata, {
+        "decoderbufs~3.7.1": {"controls": ["decoderbufs"], "test_suites": []},
+    })
+    asserts.equals(env, ["3.7.1"], versions)
+    asserts.equals(env, {"smoke": {"extensions": []}, "test": custom}, test_ext)
+
+    # Discovered suites are keyed by the version's spec, beside the custom ones.
+    test_ext, _ = _synth_ext_test_meta(metadata, {
+        "decoderbufs~3.7.1": {"test_suites": [
+            {"kind": "regress", "slug": "regress", "tests": ["found"]},
+        ]},
+    })
+    asserts.equals(env, custom, test_ext["test"])
+    asserts.equals(
+        env,
+        {">=16, <19": {"regress": {"kind": "regress", "tests": ["found"]}}},
+        test_ext["discovered_test"],
+    )
+
+    # No introspect: the catalog block as it is.
+    test_ext, versions = _synth_ext_test_meta(metadata, {})
+    asserts.equals(env, [], versions)
+    asserts.equals(env, metadata["test_ext"], test_ext)
+
+    return unittest.end(env)
+
+synth_ext_test_meta_custom_test = unittest.make(
+    _synth_ext_test_meta_custom_test_impl,
+)
+
+# --- _check_test_specs -----------------------------------------------------
+
+def _check_test_specs_test_impl(ctx):
+    """A spec that matches no base version the extension is built for fails."""
+    env = unittest.begin(ctx)
+
+    def failures(specs, built_for):
+        found = []
+        _Ext._check_test_specs(
+            "noset",
+            {"test_ext": {"test": {spec: {} for spec in specs}}},
+            "postgres",
+            built_for,
+            _fail = found.append,
+        )
+        return found
+
+    asserts.equals(env, [], failures(["*", ">=16", ">=18"], ["16.0", "18.0"]))
+
+    found = failures(["*", ">=19"], ["16.0", "18.0"])
+    asserts.equals(env, 1, len(found))
+    asserts.true(env, "noset" in found[0] and ">=19" in found[0])
+
+    # Not built for this flavor: nothing is rendered, so nothing to check.
+    asserts.equals(env, [], failures([">=19"], []))
+
+    return unittest.end(env)
+
+check_test_specs_test = unittest.make(_check_test_specs_test_impl)
+
 TEST_SUITE_NAME = "ext_top"
 
 TEST_SUITE_TESTS = dict(
     build_contrib_basic = build_contrib_basic_test,
     build_contrib_deps = build_contrib_deps_test,
+    check_test_specs = check_test_specs_test,
     read_contrib_deps = read_contrib_deps_test,
     read_contrib_deps_test_ext = read_contrib_deps_test_ext_test,
     read_contrib_deps_unknown = read_contrib_deps_unknown_test,
@@ -547,6 +643,7 @@ TEST_SUITE_TESTS = dict(
     build_external_compatible_with_filters = build_external_compatible_with_filters_test,
     build_external_exec_properties = build_external_exec_properties_test,
     build_external_no_deps_gives_empty_deps = build_external_no_deps_gives_empty_deps_test,
+    synth_ext_test_meta_custom = synth_ext_test_meta_custom_test,
 )
 
 test_suite = lambda: _test_suite(TEST_SUITE_NAME, TEST_SUITE_TESTS)

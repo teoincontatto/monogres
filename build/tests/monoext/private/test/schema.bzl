@@ -433,9 +433,57 @@ def _metadata_test_exclusive_impl(ctx):
 
 metadata_test_exclusive_test = unittest.make(_metadata_test_exclusive_impl)
 
+def _metadata_test_custom_impl(ctx):
+    """`custom` is matched by version and replaces slug by slug."""
+    env = unittest.begin(ctx)
+
+    def tests_of(discovered, custom, version):
+        groups = _TestSchema.suites_from_metadata_test(
+            discovered,
+            version,
+            custom = custom,
+        )
+        return {slug: infos[0].test_names for slug, infos in groups.items()}
+
+    def regress(*names):
+        return {"kind": "regress", "tests": list(names)}
+
+    discovered = {">=16, <19": {"other": regress("o"), "regress": regress("d")}}
+
+    # Whether its spec sorts before ("*") or after (">=16") the discovered one,
+    # and however either is spelled.
+    for spec in ("*", ">=16", ">=16, <19"):
+        asserts.equals(
+            env,
+            {"other": ["o"], "regress": ["c"]},
+            tests_of(discovered, {spec: {"regress": regress("c")}}, "18.0"),
+        )
+
+    # Only on the versions its spec matches.
+    custom = {">=18": {"regress": regress("c")}}
+    asserts.equals(env, ["d"], tests_of(discovered, custom, "17.0")["regress"])
+    asserts.equals(env, ["c"], tests_of(discovered, custom, "18.0")["regress"])
+
+    # A custom suite left with nothing to run does not bring the discovered one
+    # back.
+    empty = {"*": {"regress": {"kind": "regress", "tests": {">=18": ["c"]}}}}
+    asserts.equals(env, {"other": ["o"]}, tests_of(discovered, empty, "17.0"))
+
+    # Nothing discovered (decoderbufs).
+    asserts.equals(
+        env,
+        {"regress": ["c"]},
+        tests_of({}, {">=16": {"regress": regress("c")}}, "18.0"),
+    )
+
+    return unittest.end(env)
+
+metadata_test_custom_test = unittest.make(_metadata_test_custom_impl)
+
 TEST_SUITE_NAME = "schema"
 
 TEST_SUITE_TESTS = dict(
+    metadata_test_custom = metadata_test_custom_test,
     metadata_test_empty = metadata_test_empty_test,
     metadata_test_exclude_tests = metadata_test_exclude_tests_test,
     metadata_test_exclusive = metadata_test_exclusive_test,

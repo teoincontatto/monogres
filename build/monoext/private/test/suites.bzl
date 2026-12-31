@@ -1748,9 +1748,10 @@ def write_external_ext_test_entry(
     """Render the external-extension test package for one (ext, ext_v, base_v).
 
     Writes `<ext>/<ext_v>/<base_v>/tests/BUILD.bazel` into `@{name}_ext` with a
-    `:smoke` target (when `test_ext.smoke` is present) plus a target per
-    `test_ext.test` suite (regress, TAP `.pl`, manual, or integration). A no-op
-    when `test_ext` declares neither.
+    `:smoke` target (when `test_ext.smoke` is present) plus a target per suite
+    of `test_ext.discovered_test` and `test_ext.test` (regress, TAP `.pl`,
+    manual, or integration), the latter winning on a slug both name. A no-op
+    when `test_ext` declares none of them.
 
     Args:
         rctx: the `ext_repo` repo-rule context.
@@ -1767,7 +1768,8 @@ def write_external_ext_test_entry(
         ext_runtime_tar: the extension runtime-deps sysroot tar label, or None.
         pg_src_dir: the base hub PG source tree label (a TAP suite's
             PostgreSQL::Test lives in `src/test/perl`), or None.
-        test_ext: the extension's `metadata.test_ext` dict (`smoke` + `test`).
+        test_ext: the extension's `metadata.test_ext` dict (`smoke` +
+            `discovered_test` + `test`).
         extra_overlay_tars: prerequisite extensions' artifact tars (resolved by
             the caller from `test_ext.requires` for this base version), overlaid
             into every test instance alongside `overlay_tar`.
@@ -1801,8 +1803,9 @@ def write_external_ext_test_entry(
     # The upstream pg_regress suites (version-spec-keyed, reusing the make-path
     # introspect decoder); each runs against the extension's own source tree.
     groups = _TestSchema.suites_from_metadata_test(
-        test_ext.get("test", {}),
+        test_ext.get("discovered_test", {}),
         base_version,
+        custom = test_ext.get("test", {}),
     )
     if groups:
         reg_rlocs = _ext_rlocs(

@@ -1,0 +1,57 @@
+From 2070de272356ab236717bd356d76fdefd4dfd547 Mon Sep 17 00:00:00 2001
+From: Matteo Melli <matteom@ongres.com>
+Date: Wed, 30 Dec 2026 16:35:40 +0100
+Subject: [PATCH] patch: give the plugin load test its transcript and an
+ allowed plugin
+
+The test could not pass. Its transcript, `expected/decoderbufs_load.out`, was
+never part of the patch that adds the test: the repository's .gitignore ignores
+`*.out`, so `git add` left it out.
+
+PostgreSQL 16.15, 17.11 and 18.6 also added `output_plugin_libraries`, and
+refuse an output plugin it does not name. `logical_output_plugin.conf` is
+`logical.conf` with the plugin named, in a file of its own because an earlier
+minor does not know the setting and would not start with it.
+
+Only the test changes, nothing that is installed.
+---
+ expected/decoderbufs_load.out | 15 +++++++++++++++
+ logical_output_plugin.conf    |  4 ++++
+ 2 files changed, 19 insertions(+)
+ create mode 100644 expected/decoderbufs_load.out
+ create mode 100644 logical_output_plugin.conf
+
+diff --git a/expected/decoderbufs_load.out b/expected/decoderbufs_load.out
+new file mode 100644
+index 0000000..92d87ad
+--- /dev/null
++++ b/expected/decoderbufs_load.out
+@@ -0,0 +1,15 @@
++-- decoderbufs is a logical-decoding output plugin with no SQL objects;
++-- verify the plugin loads and registers by opening a slot with it.
++SELECT slot_name FROM pg_create_logical_replication_slot('decoderbufs_test', 'decoderbufs');
++INFO:  Exiting startup callback
++    slot_name     
++------------------
++ decoderbufs_test
++(1 row)
++
++SELECT pg_drop_replication_slot('decoderbufs_test');
++ pg_drop_replication_slot 
++--------------------------
++ 
++(1 row)
++
+diff --git a/logical_output_plugin.conf b/logical_output_plugin.conf
+new file mode 100644
+index 0000000..44f6c4d
+--- /dev/null
++++ b/logical_output_plugin.conf
+@@ -0,0 +1,4 @@
++wal_level = logical
++max_replication_slots = 10
++max_wal_senders = 10
++output_plugin_libraries = 'decoderbufs'
+-- 
+2.53.0
+

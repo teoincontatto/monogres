@@ -648,7 +648,7 @@ def _resolve_tests(tests, version):
                 out.append(name)
     return out
 
-def _suites_from_metadata_test(test_meta, version):
+def _suites_from_metadata_test(test_meta, version, custom = {}):
     """Decode a catalog `metadata.test` block into `{slug: [SuiteInfo]}`.
 
     The make-path analog of `_suites_from_tests`: MAKE builds (PG <= 15 and the
@@ -669,16 +669,20 @@ def _suites_from_metadata_test(test_meta, version):
         test_meta: the `metadata.test` map (`{version_spec: {slug:
             decl|[decl]}}`).
         version: the PG `major.minor` this build targets (e.g. `"15.0"`).
+        custom: a second map of the same shape whose matching decls replace
+            those of `test_meta` slug by slug, whatever the two specs are (an
+            extension's catalog suites over its discovered ones).
 
     Returns:
         `{slug: [SuiteInfo]}`, each slug's list ordered primary-kind-first
         (regress before isolation), identical to `_suites_from_tests`.
     """
     merged = {}
-    for spec, slug_map in test_meta.items():
-        if is_compatible_with(version, spec):
-            for slug, decl in slug_map.items():
-                merged[slug] = decl
+    for meta in (test_meta, custom):
+        for spec, slug_map in meta.items():
+            if is_compatible_with(version, spec):
+                for slug, decl in slug_map.items():
+                    merged[slug] = decl
 
     out = {}
     for slug, value in merged.items():
