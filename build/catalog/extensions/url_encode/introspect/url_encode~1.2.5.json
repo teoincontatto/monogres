@@ -1,0 +1,19 @@
+{
+    "controls": [
+        "url_encode"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "inputdir": "test",
+            "kind": "regress",
+            "slug": "regress",
+            "tests": {
+                "*": [
+                    "url_encode"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
