@@ -1,0 +1,22 @@
+{
+    "controls": [
+        "timeit"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "kind": "regress",
+            "slug": "regress",
+            "tests": {
+                "*": [
+                    "create_extension",
+                    "t",
+                    "eval",
+                    "pretty_time",
+                    "time_query"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
