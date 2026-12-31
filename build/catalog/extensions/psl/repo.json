@@ -19,7 +19,11 @@
       }
     },
     "test_ext": {
-      "test_overrides": {"regress": {"expecteddir": "."}},
+      "test_overrides": {
+        "regress": {
+          "expecteddir": "."
+        }
+      },
       "smoke": {
         "extensions": ["psl"]
       }
