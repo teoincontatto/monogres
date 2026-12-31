@@ -1547,6 +1547,8 @@ def _ext_regress_test(
         args += ["--dbname", info.dbname]
     for ext in info.load_extensions:
         args += ["--regress-opt", "--load-extension=%s" % ext]
+    for role in info.create_roles:
+        args += ["--regress-opt", "--create-role=%s" % role]
 
     # Locale/encoding: a suite that names an encoding (e.g. age's UTF-8) manages
     # its own locale, so pass it through; otherwise force the C locale upstream
