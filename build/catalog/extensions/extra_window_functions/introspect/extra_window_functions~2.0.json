@@ -1,0 +1,18 @@
+{
+    "controls": [
+        "extra_window_functions"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "kind": "regress",
+            "slug": "regress",
+            "tests": {
+                "*": [
+                    "regression"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
