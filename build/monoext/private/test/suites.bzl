@@ -502,9 +502,7 @@ def _suite_test(
         name = target_name,
         srcs = [runner],
         args = args,
-        # a declared `env` adds what an upstream Makefile would export; only a
-        # catalog decl carries it
-        env = dict(_runner_env(info), **getattr(info, "env", {})),
+        env = _runner_env(info),
         data = rlocs.data + extra_data,
         size = _bazel_size(info),
         tags = tags,
@@ -1581,7 +1579,7 @@ def _ext_regress_test(
         # 100ms), and a regress suite's tests share one target, so the whole
         # suite goes into bazel's exclusive phase.
         tags.append("exclusive")
-    return Star.igen(Star.fn("sh_test", **dict(
+    attrs = dict(
         name = target_name,
         srcs = [rlocs.runner],
         args = args,
@@ -1589,7 +1587,12 @@ def _ext_regress_test(
         size = "medium",
         tags = tags,
         env_inherit = _ENV_INHERIT,
-    )))
+    )
+
+    # a declared `env` adds what an upstream Makefile would export
+    if getattr(info, "env", {}):
+        attrs["env"] = info.env
+    return Star.igen(Star.fn("sh_test", **attrs))
 
 def _ext_tap_test(
         target_name,
