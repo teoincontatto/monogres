@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "name": "argm",
+  "url": "https://github.com/bashtanov/argm",
+  "sources": {
+    "gh": {
+      "gh_org": "bashtanov",
+      "name": "argm",
+      "strip_prefix": "{name}-{tag_dir}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{tag}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": {
+      "1.1.1": {
+        "tag": "1.1.1",
+        "tag_dir": "1.1.1"
+      }
+    }
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.1.1": ">=16"
+      }
+    },
+    "patches": [
+      {
+        "label": "//catalog/extensions/argm/patches:0001-1.1.1-include-varatt-h-pg16.patch",
+        "spec": ">=1.1.1/*"
+      }
+    ]
+  }
+}
