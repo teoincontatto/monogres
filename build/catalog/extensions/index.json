@@ -84,6 +84,7 @@
     "base36",
     "base62",
     "bedquilt",
+    "byteamagic",
     "cat_tools",
     "citus",
     "collection",
