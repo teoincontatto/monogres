@@ -1,0 +1,22 @@
+{
+    "controls": [
+        "pg_dirtyread"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "kind": "regress",
+            "slug": "regress",
+            "tests": {
+                "*": [
+                    "extension",
+                    "dirtyread",
+                    "oid",
+                    "index",
+                    "toast"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
