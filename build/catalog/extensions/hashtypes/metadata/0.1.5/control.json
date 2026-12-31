@@ -1,0 +1,10 @@
+{
+  "hashtypes": {
+    "default_version": "0.1.5",
+    "comment": "A set of data types for various hashes and control sums",
+    "encoding": "utf8",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false
+  }
+}

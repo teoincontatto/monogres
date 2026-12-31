@@ -1,0 +1,12 @@
+{
+  "latest": {
+    "version": "0.1.5",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/adjust/hashtypes",
+      "description": "sha1, md5 and other data types for PostgreSQL",
+      "license": "NOASSERTION",
+      "topics": ["adjust-pg-extension"]
+    }
+  }
+}
