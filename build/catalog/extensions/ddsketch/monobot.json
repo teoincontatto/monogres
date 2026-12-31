@@ -33,7 +33,10 @@
         "extensions": [
           "ddsketch"
         ]
-      }
+      },
+      "requires": [
+        "lower_quantile"
+      ]
     }
   }
 }

@@ -24,7 +24,8 @@
     "test_ext": {
       "smoke": {
         "extensions": ["ddsketch"]
-      }
+      },
+      "requires": ["lower_quantile"]
     }
   }
 }
