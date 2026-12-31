@@ -588,6 +588,7 @@ def _suite_decl_to_info(slug, decl):
         create_roles = decl.get("create_roles", []),
         tap_env = decl.get("tap_env", {}),
         max_timeout = 0,
+        size = decl.get("size"),
         test_count = len(tests),
         is_running = slug.endswith("-running"),
         schedule = sched,
