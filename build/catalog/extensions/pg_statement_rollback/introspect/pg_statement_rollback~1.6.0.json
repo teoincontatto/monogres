@@ -1,0 +1,24 @@
+{
+    "controls": [
+        "pg_statement_rollback"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "inputdir": "test",
+            "kind": "regress",
+            "slug": "regress",
+            "tests": {
+                "*": [
+                    "01_slr_basic",
+                    "02_slr_release",
+                    "03_slr_cursor",
+                    "04_slr_log_writeonly",
+                    "05_slr_write_cte",
+                    "06_slr_do_block"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
