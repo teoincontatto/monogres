@@ -1,0 +1,19 @@
+{
+    "controls": [
+        "pg_luhn"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "inputdir": "tests",
+            "kind": "regress",
+            "slug": "regress",
+            "tests": {
+                "*": [
+                    "unit"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
