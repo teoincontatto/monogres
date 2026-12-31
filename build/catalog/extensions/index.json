@@ -250,6 +250,7 @@
     "pgclone",
     "pgcontext",
     "pgcozy",
+    "pgcryptokey",
     "pgdisablelogerror",
     "pgextwlist",
     "pgfaceting",
