@@ -1,0 +1,23 @@
+{
+    "controls": [
+        "pg_synonym"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "inputdir": "test",
+            "kind": "regress",
+            "slug": "regress",
+            "tests": {
+                "*": [
+                    "basic",
+                    "dml",
+                    "target_changes",
+                    "late_binding",
+                    "security"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
