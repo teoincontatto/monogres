@@ -1,0 +1,18 @@
+{
+    "controls": [
+        "pg_utility_trigger_functions"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "kind": "regress",
+            "slug": "regress",
+            "tests": {
+                "*": [
+                    "test_extension_update_paths"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
