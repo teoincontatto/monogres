@@ -1,0 +1,19 @@
+{
+    "controls": [
+        "pg_ttl_index"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "inputdir": "test",
+            "kind": "regress",
+            "slug": "regress",
+            "tests": {
+                "*": [
+                    "test_ttl"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
