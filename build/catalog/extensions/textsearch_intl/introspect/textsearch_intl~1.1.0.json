@@ -1,0 +1,25 @@
+{
+    "controls": [
+        "icu_parser"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "kind": "regress",
+            "slug": "regress",
+            "tests": {
+                "*": [
+                    "icu_parser",
+                    "scripts",
+                    "edge_cases",
+                    "queries",
+                    "headline",
+                    "normalize",
+                    "config",
+                    "index"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
