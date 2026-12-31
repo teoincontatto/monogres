@@ -1,0 +1,19 @@
+{
+    "controls": [
+        "pg_maxsim"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "inputdir": "tests",
+            "kind": "regress",
+            "slug": "regress",
+            "tests": {
+                "*": [
+                    "pg_maxsim"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
