@@ -1,0 +1,22 @@
+{
+    "controls": [
+        "vasco"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "inputdir": "test",
+            "kind": "regress",
+            "load_extensions": [
+                "vasco"
+            ],
+            "slug": "regress",
+            "tests": {
+                "*": [
+                    "test_mic"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
