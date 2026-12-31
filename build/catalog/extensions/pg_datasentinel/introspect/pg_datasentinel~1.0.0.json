@@ -16,8 +16,10 @@
                     "tempfiles",
                     "checkpoints",
                     "wraparound",
-                    "manualanalyze_",
-                    "excludeInternalSchemas_",
+                    "manualanalyze_before_18",
+                    "manualanalyze_18",
+                    "excludeInternalSchemas_before_18",
+                    "excludeInternalSchemas_18",
                     "fakelog"
                 ]
             }
