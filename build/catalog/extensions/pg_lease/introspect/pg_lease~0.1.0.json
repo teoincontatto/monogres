@@ -1,0 +1,19 @@
+{
+    "controls": [
+        "pg_lease"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "inputdir": "test",
+            "kind": "regress",
+            "slug": "regress",
+            "tests": {
+                "*": [
+                    "pg_lease"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
