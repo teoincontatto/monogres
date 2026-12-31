@@ -1,0 +1,18 @@
+{
+    "controls": [
+        "pg_safer_settings"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "kind": "regress",
+            "slug": "regress",
+            "tests": {
+                "*": [
+                    "test_extension_update_paths"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
