@@ -23,6 +23,11 @@
       }
     },
     "test_ext": {
+      "test_overrides": {
+        "regress": {
+          "preload": ["pg_kpart"]
+        }
+      },
       "smoke": {
         "extensions": ["pg_kpart"],
         "preload": ["pg_kpart"]
