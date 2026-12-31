@@ -1,0 +1,19 @@
+{
+    "controls": [
+        "pre_prepare"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "kind": "regress",
+            "slug": "regress",
+            "tests": {
+                "*": [
+                    "create_extension",
+                    "pre_prepare"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
