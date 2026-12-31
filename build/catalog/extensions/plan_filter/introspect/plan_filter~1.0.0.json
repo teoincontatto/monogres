@@ -1,0 +1,16 @@
+{
+    "controls": [],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "kind": "regress",
+            "slug": "regress",
+            "tests": {
+                "*": [
+                    "plan_filter"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
