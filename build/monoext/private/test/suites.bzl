@@ -355,6 +355,10 @@ def _runner_args(
     for role in info.create_roles:
         args += ["--regress-opt", "--create-role=%s" % role]
 
+    # only a catalog decl carries mkdirs, so the other suite structs lack it
+    for d in getattr(info, "mkdirs", []):
+        args += ["--mkdir", d]
+
     # --temp-config overlay: a checked-in override .conf (contrib +
     # fork-specific) wins; else the upstream .conf the introspect cmd names,
     # resolved by the harness against the source root (it rides the PG :src
