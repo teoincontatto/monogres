@@ -1,0 +1,27 @@
+{
+    "controls": [
+        "pg_datasentinel"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "kind": "regress",
+            "slug": "regress",
+            "temp_config": "regress.conf",
+            "tests": {
+                "*": [
+                    "init",
+                    "vacuum",
+                    "analyze",
+                    "tempfiles",
+                    "checkpoints",
+                    "wraparound",
+                    "manualanalyze_",
+                    "excludeInternalSchemas_",
+                    "fakelog"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
