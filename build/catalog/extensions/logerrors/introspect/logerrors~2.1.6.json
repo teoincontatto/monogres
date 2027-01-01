@@ -1,0 +1,22 @@
+{
+    "controls": [
+        "logerrors"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "kind": "regress",
+            "load_extensions": [
+                "logerrors"
+            ],
+            "slug": "regress",
+            "temp_config": "logerrors.conf",
+            "tests": {
+                "*": [
+                    "logerrors"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
