@@ -1,0 +1,22 @@
+{
+  "pg_safer_settings": {
+    "default_version": "1.0.0",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  },
+  "pg_safer_settings_table_dependent_extension": {
+    "default_version": "forever",
+    "requires": ["pg_safer_settings"],
+    "superuser": false,
+    "trusted": false,
+    "relocatable": true
+  },
+  "pg_safer_settings_table_dependent_subextension": {
+    "default_version": "monover",
+    "requires": ["pg_safer_settings_table_dependent_extension"],
+    "superuser": false,
+    "trusted": false,
+    "relocatable": true
+  }
+}
