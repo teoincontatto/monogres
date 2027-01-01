@@ -1,0 +1,44 @@
+{
+  "latest": {
+    "version": "2.0.0",
+    "description": "pglinter: PostgreSQL Database Linting and Analysis Extension",
+    "long_description": "database linter rules",
+    "homepage": "https://github.com/pmpetit/pglinter",
+    "license": "Apache-2.0",
+    "maintainers": ["Pierre-Marie Petit <pmpetit@users.noreply.github.com>"],
+    "keywords": [
+      "analysis",
+      "linting",
+      "database quality",
+      "performance",
+      "best practices",
+      "sarif",
+      "yaml",
+      "configuration management",
+      "rule management",
+      "rust",
+      "pgrx",
+      "postgresql extension",
+      "database health",
+      "schema analysis",
+      "index optimization",
+      "foreign keys",
+      "primary keys",
+      "import export"
+    ],
+    "repository": {
+      "url": "https://github.com/pmpetit/pglinter"
+    },
+    "ref": "2.0.0",
+    "readme": "https://raw.githubusercontent.com/pmpetit/pglinter/2.0.0/README.md",
+    "control": {
+      "pglinter": {
+        "default_version": "2.0.0",
+        "module_pathname": "$libdir/pglinter",
+        "superuser": true,
+        "trusted": true,
+        "relocatable": false
+      }
+    }
+  }
+}
