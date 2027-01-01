@@ -1,0 +1,25 @@
+{
+  "latest": {
+    "version": "1.0.2",
+    "description": "data type for representing durations",
+    "long_description": "A PostgreSQL extension for a time based duration type.",
+    "homepage": "https://github.com/jkosh44/pg_duration",
+    "license": "MIT",
+    "maintainers": ["Joseph Koshakow <koshy44@gmail.com.com>"],
+    "keywords": ["duration", "interval", "data type"],
+    "repository": {
+      "url": "https://github.com/jkosh44/pg_duration"
+    },
+    "ref": "1e72de6ac6dd07a856e7812de2bdc08f74785429",
+    "readme": "https://raw.githubusercontent.com/jkosh44/pg_duration/1e72de6ac6dd07a856e7812de2bdc08f74785429/README.md",
+    "control": {
+      "pg_duration": {
+        "default_version": "1.0.2",
+        "module_pathname": "$libdir/pg_duration",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}

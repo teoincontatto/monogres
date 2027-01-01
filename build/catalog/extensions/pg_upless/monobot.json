@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "name": "pg_upless",
+  "url": "https://github.com/rodo/pg_upless",
+  "sources": {
+    "pgxn": {
+      "name": "pg_upless",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "pin": [
+      "0.0.3"
+    ]
+  },
+  "control": {
+    "0.0.3": {
+      "pg_upless": {
+        "default_version": "0.0.3"
+      }
+    }
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.0.3": ">=16"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "pg_upless"
+        ]
+      }
+    }
+  }
+}

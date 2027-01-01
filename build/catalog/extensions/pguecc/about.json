@@ -1,0 +1,23 @@
+{
+  "latest": {
+    "version": "1.0",
+    "description": "uECC bindings for Postgres",
+    "long_description": "ECDSA for PostgreSQL",
+    "homepage": "https://github.com/ameensol/pg-ecdsa",
+    "license": "BSD-2-Clause",
+    "repository": {
+      "url": "https://github.com/ameensol/pg-ecdsa"
+    },
+    "ref": "044ed2ca1e30d8dc623ddea3eb321451cc9adc54",
+    "readme": "https://raw.githubusercontent.com/ameensol/pg-ecdsa/044ed2ca1e30d8dc623ddea3eb321451cc9adc54/README.rst",
+    "control": {
+      "pguecc": {
+        "default_version": "1.0",
+        "module_pathname": "$libdir/pguecc",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}

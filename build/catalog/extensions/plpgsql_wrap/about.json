@@ -1,0 +1,23 @@
+{
+  "latest": {
+    "version": "1.0",
+    "description": "Oracle-WRAP equivalent: AES-256-GCM encrypted PL/pgSQL stored in pg_proc",
+    "long_description": "Oracle-WRAP-equivalent procedural language for PostgreSQL.",
+    "homepage": "https://github.com/HexaCluster/plpgsql_wrap",
+    "license": "ISC",
+    "repository": {
+      "url": "https://github.com/HexaCluster/plpgsql_wrap"
+    },
+    "ref": "v1.0",
+    "readme": "https://raw.githubusercontent.com/HexaCluster/plpgsql_wrap/v1.0/README.md",
+    "control": {
+      "plpgsql_wrap": {
+        "default_version": "1.0",
+        "requires": ["plpgsql"],
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "pguecc": {
+    "default_version": "1.0",
+    "comment": "uECC bindings for Postgres",
+    "module_pathname": "$libdir/pguecc",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}

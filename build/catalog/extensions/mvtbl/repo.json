@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "sources": {
+    "pgxn": {
+      "name": "mvtbl",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "0.0.2": {
+      "sha256": "caf5dec2a7684d3b1d9288a19adb39f567bceeccadcd80d1d2fc45ee8d31fdb3"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.0.2": ">=16"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["mvtbl"]
+      }
+    }
+  }
+}

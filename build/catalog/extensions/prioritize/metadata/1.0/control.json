@@ -1,0 +1,10 @@
+{
+  "prioritize": {
+    "default_version": "1.0",
+    "comment": "get and set the priority of PostgreSQL backends",
+    "module_pathname": "$libdir/prioritize",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}

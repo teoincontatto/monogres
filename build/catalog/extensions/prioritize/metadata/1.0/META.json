@@ -1,0 +1,31 @@
+{
+  "name": "prioritize",
+  "abstract": "get/set priorities of PostgreSQL backends",
+  "description": "This module provides methods to get and set the priorities of PostgreSQL backends.",
+  "version": "1.0.4",
+  "maintainer": "Josh Kupershmidt <schmiddy@gmail.com>",
+  "license": "postgresql",
+  "provides": {
+    "prioritize": {
+      "abstract": "get and set the priorities of backends",
+      "version": "1.0.4",
+      "file": "prioritize.sql",
+      "docfile": "README.md"
+    }
+  },
+  "resources": {
+    "bugtracker": {
+      "web": "http://github.com/schmiddy/pg_prioritize/issues/"
+    },
+    "repository": {
+      "url": "git://github.com/schmiddy/pg_prioritize.git",
+      "web": "http://github.com/schmiddy/pg_prioritize",
+      "type": "git"
+    }
+  },
+  "meta-spec": {
+    "version": "1.0.0",
+    "url": "http://pgxn.org/meta/spec.txt"
+  },
+  "tags": ["priority", "prioritize", "nice", "renice"]
+}

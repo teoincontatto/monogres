@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "name": "pg_doctest",
+  "url": "https://pgxn.org/dist/pg_doctest/",
+  "sources": {
+    "pgxn": {
+      "name": "pg_doctest",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "pin": [
+      "0.0.2"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.0.2": ">=16"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "pg_doctest"
+        ]
+      }
+    }
+  }
+}

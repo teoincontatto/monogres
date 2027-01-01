@@ -1,0 +1,29 @@
+{
+  "latest": {
+    "version": "1.0.0",
+    "description": "BRIN operator class storing a bitmap of the bins in each block range",
+    "long_description": "BRIN operator classes storing a bitmap of value bins per block range",
+    "homepage": "https://github.com/iderihatakeshi/pg_brin_bins",
+    "license": "PostgreSQL",
+    "maintainers": ["Takeshi Ideriha <iderihatakeshi@gmail.com>"],
+    "keywords": [
+      "brin",
+      "index",
+      "bitmap",
+      "postgresql",
+      "postgresql-extension"
+    ],
+    "repository": {
+      "url": "https://github.com/iderihatakeshi/pg_brin_bins"
+    },
+    "control": {
+      "pg_brin_bins": {
+        "default_version": "1.0",
+        "module_pathname": "$libdir/pg_brin_bins",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}

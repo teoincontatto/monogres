@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "sources": {
+    "gh": {
+      "tag": "{commit}",
+      "gh_org": "ameensol",
+      "name": "pg-ecdsa",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{commit}",
+      "url": "https://github.com/{gh_org}/{name}/archive/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "1.0": {
+      "commit": "044ed2ca1e30d8dc623ddea3eb321451cc9adc54",
+      "sha256": "d43bc67c4e6dd0b9678efb5edf2235d3f89f1267981ab84642b09d74b45eac0e"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.0": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pguecc"]
+      }
+    }
+  }
+}

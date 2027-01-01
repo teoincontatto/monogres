@@ -1,0 +1,11 @@
+{
+  "pgsqlmock": {
+    "default_version": "1.0.1",
+    "comment": "Faking and mocking functionality extending pgTap (Unit testing for PostgreSQL)",
+    "module_pathname": "$libdir/pgsqlmock",
+    "requires": ["plpgsql", "pgTap"],
+    "superuser": false,
+    "trusted": false,
+    "relocatable": true
+  }
+}

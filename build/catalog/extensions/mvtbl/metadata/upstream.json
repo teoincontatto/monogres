@@ -1,0 +1,11 @@
+{
+  "latest": {
+    "version": "0.0.2",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/adjust/pg-mvtbl",
+      "description": "A postgres Extension to easily move tables around tablespaces",
+      "topics": ["adjust-pg-extension"]
+    }
+  }
+}

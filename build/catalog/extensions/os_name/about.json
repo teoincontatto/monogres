@@ -1,0 +1,24 @@
+{
+  "latest": {
+    "version": "0.0.3",
+    "description": "Enum of mobile operating systens",
+    "long_description": "This extnesion effectively provides a one-byte enum of mobile operating systems.",
+    "homepage": "https://pgxn.org/dist/os_name/",
+    "license": "PostgreSQL",
+    "maintainers": [
+      "Chris Travers <christravers@adjust.com>",
+      "Manuel Kniep <rapimo@adjust.com>"
+    ],
+    "repository": {
+      "url": "https://pgxn.org/dist/os_name/"
+    },
+    "control": {
+      "os_name": {
+        "default_version": "0.0.3",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}

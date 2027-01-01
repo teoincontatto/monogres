@@ -1,0 +1,10 @@
+{
+  "pg_duration": {
+    "default_version": "1.0.2",
+    "comment": "data type for representing durations",
+    "module_pathname": "$libdir/pg_duration",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}

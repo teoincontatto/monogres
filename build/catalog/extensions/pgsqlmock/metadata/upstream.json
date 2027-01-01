@@ -1,0 +1,11 @@
+{
+  "latest": {
+    "version": "1.0.1",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/v-maliutin/pgSQLMock",
+      "description": "Faking and mocking functionality extending pgTap (Unit testing for PostgreSQL)",
+      "topics": []
+    }
+  }
+}

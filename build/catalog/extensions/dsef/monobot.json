@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "name": "dsef",
+  "url": "https://github.com/ardentperf/dsef",
+  "sources": {
+    "pgxn": {
+      "name": "dsef",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "pin": [
+      "2024.4.9"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "2024.4.9": ">=16"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "dsef"
+        ]
+      }
+    }
+  }
+}

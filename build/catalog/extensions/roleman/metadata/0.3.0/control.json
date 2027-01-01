@@ -1,0 +1,11 @@
+{
+  "roleman": {
+    "directory": "extension",
+    "default_version": "0.2.1",
+    "requires": ["plpgsql"],
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false,
+    "schema": "roleman"
+  }
+}

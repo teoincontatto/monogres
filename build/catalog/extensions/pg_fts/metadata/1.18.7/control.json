@@ -1,0 +1,10 @@
+{
+  "pg_fts": {
+    "default_version": "1.18.7",
+    "comment": "full-text search with BM25 ranking and the fts index",
+    "module_pathname": "$libdir/pg_fts",
+    "superuser": true,
+    "trusted": true,
+    "relocatable": true
+  }
+}

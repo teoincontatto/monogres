@@ -1,0 +1,31 @@
+{
+  "latest": {
+    "version": "0.2.1",
+    "description": "PostgreSQL feedback plugin",
+    "long_description": "PostgreSQL Feedback Plugin",
+    "homepage": "https://bronevichok.ru/blog/2017/07/22/postgresql-usage-stats.html",
+    "license": "PostgreSQL",
+    "maintainers": ["Sergey Bronnikov <sergeyb@bronevichok.ru>"],
+    "keywords": [
+      "feedback",
+      "usage",
+      "quality",
+      "extension",
+      "pg-feedback",
+      "pgxn",
+      "postgresql"
+    ],
+    "repository": {
+      "url": "https://github.com/ligurio/pg_feedback"
+    },
+    "control": {
+      "pg_feedback": {
+        "default_version": "1.0",
+        "module_pathname": "$libdir/pg_feedback",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}

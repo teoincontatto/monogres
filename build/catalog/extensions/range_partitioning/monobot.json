@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "name": "range_partitioning",
+  "url": "https://pgxn.org/dist/range_partitioning/",
+  "sources": {
+    "pgxn": {
+      "name": "range_partitioning",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "pin": [
+      "1.2.2"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.2.2": ">=16"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "range_partitioning"
+        ]
+      }
+    }
+  }
+}

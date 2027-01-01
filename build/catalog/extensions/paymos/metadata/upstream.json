@@ -1,0 +1,22 @@
+{
+  "latest": {
+    "version": "1.0.0",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/Paymos-labs/pgxn-paymos",
+      "description": "Official PostgreSQL 14-17 PGXN extension for Paymos crypto payments: HMAC-SHA256 X-Webhook-Signature verification, replay-safe event deduplication, and canonical validators",
+      "homepage": "https://paymos.io/docs/webhooks/verify",
+      "license": "MIT",
+      "topics": [
+        "crypto-payments",
+        "hmac-sha256",
+        "paymos",
+        "pgxn",
+        "plpgsql",
+        "postgres-extension",
+        "postgresql",
+        "webhooks"
+      ]
+    }
+  }
+}

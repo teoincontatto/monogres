@@ -1,0 +1,9 @@
+{
+  "pg_luhn": {
+    "default_version": "0.0.1",
+    "comment": "Luhn algorithm implementation for Postgres",
+    "superuser": false,
+    "trusted": false,
+    "relocatable": false
+  }
+}

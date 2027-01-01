@@ -1,0 +1,12 @@
+{
+  "latest": {
+    "version": "0.2.1",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/ligurio/pg_feedback",
+      "description": "PostgreSQL Feedback Plugin",
+      "homepage": "https://bronevichok.ru/blog/2017/07/22/postgresql-usage-stats.html",
+      "topics": ["extension", "pg-feedback", "pgxn", "postgresql", "usage"]
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "latest": {
+    "version": "1.0.2",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/nvorobev/pg_metricus_c",
+      "description": "Sending metrics in the socket (Brubeck, Graphite, etc.) from pl/pgsql code",
+      "license": "MIT",
+      "topics": []
+    }
+  }
+}

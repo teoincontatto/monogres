@@ -1,0 +1,22 @@
+{
+  "latest": {
+    "version": "0.1.0",
+    "description": "Enforce optimal column alignment to minimize row padding",
+    "long_description": "A PostgreSQL extension that can enforce optimal column alignment to minimize row padding waste.",
+    "homepage": "https://github.com/rogerwelin/pg_column_tetris",
+    "license": "MIT",
+    "repository": {
+      "url": "https://github.com/rogerwelin/pg_column_tetris"
+    },
+    "ref": "e70f9867c63e932cdaf87b2d34b6504adad9ce12",
+    "readme": "https://raw.githubusercontent.com/rogerwelin/pg_column_tetris/e70f9867c63e932cdaf87b2d34b6504adad9ce12/README.md",
+    "control": {
+      "pg_column_tetris": {
+        "default_version": "0.1.0",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": false
+      }
+    }
+  }
+}

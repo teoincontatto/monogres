@@ -1,0 +1,22 @@
+{
+  "latest": {
+    "version": "0.0.2",
+    "description": "Helper to move tables around tablespaces",
+    "long_description": "A postgres Extension to easily move tables around tablespaces",
+    "homepage": "https://github.com/adjust/pg-mvtbl",
+    "license": "PostgreSQL",
+    "maintainers": ["adjustgmbh"],
+    "keywords": ["adjust-pg-extension"],
+    "repository": {
+      "url": "https://github.com/adjust/pg-mvtbl"
+    },
+    "control": {
+      "mvtbl": {
+        "default_version": "0.0.2",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}

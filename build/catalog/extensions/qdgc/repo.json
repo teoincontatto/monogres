@@ -19,8 +19,10 @@
       }
     },
     "test_ext": {
+      "requires": ["postgis"],
       "smoke": {
-        "extensions": ["qdgc"]
+        "extensions": ["qdgc", "qdgc_postgis"],
+        "cascade": true
       }
     }
   }

@@ -1,0 +1,12 @@
+{
+  "latest": {
+    "version": "1.0",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/schmiddy/pg_prioritize",
+      "description": "get and set the priority of PostgreSQL backends",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}

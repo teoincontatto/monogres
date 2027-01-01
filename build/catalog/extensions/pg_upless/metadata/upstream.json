@@ -1,0 +1,12 @@
+{
+  "latest": {
+    "version": "0.0.3",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/rodo/pg_upless",
+      "description": "PostgreSQL Extension to Detect Useless UPDATE",
+      "license": "NOASSERTION",
+      "topics": []
+    }
+  }
+}
