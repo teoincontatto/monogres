@@ -441,7 +441,10 @@ if [ "$kind" = "smoke" ]; then
   # Stop the postmaster cleanly before the sandbox tears down the datadir (an
   # unwaited stop lets the WAL writer PANIC on the vanishing pg_wal).
   trap '"$PGROOT/bin/pg_ctl" -D "$SMOKE_DATA" -m fast -w stop >/dev/null 2>&1 || true' EXIT INT TERM
-  "$PGROOT/bin/initdb" -D "$SMOKE_DATA" --no-locale -U postgres >&2
+  # UTF8, not the SQL_ASCII a C-locale initdb picks: an extension may refuse
+  # any other encoding (pg_jis, pg_kaasearch), or count characters as bytes in
+  # its install data. Collation stays C, so nothing depends on host locales.
+  "$PGROOT/bin/initdb" -D "$SMOKE_DATA" --no-locale -E UTF8 -U postgres >&2
   pg_opts="-k '$SOCK' -p 5432 -c listen_addresses=''"
   if [ -n "$preload_libs" ]; then
     # space-separated lib names -> a single shared_preload_libraries CSV.
@@ -529,7 +532,8 @@ if [ "$kind" = "integration" ]; then
     d="$TEST_TMPDIR/cluster-$i"
     p=$((port_base + i))
     sock="$(mktemp -d /tmp/pgr.XXXXXX 2>/dev/null || mktemp -d)"
-    "$PGROOT/bin/initdb" -D "$d" --no-locale -U postgres >&2
+    # UTF8, as in the smoke lane above.
+    "$PGROOT/bin/initdb" -D "$d" --no-locale -E UTF8 -U postgres >&2
     datadirs+=("$d")
     ports+=("$p")
     pg_opts="-k '$sock' -p $p -c listen_addresses='127.0.0.1'"
