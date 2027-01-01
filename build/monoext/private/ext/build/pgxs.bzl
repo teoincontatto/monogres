@@ -465,6 +465,15 @@ _COMPILE_EXTENSION = """
                 PG_CONFIG="$$EXT_BUILD_ROOT/$(PG_CONFIG)"
                 "$${{pg_path_overrides[@]}}"
                 USE_PGXS=1
+                # The library path exported above, again on the command line:
+                # the bitcode rule's bare `$$(CLANG)` and the install's
+                # `$$(LLVM_BINPATH)/llvm-lto` find their NEEDED libs
+                # (libLLVM, libedit, ...) only through it. A Makefile that
+                # assigns its own (iif's `export LD_LIBRARY_PATH := $$(shell
+                # $$(PG_CONFIG) --libdir)`) would otherwise replace it, while
+                # a command-line value outranks the assignment and still
+                # reaches every recipe.
+                LD_LIBRARY_PATH="$$LD_LIBRARY_PATH"
             )
 
             # CPPFLAGS on the command line ONLY for pure-PGXS extensions (no

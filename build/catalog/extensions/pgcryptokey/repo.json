@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "sources": {
+    "momjian": {
+      "name": "pgcryptokey",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://momjian.us/download/pgcryptokey/{name}-{version}.tar.gz"
+    }
+  },
+  "versions": {
+    "0.85": {
+      "sha256": "0781c858d8ec4d8ede76dfa5c97f87c03ded199a0ee73f83b25bf997ff6b235b"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.85": ">=16"
+      }
+    },
+    "test_ext": {
+      "requires": ["pgcrypto"],
+      "smoke": {
+        "extensions": ["pgcryptokey"],
+        "cascade": true
+      }
+    }
+  }
+}
