@@ -1,0 +1,22 @@
+{
+  "latest": {
+    "version": "0.1.2",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/YimingQiao/bloompg",
+      "description": "A PostgresSQL Extension: Adaptive robust predicate transfer for faster analytical joins in PostgreSQL 18.",
+      "license": "MIT",
+      "topics": [
+        "bloom-filter",
+        "c",
+        "database-systems",
+        "join-optimization",
+        "postgresql",
+        "postgresql-extension",
+        "predicate-transfer",
+        "query-optimization",
+        "robust-predicate-transfer"
+      ]
+    }
+  }
+}

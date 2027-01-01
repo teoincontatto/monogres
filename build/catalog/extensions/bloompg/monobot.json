@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "name": "bloompg",
+  "url": "https://github.com/YimingQiao/bloompg",
+  "sources": {
+    "pgxn": {
+      "name": "bloompg",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "pin": [
+      "0.1.2"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "MIT"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.1.2": ">=18, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "bloompg"
+        ],
+        "preload": [
+          "bloompg"
+        ]
+      }
+    }
+  }
+}

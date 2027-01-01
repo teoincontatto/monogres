@@ -1,0 +1,36 @@
+{
+  "latest": {
+    "version": "0.1.2",
+    "description": "Bloom filter transfer for PostgreSQL",
+    "long_description": "A PostgresSQL Extension: Adaptive robust predicate transfer for faster analytical joins in PostgreSQL 18.",
+    "homepage": "https://github.com/YimingQiao/bloompg",
+    "license": "MIT",
+    "maintainers": ["Yiming Qiao"],
+    "keywords": [
+      "bloom filter",
+      "join",
+      "optimizer",
+      "analytics",
+      "c",
+      "database-systems",
+      "join-optimization",
+      "postgresql",
+      "postgresql-extension",
+      "predicate-transfer",
+      "query-optimization",
+      "robust-predicate-transfer"
+    ],
+    "repository": {
+      "url": "https://github.com/YimingQiao/bloompg"
+    },
+    "control": {
+      "bloompg": {
+        "default_version": "0.1.2",
+        "module_pathname": "$libdir/bloompg",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}

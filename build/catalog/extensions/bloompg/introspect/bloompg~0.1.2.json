@@ -1,0 +1,19 @@
+{
+    "controls": [
+        "bloompg"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "inputdir": "test",
+            "kind": "regress",
+            "slug": "regress",
+            "tests": {
+                "*": [
+                    "bloompg"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}

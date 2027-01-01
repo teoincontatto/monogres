@@ -84,6 +84,7 @@
     "base36",
     "base62",
     "bedquilt",
+    "bloompg",
     "cat_tools",
     "citus",
     "collection",
