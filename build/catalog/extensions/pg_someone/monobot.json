@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "name": "pg_someone",
+  "url": "https://github.com/VictorNagibator/pg_someone",
+  "sources": {
+    "pgxn": {
+      "name": "pg_someone",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://api.pgxn.org/dist/{name}/{version}/{name}-{version}.zip"
+    }
+  },
+  "versions": {
+    "pin": [
+      "0.2.0"
+    ]
+  },
+  "about": {
+    "latest": {
+      "license": "PostgreSQL"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "0.2.0": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": [
+          "pg_someone"
+        ],
+        "preload": [
+          "pg_someone"
+        ]
+      }
+    }
+  }
+}

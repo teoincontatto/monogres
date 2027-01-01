@@ -1,0 +1,25 @@
+{
+    "controls": [
+        "pg_someone"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "encoding": "UTF8",
+            "inputdir": "test",
+            "kind": "regress",
+            "slug": "regress",
+            "temp_config": "test/stage.conf",
+            "tests": {
+                "*": [
+                    "01_basics",
+                    "02_refusal_errors_phantom",
+                    "03_privacy",
+                    "04_presence",
+                    "05_update"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}

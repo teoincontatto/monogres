@@ -1,0 +1,24 @@
+{
+  "latest": {
+    "version": "0.2.0",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/VictorNagibator/pg_someone",
+      "description": "There is someone else in your database. A strange, slightly frightening PostgreSQL extension (14–19)",
+      "homepage": "https://pgxn.org/dist/pg_someone/",
+      "license": "PostgreSQL",
+      "topics": [
+        "background-worker",
+        "c",
+        "fun",
+        "game",
+        "hooks",
+        "horror",
+        "pgxn",
+        "postgres",
+        "postgresql",
+        "postgresql-extension"
+      ]
+    }
+  }
+}
