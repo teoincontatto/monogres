@@ -44,6 +44,11 @@
       }
     },
     "test_ext": {
+      "test_overrides": {
+        "regress": {
+          "encoding": "UTF8"
+        }
+      },
       "requires": ["unaccent"],
       "smoke": {
         "extensions": ["icu_parser"],
