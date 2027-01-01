@@ -1,0 +1,12 @@
+{
+  "latest": {
+    "version": "1.9.3",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/bigsmoke/pg_utility_trigger_functions",
+      "description": "The pg_utility_trigger_functions PostgreSQL extensions bundles together some pet trigger functions that the extension author—BigSmoke—likes to walk through various PostgreSQL projects.",
+      "license": "NOASSERTION",
+      "topics": ["postgres", "postgresql", "postgresql-extension"]
+    }
+  }
+}
