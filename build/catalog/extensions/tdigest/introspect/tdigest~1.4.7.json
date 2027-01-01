@@ -1,0 +1,18 @@
+{
+    "controls": [
+        "tdigest"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "inputdir": "test",
+            "kind": "regress",
+            "schedule": "test/parallel_schedule",
+            "slug": "regress",
+            "tests": {
+                "*": []
+            }
+        }
+    ],
+    "version": 1
+}

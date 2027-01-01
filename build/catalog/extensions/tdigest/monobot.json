@@ -21,6 +21,7 @@
     }
   },
   "metadata": {
+    "test_ext": {"test_overrides": {"regress": {"schedule": "parallel_schedule"}}},
     "compatible_with": {
       "postgres": {
         "1.4.7": ">=16"
