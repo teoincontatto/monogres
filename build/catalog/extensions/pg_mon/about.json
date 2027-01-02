@@ -1,0 +1,22 @@
+{
+  "latest": {
+    "version": "1.0",
+    "description": "monitor queries",
+    "homepage": "https://github.com/RafiaSabih/pg_mon",
+    "license": "MIT",
+    "repository": {
+      "url": "https://github.com/RafiaSabih/pg_mon"
+    },
+    "ref": "e49626862d19300412ee4bdcec8d7bac65ebd4b4",
+    "readme": "https://raw.githubusercontent.com/RafiaSabih/pg_mon/e49626862d19300412ee4bdcec8d7bac65ebd4b4/README.md",
+    "control": {
+      "pg_mon": {
+        "default_version": "1.0",
+        "module_pathname": "$libdir/pg_mon",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}
