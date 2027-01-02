@@ -38,6 +38,13 @@
         "preload": [
           "pg_auth_mon"
         ]
+      },
+      "test_overrides": {
+        "regress": {
+          "preload": [
+            "pg_auth_mon"
+          ]
+        }
       }
     }
   }
