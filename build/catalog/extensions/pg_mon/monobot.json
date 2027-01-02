@@ -35,6 +35,14 @@
         "extensions": [
           "pg_mon"
         ]
+      },
+      "test_overrides": {
+        "regress": {
+          "preload": [
+            "pg_stat_statements",
+            "pg_mon"
+          ]
+        }
       }
     }
   }
