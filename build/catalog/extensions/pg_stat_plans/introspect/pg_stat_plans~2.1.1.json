@@ -1,0 +1,23 @@
+{
+    "controls": [
+        "pg_stat_plans"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "kind": "regress",
+            "slug": "regress",
+            "temp_config": "pg_plan_advice.conf",
+            "tests": {
+                "*": [
+                    "select",
+                    "activity",
+                    "privileges",
+                    "plan_advice",
+                    "cleanup"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
