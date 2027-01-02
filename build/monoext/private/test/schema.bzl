@@ -232,7 +232,17 @@ def _extract_tests(cmd):
     `--port` is absent or the suite is schedule-driven (its trailing args are
     flags, which the `--`-prefix filter drops). The `.name` tail is meson's
     generic group testname (`regress`), NOT the pg_regress test list.
+
+    PostgreSQL 19's testwrap takes the names itself, as `--tests <test...> --
+    pg_regress <flags...>`, with nothing after `--port <value>`.
     """
+    if "--tests" in cmd:
+        names = []
+        for a in cmd[cmd.index("--tests") + 1:]:
+            if a == "--":
+                break
+            names.append(a)
+        return names
     for i in range(len(cmd)):
         if cmd[i] == "--port":
             return [a for a in cmd[i + 2:] if not a.startswith("--")]

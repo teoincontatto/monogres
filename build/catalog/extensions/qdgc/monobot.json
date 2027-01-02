@@ -26,10 +26,15 @@
       }
     },
     "test_ext": {
+      "requires": [
+        "postgis"
+      ],
       "smoke": {
         "extensions": [
-          "qdgc"
-        ]
+          "qdgc",
+          "qdgc_postgis"
+        ],
+        "cascade": true
       }
     }
   },
@@ -38,7 +43,9 @@
       "qdgc": {
         "default_version": "0.1.0"
       },
-      "qdgc_postgis": null
+      "qdgc_postgis": {
+        "default_version": "0.1.0"
+      }
     }
   }
 }
