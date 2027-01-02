@@ -36,6 +36,13 @@
       "postgres": {
         "2.1.3": ">=16"
       }
+    },
+    "test_ext": {
+      "test_overrides": {
+        "regress": {
+          "encoding": "UTF8"
+        }
+      }
     }
   }
 }
