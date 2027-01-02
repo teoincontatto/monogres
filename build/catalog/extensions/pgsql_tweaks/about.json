@@ -1,0 +1,36 @@
+{
+  "latest": {
+    "version": "1.1.0",
+    "description": "Some functions and views for daily usage",
+    "long_description": "The package includes several functions and views to help on daily work.",
+    "homepage": "https://pgsql-tweaks.org/",
+    "license": "PostgreSQL",
+    "maintainers": ["Stefanie Janine Stölting <mail@stefanie-stoelting.de>"],
+    "keywords": [
+      "is_date",
+      "is_time",
+      "is_timestamp",
+      "is_integer",
+      "is_numeric",
+      "is_boolean",
+      "is_json",
+      "is_encoding",
+      "encoding",
+      "array aggregates",
+      "datatype checks",
+      "extended system views"
+    ],
+    "repository": {
+      "url": "https://codeberg.org/pgsql_tweaks/pgsql_tweaks"
+    },
+    "control": {
+      "pgsql_tweaks": {
+        "default_version": "1.1.0",
+        "module_pathname": "$libdir/pgsql_tweaks",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}

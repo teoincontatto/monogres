@@ -1,0 +1,11 @@
+{
+  "pgcryptokey": {
+    "default_version": "1.0",
+    "comment": "cryptographic key management",
+    "module_pathname": "$libdir/pgcrypto_acpass",
+    "requires": ["pgcrypto"],
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}
