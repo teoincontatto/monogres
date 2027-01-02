@@ -30,7 +30,10 @@
         "extensions": [
           "pg_doctest"
         ]
-      }
+      },
+      "requires": [
+        "pgtap"
+      ]
     }
   }
 }
