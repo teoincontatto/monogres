@@ -1,0 +1,17 @@
+{
+    "controls": [],
+    "test_suites": [
+        {
+            "kind": "tap",
+            "slug": "tap",
+            "tests": {
+                "*": [
+                    "010_slot_sync",
+                    "020_physical_before_logical",
+                    "030_failover"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
