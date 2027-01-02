@@ -37,6 +37,11 @@
         "preload": [
           "pg_stat_plans"
         ]
+      },
+      "test_overrides": {
+        "regress": {
+          "temp_config": "pg_stat_plans.conf"
+        }
       }
     },
     "deps": {
