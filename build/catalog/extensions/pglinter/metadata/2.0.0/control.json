@@ -1,0 +1,10 @@
+{
+  "pglinter": {
+    "default_version": "@CARGO_VERSION@",
+    "comment": "pglinter: PostgreSQL Database Linting and Analysis Extension",
+    "module_pathname": "$libdir/pglinter",
+    "superuser": true,
+    "trusted": true,
+    "relocatable": false
+  }
+}
