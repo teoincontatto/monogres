@@ -1,0 +1,13 @@
+{
+  "latest": {
+    "version": "1.1.1",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/pmunaga/pg_mind",
+      "description": "Give your Postgres a mind: AI functions in plain SQL, with OpenAI, Claude, Gemini, Ollama or llamafile",
+      "homepage": "https://pmunaga.github.io/pg_mind/",
+      "license": "NOASSERTION",
+      "topics": []
+    }
+  }
+}

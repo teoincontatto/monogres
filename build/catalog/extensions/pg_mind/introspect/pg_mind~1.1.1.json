@@ -1,0 +1,38 @@
+{
+    "controls": [
+        "pg_mind"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "inputdir": "tests",
+            "kind": "regress",
+            "slug": "regress",
+            "tests": {
+                "*": [
+                    "setup",
+                    "config",
+                    "providers",
+                    "errors",
+                    "files",
+                    "complete",
+                    "classify",
+                    "filter",
+                    "sentiment",
+                    "summarize",
+                    "translate",
+                    "redact",
+                    "extract",
+                    "embed",
+                    "media",
+                    "agg",
+                    "tokens",
+                    "encoding",
+                    "support",
+                    "security"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
