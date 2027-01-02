@@ -30,7 +30,8 @@
       },
       "test_overrides": {
         "regress": {
-          "inputdir": ""
+          "inputdir": "",
+          "preload": ["pg_stat_statements", "powa"]
         }
       }
     }
