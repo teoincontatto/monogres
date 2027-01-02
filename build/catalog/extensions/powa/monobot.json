@@ -43,6 +43,11 @@
           "powa"
         ],
         "cascade": true
+      },
+      "test_overrides": {
+        "regress": {
+          "inputdir": ""
+        }
       }
     }
   }

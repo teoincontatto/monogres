@@ -27,6 +27,11 @@
         "extensions": ["powa"],
         "preload": ["pg_stat_statements", "powa"],
         "cascade": true
+      },
+      "test_overrides": {
+        "regress": {
+          "inputdir": ""
+        }
       }
     }
   }
