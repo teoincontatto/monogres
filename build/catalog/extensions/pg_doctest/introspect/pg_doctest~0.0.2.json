@@ -1,0 +1,21 @@
+{
+    "controls": [
+        "pg_doctest"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "inputdir": "tests",
+            "kind": "regress",
+            "slug": "regress",
+            "tests": {
+                "*": [
+                    "readme",
+                    "syntax",
+                    "dogfooding"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
