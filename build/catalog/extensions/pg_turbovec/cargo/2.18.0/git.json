@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "sources": {
+    "git+https://github.com/gburd/turbovec.git?rev=e3d6bb559f611625df9d29c0a0c71abc9460d77a#e3d6bb559f611625df9d29c0a0c71abc9460d77a": {
+      "url": "https://github.com/gburd/turbovec/archive/e3d6bb559f611625df9d29c0a0c71abc9460d77a.tar.gz",
+      "strip_prefix": "turbovec-e3d6bb559f611625df9d29c0a0c71abc9460d77a",
+      "sha256": "0a54eafb88c2891fa6124fd3b0b2624f92d97caf2a76a13fcdfdbc3d573b9d32",
+      "crates": {
+        "turbovec": "turbovec"
+      }
+    }
+  }
+}

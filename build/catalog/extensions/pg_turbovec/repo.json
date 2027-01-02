@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "sources": {
+    "codeberg": {
+      "name": "pg_turbovec",
+      "tag": "v{version}",
+      "strip_prefix": "{name}",
+      "url": "https://codeberg.org/gregburd/{name}/archive/{tag}.tar.gz"
+    }
+  },
+  "versions": {
+    "2.18.0": {
+      "sha256": "71d893346ddeba204e2a8b27d49be331236f392d45007166faa7558e2e6bcff6"
+    }
+  },
+  "metadata": {
+    "build_system": "pgrx",
+    "compatible_with": {
+      "postgres": {
+        "2.18.0": ">=16"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pg_turbovec"],
+        "preload": ["pg_turbovec"]
+      }
+    }
+  }
+}
