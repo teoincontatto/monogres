@@ -1,0 +1,34 @@
+{
+  "latest": {
+    "version": "0.1.0",
+    "description": "Parse, clean and build proxy strings",
+    "long_description": "PostgreSQL extension: parse, clean and build proxy strings in SQL.",
+    "homepage": "https://proxmint.com",
+    "license": "MIT",
+    "maintainers": ["Proxmint <support@proxmint.com>"],
+    "keywords": [
+      "proxy",
+      "proxies",
+      "parsing",
+      "url",
+      "text",
+      "functions",
+      "postgres",
+      "postgresql",
+      "postgresql-extension",
+      "proxy-list"
+    ],
+    "repository": {
+      "url": "https://github.com/proxmint/pg-proxy-tools"
+    },
+    "control": {
+      "proxy_tools": {
+        "default_version": "0.1.0",
+        "module_pathname": "$libdir/proxy_tools",
+        "superuser": true,
+        "trusted": true,
+        "relocatable": true
+      }
+    }
+  }
+}

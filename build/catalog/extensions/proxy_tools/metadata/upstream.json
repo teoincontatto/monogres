@@ -1,0 +1,19 @@
+{
+  "latest": {
+    "version": "0.1.0",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/proxmint/pg-proxy-tools",
+      "description": "PostgreSQL extension: parse, clean and build proxy strings in SQL.",
+      "homepage": "https://proxmint.com",
+      "license": "MIT",
+      "topics": [
+        "postgres",
+        "postgresql",
+        "postgresql-extension",
+        "proxy",
+        "proxy-list"
+      ]
+    }
+  }
+}
