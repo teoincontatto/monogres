@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "name": "pglinter",
+  "url": "https://github.com/pmpetit/pglinter",
+  "sources": {
+    "gh": {
+      "tag": "{version}",
+      "gh_org": "pmpetit",
+      "name": "pglinter",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{version}",
+      "url": "https://github.com/{gh_org}/{name}/archive/refs/tags/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "pin": ["2.0.0"]
+  },
+  "control": {
+    "2.0.0": {
+      "pglinter": {
+        "default_version": "2.0.0"
+      }
+    }
+  },
+  "metadata": {
+    "build_system": "pgrx",
+    "compatible_with": {
+      "postgres": {
+        "2.0.0": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["pglinter"]
+      }
+    }
+  }
+}
