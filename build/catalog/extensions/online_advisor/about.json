@@ -1,0 +1,25 @@
+{
+  "latest": {
+    "version": "1.0",
+    "description": "Online index advisor",
+    "long_description": "Online information about missed indexes in Postgres",
+    "homepage": "https://github.com/knizhnik/online_advisor",
+    "license": "PostgreSQL",
+    "maintainers": ["Konstantin Knizhnik <kknizhnik@gmail.com>"],
+    "keywords": ["index", "hypothetical"],
+    "repository": {
+      "url": "https://github.com/knizhnik/online_advisor"
+    },
+    "ref": "e24652f824ffac872141634394ea76320fbae4f0",
+    "readme": "https://raw.githubusercontent.com/knizhnik/online_advisor/e24652f824ffac872141634394ea76320fbae4f0/README.md",
+    "control": {
+      "online_advisor": {
+        "default_version": "1.0",
+        "module_pathname": "$libdir/online_advisor",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}

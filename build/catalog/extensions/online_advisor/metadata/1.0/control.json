@@ -1,0 +1,10 @@
+{
+  "online_advisor": {
+    "default_version": "1.0",
+    "comment": "Online index advisor",
+    "module_pathname": "$libdir/online_advisor",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}
