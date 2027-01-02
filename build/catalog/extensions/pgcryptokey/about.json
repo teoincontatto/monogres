@@ -1,0 +1,21 @@
+{
+  "latest": {
+    "version": "0.85",
+    "description": "cryptographic key management",
+    "homepage": "https://momjian.us/download/pgcryptokey/",
+    "license": "PostgreSQL",
+    "repository": {
+      "url": "https://momjian.us/download/pgcryptokey/"
+    },
+    "control": {
+      "pgcryptokey": {
+        "default_version": "1.0",
+        "module_pathname": "$libdir/pgcrypto_acpass",
+        "requires": ["pgcrypto"],
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}
