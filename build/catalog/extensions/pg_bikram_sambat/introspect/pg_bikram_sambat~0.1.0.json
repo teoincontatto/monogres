@@ -1,0 +1,25 @@
+{
+    "controls": [
+        "pg_bikram_sambat"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "inputdir": "tests/pg_regress",
+            "kind": "regress",
+            "slug": "regress",
+            "tests": {
+                "*": [
+                    "001_lifecycle",
+                    "002_sanity_check",
+                    "003_functions",
+                    "004_operators",
+                    "005_table_operations",
+                    "006_expected_failures",
+                    "007_index_and_operator_class"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
