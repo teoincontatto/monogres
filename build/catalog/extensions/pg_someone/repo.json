@@ -22,6 +22,11 @@
       "smoke": {
         "extensions": ["pg_someone"],
         "preload": ["pg_someone"]
+      },
+      "test_overrides": {
+        "regress": {
+          "temp_config": "test/regress.conf"
+        }
       }
     }
   }
