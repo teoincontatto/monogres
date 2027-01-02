@@ -1,0 +1,19 @@
+{
+    "controls": [
+        "pguecc"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "kind": "regress",
+            "slug": "regress",
+            "tests": {
+                "*": [
+                    "pguecc_test_raw",
+                    "pguecc_test_public"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
