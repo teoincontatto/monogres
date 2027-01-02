@@ -1,0 +1,26 @@
+{
+    "controls": [
+        "powa"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "inputdir": "test",
+            "kind": "regress",
+            "slug": "regress",
+            "tests": {
+                "*": [
+                    "00_setup",
+                    "01_general",
+                    "02_remote_api",
+                    "03_db_module",
+                    "04_catalog",
+                    "05_module",
+                    "10_acl",
+                    "99_cleanup"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
