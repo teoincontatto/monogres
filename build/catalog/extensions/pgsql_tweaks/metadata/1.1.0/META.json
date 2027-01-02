@@ -1,0 +1,60 @@
+{
+  "name": "pgsql_tweaks",
+  "abstract": "Contains PostgreSQL functions and views supporting daily work.",
+  "description": "The package includes several functions and views to help on daily work.",
+  "version": "1.1.0",
+  "maintainer": ["Stefanie Janine Stölting <mail@stefanie-stoelting.de>"],
+  "license": {
+    "PostgreSQL": "https://www.postgresql.org/about/licence"
+  },
+  "prereqs": {
+    "runtime": {
+      "requires": {
+        "plpgsql": 0,
+        "PostgreSQL": "14.0.0"
+      },
+      "recommends": {
+        "PostgreSQL": "18.0.0"
+      }
+    }
+  },
+  "provides": {
+    "pgsql_tweaks": {
+      "abstract": "Contains PostgreSQL functions and views which I regularly needed and might help others, too.",
+      "file": "sql/out/versions/pgsql_tweaks--0.11.3.sql",
+      "docfile": "PGXNREADME.md",
+      "version": "1.1.0"
+    }
+  },
+  "resources": {
+    "homepage": "https://pgsql-tweaks.org/",
+    "bugtracker": {
+      "web": "https://codeberg.org/pgsql_tweaks/pgsql_tweaks/issues"
+    },
+    "repository": {
+      "url": "https://codeberg.org/pgsql_tweaks/pgsql_tweaks.git",
+      "web": "https://codeberg.org/pgsql_tweaks/pgsql_tweaks",
+      "type": "git"
+    }
+  },
+  "release_status": "stable",
+  "generated_by": "Stefanie Janine Stölting",
+  "meta-spec": {
+    "version": "1.0.0",
+    "url": "http://pgxn.org/meta/spec.txt"
+  },
+  "tags": [
+    "is_date",
+    "is_time",
+    "is_timestamp",
+    "is_integer",
+    "is_numeric",
+    "is_boolean",
+    "is_json",
+    "is_encoding",
+    "encoding",
+    "array aggregates",
+    "datatype checks",
+    "extended system views"
+  ]
+}
