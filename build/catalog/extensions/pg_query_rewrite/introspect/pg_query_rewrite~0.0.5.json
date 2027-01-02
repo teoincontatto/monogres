@@ -1,0 +1,26 @@
+{
+    "controls": [
+        "pg_query_rewrite"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "kind": "regress",
+            "slug": "regress",
+            "temp_config": "pg_query_rewrite.conf",
+            "tests": {
+                "*": [
+                    "test0",
+                    "test1",
+                    "test2",
+                    "test4",
+                    "test5",
+                    "test6",
+                    "test7",
+                    "test8"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
