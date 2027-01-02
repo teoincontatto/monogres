@@ -1,0 +1,18 @@
+{
+    "controls": [
+        "notify_now"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "kind": "regress",
+            "slug": "regress",
+            "tests": {
+                "*": [
+                    "notify_now"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}

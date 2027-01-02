@@ -1,0 +1,33 @@
+{
+  "latest": {
+    "version": "1.0.0",
+    "description": "notify_now extenstion for PostgreSQL",
+    "long_description": "PostgreSQL Extension to send multiple responses from one SQL Query using LISTEN/NOTIFY API",
+    "homepage": "https://github.com/ArturFormella/notify_now",
+    "license": "MIT",
+    "maintainers": ["ArturFormella <Artur.Formella3@gmail.com>"],
+    "keywords": [
+      "notify",
+      "listen",
+      "dynamic result set",
+      "json",
+      "multi result",
+      "async response",
+      "extension",
+      "postgres",
+      "postgresql"
+    ],
+    "repository": {
+      "url": "https://github.com/ArturFormella/notify_now"
+    },
+    "control": {
+      "notify_now": {
+        "default_version": "1.0",
+        "module_pathname": "$libdir/notify_now",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}
