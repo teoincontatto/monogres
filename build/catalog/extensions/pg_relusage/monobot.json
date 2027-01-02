@@ -37,6 +37,13 @@
         "preload": [
           "pg_relusage"
         ]
+      },
+      "test_overrides": {
+        "regress": {
+          "preload": [
+            "pg_relusage"
+          ]
+        }
       }
     }
   }
