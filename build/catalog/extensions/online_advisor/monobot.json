@@ -38,6 +38,13 @@
         "preload": [
           "online_advisor"
         ]
+      },
+      "test_overrides": {
+        "regress": {
+          "preload": [
+            "online_advisor"
+          ]
+        }
       }
     }
   }

@@ -26,6 +26,11 @@
       "smoke": {
         "extensions": ["online_advisor"],
         "preload": ["online_advisor"]
+      },
+      "test_overrides": {
+        "regress": {
+          "preload": ["online_advisor"]
+        }
       }
     }
   }
