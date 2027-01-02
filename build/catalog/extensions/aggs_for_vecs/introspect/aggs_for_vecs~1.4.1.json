@@ -1,0 +1,41 @@
+{
+    "controls": [
+        "aggs_for_vecs"
+    ],
+    "test_suites": [
+        {
+            "dbname": "aggs_for_vecs_regression",
+            "kind": "regress",
+            "slug": "regress",
+            "tests": {
+                "*": [
+                    "setup",
+                    "hist_2d",
+                    "hist_md",
+                    "pad_vec",
+                    "vec_elements",
+                    "vec_add",
+                    "vec_coalesce",
+                    "vec_div",
+                    "vec_mul",
+                    "vec_pow",
+                    "vec_sub",
+                    "vec_agg_stat",
+                    "vec_to_count",
+                    "vec_to_first",
+                    "vec_to_last",
+                    "vec_to_max",
+                    "vec_to_mean",
+                    "vec_to_min",
+                    "vec_to_sum",
+                    "vec_to_var_samp",
+                    "vec_to_weighted_mean",
+                    "vec_trim_scale",
+                    "vec_without_outliers",
+                    "update_extension"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
