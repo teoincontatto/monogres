@@ -80,6 +80,7 @@
     "age",
     "aggs_for_arrays",
     "aggs_for_vecs",
+    "arraymath",
     "asn1oid",
     "base36",
     "base62",
