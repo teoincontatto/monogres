@@ -1,0 +1,10 @@
+{
+  "vgram": {
+    "default_version": "1.0",
+    "comment": "Variable-length grams",
+    "module_pathname": "$libdir/vgram",
+    "superuser": true,
+    "trusted": false,
+    "relocatable": true
+  }
+}

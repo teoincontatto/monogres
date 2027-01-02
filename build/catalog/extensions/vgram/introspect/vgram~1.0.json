@@ -1,0 +1,18 @@
+{
+    "controls": [
+        "vgram"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "kind": "regress",
+            "slug": "regress",
+            "tests": {
+                "*": [
+                    "vgram"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}

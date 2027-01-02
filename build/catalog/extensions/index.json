@@ -330,6 +330,7 @@
     "vchord_bm25",
     "vectors",
     "vectorscale",
+    "vgram",
     "wal2json",
     "xxhash"
   ],

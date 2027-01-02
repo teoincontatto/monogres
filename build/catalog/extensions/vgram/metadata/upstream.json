@@ -1,0 +1,12 @@
+{
+  "latest": {
+    "version": "1.0",
+    "forge": {
+      "kind": "github",
+      "url": "https://github.com/akorotkov/vgram",
+      "description": "V-gram indexing for PostgreSQL",
+      "topics": [],
+      "readme": "README.md"
+    }
+  }
+}

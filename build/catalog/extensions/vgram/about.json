@@ -1,0 +1,23 @@
+{
+  "latest": {
+    "version": "1.0",
+    "description": "Variable-length grams",
+    "long_description": "V-gram indexing for PostgreSQL",
+    "homepage": "https://github.com/akorotkov/vgram",
+    "license": "PostgreSQL",
+    "repository": {
+      "url": "https://github.com/akorotkov/vgram"
+    },
+    "ref": "babae3775c9c21bcf66f55c434642af3eeb0ce0d",
+    "readme": "https://raw.githubusercontent.com/akorotkov/vgram/babae3775c9c21bcf66f55c434642af3eeb0ce0d/README.md",
+    "control": {
+      "vgram": {
+        "default_version": "1.0",
+        "module_pathname": "$libdir/vgram",
+        "superuser": true,
+        "trusted": false,
+        "relocatable": true
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "sources": {
+    "gh": {
+      "tag": "{commit}",
+      "gh_org": "akorotkov",
+      "name": "vgram",
+      "filename": "{tag}",
+      "strip_prefix": "{name}-{commit}",
+      "url": "https://github.com/{gh_org}/{name}/archive/{filename}.tar.gz"
+    }
+  },
+  "versions": {
+    "1.0": {
+      "commit": "babae3775c9c21bcf66f55c434642af3eeb0ce0d",
+      "sha256": "354850de1e59de355ad3fe26239b88be5e8ec6cb935cf5cfa73e6c74fb98988d"
+    }
+  },
+  "metadata": {
+    "compatible_with": {
+      "postgres": {
+        "1.0": ">=16, <19"
+      }
+    },
+    "test_ext": {
+      "smoke": {
+        "extensions": ["vgram"]
+      }
+    }
+  }
+}
