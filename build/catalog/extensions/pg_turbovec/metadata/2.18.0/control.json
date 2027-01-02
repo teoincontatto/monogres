@@ -1,0 +1,11 @@
+{
+  "pg_turbovec": {
+    "default_version": "2.18.0",
+    "comment": "Vector index for PostgreSQL backed by the TurboQuant quantizer (turbovec)",
+    "module_pathname": "$libdir/pg_turbovec",
+    "superuser": false,
+    "trusted": false,
+    "relocatable": false,
+    "schema": "turbovec"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "latest": {
+    "version": "2.18.0",
+    "description": "Vector index for PostgreSQL backed by the TurboQuant quantizer (turbovec)",
+    "homepage": "https://codeberg.org/gregburd/pg_turbovec",
+    "license": "Apache-2.0",
+    "repository": {
+      "url": "https://codeberg.org/gregburd/pg_turbovec"
+    },
+    "ref": "v2.18.0",
+    "control": {
+      "pg_turbovec": {
+        "default_version": "2.18.0",
+        "module_pathname": "$libdir/pg_turbovec",
+        "superuser": false,
+        "trusted": false,
+        "relocatable": false,
+        "schema": "turbovec"
+      }
+    }
+  }
+}
