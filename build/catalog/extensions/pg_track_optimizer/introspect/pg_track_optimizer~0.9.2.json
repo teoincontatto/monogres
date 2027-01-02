@@ -1,0 +1,34 @@
+{
+    "controls": [
+        "pg_track_optimizer"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "kind": "regress",
+            "slug": "regress",
+            "temp_config": "pg_track_optimizer.conf",
+            "tests": {
+                "*": [
+                    "pg_track_optimizer",
+                    "interface",
+                    "join_filtering",
+                    "rstats",
+                    "subplan"
+                ]
+            }
+        },
+        {
+            "kind": "tap",
+            "slug": "tap",
+            "tests": {
+                "*": [
+                    "001_flush_load",
+                    "002_concurrent_flush_reset",
+                    "003_statfile_corruption"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
