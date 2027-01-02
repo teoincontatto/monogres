@@ -1,0 +1,33 @@
+{
+    "controls": [
+        "collection"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "inputdir": "test",
+            "kind": "regress",
+            "load_extensions": [
+                "collection"
+            ],
+            "slug": "regress",
+            "tests": {
+                "*": [
+                    "basics",
+                    "subscript",
+                    "iteration",
+                    "srf",
+                    "persistence",
+                    "inout_params",
+                    "mixed_types",
+                    "stress",
+                    "edge_cases",
+                    "array_interop",
+                    "typemod",
+                    "comments"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
