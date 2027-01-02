@@ -1,0 +1,18 @@
+{
+    "controls": [
+        "floatfile"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "kind": "regress",
+            "slug": "regress",
+            "tests": {
+                "*": [
+                    "floatfile_test"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
