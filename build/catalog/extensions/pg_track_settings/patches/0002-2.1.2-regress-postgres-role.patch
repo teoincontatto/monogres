@@ -1,0 +1,29 @@
+Subject: [PATCH] patch: create the role the regression suite names
+
+The suite names the superuser `postgres`, which exists only when the operating
+system user that runs pg_regress has that name: a `--temp-instance` calls its
+superuser after that user, and a remote build worker runs as `nobody`. Create
+the role when it is missing, so the suite passes whoever runs it.
+---
+ expected/pg_track_settings.out | 1 +
+ test/sql/pg_track_settings.sql | 1 +
+ 2 files changed, 2 insertions(+)
+
+diff --git a/expected/pg_track_settings.out b/expected/pg_track_settings.out
+index 2c11b6d..c5a5b1c 100644
+--- a/expected/pg_track_settings.out
++++ b/expected/pg_track_settings.out
+@@ -1,3 +1,4 @@
++DO $$ BEGIN IF NOT EXISTS (SELECT FROM pg_catalog.pg_roles WHERE rolname = 'postgres') THEN CREATE ROLE postgres SUPERUSER LOGIN; END IF; END $$;
+ SET search_path = '';
+ SET timezone TO 'Europe/Paris';
+ -- Remove any known per db setting set by pg_regress
+diff --git a/test/sql/pg_track_settings.sql b/test/sql/pg_track_settings.sql
+index b43a19f..ca8ee11 100644
+--- a/test/sql/pg_track_settings.sql
++++ b/test/sql/pg_track_settings.sql
+@@ -1,3 +1,4 @@
++DO $$ BEGIN IF NOT EXISTS (SELECT FROM pg_catalog.pg_roles WHERE rolname = 'postgres') THEN CREATE ROLE postgres SUPERUSER LOGIN; END IF; END $$;
+ SET search_path = '';
+ SET timezone TO 'Europe/Paris';
+ 
