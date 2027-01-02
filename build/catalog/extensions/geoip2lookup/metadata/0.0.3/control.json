@@ -1,0 +1,11 @@
+{
+  "geoip2lookup": {
+    "directory": "extension",
+    "default_version": "0.0.3",
+    "requires": ["plperlu"],
+    "superuser": true,
+    "trusted": false,
+    "relocatable": false,
+    "schema": "geoip2lookup"
+  }
+}

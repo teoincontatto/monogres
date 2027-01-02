@@ -111,6 +111,7 @@
     "floatvec",
     "generate_date_series",
     "geoip",
+    "geoip2lookup",
     "graph",
     "gzip",
     "hdr_histogram",
