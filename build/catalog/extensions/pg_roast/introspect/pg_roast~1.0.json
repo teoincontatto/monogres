@@ -1,0 +1,18 @@
+{
+    "controls": [
+        "pg_roast"
+    ],
+    "test_suites": [
+        {
+            "dbname": "contrib_regression",
+            "kind": "regress",
+            "slug": "regress",
+            "tests": {
+                "*": [
+                    "pg_roast"
+                ]
+            }
+        }
+    ],
+    "version": 1
+}
